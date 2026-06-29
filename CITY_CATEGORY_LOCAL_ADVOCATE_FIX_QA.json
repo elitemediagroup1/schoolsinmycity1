@@ -1,0 +1,10 @@
+{
+  "city_category_pages_checked": 90,
+  "unique_page_text_hashes": 90,
+  "all_city_category_pages_unique_by_full_text": true,
+  "internal_directory_links_converted_for_local_preview_in_html_files": 216,
+  "word_count_min": 995,
+  "word_count_max": 1100,
+  "word_count_average": 1029.6,
+  "note": "State/city hubs were already editorial pages. This patch rewrote the 90 city + category pages with city-specific advocate framing and changed local-preview links to explicit index.html targets. Guide HTML files were not edited."
+}

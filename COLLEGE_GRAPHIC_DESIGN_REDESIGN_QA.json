@@ -1,0 +1,15 @@
+{
+  "school_pages_generated": 193,
+  "state_counts": {
+    "new-york": 92,
+    "new-jersey": 45,
+    "florida": 56
+  },
+  "guide_files_untouched": true,
+  "guide_hash_count": 50,
+  "notes": [
+    "College pages were redesigned visually as school hubs/dashboard pages while keeping guide article copy untouched.",
+    "Media layer uses logoDomain favicon and Wikipedia/Wikimedia campus image attempts, with SIMC local fallback art if no approved asset is available.",
+    "Production should cache approved logos/campus photos locally or in R2/CDN and write cached paths back to the college inventory."
+  ]
+}

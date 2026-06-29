@@ -1,0 +1,69 @@
+SCHOOLS IN MY CITY — IMAGE OPTIMIZATION QA
+Date: 2026-06-29
+Source build: schools_in_my_city_predeployment_audited_patch.zip
+Output build: schools_in_my_city_image_optimized_predeployment.zip
+
+SUMMARY
+- Optimized image files over 1MB: 31
+- Remaining image files over 1MB after optimization: 0
+- Original combined size of optimized images: ~69.3 MB
+- Optimized combined size: ~4.7 MB
+- Estimated reduction across optimized set: ~93.2%
+- Full simc/ folder size after optimization: ~21 MB
+
+OPTIMIZATION METHOD
+- Converted large PNG image assets to WebP.
+- Preserved transparency for Rori/logo assets using WebP alpha.
+- Resized oversized images to appropriate display dimensions where needed.
+- Updated HTML/CSS/JS/JSON/XML/TXT references from old PNG filenames to the new WebP filenames.
+- Removed the old oversized PNG files after confirming references were updated.
+
+FILES OPTIMIZED
+- assets/rori-portrait.png -> assets/rori-portrait.webp
+- assets/rori-hero.png -> assets/rori-hero.webp
+- assets/rori-full.png -> assets/rori-full.webp
+- assets/schools-logo.png -> assets/schools-logo.webp
+- assets/homepage-school-journey.png -> assets/homepage-school-journey.webp
+- assets/k12-rori-consultation.png -> assets/k12-rori-consultation.webp
+- assets/college-campus-advising.png -> assets/college-campus-advising.webp
+- assets/services-support-center.png -> assets/services-support-center.webp
+- assets/student-blueprint-dashboard.png -> assets/student-blueprint-dashboard.webp
+- assets/rori-advanced-placement.png -> assets/rori-advanced-placement.webp
+- assets/family-school-comparison.png -> assets/family-school-comparison.webp
+- assets/k12-school-choice-family.png -> assets/k12-school-choice-family.webp
+- assets/tutoring-academic-help.png -> assets/tutoring-academic-help.webp
+- assets/school-choice-counseling.png -> assets/school-choice-counseling.webp
+- assets/study-support-homework.png -> assets/study-support-homework.webp
+- assets/warm-welcome-to-school-day.png -> assets/warm-welcome-to-school-day.webp
+- assets/engaged-learning-classroom.png -> assets/engaged-learning-classroom.webp
+- assets/middle-school-hallway-transition.png -> assets/middle-school-hallway-transition.webp
+- assets/high-school-programs-lab-arts.png -> assets/high-school-programs-lab-arts.webp
+- assets/college-campus-lifestyle.png -> assets/college-campus-lifestyle.webp
+- assets/trade-career-training-lab.png -> assets/trade-career-training-lab.webp
+- assets/services-marketplace-dashboard.png -> assets/services-marketplace-dashboard.webp
+- assets/college-prep-guidance-session.png -> assets/college-prep-guidance-session.webp
+- assets/k12-school-choice-consultation.png -> assets/k12-school-choice-consultation.webp
+- assets/preschool-kindergarten-start.png -> assets/preschool-kindergarten-start.webp
+- assets/student-support-meeting.png -> assets/student-support-meeting.webp
+- assets/tutoring-support-confidence.png -> assets/tutoring-support-confidence.webp
+- assets/after-school-enrichment-creativity.png -> assets/after-school-enrichment-creativity.webp
+- assets/future_starts_here_on_campus.png -> assets/future_starts_here_on_campus.webp
+- assets/k_12_school_choice_consultation_session.png -> assets/k_12_school_choice_consultation_session.webp
+- assets/rori-resident-advisor-on-campus.png -> assets/rori-resident-advisor-on-campus.webp
+
+QA CHECKS AFTER OPTIMIZATION
+- HTML pages checked: 415
+- Missing internal image/script/source references: 0
+- Missing internal href references: 0
+- JSON-LD parse errors: 0
+- Pages missing robots meta: 0
+- Old oversized PNG references remaining in HTML: 0
+- Old oversized PNG references remaining in text/code files: 0
+- Image files remaining over 1MB: 0
+
+NOTES
+- This update only changes image assets and their file references.
+- No guide copy was changed.
+- No service provider data was changed.
+- No Rori widget behavior was changed.
+- No college profile visible content was changed.

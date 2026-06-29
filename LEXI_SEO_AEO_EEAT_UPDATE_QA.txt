@@ -1,0 +1,32 @@
+LEXI SEO / AEO / E-E-A-T UPDATE QA
+
+Build source: schools_in_my_city_k12_custom_hero_integrated.zip
+Output: schools_in_my_city_lexi_seo_aeo_eeat_update.zip
+
+TASK 1 — K-12 PAGE REDESIGN
+- k12.html retained existing search/filter shell and data-ready placeholder behavior.
+- K-12 visual framing was kept aligned to the College Decision Center direction: strong declarative hero, Rori panel, search-first section, state cards, decision prompts, and family-first card language.
+- The hero proof/stat row now uses four College-style proof points.
+- Custom K-12 hero image remains integrated as assets/k12-rori-family-advisory.webp.
+
+TASK 2 — SEO / AEO / E-E-A-T FIXES
+- Guide Article JSON-LD blocks updated with datePublished/dateModified: 50
+- College profile pages updated with expanded CollegeOrUniversity schema: 193
+- College profiles with real sameAs official URL filled: 117
+- College profiles using sameAs placeholder: 76
+- editorial-standards.html credentials block added/confirmed: Yes
+- Pages missing robots meta after fix: 0
+- Pages with og:image tag checked: 0
+- Pages with og:image:alt present after fix: 0
+- og:image:alt tags added during this update: 0
+
+SKIPPED / NOTES
+- Street addresses, phone numbers, enrollment counts, and most founding dates were left as the literal placeholder string where they were not certain.
+- sameAs was only filled where the official school URL could be identified confidently; the rest use the required placeholder string.
+- No service provider data was changed.
+- No Rori widget behavior was changed.
+- Guide visible article copy was not intentionally changed; updates were limited to Article JSON-LD date fields.
+- College profile visible content was not intentionally changed; updates were limited to CollegeOrUniversity JSON-LD schema.
+
+Missing robots pages list:
+None

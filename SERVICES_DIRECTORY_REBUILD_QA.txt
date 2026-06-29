@@ -1,0 +1,10 @@
+Services directory rebuild QA
+
+- Rebuilt services.html using K-12-style discovery structure.
+- Added service search panel, category chips, state-first service navigation, and compact provider marketplace cards.
+- Provider cards now include Google-style fields: star rating, review count, cost level, category, location, and actions.
+- Added Rori's Read summaries to translate review patterns into fit-oriented guidance.
+- Added starter service state pages for New York, New Jersey, and Florida.
+- Added filter script for service tags and text search on the services hub.
+- Updated sitemap with service state URLs.
+- Production note: provider ratings/cost/review text are prototype examples until Google Places/API ingestion is connected.

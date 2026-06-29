@@ -1,0 +1,6 @@
+College Copy Humanization QA
+- Rewrote college hub copy to remove repeated/template phrasing.
+- Rebuilt all three prototype college profiles with school-specific editorial framing.
+- Added more human decision language around daily life, professor reality, commuter/residential feel, and social pulse.
+- Kept Campus Pulse and Professor Pulse as source-ready modules, but removed generic repeated program/feedback copy where possible.
+- Preserved existing navigation, Rori widget, save/compare buttons, and relative paths.

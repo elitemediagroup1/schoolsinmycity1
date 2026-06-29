@@ -1,0 +1,7 @@
+SIMC College School Content Patch QA
+
+Patched school profile pages: 193
+Added school-specific readable content sections using existing inventory fields only.
+Added sections: School Story, At-a-glance profile, Why it may fit, What to verify, visit questions.
+No guide HTML files were edited by this patch.
+Avoided unsupported statistics; content prompts families to verify official admissions, cost, outcomes, and program details.

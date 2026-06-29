@@ -1,0 +1,13 @@
+SEO/AEO + E-E-A-T cleanup build
+HTML pages processed: 122
+Duplicate in-page paragraphs removed from articles/main content: 892
+Added: about.html, contact.html, editorial-standards.html, privacy.html
+Added: sitemap.xml, robots.txt, llms.txt
+Added: canonical, robots, Open Graph, Twitter card, Organization/WebSite JSON-LD to HTML pages
+Added: Article JSON-LD to guide pages and CollegeOrUniversity JSON-LD to college hub pages
+Fixed: homepage hero background/logo overlap with CSS crop/overlay guard
+Fixed: footer trust links and malformed States/Guides spacing
+Fixed: college media hotlink fragility by using local campus placeholders and text logo slots until approved assets are ingested
+External image src remaining: 0
+
+Final hotlink scrub: converted school logo/image hotlinks to local placeholders/text slots for no broken images in static preview.

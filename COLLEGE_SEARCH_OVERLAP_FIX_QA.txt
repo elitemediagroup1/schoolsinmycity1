@@ -1,0 +1,5 @@
+College hub overlap fix QA
+- Fixed the Browse all colleges / Open My Student Blueprint buttons overlapping the Rori decision panel.
+- Root cause: an older .rori-decision-card rule left the card as position:absolute; the newer redesign restyled it but did not reset positioning.
+- Patch scopes the reset to .college-decision-hero so other Rori cards/widgets are not affected.
+- Guide HTML files were not modified.

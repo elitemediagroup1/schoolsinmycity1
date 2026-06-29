@@ -1,0 +1,4 @@
+Unique guide image pass completed.
+Generated 50 article-specific editorial hero images in assets/guides/.
+Updated guides.html card thumbnails and each individual guide hero image.
+College guide strategy/content was not changed; only guide artwork references were updated.

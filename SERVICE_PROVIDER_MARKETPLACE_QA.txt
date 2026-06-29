@@ -1,0 +1,34 @@
+SIMC SERVICE PROVIDER MARKETPLACE BUILD QA
+
+Built: searchable Google-style provider card system + Service Folder.
+
+Added:
+- assets/data/service-providers.json
+- assets/service-providers.js
+- assets/service-folder.js
+- my-services.html
+
+Provider inventory slots generated: 90
+- 15 city markets x 6 school-support categories = 90 import-ready provider cards.
+- Cards are clearly labeled import-ready, not verified recommendations.
+- Fields support Google Business Profile ingestion: name, category, city, state, address, phone, website, googlePlaceUrl, rating, reviewCount, source, verified.
+
+Pages updated with searchable marketplace blocks: 22
+Pages updated with provider/folder scripts: 22
+
+Service Folder:
+- Save to Service Folder from provider cards.
+- Saved cards grouped by category.
+- Status selector: Saved, Contacted, Comparing, Not a fit.
+- Family notes textarea.
+- Ask Rori prompt per saved provider.
+- Prototype storage: localStorage.
+
+Editorial safeguards:
+- No fake provider rankings.
+- No fake ratings or reviews.
+- Empty Google fields display as “after import.”
+- Provider inventory is separated from local advocate editorial content.
+
+Guide HTML files changed: 0
+None

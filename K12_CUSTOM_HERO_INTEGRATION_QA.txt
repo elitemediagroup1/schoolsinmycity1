@@ -1,0 +1,17 @@
+K-12 Custom Hero Integration QA
+
+Updated asset:
+- assets/k12-rori-family-advisory.webp
+
+Applied to:
+- Main K-12 Decision Center
+- 15 city K-12 pages
+
+Fixes:
+- Replaced awkwardly cropped older consultation artwork in K-12 hero/Rori panels.
+- Added CSS overrides so the custom hero uses a wider image area, better object positioning, and responsive 4:3 treatment on tablet/mobile.
+- Preserved all guide HTML files untouched.
+
+QA:
+- K-12 hero image references updated: 16
+- Missing internal href/src references: 0

@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-06-28",
+  "collegeHubPages": 193,
+  "stateCounts": {
+    "New York": 92,
+    "New Jersey": 45,
+    "Florida": 56
+  },
+  "guideArticlesUntouched": true,
+  "guideArticlesChanged": [],
+  "inventoryFile": "content/college_inventory_three_state.json",
+  "standard": "standard pages 1200-1800 words target; flagship expansion later"
+}

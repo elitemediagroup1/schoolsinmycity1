@@ -1,0 +1,304 @@
+{
+  "articles": [
+    {
+      "title": "How to Find the Best Schools Near Me",
+      "category": "k12",
+      "slug": "how-to-find-the-best-schools-near-me",
+      "word_count": 3079
+    },
+    {
+      "title": "How to Choose the Right School for Your Child",
+      "category": "k12",
+      "slug": "how-to-choose-the-right-school-for-your-child",
+      "word_count": 3077
+    },
+    {
+      "title": "Public vs. Private School: What Parents Should Know",
+      "category": "k12",
+      "slug": "public-vs-private-school-what-parents-should-know",
+      "word_count": 3048
+    },
+    {
+      "title": "Charter School vs. Public School: What's the Difference?",
+      "category": "k12",
+      "slug": "charter-school-vs-public-school-what-s-the-difference",
+      "word_count": 3074
+    },
+    {
+      "title": "Magnet Schools Explained for Parents",
+      "category": "k12",
+      "slug": "magnet-schools-explained-for-parents",
+      "word_count": 3075
+    },
+    {
+      "title": "Montessori vs. Traditional School: Which Is Right for Your Child?",
+      "category": "k12",
+      "slug": "montessori-vs-traditional-school-which-is-right-for-your-child",
+      "word_count": 3049
+    },
+    {
+      "title": "How to Choose a Preschool",
+      "category": "k12",
+      "slug": "how-to-choose-a-preschool",
+      "word_count": 3045
+    },
+    {
+      "title": "How to Choose a Kindergarten",
+      "category": "k12",
+      "slug": "how-to-choose-a-kindergarten",
+      "word_count": 3099
+    },
+    {
+      "title": "Questions to Ask on a School Tour",
+      "category": "k12",
+      "slug": "questions-to-ask-on-a-school-tour",
+      "word_count": 3079
+    },
+    {
+      "title": "How to Compare Elementary Schools",
+      "category": "k12",
+      "slug": "how-to-compare-elementary-schools",
+      "word_count": 3071
+    },
+    {
+      "title": "How to Compare Middle Schools",
+      "category": "k12",
+      "slug": "how-to-compare-middle-schools",
+      "word_count": 3068
+    },
+    {
+      "title": "How to Compare High Schools",
+      "category": "k12",
+      "slug": "how-to-compare-high-schools",
+      "word_count": 3074
+    },
+    {
+      "title": "What Makes a School Good Beyond Rankings",
+      "category": "k12",
+      "slug": "what-makes-a-school-good-beyond-rankings",
+      "word_count": 3101
+    },
+    {
+      "title": "How School Districts and School Zones Work",
+      "category": "k12",
+      "slug": "how-school-districts-and-school-zones-work",
+      "word_count": 3082
+    },
+    {
+      "title": "How School Enrollment Works",
+      "category": "k12",
+      "slug": "how-school-enrollment-works",
+      "word_count": 3067
+    },
+    {
+      "title": "What Documents Do You Need to Enroll a Child in School?",
+      "category": "k12",
+      "slug": "what-documents-do-you-need-to-enroll-a-child-in-school",
+      "word_count": 3065
+    },
+    {
+      "title": "How to Switch Schools Mid-Year",
+      "category": "k12",
+      "slug": "how-to-switch-schools-mid-year",
+      "word_count": 3069
+    },
+    {
+      "title": "How to Transfer Schools",
+      "category": "k12",
+      "slug": "how-to-transfer-schools",
+      "word_count": 3065
+    },
+    {
+      "title": "How to Find Schools When Moving to a New City",
+      "category": "k12",
+      "slug": "how-to-find-schools-when-moving-to-a-new-city",
+      "word_count": 3106
+    },
+    {
+      "title": "Private School Application Guide for Parents",
+      "category": "k12",
+      "slug": "private-school-application-guide-for-parents",
+      "word_count": 3071
+    },
+    {
+      "title": "How Private School Tuition Works",
+      "category": "k12",
+      "slug": "how-private-school-tuition-works",
+      "word_count": 3072
+    },
+    {
+      "title": "Best Questions to Ask Before Choosing a Private School",
+      "category": "k12",
+      "slug": "best-questions-to-ask-before-choosing-a-private-school",
+      "word_count": 3100
+    },
+    {
+      "title": "Catholic School vs. Private School vs. Public School",
+      "category": "k12",
+      "slug": "catholic-school-vs-private-school-vs-public-school",
+      "word_count": 3070
+    },
+    {
+      "title": "How to Choose a High School Program",
+      "category": "k12",
+      "slug": "how-to-choose-a-high-school-program",
+      "word_count": 3100
+    },
+    {
+      "title": "AP, IB, Honors, and Dual Enrollment Explained",
+      "category": "k12",
+      "slug": "ap-ib-honors-and-dual-enrollment-explained",
+      "word_count": 3073
+    },
+    {
+      "title": "How to Find a School With Strong Arts Programs",
+      "category": "k12",
+      "slug": "how-to-find-a-school-with-strong-arts-programs",
+      "word_count": 3081
+    },
+    {
+      "title": "How to Find a School With Strong Sports Programs",
+      "category": "k12",
+      "slug": "how-to-find-a-school-with-strong-sports-programs",
+      "word_count": 3073
+    },
+    {
+      "title": "How to Find a School With After-School Care",
+      "category": "services",
+      "slug": "how-to-find-a-school-with-after-school-care",
+      "word_count": 3037
+    },
+    {
+      "title": "How to Find Tutoring and Academic Support Near You",
+      "category": "services",
+      "slug": "how-to-find-tutoring-and-academic-support-near-you",
+      "word_count": 3074
+    },
+    {
+      "title": "How to Help Your Child Transition to a New School",
+      "category": "k12",
+      "slug": "how-to-help-your-child-transition-to-a-new-school",
+      "word_count": 3079
+    },
+    {
+      "title": "IEP vs. 504 Plan: What Parents Should Know",
+      "category": "support",
+      "slug": "iep-vs-504-plan-what-parents-should-know",
+      "word_count": 3099
+    },
+    {
+      "title": "What Is an IEP? A Parent-Friendly Guide",
+      "category": "support",
+      "slug": "what-is-an-iep-a-parent-friendly-guide",
+      "word_count": 3095
+    },
+    {
+      "title": "What Is a 504 Plan?",
+      "category": "support",
+      "slug": "what-is-a-504-plan",
+      "word_count": 3067
+    },
+    {
+      "title": "How to Ask a School About Special Education Services",
+      "category": "support",
+      "slug": "how-to-ask-a-school-about-special-education-services",
+      "word_count": 3072
+    },
+    {
+      "title": "Questions to Ask About Autism Support at a School",
+      "category": "support",
+      "slug": "questions-to-ask-about-autism-support-at-a-school",
+      "word_count": 3104
+    },
+    {
+      "title": "How to Find a School for a Child With Learning Differences",
+      "category": "support",
+      "slug": "how-to-find-a-school-for-a-child-with-learning-differences",
+      "word_count": 3055
+    },
+    {
+      "title": "How to Talk to a School About Bullying Concerns",
+      "category": "support",
+      "slug": "how-to-talk-to-a-school-about-bullying-concerns",
+      "word_count": 3050
+    },
+    {
+      "title": "How to Compare School Counseling and Student Support Services",
+      "category": "support",
+      "slug": "how-to-compare-school-counseling-and-student-support-services",
+      "word_count": 3051
+    },
+    {
+      "title": "How to Choose a College",
+      "category": "college",
+      "slug": "how-to-choose-a-college",
+      "word_count": 3049
+    },
+    {
+      "title": "Best Colleges Near Me: How to Search Smarter",
+      "category": "college",
+      "slug": "best-colleges-near-me-how-to-search-smarter",
+      "word_count": 3083
+    },
+    {
+      "title": "How to Build a College List",
+      "category": "college",
+      "slug": "how-to-build-a-college-list",
+      "word_count": 3076
+    },
+    {
+      "title": "Reach, Target, and Safety Schools Explained",
+      "category": "college",
+      "slug": "reach-target-and-safety-schools-explained",
+      "word_count": 3082
+    },
+    {
+      "title": "Questions to Ask on a College Tour",
+      "category": "college",
+      "slug": "questions-to-ask-on-a-college-tour",
+      "word_count": 3079
+    },
+    {
+      "title": "How to Compare College Costs",
+      "category": "college",
+      "slug": "how-to-compare-college-costs",
+      "word_count": 3075
+    },
+    {
+      "title": "FAFSA Guide for Students and Parents",
+      "category": "college",
+      "slug": "fafsa-guide-for-students-and-parents",
+      "word_count": 3051
+    },
+    {
+      "title": "Scholarships vs. Grants vs. Loans",
+      "category": "college",
+      "slug": "scholarships-vs-grants-vs-loans",
+      "word_count": 3080
+    },
+    {
+      "title": "Community College vs. Four-Year College",
+      "category": "college",
+      "slug": "community-college-vs-four-year-college",
+      "word_count": 3103
+    },
+    {
+      "title": "Trade School vs. College",
+      "category": "college",
+      "slug": "trade-school-vs-college",
+      "word_count": 3046
+    },
+    {
+      "title": "How to Choose a Major",
+      "category": "college",
+      "slug": "how-to-choose-a-major",
+      "word_count": 3049
+    },
+    {
+      "title": "What to Do If You're Undecided About College",
+      "category": "college",
+      "slug": "what-to-do-if-you-re-undecided-about-college",
+      "word_count": 3081
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+College media/layout cleanup
+- Removed accidental featured sizing from the first college preview card.
+- Normalized preview grid to three equal columns.
+- Fixed broken school hub image URLs caused by prefixing external URLs with ../../../.
+- Added CSS safeguards for equal card media heights and logo containment.
+Bad prefixed external URLs remaining: 0
+None

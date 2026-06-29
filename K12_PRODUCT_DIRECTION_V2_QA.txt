@@ -1,0 +1,32 @@
+Schools In My City — K–12 Product Direction V2 QA
+
+Initial audit findings:
+- College profile architecture exists separately under /colleges and /states/*/college and was not modified.
+- K–12 pages were previously category-card pages with placeholder # links and did not behave like a search/discovery product.
+- State architecture existed, but K–12 needed clearer State → County → City → School Listings hierarchy.
+- City K–12 pages lacked expandable profile previews, filters, map-ready panels, and safe Ask Lexi/Rori actions.
+
+Implemented changes:
+- Rebuilt k12.html into a discovery-first product landing page.
+- Added Directory Content vs Editorial Content separation.
+- Added scalable national hierarchy messaging: State → County → City → School Listings.
+- Rebuilt 15 pilot city K–12 pages into searchable, filterable, expandable school profile directory shells.
+- Added modern premium card UI inspired by Zillow/Healthgrades/Google Business Profile patterns.
+- Added filter support for school type, grades, district, county, and text search.
+- Added expanded structured profile panels with address/phone/website/maps/enrollment/student-teacher fields ready for verified data.
+- Added Ask Lexi About This School buttons that prompt the assistant to use public data and state unknowns instead of inventing facts.
+- Added editorial resource grids linking to existing parent guides.
+- Added state K–12 pages with county/city hub cards.
+- Appended CSS/JS modules rather than disrupting existing college styles.
+
+Important product constraint respected:
+- College strategy was intentionally left intact. College pages remain long-form research/editorial experiences.
+
+Data integrity note:
+- Because the uploaded project did not include a verified public K–12 school dataset, no specific school statistics, ratings, addresses, or rankings were fabricated. The V2 implementation provides the production-ready UI/data architecture for verified imports.
+
+Final QA focus:
+- Search/filter interactions are client-side and ready to become API-backed at scale.
+- City K–12 pages no longer use dead # cards for the primary K–12 experience.
+- K–12 cards gracefully omit unavailable data and show verified-data placeholders.
+- Rori/Lexi prompt behavior is constrained to public facts and unknown-state disclosure.

@@ -1,0 +1,1 @@
+College tag discovery cleanup completed. Main college page now has school fit tag filters, compact equal school hub cards, state pages use full statewide college lists with tag rails, and college city pages are no longer part of the recommended navigation model.

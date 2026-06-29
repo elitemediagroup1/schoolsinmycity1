@@ -1,0 +1,5 @@
+Homepage Polish QA
+- Tightened the homepage hero decision panel so it has less empty space and cleaner spacing.
+- Forced the secondary hero CTA to render with visible purple text on a white pill.
+- Reduced the bottom white mask over the hero image so the embedded logo no longer peeks awkwardly under the form.
+- Added a boxed footer brand treatment so the Schools In My City logo is intentionally contained on the dark footer.

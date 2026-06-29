@@ -1,0 +1,7 @@
+Guides hub updated: removed SEO/AEO meta from cards, added article images, article subheads, and clean word-count metadata. Logo vector/backing remains removed.
+
+Crop QA update 2026-06-28:
+- Guide card thumbnails changed from fixed 150px height to responsive 16:10 media frames.
+- Object positioning adjusted to center/42% to preserve faces and main subjects.
+- Hover zoom reduced to avoid cutting off heads or important foreground details.
+- Mobile guide thumbnails adjusted to 16:11 for better portrait safety.

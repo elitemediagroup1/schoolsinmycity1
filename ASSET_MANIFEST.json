@@ -1,0 +1,22 @@
+{
+  "source_truth_zip": "schools_in_my_city_hero_rori_scaled (1).zip",
+  "build_note": "Uploaded truth version preserved as base; new generated assets copied into assets/ and assets/generated/ with clean names.",
+  "selected_assets": [
+    "after-school-enrichment-creativity.webp",
+    "college-campus-lifestyle.webp",
+    "college-prep-guidance-session.webp",
+    "engaged-learning-classroom.webp",
+    "high-school-programs-lab-arts.webp",
+    "k12-school-choice-consultation.webp",
+    "k12-rori-family-advisory.webp",
+    "middle-school-hallway-transition.webp",
+    "preschool-kindergarten-start.webp",
+    "services-marketplace-dashboard.webp",
+    "student-support-meeting.webp",
+    "trade-career-training-lab.webp",
+    "tutoring-support-confidence.webp",
+    "warm-welcome-to-school-day.webp"
+  ],
+  "logo_cleaned": "assets/schools-logo-transparent.png",
+  "note": "Logo background/vector backing removed from header/footer logo asset."
+}

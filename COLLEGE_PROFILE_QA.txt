@@ -1,0 +1,24 @@
+College profile build added.
+
+Pages created:
+- /colleges/new-york/cuny-college-of-staten-island/
+- /colleges/new-jersey/rutgers-university-new-brunswick/
+- /colleges/florida/university-of-florida/
+
+Modules added:
+- Full college hero + quick facts
+- Professor Rating Snapshot module with Rate My Professors link-out CTA
+- Top professors placeholder/import-ready area
+- Top programs grid
+- Student feedback positives/concerns
+- Campus Social Pulse placeholder for moderated feeds
+- Admissions, cost, support cards
+- Related/similar colleges
+- Ask Rori prompt buttons
+- Save to Blueprint/Add to Compare localStorage prototype
+- /api/rmp-snapshot.js provider scaffold
+
+Production notes:
+- Replace prototype professor rating values with verified imported/cached source data before public launch.
+- Do not publish unmoderated live social hashtag feeds.
+- Keep full student review text on source platforms unless permission/licensing is secured.

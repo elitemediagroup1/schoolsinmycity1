@@ -1,0 +1,5 @@
+Rori widget/nav update retained; guide image assets restored from article-image wired build.
+Guide WEBP assets: 50
+Assets matching wired image build: 50/50
+Broken internal href/src links: 0
+Rori mentions inside nav blocks: 118

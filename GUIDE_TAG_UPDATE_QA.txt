@@ -1,0 +1,3 @@
+Guide cards: 50
+Word count strings remaining in guides.html: 0
+Guide tags rendered: 150

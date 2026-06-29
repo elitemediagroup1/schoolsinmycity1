@@ -1,0 +1,13 @@
+# Schools In My City
+
+Schools In My City helps families and students compare K-12 schools, colleges, student services, education guides, and personalized next steps with Rori and My Student Blueprint.
+
+Contact: hello@elitemediagroup.io
+
+Key pages:
+- /about.html — Who builds the site and how to contact us
+- /editorial-standards.html — How content is written, reviewed, labeled, and corrected
+- /guides.html — Education guide library
+- /college.html — College discovery hub
+- /k12.html — K-12 discovery hub
+- /states/index.html — State education hubs

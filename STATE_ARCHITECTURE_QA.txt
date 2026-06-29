@@ -1,0 +1,21 @@
+Schools In My City - 3 State Architecture Test Run
+
+States added: New York, New Jersey, Florida.
+
+Architecture included:
+- /states/index.html
+- /states/{state}/index.html
+- /states/{state}/k12/index.html
+- /states/{state}/college/index.html
+- /states/{state}/services/index.html
+- /states/{state}/cities/{city}/k12/index.html
+- /states/{state}/cities/{city}/services/index.html
+- /states/{state}/cities/{city}/colleges/index.html
+
+Rule implemented:
+- K-12 = state -> city -> grade/type
+- Services = state -> city -> service category
+- College = state -> directory/type/program, with city college support pages
+
+Data note:
+This is a front-end architecture test with starter directory entries and filter-ready college cards. Production should import the complete official school/college/provider dataset before claiming completeness.

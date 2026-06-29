@@ -1,0 +1,16 @@
+College Decision Center V2 Build QA
+
+Scope:
+- Rebuilt college.html hero into the approved white/purple decision-center layout.
+- This is code/layout, not a static image.
+- Preserved existing search/filter IDs and handlers: collegeSearch, collegeTagFilter, collegeResultCount, filterCollegeCards().
+- Preserved Rori prompt integration through prefillRori().
+- Added decision proof row: 193 hubs, Real Insights, Decision Tools, Built for Families.
+- Rebuilt Rori card into structured content and action buttons.
+- Added responsive CSS for desktop, tablet, and mobile.
+
+Validation:
+- College pages present: 193
+- Guide HTML files present: 50
+- Guide HTML hashes unchanged from prior patch.
+- No guide HTML copy was modified.

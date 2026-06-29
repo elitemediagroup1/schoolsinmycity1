@@ -1,0 +1,5 @@
+College landing page visibility fix
+- Full 193-school inventory exists under /colleges/new-york/, /colleges/new-jersey/, and /colleges/florida/.
+- College landing page now surfaces those state directories before the three featured example cards.
+- Fixed incorrect links that pointed to /states/... for college directories.
+- Guide article copy was not edited.

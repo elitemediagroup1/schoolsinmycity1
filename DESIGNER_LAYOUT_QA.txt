@@ -1,0 +1,8 @@
+Graphic designer pass applied.
+
+Changes:
+- Rebuilt homepage hero around Rori as the prominent visual anchor.
+- Added Blueprint starter panel and floating value cards.
+- Refined all major page hero sections with stronger image scale, better hierarchy, and Rori context.
+- Improved card spacing, shadows, hover states, image crops, section rhythm, and navigation polish.
+- Preserved source-of-truth content, guide library, state architecture, and college profile work.

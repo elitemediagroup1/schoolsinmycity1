@@ -1,0 +1,21 @@
+Schools In My City — Rori Widget + Nav QA
+
+Updates completed:
+- Removed Rori as a top-level navigation item across the site header navigation.
+- Kept Rori available as the assistant layer, inline CTAs, guide support, and Blueprint path where appropriate.
+- Created optimized widget avatar assets:
+  - assets/rori-widget-avatar.webp
+  - assets/rori-widget-avatar@2x.webp
+- Updated the floating Ask Rori launcher to include Rori's circular thumbnail.
+- Updated the Rori popup header to include the thumbnail, name, and role label: School Search Guide.
+- Polished the assistant widget styling for stronger consistency with the Wendy/Carl-style assistant experience.
+
+QA checks:
+- Top nav Rori links remaining: 0
+- Chat launchers updated with avatar treatment: all detected launchers
+- Chat windows using widget avatar instead of raw portrait: all detected chat windows
+- Internal href/src broken link scan: see build output; no missing internal href/src links found during final QA.
+
+Product decision:
+- Rori is not a primary navigation destination.
+- Rori remains prominent as the guide/assistant layer across the experience.

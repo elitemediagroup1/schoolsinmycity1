@@ -1,0 +1,17 @@
+{
+  "patchedCollegeHubPages": 193,
+  "youtubeSourceRecords": 193,
+  "addedFiles": [
+    "assets/youtube-campus-pulse.js",
+    "api/youtube-campus-pulse.js",
+    "content/college_youtube_sources.json",
+    "YOUTUBE_CAMPUS_PULSE_README.md"
+  ],
+  "guideCopyUntouched": true,
+  "changedGuideFiles": [],
+  "notes": [
+    "YouTube API requires deployment env YOUTUBE_API_KEY.",
+    "Pages fall back to a clean YouTube search card until official channel IDs/API are connected.",
+    "Use official channels first; student-tagged content should wait for moderation."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "created_category_hubs": 6,
+  "created_city_category_pages": 90,
+  "created_total_pages": 96,
+  "created_files": [
+    "services/tutoring/index.html",
+    "services/iep-504-support/index.html",
+    "services/therapy-wellness/index.html",
+    "services/after-school-enrichment/index.html",
+    "services/college-career-planning/index.html",
+    "services/transportation-wraparound-help/index.html",
+    "states/new-york/cities/new-york-city/services/tutoring/index.html",
+    "states/new-york/cities/new-york-city/services/iep-504-support/index.html",
+    "states/new-york/cities/new-york-city/services/therapy-wellness/index.html",
+    "states/new-york/cities/new-york-city/services/after-school-enrichment/index.html",
+    "..."
+  ],
+  "marketplace_category_pages_with_category_filter": 96,
+  "missing_internal_references_count": 0,
+  "missing_internal_references_sample": [],
+  "guide_html_changed_count": 0,
+  "guide_html_changed": [],
+  "categories": [
+    "tutoring",
+    "iep-504-support",
+    "therapy-wellness",
+    "after-school-enrichment",
+    "college-career-planning",
+    "transportation-wraparound-help"
+  ],
+  "cities": [
+    "New York City",
+    "Staten Island",
+    "Buffalo",
+    "Rochester",
+    "Albany",
+    "Newark",
+    "Jersey City",
+    "Paterson",
+    "Trenton",
+    "Princeton",
+    "Miami",
+    "Orlando",
+    "Tampa",
+    "Jacksonville",
+    "Sarasota"
+  ]
+}

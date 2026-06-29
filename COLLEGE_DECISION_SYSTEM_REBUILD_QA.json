@@ -1,0 +1,18 @@
+{
+  "total_college_hubs": 193,
+  "states": {
+    "New York": 92,
+    "New Jersey": 45,
+    "Florida": 56
+  },
+  "changes": [
+    "Rebuilt main college hub as search-first decision center",
+    "Added contextual Rori card and prompts to directory, cards, state pages, and profiles",
+    "Upgraded college cards with SIMC Fit Score, campus lens, personality tags, and Ask Rori action",
+    "Regenerated all college profile pages with premium destination-style layout",
+    "Added Campus Experience, Academic Path, Professor Pulse, Campus Pulse, Cost, Compare, and Ask Rori sections",
+    "Added college-profile.js to generated pages so saveCollege and prefillRori work",
+    "Preserved guide HTML files untouched"
+  ],
+  "note": "SIMC Fit Score is a launch/prototype directional score derived from control/type/tags; it is not an official ranking."
+}

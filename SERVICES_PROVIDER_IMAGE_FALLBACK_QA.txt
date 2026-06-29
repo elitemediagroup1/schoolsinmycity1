@@ -1,0 +1,10 @@
+Services provider image fallback update
+
+Implemented provider-card media logic for future API ingestion:
+1. Business/provider photo can be injected via data-business-image.
+2. Provider logo can be injected via data-logo-image.
+3. Existing Schools In My City category images remain the fallback.
+4. Broken image errors fall back to category art and mark the card gracefully.
+5. Public-facing badge now says Provider preview instead of Google/internal language.
+
+Production note: Google Places/Business Profile photo URLs or claimed-provider uploads should populate data-business-image. If no valid provider photo is available, keep the category fallback.

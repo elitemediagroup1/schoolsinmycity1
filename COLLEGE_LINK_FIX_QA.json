@@ -1,0 +1,57 @@
+{
+  "issue": "College profile links pointed to directories instead of index.html files, causing local file browsing to show folder index pages in Chrome.",
+  "patched_links": [
+    [
+      "college.html",
+      "colleges/new-york/cuny-college-of-staten-island/",
+      "colleges/new-york/cuny-college-of-staten-island/index.html"
+    ],
+    [
+      "college.html",
+      "colleges/new-jersey/rutgers-university-new-brunswick/",
+      "colleges/new-jersey/rutgers-university-new-brunswick/index.html"
+    ],
+    [
+      "college.html",
+      "colleges/florida/university-of-florida/",
+      "colleges/florida/university-of-florida/index.html"
+    ],
+    [
+      "states/florida/college/index.html",
+      "../../../colleges/florida/university-of-florida/",
+      "../../../colleges/florida/university-of-florida/index.html"
+    ],
+    [
+      "states/florida/college/index.html",
+      "../../../colleges/florida/university-of-florida/",
+      "../../../colleges/florida/university-of-florida/index.html"
+    ],
+    [
+      "states/new-jersey/college/index.html",
+      "../../../colleges/new-jersey/rutgers-university-new-brunswick/",
+      "../../../colleges/new-jersey/rutgers-university-new-brunswick/index.html"
+    ],
+    [
+      "states/new-jersey/college/index.html",
+      "../../../colleges/new-jersey/rutgers-university-new-brunswick/",
+      "../../../colleges/new-jersey/rutgers-university-new-brunswick/index.html"
+    ],
+    [
+      "states/new-york/college/index.html",
+      "../../../colleges/new-york/cuny-college-of-staten-island/",
+      "../../../colleges/new-york/cuny-college-of-staten-island/index.html"
+    ],
+    [
+      "states/new-york/college/index.html",
+      "../../../colleges/new-york/cuny-college-of-staten-island/",
+      "../../../colleges/new-york/cuny-college-of-staten-island/index.html"
+    ]
+  ],
+  "broken_internal_links": 0,
+  "directory_links_remaining": 0,
+  "college_profile_pages_verified": [
+    "colleges/new-york/cuny-college-of-staten-island/index.html",
+    "colleges/new-jersey/rutgers-university-new-brunswick/index.html",
+    "colleges/florida/university-of-florida/index.html"
+  ]
+}
