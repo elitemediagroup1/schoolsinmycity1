@@ -1,3 +1,14 @@
+// EMG Loop first-party website intelligence. app.js is shared across the site.
+(function(){
+  if (document.querySelector('script[data-property="schoolsinmycity"]')) return;
+  const loop = document.createElement('script');
+  loop.src = 'https://app.emgloop.com/sdk/emg-loop.js';
+  loop.dataset.property = 'schoolsinmycity';
+  loop.dataset.ingestKey = 'pk_emg_schoolsinmycity';
+  loop.dataset.organization = 'servicesinmycity-demo';
+  loop.async = true;
+  document.head.appendChild(loop);
+})();
 
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
@@ -12,7 +23,6 @@ renderProfiles();
 function toggleChat(){ const c=$('#roriChat'); if(c) c.style.display = c.style.display==='none'?'block':'none'; }
 async function sendChat(){ const input=$('#chatText'); const body=$('#chatBody'); if(!input||!body||!input.value.trim()) return; const txt=input.value.trim(); body.innerHTML += `<div class="msg user">${txt}</div>`; input.value=''; body.scrollTop=body.scrollHeight; let reply='I can help with that. For launch, I can build a My Student Blueprint, suggest questions to ask, or help compare schools and services. When the Anthropic endpoint is connected, this chat will use the live Rori agent.'; try { const res= await fetch('/api/rori-chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:txt})}); if(res.ok){ const data=await res.json(); reply=data.reply||reply; }} catch(e){}
 body.innerHTML += `<div class="msg bot">${reply}</div>`; body.scrollTop=body.scrollHeight; }
-
 
 // K–12 Product Direction V2 interactions: fast filter, expandable profile previews, Rori/Lexi-safe prompts.
 function normalizeText(v){return (v||'').toString().toLowerCase().trim();}
@@ -60,7 +70,6 @@ function askLexiSchool(name){ toggleChat(); const input=document.querySelector('
 function saveSchoolProfile(name){ const key='simc_saved_schools'; let saved=[]; try{saved=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){} if(!saved.includes(name)) saved.push(name); localStorage.setItem(key,JSON.stringify(saved)); const status=document.querySelector('#saveStatus'); if(status) status.textContent=name+' saved to this browser prototype.'; }
 document.addEventListener('DOMContentLoaded', bindSchoolDirectory);
 
-
 // Service provider images: prefer real business media; fall back safely to branded category art.
 function pickProviderImage(img){
   if(!img) return;
@@ -93,7 +102,6 @@ function setProviderBusinessImage(card, imageUrl, logoUrl){
   pickProviderImage(img);
 }
 document.addEventListener('DOMContentLoaded', ()=>bindProviderImages(document));
-
 
 function filterCollegeCards(){
   const q=(document.getElementById('collegeSearch')?.value||'').toLowerCase().trim();
