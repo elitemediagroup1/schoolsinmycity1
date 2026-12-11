@@ -1,0 +1,152 @@
+{
+  "alaska/anchorage": {
+    "heading": "Which Anchorage school serves families along the Turnagain Arm?",
+    "text": "The Anchorage School District gives Bird Creek, Indian and Rainbow their own note on the boundary page. It lists Girdwood for grades K–8 and South Anchorage High for grades 9–12. Some younger students can attend Ocean View. Check the Ocean View bus schedule for your street before planning on that option.",
+    "source_label": "Anchorage School District boundaries",
+    "source_url": "https://www.asdk12.org/departments/support-services/demographics-gis-services/overview-services/school-boundaries"
+  },
+  "alaska/fairbanks": {
+    "heading": "Can I look up both the Fairbanks school and the bus stop for our new address?",
+    "text": "Yes. The Fairbanks North Star Borough School District’s boundary page has a general map and a separate address lookup for schools and bus stops. Enter the new house number and check each child’s grade level. Two siblings on the same block may have different morning trips.",
+    "source_label": "Fairbanks North Star Borough school boundary maps",
+    "source_url": "https://www.k12northstar.org/enroll/school-boundary-maps"
+  },
+  "arizona/tucson": {
+    "heading": "Can I submit one Tucson Unified magnet application for two siblings?",
+    "text": "Tucson Unified’s open-enrollment and magnet application calls for a separate application for each student. The district directs families to register online for magnet and application schools after they receive an acceptance letter. Keep a separate record for each child, even when both are applying to the same campus.",
+    "source_label": "Tucson Unified open-enrollment and magnet application",
+    "source_url": "https://govboard.tusd1.org/_theme/files/GovBoard/Docs/sectJ/JFB-E1%20English%20SY%2026-27.pdf#page=1"
+  },
+  "arizona/mesa": {
+    "heading": "Can a Mesa school take one sibling through open enrollment and have a waitlist for the other?",
+    "text": "Yes. Mesa Public Schools reports capacity by school and grade, and a grade at capacity can have a waitlist. Look up both grades before promising the children a shared school day. Ask the campus how you’ll hear about a seat if space opens after registration.",
+    "source_label": "Mesa Public Schools enrollment capacity",
+    "source_url": "https://www.mpsaz.org/page/enrollment-capacity"
+  },
+  "california/los-angeles": {
+    "heading": "Why would an LAUSD address lookup lead to another application?",
+    "text": "Los Angeles Unified’s Resident School Identifier shows which school or schools serve an address. Some schools in areas of enrollment choice also require an application. Use the full street address first, then read the enrollment directions for the specific school that appears.",
+    "source_label": "LAUSD Resident School Identifier guidance",
+    "source_url": "https://facilities.lausd.org/apps/pages/finder-support"
+  },
+  "california/san-diego": {
+    "heading": "How can I explore a San Diego Unified school outside our neighborhood?",
+    "text": "San Diego Unified’s Choice page puts its neighborhood lookup alongside magnet, arts and multilingual options. Find your assigned campus first, then compare it with the program you’re considering. Check the Choice window for the year your child would start, especially when planning a move months ahead.",
+    "source_label": "San Diego Unified Choice Enrollment",
+    "source_url": "https://www.sandiegounified.org/cms/one.aspx?pageId=28033813"
+  },
+  "california/fresno": {
+    "heading": "Where do I accept a Fresno Unified transfer offer?",
+    "text": "Fresno Unified uses its ATLAS Parent Portal for families to accept or decline a placement offer. Its transfers page separates the current-year process from the next school year’s process and links application guides in English and Spanish. Keep your portal access handy after submitting a request.",
+    "source_label": "Fresno Unified student transfer requests",
+    "source_url": "https://www.fresnounified.org/departments/transfers/studenttransferrequests"
+  },
+  "colorado/colorado-springs": {
+    "heading": "Does D11 school choice carry over when my child starts middle school in Colorado Springs?",
+    "text": "Colorado Springs School District 11 lists current choice students moving from elementary to middle school, or middle to high school, among those who need to apply. Check the Choice Open Enrollment instructions for the receiving campus before assuming a favorite elementary program settles the next placement.",
+    "source_label": "District 11 choice enrollment",
+    "source_url": "https://www.d11.org/families-community/enrollment/choice"
+  },
+  "colorado/fort-collins": {
+    "heading": "How does Poudre decide second-round school choice requests in Fort Collins?",
+    "text": "Poudre School District considers priority ranking and submission time in its second round. Within a priority group, second-round requests follow first-round applicants already on the waitlist. If your child would change schools midyear, check the current round’s instructions before calling a campus about a desk.",
+    "source_label": "Poudre School District school options and choice",
+    "source_url": "https://www.psdschools.org/our-schools/school-options-choice"
+  },
+  "hawaii/hilo": {
+    "heading": "Who can help a transfer student plan courses at Hilo High?",
+    "text": "Hilo High’s registrar offers enrollment appointments and posts the course catalog alongside the registration checklist. If your family needs a geographic exception, there’s a separate request form on the same page. Book an enrollment appointment and bring the student’s current course list to discuss the transition.",
+    "source_label": "Hilo High School registrar",
+    "source_url": "https://www.hilohs.k12.hi.us/apps/pages/registrar"
+  },
+  "idaho/idaho-falls": {
+    "heading": "Does the available-seat list guarantee a place at an Idaho Falls District 91 school?",
+    "text": "District 91 describes its list as a snapshot of capacity. Seats can change when students enroll or withdraw. Use the list to narrow down which campuses to contact, then ask the enrollment office how to apply for the grade and school year your child needs.",
+    "source_label": "Idaho Falls District 91 available seats",
+    "source_url": "https://www.ifschools.org/parents-students/enrollment-and-registration/avaliable-seat-summary"
+  },
+  "idaho/coeur-d-alene": {
+    "heading": "Does a Coeur d’Alene mailing address establish in-district enrollment?",
+    "text": "Coeur d’Alene Public Schools defines an in-district student by residence inside the district boundary and asks new families for proof of residency. Check the district’s accepted documents before your visit. If you are comparing two rentals, have the enrollment office check each street address.",
+    "source_label": "Coeur d’Alene Public Schools residency guidance",
+    "source_url": "https://www.cdaschools.org/page/in-district-vs-out/"
+  },
+  "montana/billings": {
+    "heading": "Which Billings form should I use for an out-of-area school?",
+    "text": "Billings Public Schools publishes separate out-of-area request forms for elementary, middle and high school. Choose the level your student will enter. If siblings are moving to different buildings, use the district’s enrollment page to find the correct form for each one.",
+    "source_label": "Billings Public Schools enrollment and registration",
+    "source_url": "https://www.billingsschools.org/our-schools/enrollment-registration"
+  },
+  "montana/missoula": {
+    "heading": "Why does Missoula have separate elementary and high school boundaries?",
+    "text": "Missoula County Public Schools operates with two sets of boundaries. Its lookup shows the elementary, middle and high school attendance areas for a home, plus nearby stops and transportation times. Check the high school result separately when a younger sibling already attends a neighborhood school.",
+    "source_label": "Missoula County Public Schools attendance boundaries",
+    "source_url": "https://www.mcpsmt.org/resources/attendance-boundaries"
+  },
+  "nevada/las-vegas": {
+    "heading": "Where can I check a Las Vegas school zone and the route to campus?",
+    "text": "Clark County School District’s zoning page has a Zoning Search for school assignment and separate suggested-route resources for the City of Las Vegas, Henderson and Clark County. Look up the home address first, then choose the route resource that covers the streets your child would use.",
+    "source_label": "Clark County School District zoning",
+    "source_url": "https://www.ccsd.net/o/ccsd/page/zoning"
+  },
+  "nevada/reno": {
+    "heading": "We already attend a Washoe school. What changes after a move into Reno High’s zone?",
+    "text": "Reno High’s registrar gives current Washoe County students who move into its zone a separate set of instructions. Update registration through the Infinite Campus parent portal, then email the registrar with the student’s name, grade and requested start date to arrange the enrollment appointment.",
+    "source_label": "Reno High School registrar",
+    "source_url": "https://reno.washoeschools.net/our-school/registrar"
+  },
+  "new-mexico/albuquerque": {
+    "heading": "Does the order of schools on an Albuquerque transfer request matter?",
+    "text": "Yes. Albuquerque Public Schools treats the schools in the order listed as first, second and third choices. Put the campus your child most wants first. Before listing a second or third choice, make sure getting there would work on an ordinary school morning.",
+    "source_label": "Albuquerque Public Schools transfer policy",
+    "source_url": "https://www.aps.edu/about-us/policies-and-procedures/procedural-directives/j.-students/students-attending-a-school-outside-their-attendance-boundaries"
+  },
+  "new-mexico/las-cruces": {
+    "heading": "Can I finish Las Cruces school registration without internet at home?",
+    "text": "Las Cruces Public Schools makes computers available at the child’s school for registration. Its online registration page also has English and Spanish guides for ParentVUE. Tell the office whether you are enrolling for the first time or updating an existing record so you open the right form.",
+    "source_label": "Las Cruces Public Schools online registration",
+    "source_url": "https://www.lcps.net/page/online-registration/"
+  },
+  "oregon/portland": {
+    "heading": "Where can I compare Portland’s elementary focus options and immersion programs?",
+    "text": "Portland Public Schools’ K–5 options page includes a district map identifying focus options, language immersion, charter schools and early-learning sites. Start with the map, then check the lottery information for the program and school year you want before arranging a visit.",
+    "source_label": "Portland Public Schools elementary options",
+    "source_url": "https://www.pps.net/departments/enrollment-transfer/enroll/explore-your-options/k-5-explore-your-options"
+  },
+  "oregon/eugene": {
+    "heading": "If I live inside Eugene 4J, can my child attend another neighborhood school?",
+    "text": "Each residence in Eugene 4J has an elementary, middle and high school attendance area. The district uses school choice for requests to attend a different campus, with space availability a factor. If an alternative school fits your child’s needs, ask about openings at the specific grade level.",
+    "source_label": "Eugene 4J school choice FAQ",
+    "source_url": "https://4j.lane.edu/22037_3"
+  },
+  "utah/provo": {
+    "heading": "Who creates my PowerSchool account when I enroll a new student in Provo?",
+    "text": "Provo City School District says the school registrar creates the parent account and emails instructions. Start by checking the Boundary School Locator and submitting registration. If internet access is an obstacle, the district offers school computers, telephone registration or help from Student Services.",
+    "source_label": "Provo City School District new-student registration",
+    "source_url": "https://provo.edu/student-services/student-registration/"
+  },
+  "utah/ogden": {
+    "heading": "Which Ogden registration path should I open for a kindergartner?",
+    "text": "Ogden School District separates pre-K and kindergarten from its returning-student and new-student registration instructions. Start with the early-grades section for the child who is entering kindergarten. If you also need to update an older sibling’s information, use the returning-student section for that child.",
+    "source_label": "Ogden School District registration",
+    "source_url": "https://www.ogdensd.org/o/ocsd/page/registration"
+  },
+  "washington/seattle": {
+    "heading": "How can I see my Seattle school-choice result and waitlist status?",
+    "text": "Seattle Public Schools directs families to its Student Assignment Lookup Tool for assignments, choice results and waitlist information. Use that tool after submitting a choice application. The neighborhood address lookup answers a different question about the school serving your home.",
+    "source_label": "Seattle Public Schools assignment and waitlists",
+    "source_url": "https://www.seattleschools.org/enroll/find-your-school/school-assignment/"
+  },
+  "washington/spokane": {
+    "heading": "Can a student already in Spokane Public Schools request a different campus?",
+    "text": "Yes. Spokane Public Schools’ Enrollment Center accepts requests from current students as well as newcomers who want a school outside their neighborhood assignment. The same page addresses families living outside SPS boundaries. Check the instructions that match your address before submitting a request.",
+    "source_label": "Spokane Public Schools Enrollment Center",
+    "source_url": "https://webs.spokaneschools.org/enrollment/"
+  },
+  "wyoming/casper": {
+    "heading": "Can I send photos of enrollment documents to Natrona County schools in Casper?",
+    "text": "Natrona County School District says it accepts copies of the student’s birth certificate and vaccination record through the Enrollment Office or school, and allows documents by email, but does not accept photos of them. Check the district’s instructions before sending files so the office can use the copies you provide.",
+    "source_label": "Natrona County school enrollment",
+    "source_url": "https://www.natronaschools.org/apps/pages/index.jsp?pREC_ID=2118289&type=d&uREC_ID=2049615"
+  }
+}
