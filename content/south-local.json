@@ -826,5 +826,659 @@
     "text": "Nicholls lists eleventh and twelfth grade as eligible in its 2026–27 catalog. Students must also be at least 15 when the semester starts, have a high school GPA of 2.5 or higher, and meet the testing criteria. A sophomore planning ahead can check their English, math and overall scores against the catalog before junior year.",
     "source_label": "Nicholls State University 2026–27 admissions catalog",
     "source_url": "https://www.nicholls.edu/academics/resources/catalog/catalog-2026-2027/admissions-2026-2027/"
+  },
+  "georgia/macon": {
+    "heading": "Will a ranger lead our class on the outdoor walk at Ocmulgee Mounds?",
+    "text": "Teachers lead the outdoor walk on both guided and self-guided visits. On a guided visit, the ranger meets students inside the museum for a talk about the park’s history. Request a reservation either way, and plan for chaperones to lead small groups through the mounds after the museum and film.",
+    "source_label": "National Park Service field trips at Ocmulgee Mounds",
+    "source_url": "https://home.nps.gov/ocmu/learn/education/field-trips.htm"
+  },
+  "georgia/augusta": {
+    "heading": "How can an Augusta science class talk with a cancer researcher without taking a field trip?",
+    "text": "The Georgia Cancer Center offers scientist guest speakers for middle and high school classes at their own school. Students can ask how research contributes to prevention, diagnosis or treatment, or what it takes to work in the field. Augusta University lists the outreach contact alongside the separate option of touring the center in person.",
+    "source_label": "Augusta University Georgia Cancer Center school outreach",
+    "source_url": "https://www.augusta.edu/cancer/education/documents/gcc-cancer-research-flyer-8.6.2026.pdf#page=1"
+  },
+  "georgia/gainesville": {
+    "heading": "Does Gainesville City Schools’ pre-K lottery let a family choose any campus?",
+    "text": "The district ties pre-K placement to the child’s attendance zone and limits lottery entry to district residents. If an older sibling attends a different school through school choice, the district says a placement there depends on enrollment at that campus. Check the pre-K guidance before counting on one drop-off for both children.",
+    "source_label": "Gainesville City School System pre-K registration",
+    "source_url": "https://www.gcssk12.net/student-registration-enrollment"
+  },
+  "georgia/albany": {
+    "heading": "Will an Albany State dual-enrollment course count on a permanent college record?",
+    "text": "Yes. Albany State says the grade remains on the student’s college record even though the course is taken during high school. The same course can satisfy a high school requirement. Review its pace, deadlines and graduation credit with the high school counselor when deciding how many college classes to take.",
+    "source_label": "Albany State University dual enrollment",
+    "source_url": "https://www.asurams.edu/enrollment-management/dual-enrollment/"
+  },
+  "georgia/athens": {
+    "heading": "Can an Athens homeschool group book a field trip at the State Botanical Garden?",
+    "text": "Yes. The University of Georgia garden accepts homeschool groups as well as school classes for its pre-K through twelfth-grade trips. The garden lists Tuesday through Friday mornings from September through May and groups of 30 to 100 students. A small co-op should check the minimum group size and trip charge before setting a date.",
+    "source_label": "University of Georgia State Botanical Garden school programs",
+    "source_url": "https://botgarden.uga.edu/schools-and-outreach/"
+  },
+  "georgia/newnan": {
+    "heading": "Where should Coweta families in Newnan check a bus route update?",
+    "text": "Open the Coweta County School System transportation page and select “Bus Routes / Status 2026 - 2027.” That is the district’s school-year route listing. If you need someone to check a change before pickup, its transportation team on Smokey Road lists 770-254-2820 as the department number.",
+    "source_label": "Coweta County School System transportation",
+    "source_url": "https://www.cowetaschools.net/en-US/transportation-f57df87b"
+  },
+  "georgia/valdosta": {
+    "heading": "Can two classes share a Valdosta State planetarium show?",
+    "text": "Count students and adults together. The university’s planetarium policy allows groups of 10 to 47, with at least one adult for every ten children through eighth grade. Shows are free for K–12 school groups. Ask Event Services for a reservation at least two weeks ahead, allowing about 45 to 60 minutes for the show.",
+    "source_label": "Valdosta State University planetarium group policies",
+    "source_url": "https://www.valdosta.edu/administration/president/commencement/documents/planetarium-information.pdf#page=1"
+  },
+  "georgia/warner-robins": {
+    "heading": "Where do Houston County Career Academy students take aircraft structural technology?",
+    "text": "The pathway’s classes meet in Building One at the Aerospace Training and Sustainment Center on Avondale Mill Road in Macon. Families starting in Warner Robins need to arrange the trip themselves. The academy pairs students with Central Georgia Technical College for courses including blueprint reading and structural fundamentals, with 13 college credits for completing the pathway.",
+    "source_label": "Houston County Career Academy aircraft structural technology",
+    "source_url": "https://hcca.hcbe.net/aircraft"
+  },
+  "georgia/rome": {
+    "heading": "How early does engineering design start at Elm Street Elementary in Rome?",
+    "text": "Kindergartners already use a business and engineering design model through Elm Street Enterprises. Rome City Schools describes entrepreneurship and giving back to the community as part of the work. Families comparing local STEM programs can ask to see how an Elm Street class develops a design and identifies the people it could serve.",
+    "source_label": "Rome City Schools elementary STEM programs",
+    "source_url": "https://www.rcs.rome.ga.us/o/rcs/page/stem"
+  },
+  "florida/homestead": {
+    "heading": "Do fourth graders need to board a boat for Biscayne National Park’s Explorer program?",
+    "text": "The Explorer day trip takes place on land at the Dante Fascell Visitor Center in Homestead. Its standard three-and-a-half-hour program rotates groups through marine science activities. Students may examine plankton with digital microscopes or walk the jetty with park staff to investigate seagrass and mangrove habitat along Biscayne Bay.",
+    "source_label": "National Park Service Biscayne Explorer program",
+    "source_url": "https://www.nps.gov/bisc/learn/education/day-programs.htm"
+  },
+  "florida/st-augustine": {
+    "heading": "How many students and chaperones fit on a school tour of the Castillo de San Marcos?",
+    "text": "The park caps each tour at 38 people, counting adults and children together. Each hour is split between the outside and inside of the fort. For a teacher-led tour, reserve through Recreation.gov and review the academic fee-waiver rules. Only a limited number of accompanying adults are covered by an approved waiver.",
+    "source_label": "National Park Service school group and fee-waiver instructions",
+    "source_url": "https://www.nps.gov/casa/planyourvisit/academic-fee-waiver.htm"
+  },
+  "florida/fort-pierce": {
+    "heading": "Can a school group book an educator on the free day at the Smithsonian Marine Ecosystems Exhibit?",
+    "text": "The first Tuesday of the month gives groups free admission to the exhibit at the St. Lucie County Aquarium, but the Smithsonian does not schedule staff-led education programs that day. Give advance notice for a self-guided group visit. If your lesson needs an educator, choose another date when you contact the exhibit.",
+    "source_label": "Smithsonian Marine Station visitor and group calendar",
+    "source_url": "https://naturalhistory.si.edu/research/smithsonian-marine-station/events-calendar"
+  },
+  "florida/winter-haven": {
+    "heading": "How do families get the application for Chain of Lakes Collegiate High School?",
+    "text": "Polk State directs prospective Winter Haven students to the interest form on the Chain of Lakes page. Use an email address you check regularly, because the school sends the application there. Completing that first form requests the application for the school where students can work on college credit while earning a high school diploma.",
+    "source_label": "Polk State College Chain of Lakes admissions information",
+    "source_url": "https://www.polk.edu/chain-of-lakes-collegiate-high-school/"
+  },
+  "florida/sanford": {
+    "heading": "What can a Sanford student learn about aviation besides flying a plane?",
+    "text": "Seminole High’s Aviation CAPE Academy includes ground operations, electronics and aircraft maintenance alongside navigation, communication and flight planning. The academy lists simulators and a Cessna 150 among its teaching resources. Students deciding between a cockpit or maintenance career can ask which classes use the aircraft to study systems on the ground.",
+    "source_label": "Seminole High School Aviation CAPE Academy",
+    "source_url": "https://www.seminolehs.scps.k12.fl.us/aviation"
+  },
+  "florida/west-palm-beach": {
+    "heading": "Does passing a Dreyfoos School of the Arts audition guarantee a place?",
+    "text": "A qualifying audition score puts the applicant into the computerized lottery. The lottery determines who receives a seat. Dreyfoos is a full-time high school, with two classes in a student’s chosen arts major each year alongside academic coursework. Use the school’s guidelines for the specific major when preparing for the audition.",
+    "source_label": "Dreyfoos School of the Arts audition guidance",
+    "source_url": "https://dsoa.palmbeachschools.org/school-information/new-auditioning-students"
+  },
+  "florida/boca-raton": {
+    "heading": "Can two classes attend Gumbo Limbo Nature Center’s school program together?",
+    "text": "For 2026–27, Boca Raton caps school visits at 50 students per day. Programs run from 10 a.m. to noon on weekdays, with activities designed around first-, third-, fifth- and seventh-grade standards. If two classes together exceed 50 students, plan separate dates before arranging buses to the nature center.",
+    "source_label": "City of Boca Raton Gumbo Limbo school programs",
+    "source_url": "https://www.myboca.us/2132/School-Programs"
+  },
+  "tennessee/maryville": {
+    "heading": "Does fourth grade count as intermediate school in Maryville City Schools?",
+    "text": "Yes. Maryville lists grades four through seven at both Coulter Grove Intermediate on Sevierville Road and Montgomery Ridge Intermediate on Montgomery Lane. A family moving with a fourth grader should include the district’s intermediate school profiles in its search, including the campus contacts for questions about that transition.",
+    "source_label": "Maryville City Schools campus profiles",
+    "source_url": "https://www.maryville-schools.org/about-us/school-profiles"
+  },
+  "tennessee/morristown": {
+    "heading": "Who decides whether Walters State dual-enrollment credits transfer after high school?",
+    "text": "The college or university receiving the credits decides how to accept them. A Morristown student weighing a particular Walters State class can ask the future college how it would apply to the intended degree. Walters State’s Division of High School Programs lists 423-585-2642 for local questions about enrolling while in high school.",
+    "source_label": "Walters State Community College high school programs",
+    "source_url": "https://ws.edu/admissions/high-school-programs/index.aspx"
+  },
+  "tennessee/cookeville": {
+    "heading": "How can a Cookeville teacher borrow sensors or robotics equipment for a short unit?",
+    "text": "Attend a free Lending Library training session through Tennessee Tech’s Millard Oakley STEM Center. That gives members access to equipment including handheld data collectors with probes, math manipulatives and LEGO Mindstorms. A teacher planning a measurement or robotics unit can check the library before buying a classroom set.",
+    "source_label": "Tennessee Tech Oakley STEM Center Lending Library",
+    "source_url": "https://ouweb.tntech.edu/education/stem/lending-library.php"
+  },
+  "tennessee/elizabethton": {
+    "heading": "Does Elizabethton High require volunteer hours to graduate?",
+    "text": "The school says community service is optional for graduation, although scholarship programs can have their own requirements. Its service page points students to local possibilities including the Elizabethton/Carter County Animal Shelter and trail maintenance with the Tennessee Eastman Hiking & Canoing Club. Check the scholarship’s rules before counting a shift toward an award.",
+    "source_label": "Elizabethton High School community service guidance",
+    "source_url": "https://ehs.ecschools.net/community-service"
+  },
+  "tennessee/bristol": {
+    "heading": "Can a Bristol homeschool co-op request a science program at Steele Creek Park?",
+    "text": "Yes. The city nature center offers tailored programs to nonprofit groups, including homeschool co-ops and schools. Ask its manager at 423-989-5616 about a topic that fits your students, such as the Southern Appalachian animals on display. The group program is free, and the city lists nature center entry as included with park admission.",
+    "source_label": "City of Bristol Steele Creek Nature Center",
+    "source_url": "https://www.bristoltn.gov/540/Steele-Creek-Nature-Center"
+  },
+  "tennessee/collierville": {
+    "heading": "How do I find the right Collierville school bus stop after moving?",
+    "text": "Have the assigned school verify transportation eligibility after an address change. For a general education route, enter the PowerSchool address of record and the student’s grade in the district’s Bus Route Finder. Families needing specialized bus information should contact the school administration. At pickup, the district asks riders to arrive five minutes early.",
+    "source_label": "Collierville Schools Bus Route Finder",
+    "source_url": "https://www.colliervilleschools.org/39066_3"
+  },
+  "north-carolina/greenville": {
+    "heading": "What habitats can a Greenville-area science class compare on a museum field trip?",
+    "text": "The North Carolina Museum of Natural Sciences’ Greenville and Contentnea Creek program features stream, forest, swamp and pond habitats. East Carolina University’s education directory describes educator-led field trips that can be tailored to the class. When requesting one, specify the two habitats students need to compare and the grade-level science concept they are studying.",
+    "source_label": "East Carolina University STEM directory for museum field trips",
+    "source_url": "https://lib.ecu.edu/encstem/view/408"
+  },
+  "north-carolina/asheboro": {
+    "heading": "Do North Carolina schools need a reservation for free admission to the zoo in Asheboro?",
+    "text": "Yes. For 2026–27, North Carolina public and private schools must reserve at least a week ahead for a qualifying visit between September 14 and June 15. Some holidays and school-break dates are excluded. Have school staff call the zoo’s reservations line at 336-879-7700 before committing to a bus date.",
+    "source_label": "North Carolina Zoo school field-trip reservations",
+    "source_url": "https://www.nczoo.org/visit/school-trips"
+  },
+  "north-carolina/new-bern": {
+    "heading": "What can teachers use to introduce Tryon Palace before a class visit to New Bern?",
+    "text": "Tryon Palace publishes The Living History Classroom for elementary and middle school history teachers. Its education page links to the latest edition and separately to school group tours. Start with the publication for classroom preparation, then look for a tour that builds on what students have read about eastern North Carolina.",
+    "source_label": "Tryon Palace education resources",
+    "source_url": "https://www.tryonpalace.org/educational-programs"
+  },
+  "north-carolina/hickory": {
+    "heading": "Where can Hickory students find e-books and research databases from home?",
+    "text": "Hickory Public Library’s LaunchPad for Learning links directly to NC Kids Ebooks, the North Carolina Digital Library and NC LIVE databases. The city explains that school and library filters do not cover a family’s home network. For a younger reader, start with the children’s collection or ask a school media coordinator for a reading list.",
+    "source_label": "City of Hickory LaunchPad for Learning",
+    "source_url": "https://hickorync.gov/launchpad-learning"
+  },
+  "north-carolina/salisbury": {
+    "heading": "Which entrance should a school bus use at Horizons Unlimited in Salisbury?",
+    "text": "For school trips, enter 1000 Lilly Avenue in the navigation system and follow it to the rear lot. For public events the center instead directs visitors to the front at 1636 Parkview Circle, reached via Mahaley Avenue. Share the school-trip directions with the driver before leaving for the Rowan-Salisbury learning center.",
+    "source_label": "Rowan-Salisbury Schools Horizons Unlimited directions",
+    "source_url": "https://horizons.rssed.org/about-us2"
+  },
+  "north-carolina/huntersville": {
+    "heading": "Where can children study local wildlife indoors at Latta Nature Preserve?",
+    "text": "Quest Nature Center in Huntersville has live native animals and an interactive exhibit hall with a 6,000-gallon aquarium. A family can use the indoor displays to introduce aquatic habitats before exploring the preserve. For an organized class visit, Mecklenburg County links to school programming and field-trip planning on the same page.",
+    "source_label": "Mecklenburg County Quest at Latta Nature Preserve",
+    "source_url": "https://parkandrec.mecknc.gov/Places-to-Visit/Nature/quest-latta-nature-preserve"
+  },
+  "arkansas/el-dorado": {
+    "heading": "Did El Dorado kindergarten families have to upload a physical before completing registration?",
+    "text": "For the district’s 2026 kindergarten intake, families uploaded enrollment documents through PowerSchool, including proof of residency. The district allowed the current physical to be turned in when school began in August. Families preparing for a later intake should check that year’s kindergarten notice for the document list and delivery dates.",
+    "source_label": "El Dorado School District 2026 kindergarten registration notice",
+    "source_url": "https://www.eldoradopublicschools.org/article/2705882"
+  },
+  "virginia/staunton": {
+    "heading": "Can a Staunton class study daily life with the Frontier Culture Museum at school?",
+    "text": "The museum offers outreach as well as on-site field trips. Students can explore daily life through age-appropriate activities about farming, tools, cooking or chores. If you already know the program, submit the museum’s request form. Otherwise, its education team can help select an activity tied to the Virginia standard your class is studying.",
+    "source_label": "Frontier Culture Museum of Virginia education programs",
+    "source_url": "https://www.frontiermuseum.org/education-programs/"
+  },
+  "virginia/fredericksburg": {
+    "heading": "How should a school schedule multiple buses at the Fredericksburg battlefield?",
+    "text": "Stagger them so that only one bus reaches a site at a time. The National Park Service asks teachers to finalize the visit with staff using the approximate arrival time, grade and number of students. Work lunch into that schedule before booking transportation because the park has limited picnic facilities and no shelters.",
+    "source_label": "National Park Service Fredericksburg field-trip guidance",
+    "source_url": "https://www.nps.gov/frsp/learn/education/classrooms/fieldtrips.htm"
+  },
+  "louisiana/new-iberia": {
+    "heading": "Can students from different Iberia Parish high schools use the same career center?",
+    "text": "Yes. The Iberia Parish Career Center serves students from all five parish high schools. A student comparing health careers can ask about phlebotomy, medical assisting or nursing assistant training, while someone interested in industrial work can explore millwright, welding or electricity. Use the pathway name when discussing a schedule with the home school.",
+    "source_label": "Iberia Parish Career Center pathway overview",
+    "source_url": "https://ipcc.iberiaschools.org/70117"
+  },
+  "alabama/selma": {
+    "heading": "Where should a class start a visit to the Selma to Montgomery National Historic Trail during construction?",
+    "text": "The National Park Service directs visitors to a temporary site at the Selma Welcome Center while the Selma Interpretive Center undergoes construction, scheduled through 2028. The trail also has interpretive centers in Lowndes County and Montgomery. Check the operating-hours page before choosing a meeting point or putting a location on a permission slip.",
+    "source_label": "National Park Service trail interpretive center hours",
+    "source_url": "https://www.nps.gov/semo/planyourvisit/hours.htm"
+  },
+  "mississippi/ocean-springs": {
+    "heading": "What do students collect at East Beach during Southern Miss’s coastal science camp?",
+    "text": "The Marine Education Center itinerary has students sample the marsh edge with dip nets, use a seine in the water and examine sediment. They then identify organisms using microscopes and a classification key. The two-day Beach and Barrier Island camp serves grades four through twelve and lists groups of 15 to 50.",
+    "source_label": "University of Southern Mississippi Marine Education Center itinerary",
+    "source_url": "https://www.usm.edu/marine-education-center/beach-barrier-island-itinerary.php"
+  },
+  "arkansas/batesville": {
+    "heading": "Where should a Batesville family ask about care for a younger sibling before pre-K?",
+    "text": "Batesville Preschool’s center on Vine Street serves infants and toddlers as well as preschoolers. The school lists a preschool application on its homepage. For a child younger than preschool age, call the center at 870-793-0630 to ask about the appropriate application and space for that age group.",
+    "source_label": "Batesville School District preschool and infant care",
+    "source_url": "https://prek.batesvilleschools.com/"
+  },
+  "arkansas/magnolia": {
+    "heading": "How have high school agriculture students used Story Arena in Magnolia?",
+    "text": "Southern Arkansas University reports that the arena hosted a district livestock judging competition for FFA students from southern Arkansas. The facility serves livestock events as well as the university rodeo team. A school agriculture adviser exploring judging opportunities can check the arena’s event information before arranging a trip.",
+    "source_label": "Southern Arkansas University Story Arena",
+    "source_url": "https://www.saumag.edu/story-arena/uses/"
+  },
+  "arkansas/mena": {
+    "heading": "How many university-taught concurrent credits does Mena High allow in one semester?",
+    "text": "Under Mena High’s policy effective fall 2025, sophomores may take three credits per semester taught by University of Arkansas Rich Mountain faculty, and juniors and seniors may take six. The policy sets no semester cap for courses taught by Mena High staff and treats Career Center courses separately. Ask who teaches a section before counting it toward the limit.",
+    "source_label": "Mena School District concurrent enrollment policy",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/106/Mena_School_District/8c950047-473d-43ee-b945-d9d9ad415dc6/Student-Handbook-25-26-%28final%29.pdf?disposition=inline#page=25"
+  },
+  "arkansas/harrison": {
+    "heading": "Will a high school junior need to buy textbooks for a Northark Technical Center program?",
+    "text": "The center covers books, tuition and fees for eligible high school students using district and state funding. Juniors and seniors from schools it serves can train at Northark’s North Campus and earn high school and college credit. When comparing programs, ask which Northark certificate the credits count toward.",
+    "source_label": "University of Arkansas Northark Technical Center",
+    "source_url": "https://www.northark.edu/northark-technical-center/"
+  },
+  "arkansas/morrilton": {
+    "heading": "Can a tenth grader start an automotive program at UACCM’s Career Center?",
+    "text": "Yes, the center serves grades ten through twelve at partner public schools. Automotive service and collision repair are separate options, so a student interested in bodywork should look specifically at Collision Repair and Refinishing Technology. The college says state funding covers tuition, fees, books and materials for eligible technical courses.",
+    "source_label": "University of Arkansas Community College at Morrilton Career Center",
+    "source_url": "https://uaccm.edu/enroll/concurrent/index.html"
+  },
+  "arkansas/monticello": {
+    "heading": "How can a Monticello family check whether a concurrent course is available online?",
+    "text": "The University of Arkansas at Monticello posts a separate 2026–27 list of online general education courses. Cross-check the course with its approved course list, which gives placement scores, prerequisites and any classes that must be taken at the same time. The Monticello campus liaison handles questions about concurrent credit.",
+    "source_label": "University of Arkansas at Monticello concurrent course resources",
+    "source_url": "https://uamont.edu/academics/concurrent-enrollment.html"
+  },
+  "arkansas/beebe": {
+    "heading": "Which ASU-Beebe campus houses the technical programs listed for Searcy?",
+    "text": "The college identifies the technical campus at 1800 East Moore Avenue in Searcy, across from Berryhill Park. Its catalog describes high school concurrent enrollment through the Regional Career Center there. A Beebe family planning transport should check the course location before using the main university campus as the destination.",
+    "source_label": "Arkansas State University-Beebe Searcy campus catalog",
+    "source_url": "https://www.asub.edu/images/uploads/20250623/fileopen-1-40126.pdf#page=288"
+  },
+  "arkansas/blytheville": {
+    "heading": "Can a sophomore earn college technical credit while staying in high school in Mississippi County?",
+    "text": "Arkansas Northeastern College’s Technical Center in Blytheville serves tenth through twelfth graders in Mississippi County and neighboring counties. Its classes count at both levels, and the center covers tuition, books and fees. Students can ask how a particular occupational course applies toward an ANC certificate or associate degree.",
+    "source_label": "Arkansas Northeastern College Technical Center",
+    "source_url": "https://www.anc.edu/technicalcenter"
+  },
+  "west-virginia/buckhannon": {
+    "heading": "Can a student from outside Upshur County tour the Fred W. Eberle Technical Center?",
+    "text": "Yes. The center in Buckhannon says it accepts high school students from Barbour, Lewis and Upshur counties and offers prospective students facility tours. Its career programs can take one or two years. Call 304-472-1259 to arrange a visit and ask which training sequence fits the years a student has left in school.",
+    "source_label": "Fred W. Eberle Technical Center enrollment and visits",
+    "source_url": "https://www.upshurschools.com/o/fwetc/article/1394689"
+  },
+  "west-virginia/keyser": {
+    "heading": "Can a homeschooled sophomore take an ACCESS course through Potomac State in Keyser?",
+    "text": "Yes. WVU Potomac State includes homeschooled sophomores, juniors and seniors and requires at least a 3.0 GPA. Some courses have additional placement requirements. Check the chosen course before registering because any official scores required for placement must appear in WVU’s system by the semester’s add/drop deadline.",
+    "source_label": "WVU Potomac State College ACCESS admissions",
+    "source_url": "https://admissions.potomacstatecollege.edu/apply/early-student"
+  },
+  "west-virginia/romney": {
+    "heading": "Can a child get help from the West Virginia Schools for the Deaf and the Blind while attending a local school?",
+    "text": "Yes. The Romney school’s outreach program supports children from birth to 21 across West Virginia regardless of school placement. Coordinators work with local schools on services such as assistive technology, early intervention and literacy. Families can ask about support in their home county, where direct services are considered individually.",
+    "source_label": "West Virginia Department of Education outreach guide",
+    "source_url": "https://wvde.us/sites/default/files/2025-08/WVSDB%20About%20Us%20Booklet.pdf#page=9"
+  },
+  "west-virginia/point-pleasant": {
+    "heading": "What does clocking in mean for a student at Mason County Career Center?",
+    "text": "Students entering a technical program participate in the center’s simulated workplace. Its first-year application asks students to agree to log shift times, arrive ready for work and complete required safety training. Some programs require a uniform. Read the workplace section together before the first class so the student knows how attendance is recorded.",
+    "source_label": "Mason County Career Center first-year simulated workplace application",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2465/Mccc/c31db7c1-9c10-4a83-9c68-0b166fab33f4/fillable-for-3-19.pdf?disposition=inline#page=2"
+  },
+  "west-virginia/welch": {
+    "heading": "Which bus schedule should a Welch family open for the 2026–27 school year?",
+    "text": "McDowell County Schools publishes separate route sheets for the Mount View and River View attendance areas. Open the sheet for the student’s confirmed attendance area, then look for the pickup and drop-off locations. The district lists 304-436-8441, extension 2125, for questions about a specific route or stop.",
+    "source_label": "McDowell County Schools 2026–27 transportation schedules",
+    "source_url": "https://www.boe.mcdo.k12.wv.us/article/3087387/"
+  },
+  "west-virginia/oak-hill": {
+    "heading": "Which students can take Fayette Institute of Technology’s tourism program?",
+    "text": "The institute identifies juniors and seniors at Oak Hill, Midland Trail and Meadow Bridge high schools for its two-year Tourism Industries program. It connects hospitality coursework with businesses and organizations around the New River Gorge. A student considering the program should ask about entering in time to complete both years.",
+    "source_label": "Fayette Institute of Technology Tourism Industries",
+    "source_url": "https://tourism-industries.fitinfo.org/"
+  },
+  "west-virginia/bluefield": {
+    "heading": "Does every Bluefield State course taken during high school count toward a high school diploma?",
+    "text": "Bluefield State distinguishes dual credit, which counts at both levels, from Early College, which awards college credit only. Dual-credit courses are available through selected high schools, and a school may set placement requirements. If the course needs to fulfill a graduation requirement, confirm its designation with the high school counselor before enrolling.",
+    "source_label": "Bluefield State University dual-credit and Early College guidance",
+    "source_url": "https://bluefieldstate.edu/dual-credit-and-early-college/"
+  },
+  "louisiana/eunice": {
+    "heading": "How is the LSU Eunice Academy different from taking one college class in high school?",
+    "text": "Academy students begin as high school juniors, declare a major and follow its degree plan. LSU Eunice asks them to carry a full-time college credit load for at least four semesters, with an associate degree possible alongside their diploma. Families considering a single course can use the university’s separate dual-enrollment option.",
+    "source_label": "LSU Eunice Academy and Dual Enrollment",
+    "source_url": "https://www.lsue.edu/de/"
+  },
+  "louisiana/sulphur": {
+    "heading": "Which Sulphur football calendar should families check for a ninth grader?",
+    "text": "The Sulphur High 9th Grade Campus athletics page separates the Freshman JV Schedule from the Varsity Schedule under Football. Check the team named by the coach before putting a game on your calendar. The same campus page has separate Tor and Lady Tor schedules for sports such as basketball and soccer.",
+    "source_label": "Sulphur High 9th Grade Campus athletics",
+    "source_url": "https://sulphur9thgradecampus.cpsb.org/athletics"
+  },
+  "louisiana/leesville": {
+    "heading": "Who can confirm a military family’s school options before a move near Leesville?",
+    "text": "Fort Polk School Support Services lists 337-537-6673 for its school liaison officers. The Army explains that an on-post address matters for older students and that surrounding communities can fall in Vernon or Beauregard Parish. Provide the housing address and each child’s grade when asking, especially if siblings are entering different school levels.",
+    "source_label": "Fort Polk School Support Services family questions",
+    "source_url": "https://home.army.mil/polk/my-Fort-Polk/newcomers/family-orentation/frequently-asked-questions"
+  },
+  "louisiana/breaux-bridge": {
+    "heading": "Does a third grader belong in the primary or elementary grade band in Breaux Bridge?",
+    "text": "St. Martin Parish lists Breaux Bridge Primary on East Bridge Street for pre-K through second grade. Breaux Bridge Elementary on St. Charles Avenue serves grades three through five, and the junior high on Martin Street starts at sixth grade. Use the campus name and grade together when requesting enrollment information.",
+    "source_label": "St. Martin Parish school directory",
+    "source_url": "https://resources.finalsite.net/images/v1770152271/saintmartinschoolsorg/lkqavwjihd256n8jsmtv/StMartinParishSchoolsDirectory-Jan2026.pdf#page=1"
+  },
+  "louisiana/chalmette": {
+    "heading": "Is there a separate office number for freshmen at Chalmette High?",
+    "text": "Yes. St. Bernard Parish lists 504-272-0300 for the 9th Grade Academy and 504-301-2600 for Chalmette High’s main office. A family seeking a freshman counselor or checking where to report should start with the academy line. The parish school directory links the entry directly to Chalmette High’s school page.",
+    "source_label": "St. Bernard Parish school locations and contacts",
+    "source_url": "https://www.sbpsb.org/our-district/school-locations-info"
+  },
+  "louisiana/morgan-city": {
+    "heading": "Can a graduate complete SoLAcc’s online Able Seafarer course entirely from home?",
+    "text": "The college’s December 2026 to April 2027 schedule allows 75 days for the online term, but students complete testing and demonstrate skills in person. SoLAcc identifies its Marine & Petroleum Safety Training Center on Youngs Road in Morgan City as the maritime training site. Allow for that visit when comparing postgraduation options.",
+    "source_label": "South Louisiana Community College Marine Operations",
+    "source_url": "https://www.solacc.edu/continuing-education/marine-operations"
+  },
+  "kentucky/berea": {
+    "heading": "How does Berea College review a transcript from a high school with few advanced courses?",
+    "text": "Berea says it considers how applicants used the opportunities their own high school offered across all four years. It encourages AP, IB, honors or dual credit where available and recognizes that access to labs and advanced classes varies. When planning senior courses, review the strongest available sequence with the school counselor.",
+    "source_label": "Berea College academic eligibility guidance",
+    "source_url": "https://www.berea.edu/admissions/admission-information/am-i-eligible/academic-eligibility"
+  },
+  "kentucky/hazard": {
+    "heading": "What will a class do during a simulated space mission at Hazard’s Challenger Learning Center?",
+    "text": "Students can carry out experiments and assemble and launch probes in a simulated spacecraft, while a separate Mission Control Center mirrors the one at NASA’s Johnson Space Center. Pike County Schools describes sending its sixth graders to Hazard through Title I. That visit gives other teachers a concrete example for planning a class mission.",
+    "source_label": "Pike County School District Challenger Learning Center program",
+    "source_url": "https://www.pike.kyschools.us/departments/federal-programs/title-i/challenger-learning-center"
+  },
+  "kentucky/murray": {
+    "heading": "Do I need a separate Racer Academy application if Murray State has already admitted me?",
+    "text": "Yes. Murray State requires its free Racer Academy application even for admitted students seeking high school dual credit. A fee prompt means you have opened the wrong application. Also submit the registration request and have your guidance counselor send the transcript. The university lists all three items under its term deadlines.",
+    "source_label": "Murray State Racer Academy new-student instructions",
+    "source_url": "https://www.murraystate.edu/admissions/raceracademy/new-students/index.aspx"
+  },
+  "kentucky/danville": {
+    "heading": "Can the Kentucky School for the Deaf help a student who attends school outside Danville?",
+    "text": "Yes. KSD Outreach consultants support deaf and hard-of-hearing students ages three to 21 across Kentucky. A family or district can ask about classroom adaptations, interpreting, communication or hearing technology without changing schools. Kentucky’s Department of Education provides this technical assistance at no cost to districts.",
+    "source_label": "Kentucky School for the Deaf Outreach",
+    "source_url": "https://sites.google.com/ksd.kyschools.us/ksd-outreach/about-us"
+  },
+  "kentucky/pikeville": {
+    "heading": "Which new-student paperwork does Pikeville Independent use for seventh grade?",
+    "text": "The district puts seventh through twelfth grades under Pikeville High School’s documentation requirements. Pikeville Elementary’s section covers pre-K through sixth grade. Families moving with children on either side of that transition can use the two school-specific lists on the enrollment page to prepare paperwork for each child.",
+    "source_label": "Pikeville Independent Schools enrollment requirements",
+    "source_url": "https://www.pikeville.kyschools.us/o/pis/page/enroll1"
+  },
+  "kentucky/campbellsville": {
+    "heading": "Can a sophomore receive Campbellsville University credit for a class taught at their high school?",
+    "text": "A qualifying sophomore can earn Campbellsville credit when a qualified teacher delivers college-level material through the university’s dual-credit program. Juniors and seniors may participate too. Because the program works through partner schools and homeschool networks, ask whether your specific class is a Campbellsville section before counting on college credit.",
+    "source_label": "Campbellsville University dual-credit program",
+    "source_url": "https://www.campbellsville.edu/admission-and-aid/dual-credit/"
+  },
+  "mississippi/booneville": {
+    "heading": "What does a homeschooled student send Northeast Mississippi Community College for academic dual admission?",
+    "text": "For its university-transfer track, Northeast asks for a dated, signed and notarized homeschool transcript plus a written recommendation from the student’s parent or legal guardian or custodian. The academic checklist also calls for an application and ACT scores. The catalog lists career and technical admission separately, so begin with the intended track.",
+    "source_label": "Northeast Mississippi Community College admission policies",
+    "source_url": "https://catalog.nemcc.edu/admissions/"
+  },
+  "mississippi/clarksdale": {
+    "heading": "Does taking a Coahoma dual-enrollment class commit a student to Coahoma after graduation?",
+    "text": "No. Coahoma Community College explicitly leaves that decision to the student. Continuing in dual enrollment while in high school has a separate condition: earn at least a C in every class taken. Students planning to return for another term should check each course grade as well as their overall GPA.",
+    "source_label": "Coahoma Community College dual enrollment",
+    "source_url": "https://www.coahomacc.edu/admissions/general-admissions/dual-enrollment.html"
+  },
+  "mississippi/natchez": {
+    "heading": "Which parts of Melrose can a family visit without a house tour ticket?",
+    "text": "Natchez National Historical Park lists the Melrose grounds and outbuildings as free to the public. For the guided mansion tour, the park directs visitors to reserve on Recreation.gov. A family working on a local history project can decide whether it needs the interior before selecting a tour time.",
+    "source_label": "National Park Service Natchez visitor information",
+    "source_url": "https://home.nps.gov/natc/planyourvisit/hours.htm"
+  },
+  "mississippi/laurel": {
+    "heading": "Will a child at Laurel Magnet School of the Arts study art during regular classroom lessons?",
+    "text": "Yes. At the Stewart M. Jones Campus, visual and performing arts are part of regular classroom instruction through the Mississippi Arts Commission’s Whole Schools Initiative. The campus serves four-year-old kindergarten through sixth grade. When visiting, ask how a teacher uses an art form to teach another subject at your child’s grade level.",
+    "source_label": "Laurel School District arts magnet overview",
+    "source_url": "https://www.laurelschools.org/laurel-magnet-school-of-the-arts/about-laurel-magnet-school-of-the-arts"
+  },
+  "mississippi/brookhaven": {
+    "heading": "When does a Mississippi School of the Arts applicant audition in Brookhaven?",
+    "text": "Students apply during sophomore year for entry as juniors. The school first reviews forms and recommendations, then invites qualifying applicants to campus for the audition and interview. Literary Arts applicants complete a written assessment. Both residential and commuting students can attend, with distance from the referring school helping determine residential status.",
+    "source_label": "Mississippi School of the Arts admissions",
+    "source_url": "https://msabrookhaven.org/admission"
+  },
+  "mississippi/columbus": {
+    "heading": "What does a family pay if a student attends the Mississippi School for Mathematics and Science?",
+    "text": "The residential high school charges no tuition, book fee or application fee. Its admissions page lists $500 per semester for housing and meals and about $200 a year for miscellaneous fees. Financial assistance is available to eligible families. Include those residential costs when comparing the two-year experience with attending school at home.",
+    "source_label": "Mississippi School for Mathematics and Science admissions",
+    "source_url": "https://themsms.org/admissions/"
+  },
+  "oklahoma/tahlequah": {
+    "heading": "Who operates Sequoyah High School near Tahlequah, and when do students apply?",
+    "text": "The Cherokee Nation operates Sequoyah, a federally funded high school serving Native American students in grades nine through twelve. The Nation says students from federally recognized tribes apply as freshmen. Families can contact Cherokee Nation Education Services about the application and ask about electives such as Cherokee language and robotics.",
+    "source_label": "Cherokee Nation Sequoyah High School guidance",
+    "source_url": "https://www.cherokee.gov/departments/education-services/sequoyah-high-school/"
+  },
+  "oklahoma/okmulgee": {
+    "heading": "Does the concurrent tuition waiver cover all costs at OSU Institute of Technology?",
+    "text": "Eligible juniors can receive a resident-tuition waiver for up to nine credit hours and seniors for up to eighteen. OSUIT’s table separates tuition from the fees students still pay per credit hour. Some classes have additional service fees, so check the particular course when calculating what a family will owe.",
+    "source_label": "Oklahoma State University Institute of Technology concurrent costs",
+    "source_url": "https://osuit.edu/cost-and-aid/tuition-fees"
+  },
+  "oklahoma/stilwell": {
+    "heading": "Can a Stilwell High student attend Indian Capital Technology Center and still join school activities?",
+    "text": "Yes. Stilwell High’s handbook describes a three-hour morning or afternoon technology-center block. Students spend the remainder of the day at Stilwell High, which provides other subjects and extracurricular activities. Some technical programs also offer college courses. Ask the counselor which shift works with the classes the student still needs.",
+    "source_label": "Stilwell High School student handbook",
+    "source_url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/730/Stilwell_Public_Schools/4721915/SHS_Handbook_2024-2025.pdf#page=28"
+  },
+  "oklahoma/pawhuska": {
+    "heading": "How early can Osage children begin hearing their language at Daposka Ahnkodapi?",
+    "text": "The Osage Nation says its program serves Osage children from six weeks of age through eighth grade, with several hours of spoken Osage each day. For families with very young children, the Nation lists the Grandview Avenue location in Pawhuska for infants through kindergarten and gives the school office contact on the same page.",
+    "source_label": "Osage Nation Daposka Ahnkodapi Schools",
+    "source_url": "https://www.osagenation-nsn.gov/services/education-services/daposka-ahnkodapi-elementary"
+  },
+  "oklahoma/weatherford": {
+    "heading": "Does a Weatherford student need a new SWOSU application for every concurrent semester?",
+    "text": "Southwestern Oklahoma State University requires its university application for the first semester of concurrent coursework. Its checklist also calls for the concurrent enrollment form and an official transcript emailed by the high school counselor. After enrollment, the student uses GoSWOSU to reach Canvas, university email and self-service records.",
+    "source_label": "Southwestern Oklahoma State University concurrent enrollment",
+    "source_url": "https://www.swosu.edu/admissions/concurrent-enrollment.php"
+  },
+  "delaware/newark": {
+    "heading": "How young can a child be for on-site early learning at the Delaware School for the Deaf?",
+    "text": "The Early Learning Program in Newark offers classes from 18 months through age five for children who are deaf, hard of hearing or deaf-blind. The program uses hands-on activities and assesses visual and spoken language as appropriate for each child. Families can reach the program by videophone at 302-722-4569 or by phone at 302-454-2305.",
+    "source_label": "Christina School District Early Learning Program",
+    "source_url": "https://www.christinak12.org/departments/special-services/early-learning-program"
+  },
+  "delaware/middletown": {
+    "heading": "When can an Appoquinimink student start exploring high school career pathways?",
+    "text": "Exploration begins in sixth grade with agriscience, business and Project Lead the Way. The district says Project Lead the Way introduces fields that include engineering, computer science, allied health and forensics. A Middletown student torn between those areas can use middle school exploration to narrow the high school course choices.",
+    "source_label": "Appoquinimink School District pathways",
+    "source_url": "https://www.apposchooldistrict.com/apps/pages/index.jsp?type=u&uREC_ID=766683"
+  },
+  "delaware/georgetown": {
+    "heading": "What math sequence does Sussex Central recommend before its IB Diploma Programme?",
+    "text": "Sussex Central’s admissions criteria name Algebra I in eighth grade, geometry in ninth and Algebra II in tenth, or the Academic Challenge Math Program. The school also asks applicants for a writing sample and an interview with the IB coordinator. Families weighing eighth-grade courses can check both the math sequence and the suggested Spanish sequence in the application.",
+    "source_label": "Sussex Central High School IB admissions criteria",
+    "source_url": "https://resources.finalsite.net/images/v1727788114/irsdnet/sjb2ebdraw0zhhkaaoqd/IBApplication_1.pdf#page=2"
+  },
+  "delaware/lewes": {
+    "heading": "Can my child bring a band instrument on a Cape Henlopen school bus?",
+    "text": "The district’s bus guidance says instruments and school projects may travel only when they do not interfere with the driver or passengers. Before sending a large instrument home, check its case size with transportation. The district’s bus information page also lists contractors if you need to identify who operates the route.",
+    "source_label": "Cape Henlopen School District bus information",
+    "source_url": "https://www.capehenlopenschools.com/departments/operations/transportation/bus-information"
+  },
+  "delaware/seaford": {
+    "heading": "Does a Seaford school-choice placement carry over when a child changes school levels?",
+    "text": "Seaford requires a new choice application when a student who attends by choice moves to the next building level. The district specifically identifies current second, fifth and eighth graders. A family planning for third, sixth or ninth grade can submit the online application or use the district’s paper form.",
+    "source_label": "Seaford School District school-choice guidance",
+    "source_url": "https://www.seafordbluejays.org/page/school-choice/"
+  },
+  "delaware/milford": {
+    "heading": "Which Milford handbook should I use for middle school, and are translated elementary handbooks available?",
+    "text": "Milford groups its Middle School and Central Academy policies in one handbook, separate from the high school handbook for grades nine through twelve. For a younger sibling, the district posts a K–4 elementary handbook with printable English, Haitian Creole and Spanish versions. Choose the grade band before downloading a copy.",
+    "source_label": "Milford School District student handbooks",
+    "source_url": "https://www.milfordschooldistrict.org/families-and-students/student-handbooks"
+  },
+  "delaware/selbyville": {
+    "heading": "How do families apply to Southern Delaware School of the Arts in Selbyville?",
+    "text": "The school directs applicants to Delaware’s School Choice process. It is an Indian River School District magnet covering kindergarten through eighth grade at 27 Hosier Street. A family planning the transition after elementary school can still check the appropriate middle-grade choice listing for this campus.",
+    "source_label": "Delaware Department of Education school profile",
+    "source_url": "https://explore.education.delaware.gov/discover-districts-and-schools/36_749/"
+  },
+  "delaware/greenwood": {
+    "heading": "Does Woodbridge Early Childhood Education Center continue through third grade?",
+    "text": "The Greenwood center on Governors Avenue serves pre-K through second grade. The district’s next elementary grade band is at Phillis Wheatley Elementary on Church Street in Bridgeville, which serves grades three through five. When planning a transition or calling about registration, use the campus that serves the child’s upcoming grade.",
+    "source_label": "Town of Bridgeville Woodbridge school directory",
+    "source_url": "https://bridgeville.delaware.gov/local-schools/"
+  },
+  "delaware/camden": {
+    "heading": "How many years does Caesar Rodney High’s Air Force JROTC pathway take?",
+    "text": "Caesar Rodney’s 2026–27 curriculum guide describes a three-year program with an optional fourth year for selected cadets. A Camden student planning electives can map out the first three course levels and ask the program about approval before counting on the fourth level for a senior schedule.",
+    "source_label": "Caesar Rodney High School 2026–27 curriculum guide",
+    "source_url": "https://resources.finalsite.net/images/v1770057367/crk12org/qggzjcfvd4aibwhflbat/CRHSCurriculumGuide26-27.pdf#page=47"
+  },
+  "delaware/felton": {
+    "heading": "Which Lake Forest school serves the grades between lower elementary and middle school?",
+    "text": "Lake Forest Central serves fourth and fifth grades. The district’s North, South and East elementary schools run through third grade, and W.T. Chipman Middle serves sixth through eighth. For a family in the Felton area moving with a fourth grader, Central is the intermediate school name to look for in district materials.",
+    "source_label": "Delaware Department of Education Lake Forest district profile",
+    "source_url": "https://explore.education.delaware.gov/districts/district_15/"
+  },
+  "delaware/claymont": {
+    "heading": "Who can refer a Claymont student for Brandywine gifted education review?",
+    "text": "For students entering grades one through eight, Brandywine accepts a referral from anyone during its annual window. For the 2027–28 cycle, the district lists December 1, 2026 through January 31, 2027, followed by spring review. Incoming kindergarten students follow a separate screening process, with scheduling starting April 1, 2027.",
+    "source_label": "Brandywine School District gifted education and choice information",
+    "source_url": "https://resources.finalsite.net/images/v1792445237/brandywineschoolsorg/sw5qi43jckskcza4pjc5/BSDChoiceInformationNight2026Presentation.pdf#page=14"
+  },
+  "delaware/hockessin": {
+    "heading": "Who can help a North Star Elementary student choose a music or problem-solving activity?",
+    "text": "The Hockessin school’s 2026–27 profile lists band, chorus and strings alongside Odyssey of the Mind and Lego League. It also identifies separate counselors for grades K–2 and 3–5. Call the North Star office at 302-234-7200 with the student’s grade to check which activities they can join and when sign-ups begin.",
+    "source_label": "Red Clay Consolidated School District North Star school profile",
+    "source_url": "https://resources.finalsite.net/images/v1779909168/redclayschoolscom/jrqznbveucimwxge0xjx/Elementary_SchoolProfile-NSESY26-27.pdf#page=1"
+  },
+  "delaware/bear": {
+    "heading": "What should a Bear eighth grader do before applying to Hodgson Vo-Tech?",
+    "text": "Register or preregister at the assigned Delaware home-district school before submitting the New Castle County Vo-Tech School Choice application. The 2027–28 form for incoming ninth graders covers Hodgson and the other three county vocational high schools. Students seeking tenth-grade entry follow a different application linked from that page.",
+    "source_label": "New Castle County Vo-Tech 2027–28 choice application guidance",
+    "source_url": "https://www.schoolchoicede.org/ApplyInfo/NCCVT"
+  },
+  "maryland/westminster": {
+    "heading": "When can a Carroll County student compare career center programs before applying?",
+    "text": "The Westminster center lists a ninth- and tenth-grade open house during the third week of October. Students can use it to see different programs, then ask their high school counselor how a preferred program fits graduation coursework. The center’s FAQ also identifies industry credentials that may be available in different programs.",
+    "source_label": "Carroll County Career and Technology Center FAQ",
+    "source_url": "https://ctc.carrollk12.org/about/values"
+  },
+  "maryland/glen-burnie": {
+    "heading": "How are biomedical magnet courses weighted at Glen Burnie High?",
+    "text": "The school counseling office says several magnet courses receive the same GPA weighting as an AP course, including Human Body Systems, Medical Intervention and Digital Electronics. When choosing a class, check the course title against the school’s list. The magnet also includes opportunities to explore health work through shadowing or internships.",
+    "source_label": "Glen Burnie High School biomedical magnet counseling guide",
+    "source_url": "https://glenburniehs.org/apps/pages/index.jsp?pREC_ID=1014529&termREC_ID=&type=d&uREC_ID=406588"
+  },
+  "maryland/salisbury": {
+    "heading": "Does acceptance to a Parkside technical course mean a student can attend Parkside full time?",
+    "text": "Wicomico County’s 2026–27 catalog makes full-time enrollment at Parkside space-dependent. Students from James M. Bennett, Wicomico High or Mardela who want that option should ask their current school counselor about the transfer procedure. Bring the name of the accepted technical course so you can discuss the rest of the school day.",
+    "source_label": "Wicomico County Public Schools 2026–27 course catalog",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3724/Wcps/d1c79174-ccce-408f-b6c9-f0ea036cd690/High-School-Catalog-of-Courses--2026-2027.pdf?disposition=inline#page=61"
+  },
+  "maryland/cambridge": {
+    "heading": "Where in Cambridge can a student compare medical services and biomedical sciences courses?",
+    "text": "Dorchester Career and Technology Center lists Medical Services and Project Lead the Way Biomedical Sciences as distinct options within its health and biosciences offerings. The shared-time center sits between Cambridge-South Dorchester High and Maple Elementary at Egypt Road and the Cambridge Beltway. Ask for the program description by name before choosing a class.",
+    "source_label": "Dorchester Career and Technology Center program list",
+    "source_url": "https://www.dcps.k12.md.us/o/dctc/page/dorchester-career-technology-center"
+  },
+  "maryland/elkton": {
+    "heading": "How do students get from their high school to the Cecil County School of Technology?",
+    "text": "Cecil County provides transportation between the home high school and the School of Technology. Most programs begin in the spring of junior year and finish in the fall of senior year. Before committing to that sequence, check the program fees, which include items such as trade clothing, tools and certification costs.",
+    "source_label": "Cecil County Public Schools technical programs",
+    "source_url": "https://www.ccps.org/instruction/career-and-technical-education-cte/ccst-programs"
+  },
+  "maryland/leonardtown": {
+    "heading": "Can a student change their Forrest Center program choice after applying?",
+    "text": "Yes, before the deadline. The Leonardtown center accepts one program choice at a time and requires a new application plus a recorded visit for the replacement program. Staff use the last application submitted by the deadline. When comparing two programs, arrange visits early enough to keep both options workable.",
+    "source_label": "Dr. James A. Forrest Career and Technology Center application process",
+    "source_url": "https://tech.smcps.org/apply-now"
+  },
+  "maryland/easton": {
+    "heading": "Does a Chesapeake College dual-enrollment grade affect an Easton student’s high school rank?",
+    "text": "Yes. Talbot County records the course grade on the high school transcript and includes it in both GPA and class rank. Some college sections meet outside school hours, and courses may count toward a graduation requirement or an elective. Confirm the credit and meeting time with the high school counselor before enrolling.",
+    "source_label": "Talbot County Public Schools dual enrollment",
+    "source_url": "https://www.tcps.k12.md.us/page/dual-enrollment/"
+  },
+  "maryland/oxon-hill": {
+    "heading": "Is transportation available for students admitted to the Science and Technology Program at Oxon Hill High?",
+    "text": "Prince George’s County Public Schools lists transportation for students registered in the program. Oxon Hill is one of three high schools offering the four-year science and technology sequence. Once a student has a confirmed placement, use that campus name when requesting route details for the trip to school.",
+    "source_label": "Prince George’s County Public Schools Science and Technology Program",
+    "source_url": "https://www.pgcps.org/about-pgcps/applications/science-and-technology"
+  },
+  "maryland/greenbelt": {
+    "heading": "When does the research project start for Eleanor Roosevelt High School’s Science and Technology students?",
+    "text": "Development begins in junior year. In senior year, students complete a STEM project, write a five-chapter research paper and present their findings at the school’s research symposium. A Greenbelt family comparing advanced programs can ask to see a past symposium project to understand the work expected over those two years.",
+    "source_label": "Eleanor Roosevelt High School Science and Technology Program",
+    "source_url": "https://sites.google.com/pgcps.org/erhs-sci-tech/home/about-us"
+  },
+  "maryland/stevensville": {
+    "heading": "Where should a Kent Island High student check in after a daytime appointment?",
+    "text": "The Stevensville school directs students arriving during instruction to the security vestibule, and visitors also check in there. The student parking lot doors are identified for students leaving for the day. For an appointment that involves both pickup and return, use the school’s entry directions when planning the return trip.",
+    "source_label": "Kent Island High School visitor and student information",
+    "source_url": "https://www.qacps.org/kihs/"
+  },
+  "maryland/oakland": {
+    "heading": "Does Southern Garrett High have its own FIRST robotics team or share one?",
+    "text": "Students from Southern Garrett and Northern Garrett build competition robots together as the Garrett Coalition, known as GaCo or FIRST Robotics Competition Team 1629. The district describes mentorship from STEM professionals as part of the program. An Oakland student looking for team information should search the district site under that shared name.",
+    "source_label": "Garrett County Public Schools FIRST Robotics",
+    "source_url": "https://www.gcps.net/page/first-robotics"
+  },
+  "texas/laredo": {
+    "heading": "Does a half day at Laredo’s Vidal M. Treviño magnet include academic classes?",
+    "text": "Yes. Laredo ISD’s academic planning guide describes one fine arts block and one academic block during the half day at Treviño. The school covers areas including communications, dance, music, photography, theatre and visual arts. When discussing a schedule, account for both blocks and submit the magnet application for review.",
+    "source_label": "Laredo ISD academic planning guide",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2695/Lisd/1a9d5287-987e-43c1-8360-eb94d62fef71/Academic_Planning_Guide_25-26.pdf?disposition=inline#page=77"
+  },
+  "texas/odessa": {
+    "heading": "What kind of coursework would a student take at New Tech Odessa?",
+    "text": "Ector County ISD describes a college-preparatory high school where courses are taught at honors, AP or dual-credit level, using projects and problems as part of instruction. Students can also explore internships with local businesses or civic organizations. Ask how a project is assessed in a subject the student already enjoys when comparing high school choices.",
+    "source_label": "Ector County ISD New Tech Odessa profile",
+    "source_url": "https://www.ectorcountyisd.org/departments/choice-schools/choice-schools/george-hw-bush-new-tech-odessa-nto"
+  },
+  "texas/mcallen": {
+    "heading": "Can a McAllen student work toward an engineering degree while keeping part of the day at their home high school?",
+    "text": "McAllen ISD’s dual-enrollment academies split the day between the traditional high school and South Texas College. The Engineering Academy leads toward an Associate of Science in engineering. The district lists separate tracks for biology, criminal justice and business administration. Ask the home high school’s lead counselor how the two schedules fit together.",
+    "source_label": "McAllen ISD Dual Enrollment Academy Program",
+    "source_url": "https://www.mcallenisd.org/page/dual-enrollment-academies/"
+  },
+  "texas/abilene": {
+    "heading": "When does Abilene ISD plan to start its virtual and hybrid ATEMS option?",
+    "text": "Abilene ISD announced that ATEMS Connect will open in the 2027–28 school year, with virtual and hybrid instruction from Academy of Technology, Engineering, Math, and Science educators. Families planning for that year should use the Connect announcement when comparing formats, since the existing application-based ATEMS high school is a separate offering.",
+    "source_label": "Abilene ISD ATEMS Connect announcement",
+    "source_url": "https://www.abileneisd.org/article/3319763"
+  },
+  "texas/harlingen": {
+    "heading": "Which Harlingen specialty campus should a student interested in dental or surgical work explore?",
+    "text": "Harlingen CISD lists dental, surgical, patient care, pharmacology, medical science and sports medicine options at the School of Health Professions. The district’s choice page also lists Harlingen Collegiate High School for its UTRGV early college partnership. Use the Health Professions campus entry when the interest is one of the named medical specialties.",
+    "source_label": "Harlingen CISD specialty campus application guide",
+    "source_url": "https://www.choosehcisd.org/apply"
+  },
+  "texas/galveston": {
+    "heading": "Can a student yearbook photographer request sideline access at a Galveston ISD home game?",
+    "text": "Yes. The district includes school-sponsored yearbook and broadcast teams among the outlets eligible for media credentials. Submit the online request at least 48 hours before the event. Approval applies to home games only, so a student assigned to cover an away game should check with the host school.",
+    "source_label": "Galveston ISD athletics media credential instructions",
+    "source_url": "https://www.gisdathletics.com/media-credential-request"
+  },
+  "texas/san-benito": {
+    "heading": "Is ninth grade on the main San Benito High School campus?",
+    "text": "The district’s 2026–27 handbook lists Veterans Memorial Academy for ninth grade and San Benito High School for grades ten through twelve. Eighth grade is still part of the middle school band. A family preparing for freshman orientation should look for information from Veterans Memorial Academy when comparing campus calendars.",
+    "source_label": "San Benito CISD 2026–27 campus guide",
+    "source_url": "https://resources.finalsite.net/images/v1785266186/sbcisdnet/fi3odpxynmjnrlx39p1v/2026-2027SanBenitoCISDEmployeeHandbookFINAL.pdf#page=8"
+  },
+  "texas/seguin": {
+    "heading": "What happens after an eighth grader applies for early college in Seguin?",
+    "text": "The student names a college or career pathway on a commitment application, then takes part in a conference with a parent and an early college representative. Seguin ISD says it may use a lottery for the associate-degree pathway if needed. Eighth-grade counselors can explain the process, and the district provides English and Spanish applications.",
+    "source_label": "Seguin ISD Early College High School getting-started guide",
+    "source_url": "https://www.seguin.k12.tx.us/page/echs.getstarted"
+  },
+  "texas/del-rio": {
+    "heading": "Which Del Rio program lets a student pursue a district diploma in a different learning setting?",
+    "text": "San Felipe Del Rio CISD’s Blended Academy is a high school program for students working toward the district diploma in a nontraditional setting. Its 2026–27 handbook lists capacity at up to 120 students at a time and describes staff working with the student and parents. Ask the district about space when discussing a change.",
+    "source_label": "San Felipe Del Rio CISD 2026–27 student handbook",
+    "source_url": "https://www.sfdr-cisd.org/media/emwdghix/2026-2027-student-handbook.pdf#page=99"
+  },
+  "texas/lufkin": {
+    "heading": "What name should a family look for if it remembers Lufkin High’s gifted program as GT?",
+    "text": "Lufkin ISD’s notice for the Class of 2030 called it Integrated Humanities and identified it as the former GT program. The same incoming ninth-grade notice listed Early College High School and SFA STEM Academy as separate choices. Use the Integrated Humanities name when asking about the next cohort’s application.",
+    "source_label": "Lufkin ISD programs of choice announcement",
+    "source_url": "https://www.lufkinisd.org/o/lisd/article/2719767"
+  },
+  "texas/nacogdoches": {
+    "heading": "Does joining SFA’s childcare waitlist also enroll a child in its kindergarten?",
+    "text": "The university uses separate processes. Its Early Childhood Laboratory has a childcare waitlist, while its K–5 public charter school uses a lottery for invitations to enroll. The charter school charges no tuition and requires participation in a lunch program with a fee. Follow the charter admission link when preparing for kindergarten.",
+    "source_label": "Stephen F. Austin State University family resources",
+    "source_url": "https://www.sfasu.edu/parenting"
+  },
+  "texas/victoria": {
+    "heading": "Where should a Victoria family go for an appointment at the district Career & Technical Education Center?",
+    "text": "Use 104 Profit Drive when the appointment names the CTE Center. Victoria ISD lists separate high school locations for Victoria East on East Mockingbird Lane and Victoria West on West Tropical Drive. If a schedule only names a career program, call the CTE Center at 361-788-9288 to confirm where the class meets.",
+    "source_label": "Victoria ISD campus directory",
+    "source_url": "https://www.visd.net/page/visd-campuses"
+  },
+  "texas/eagle-pass": {
+    "heading": "When can an Eagle Pass student apply for the district’s Early College Academy?",
+    "text": "The district identifies eighth-grade students living in its attendance zone as eligible to apply if they meet the program criteria. It asks for grades, cumulative attendance and seventh- and eighth-grade reading and math STAAR results. The academy is designed to let students work toward 60 semester credits or an associate degree while earning a high school diploma.",
+    "source_label": "Eagle Pass ISD Early College Academy",
+    "source_url": "https://sites.google.com/a/eaglepassisd.net/instructional-services/advancedacademics/early-college"
   }
 }
