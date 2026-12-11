@@ -6,6 +6,7 @@ import logging
 import re
 from urllib.error import URLError
 from urllib.request import Request, urlopen
+from urllib.parse import urlsplit
 from zipfile import BadZipFile, ZipFile
 
 CCD = "https://nces.ed.gov/ccd/Data/zip/ccd_sch_029_2425_w_1a_073025.zip"
@@ -45,7 +46,7 @@ def table(zip_bytes, required):
 
 
 def public_grade(value):
-    if value.isdigit() and 1 <= int(value) <= 12:
+    if value.isdigit() and 1 <= int(value) <= 13:
         return str(int(value))
     return {"PK": "pre-K", "KG": "kindergarten", "TK": "transitional kindergarten",
             "UG": "ungraded", "AE": "adult education"}.get(value, "")
@@ -59,12 +60,32 @@ def private_grade(value):
 
 def public_details(record):
     district = record.get("LEA_NAME", "").strip()
-    return {
+    details = {
         "district": district if district.casefold() not in {"n", "m", "†", "missing", "not applicable"} else "",
         "grade_low": public_grade(record["GSLO"].strip()),
         "grade_high": public_grade(record["GSHI"].strip()),
         "charter": record.get("CHARTER_TEXT", "").strip().casefold() == "yes",
     }
+    website = record.get("WEBSITE", "").strip()
+    if website.lower().startswith("www."):
+        website = "https://" + website
+    try:
+        parsed = urlsplit(website)
+        if parsed.scheme in {"http", "https"} and parsed.hostname and "." in parsed.hostname and not parsed.username:
+            details["website"] = website
+    except ValueError:
+        pass
+    phone = record.get("PHONE", "").strip()
+    digits = re.sub(r"\D", "", phone)
+    if len(digits) == 10 and len(set(digits)) > 2:
+        details["phone"] = f"({digits[:3]}) {digits[3:6]}-{digits[6:]}"
+    status = record.get("UPDATED_STATUS_TEXT", "").strip() or record.get("SY_STATUS_TEXT", "").strip()
+    if status.casefold() in {"closed", "inactive", "future", "reopened", "new", "added"}:
+        details["status"] = status
+    preferred_name = record.get("SCH_NAME", "").strip()
+    if preferred_name and not preferred_name.isupper():
+        details["name"] = preferred_name
+    return details
 
 
 def private_details(record):

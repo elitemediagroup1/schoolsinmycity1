@@ -8,8 +8,10 @@ on:
       - 'scripts/cities*.py'
       - 'scripts/colleges.py'
       - 'scripts/k12*.py'
-      - 'scripts/render_directory.py'
+      - 'scripts/render*'
       - 'scripts/verify_directory.py'
+      - 'scripts/school_commons.py'
+      - 'content/school-commons.json'
       - 'content/*-local.json'
 
 permissions:
@@ -58,6 +60,9 @@ jobs:
           python scripts/render_directory.py --root . --output "$RUNNER_TEMP/site" \
             --cities "$RUNNER_TEMP/inventory/cities.json" --schools "$RUNNER_TEMP/inventory/k12.json" \
             --colleges "$RUNNER_TEMP/site/content/college_inventory_nationwide.json"
+
+      - name: Render approved School Commons activities
+        run: python scripts/school_commons.py --site "$RUNNER_TEMP/site" --registry content/school-commons.json
 
       - name: Verify coverage and search discovery
         run: |

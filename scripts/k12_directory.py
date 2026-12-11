@@ -6,7 +6,9 @@ location surveys do not define attendance zones or offer admission guidance.
 """
 
 import argparse
+import csv
 from html import escape
+from io import StringIO
 import json
 import logging
 import os
@@ -18,7 +20,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-from k12_characteristics import enrich
+from k12_characteristics import enrich, read_bytes
 
 STATES = frozenset(
     "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS "
@@ -59,15 +61,14 @@ def clean(attributes, field):
     return str(attributes.get(field) or "").strip()
 
 
-def fetch_schools(sector):
-    layer, id_field, profile = LAYERS[sector]
+def paged_attributes(sector):
+    layer, id_field, _ = LAYERS[sector]
     states_sql = ",".join(f"'{state}'" for state in sorted(STATES))
     where = f"STATE IN ({states_sql})"
     ids = read_query(layer, where=where, returnIdsOnly="true")["objectIds"]
     if not ids or len(ids) != len(set(ids)):
         raise ValueError(f"Unexpected NCES object ID inventory for {sector}")
     ids.sort()
-    rows = []
     for start in range(0, len(ids), 250):
         batch = ids[start:start + 250]
         response = read_query(
@@ -80,23 +81,56 @@ def fetch_schools(sector):
         returned = [a["OBJECTID"] for a in attributes]
         if len(returned) != len(batch) or set(returned) != set(batch):
             raise ValueError(f"Incomplete NCES batch for {sector} at offset {start}")
-        for values in attributes:
-            identifier = clean(values, id_field)
-            row = {
-                "id": identifier,
-                "name": clean(values, "NAME"),
-                "sector": sector,
-                "state": clean(values, "STATE"),
-                "city": clean(values, "CITY"),
-                "street": clean(values, "STREET"),
-                "zip": clean(values, "ZIP"),
-                "county": clean(values, "NMCNTY"),
-                "year": clean(values, "SCHOOLYEAR"),
-                "url": f"https://nces.ed.gov/{profile}?" + urlencode({"ID": identifier}),
-            }
-            if not re.fullmatch(r"[a-zA-Z0-9]+", identifier) or not row["name"] or not row["year"]:
-                raise ValueError(f"Incomplete NCES {sector} record, object {values['OBJECTID']}")
-            rows.append(row)
+        yield from attributes
+
+
+# Year-specific downloads provided by NCES through the federal data catalog.
+EXPORTS = {
+    "Public": "10e02c7ba56b4ef4a6a050f212f75134",
+    "Private": "327cbe40d24f43bd9887305ec2946c2a",
+}
+
+
+def published_attributes(sector):
+    item = EXPORTS[sector]
+    url = f"https://data-nces.opendata.arcgis.com/api/download/v1/items/{item}/csv?layers=0"
+    data = read_bytes(url).decode("utf-8-sig")
+    reader = csv.DictReader(StringIO(data))
+    fields = [name.upper().strip() for name in reader.fieldnames or []]
+    if not {LAYERS[sector][1], *COLUMNS} <= set(fields):
+        raise ValueError(f"Unexpected fields from the published {sector} CSV")
+    reader.fieldnames = fields
+    return [row for row in reader if clean(row, "STATE") in STATES]
+
+
+def fetch_schools(sector):
+    _, id_field, profile = LAYERS[sector]
+    try:
+        attributes = published_attributes(sector)
+    except (URLError, TimeoutError, ValueError) as error:
+        logging.warning("Published %s CSV unavailable (%s); querying individual record batches", sector, error)
+        attributes = paged_attributes(sector)
+    rows = []
+    for values in attributes:
+        identifier = clean(values, id_field)
+        if identifier.isdigit():
+            identifier = identifier.zfill(12 if sector == "Public" else 8)
+        zip_code = clean(values, "ZIP")
+        row = {
+            "id": identifier,
+            "name": clean(values, "NAME"),
+            "sector": sector,
+            "state": clean(values, "STATE"),
+            "city": clean(values, "CITY"),
+            "street": clean(values, "STREET"),
+            "zip": zip_code.zfill(5) if zip_code.isdigit() else zip_code,
+            "county": clean(values, "NMCNTY"),
+            "year": clean(values, "SCHOOLYEAR"),
+            "url": f"https://nces.ed.gov/{profile}?" + urlencode({"ID": identifier}),
+        }
+        if not re.fullmatch(r"[a-zA-Z0-9]+", identifier) or not row["name"] or not row["year"]:
+            raise ValueError(f"Incomplete NCES {sector} record, object {identifier}")
+        rows.append(row)
     if {row["state"] for row in rows} != STATES:
         raise ValueError(f"Missing or unexpected states in {sector} directory")
     if len({row["id"] for row in rows}) != len(rows):
@@ -117,6 +151,8 @@ def school_facts(row):
             details.append(f"Grades {low}–{high}")
     if row.get("enrollment") is not None:
         details.append(f'{row["enrollment"]:,} students in K–12 and ungraded classes')
+    if row.get("status"):
+        details.append(f'Reported status: {row["status"]}')
     return " · ".join(details)
 
 
@@ -131,10 +167,17 @@ def render_schools(rows):
             row["street"], row["city"], " ".join(filter(None, [row["state"], row["zip"]])),
         ]))
         description = school_facts(row)
+        contacts = []
+        if row.get("phone"):
+            contacts.append(escape(row["phone"]))
+        if row.get("website"):
+            contacts.append(f'<a href="{escape(row["website"], quote=True)}">School website</a>')
+        contact_line = "<p>" + " · ".join(contacts) + "</p>" if contacts else ""
         cards.append(
-            f'<li><h3><a href="{profile}">{escape(row["name"])}</a></h3>'
+            f'<li id="school-{escape(row["sector"].lower(), quote=True)}-{escape(row["id"], quote=True)}">'
+            f'<h3><a href="{profile}">{escape(row["name"])}</a></h3>'
             f'<p>{escape(description)}</p><p>{escape(address)}</p>'
-            f'<small>NCES, {escape(row["year"])}</small></li>'
+            f'{contact_line}<small>NCES, {escape(row["year"])}</small></li>'
         )
     return (
         '<section aria-label="School directory"><h2>Schools listed at local addresses</h2>'

@@ -367,6 +367,69 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
 
 
 
+def school_finder(options):
+    choices = ''.join(f'<option value="{code}">{escape(name)}</option>' for name,code in sorted(options))
+    return f'''<aside class="k12-search-card" data-national-school-finder><h3>Find a K–12 school</h3>
+<div class="school-search-grid"><label>State<select name="state"><option value="">Choose a state</option>{choices}</select></label>
+<label>School, city, district or ZIP code<input type="search" name="query" placeholder="School name or locality"></label>
+<label>School type<select name="sector"><option value="">All types</option><option>Public</option><option>Private</option><option>Charter</option></select></label></div>
+<p role="status" aria-live="polite">Choose a state to search its school records.</p><ul></ul><button type="button" hidden>Show more schools</button>
+<noscript>Browse the state directories below to find your school.</noscript></aside>
+<script defer src="/assets/national-school-finder.js"></script>'''
+
+
+def write_school_finder_data(output, places, grouped, unmatched):
+    code = places[0]['state']
+    state_slug = places[0]['state_slug']
+    rows = []
+    sources = [(city_route(city)+'k12/', grouped[city_route(city)]) for city in places]
+    sources.append(('/states/'+state_slug+'/k12/', unmatched))
+    for route, records in sources:
+        for record in records:
+            school_type = record['sector']
+            rows.append({
+                'name': record['name'], 'locality': record['city'], 'type': school_type,
+                'district': record.get('district',''), 'county': record.get('county',''),
+                'charter': bool(record.get('charter')), 'zip': record.get('zip',''),
+                'grades': ' '.join(str(record.get(field) or '') for field in ('grade_low','grade_high')).strip(),
+                'href': route+'#school-'+school_type.lower()+'-'+record['id']
+            })
+    rows.sort(key=lambda row:row['name'].casefold())
+    directory = output / 'assets/data/k12-directory'
+    directory.mkdir(parents=True, exist_ok=True)
+    (directory / (code+'.json')).write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+
+
+def extend_college_search(html, colleges):
+    grid = re.search(r'<div\b[^>]*\bid="allCollegeGrid"[^>]*>',html)
+    if not grid:
+        raise ValueError('Cannot locate the existing college search result grid')
+    known = set(re.findall(r'<a\b[^>]*\bclass="[^"]*\ball-college-card\b[^"]*"[^>]*\bhref="([^"]+)"',html))
+    cards = []
+    for row in sorted(colleges,key=lambda r:r['name'].casefold()):
+        path = row['path'].lstrip('/')
+        if path in known:
+            continue
+        name,city,state = (escape(str(row.get(k) or '')) for k in ('name','city','state'))
+        control,level = (escape(str(row.get(k) or '')) for k in ('control','level'))
+        cards.append(f'<a class="all-college-card" href="{escape(path)}" data-state="{escape(row["stateSlug"])}" data-tags="{control}">'
+                     f'<div class="all-college-body"><h3>{name}</h3><p>{city}, {state}</p><p>{control} · {level}</p></div></a>')
+    depth = 1
+    for match in re.finditer(r'</?div\b[^>]*>',html[grid.end():],re.I):
+        depth += -1 if match[0].startswith('</') else 1
+        if depth == 0:
+            at = grid.end()+match.start()
+            html = html[:at]+''.join(cards)+html[at:]
+            break
+    else:
+        raise ValueError('Invalid college result grid markup')
+    total = len(known)+len(cards)
+    html = html.replace('193 hubs shown',f'{total:,} hubs shown').replace('193 college hubs, rebuilt around fit.', 'Find a college by name, state or campus city.')
+    html = html.replace('Three-state launch','College directory').replace('Search 193 college hubs across New York, New Jersey, and Florida with SIMC Fit Scores, campus vibe, Rori prompts, Professor Pulse, Campus Pulse, and shortlist support.', 'Search college campuses across the United States by name, state, city and school type.')
+    html = html.replace('<strong>193</strong><span>College Hubs<br/>Across 3 States</span>', f'<strong>{total:,}</strong><span>College profiles</span>')
+    return html
+
+
 def render(args):
     writer = Directory(args.root, args.output)
     cities, schools, colleges = (read_json(path) for path in (args.cities, args.schools, args.colleges))
@@ -405,6 +468,7 @@ def render(args):
         writer.write('/services/'+state_slug+'/', name+' student service directory',
                      f'Choose a {name} community to find resources for your student.',
                      [city_sections['services']], crumbs, False)
+        write_school_finder_data(args.output, places, grouped['schools'], unmatched['schools'][code])
         nearby_schools = nearby_options(places, grouped['schools'])
         nearby_colleges = nearby_options(places, grouped['colleges'])
         for city in places:
@@ -416,10 +480,20 @@ def render(args):
                  [section('State education hubs',links(sorted(state_links,key=lambda item:item[1])))],
                  [('/','Home')], preserve=False)
     for filename,topic,title in [('k12.html','k12','K–12 schools'),('college.html','college','Colleges'),('services.html','services','Student services')]:
-        source = args.output / filename
-        if not source.exists():
-            source = args.root / filename
+        source = args.root / filename
         html = source.read_text()
+        if filename == 'college.html':
+            html = extend_college_search(html, colleges)
+        if filename == 'k12.html':
+            options = [(state_name(places[0]['state_slug']), code) for code,places in states.items()]
+            html, count = re.subn(r'<aside class="k12-search-card" data-school-directory=""[^>]*>.*?</aside>',
+                                  lambda _:school_finder(options), html, flags=re.S)
+            if count != 1:
+                raise ValueError('Expected the existing K–12 landing page search card')
+            html = html.replace('school decisions work differently in New York, New Jersey, and Florida.',
+                                'school enrollment and available programs vary by community.')
+            asset = args.output / 'assets/national-school-finder.js'
+            asset.write_bytes(Path(__file__).with_name('render_school_finder.js').read_bytes())
         # A previously staged site may already contain this navigation.
         html = re.sub(r'<!-- nationwide-directory -->.*?<!-- /nationwide-directory -->', '', html, flags=re.S)
         block = section(title + ' by state', links((url+topic+'/', state)
