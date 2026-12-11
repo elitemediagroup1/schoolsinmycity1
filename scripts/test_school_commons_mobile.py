@@ -113,10 +113,21 @@ def serve(root):
 
 
 def assert_viewport(page, width):
-    assert page.evaluate("innerWidth") == width, "Mobile viewport meta tag missing or incorrect"
-    size = page.evaluate("({scroll:document.documentElement.scrollWidth,client:document.documentElement.clientWidth})")
-    assert size["scroll"] <= size["client"] + 1, f"Horizontal overflow at {width}px: {size}"
+    page.wait_for_load_state("load")
     expect(page.locator("main h1")).to_be_visible()
+    expect(page.locator('meta[name="viewport"]')).to_have_attribute("content","width=device-width,initial-scale=1")
+    try:
+        page.wait_for_function(
+            "(w) => innerWidth === w && document.documentElement.scrollWidth <= w + 1",
+            arg=width, timeout=4000,
+        )
+    except Exception:
+        geometry = page.evaluate("""() => ({width:innerWidth, client:document.documentElement.clientWidth,
+            scroll:document.documentElement.scrollWidth, elements:[...document.querySelectorAll('body *')]
+            .map(e=>[e.tagName,e.className,e.getBoundingClientRect().right,e.getBoundingClientRect().width])
+            .filter(v=>v[2]>document.documentElement.clientWidth+1).sort((a,b)=>b[2]-a[2]).slice(0,12)})""")
+        raise AssertionError(f"Viewport overflow on {page.url} at {width}px: {geometry}")
+
 
 
 def check_preview(page, origin, location, width, synthetic):
@@ -176,6 +187,7 @@ def check_public(page, origin, site, width, player_requests):
     menu.click()
     expect(menu).to_have_attribute("aria-expanded","false")
     page.locator(f'main [data-activity-link][href="/school-commons/{APPROVED}/"]').click()
+    expect(page).to_have_url(origin + f"/school-commons/{APPROVED}/")
     assert_viewport(page, width)
     expect(page.locator('link[rel="canonical"]')).to_have_attribute("href", HOST+f"/school-commons/{APPROVED}/")
     assert "noindex" not in " ".join(page.locator('meta[name="robots"]').evaluate_all("(tags) => tags.map(t => t.content)"))
@@ -398,7 +410,7 @@ def run_pilot(chrome, source):
                     expect(featured).to_have_count(1)
                     check_native_player(page, "tiktok", "7112590859752770858", pilots[0][3])
                     expect(featured.first).to_be_visible()
-                    cards = gallery.evaluate_all("(cards) => cards.map(card => [card.offsetLeft, card.offsetTop])")
+                    cards = gallery.evaluate_all("(cards) => cards.map(card => [Math.round(card.getBoundingClientRect().x), Math.round(card.getBoundingClientRect().y)])")
                     if width < 700:
                         assert len({x for x,y in cards}) == 1, "Mobile gallery must form one column"
                     if width >= 1000:
