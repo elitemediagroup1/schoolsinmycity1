@@ -598,5 +598,77 @@
     "text": "The School District of Monroe lists Abraham Lincoln Elementary for 4K through fifth grade and Northside Elementary for kindergarten through fifth grade. If you’re starting with 4K, open Lincoln’s school page from the district directory and check enrollment and schedule details before planning the first day.",
     "source_label": "School District of Monroe school and grade directory",
     "source_url": "https://monroeschools.com/ourschools"
+  },
+  "iowa/denison": {
+    "heading": "Which registration should a family use for a child starting Denison preschool?",
+    "text": "Select New Student Registration on Denison’s enrollment site, even if an older sibling already attends. Families with a district account can sign in there. The district offers the application in English and Spanish and recommends completing it on a computer.",
+    "source_label": "Denison CSD Registration",
+    "source_url": "https://sites.google.com/denisoncsd.org/denisoncsdregistration/home"
+  },
+  "iowa/storm-lake": {
+    "heading": "Does Storm Lake’s Early Childhood Center follow the elementary school calendar every day?",
+    "text": "The preschool follows the district calendar with one additional day off each month. Families receive those dates in the fall. Its regular schedule is five full days a week, so check the preschool calendar before arranging care for a district school day.",
+    "source_label": "About Early Childhood Center | Early Childhood",
+    "source_url": "https://www.storm-lake.k12.ia.us/o/ecc/page/about-early-childhood-center"
+  },
+  "iowa/knoxville": {
+    "heading": "Where do I enroll a first-time preschooler in Knoxville?",
+    "text": "Open the Knoxville district’s Preschool Registration page and select Enroll Here. The link takes you into Infinite Campus. If you need help with that application, the district lists its Park Lane office at 641-842-6551.",
+    "source_label": "Knoxville Community School District - Preschool Registration",
+    "source_url": "https://www.knoxville.k12.ia.us/page/preschool-registration/"
+  },
+  "iowa/winterset": {
+    "heading": "Who should I call before transferring my child into Winterset schools?",
+    "text": "Start with the district administration office at 515-462-2718. Winterset asks families transferring from another district to get in touch before starting online registration. The registrar’s page also has kindergarten instructions for families entering school for the first time.",
+    "source_label": "Registrar's Office | Winterset Community School District",
+    "source_url": "https://www.winterset.k12.ia.us/page/registrars-office"
+  },
+  "iowa/indianola": {
+    "heading": "Where can I check whether an Indianola preschool accepts child-care assistance?",
+    "text": "Look up the specific provider in Iowa’s Child Care Client Portal. For example, the Indianola Preschool Inc. listing identifies the South Howard Street site and includes a field for assistance approval. Match the address when checking a provider with a similar name.",
+    "source_label": "Child Care Client Portal",
+    "source_url": "https://ccmis.dhs.state.ia.us/ClientPortal/ProviderDetails.aspx?PID=28274"
+  },
+  "iowa/creston": {
+    "heading": "Where do I find the annual school forms in Creston’s PowerSchool portal?",
+    "text": "In the parent portal, open Forms and then Enrollment to update your child’s address, contacts and permissions. On the app, start under More. Creston gives preschool families a separate instruction to register through the elementary school.",
+    "source_label": "Creston Community Schools - Enrollment",
+    "source_url": "https://www.crestonschools.org/10083_1"
+  },
+  "iowa/clarinda": {
+    "heading": "Which Clarinda form do I need for preschool or kindergarten?",
+    "text": "Use the district’s PK–6 Building page. For 2026–27 it lists a Preschool Application and a separate set of New Student & Kindergarten Registration Forms. Pick the link for your child’s entering grade before you start filling out paperwork.",
+    "source_label": "Clarinda CSD - PK-6 Building",
+    "source_url": "https://clarinda.socs.net/vnews/display.v/SEC/PK-6%20Building"
+  },
+  "iowa/atlantic": {
+    "heading": "Does Atlantic offer preschool for three-year-olds as well as four-year-olds?",
+    "text": "Yes. Atlantic’s Early Learning Center describes free preschool for children who turn three or four by September 15. The center posts its enrollment forms on the same page, including a required form specifically for four-year-old preschool.",
+    "source_label": "Welcome to Early Learning Center - Atlantic Community School District",
+    "source_url": "https://www.atlanticiaschools.org/schools/early-learning-center/welcome-to-early-learning-center"
+  },
+  "iowa/shenandoah": {
+    "heading": "What preschool program can I ask about when my child moves on from Early Access?",
+    "text": "Shenandoah Early Childhood Preschool serves children with individualized education plans who are transitioning from Early Access into the public schools. Bring the program information to your transition meeting and ask how the preschool team will coordinate your child’s move.",
+    "source_label": "Shenandoah Community School District - About / Preschool Information",
+    "source_url": "https://shencsd.com/about-preschool-information"
+  },
+  "iowa/fairfield": {
+    "heading": "Where does Fairfield list Begindergarten enrollment?",
+    "text": "On Fairfield’s enrollment page, choose the Kindergarten & Begindergarten section. The district grouped those two options together for 2026–27 and provided a separate preschool section. The same page also links to enrollment documents used across grade levels.",
+    "source_label": "Enrollment / Registration | Fairfield Community School District",
+    "source_url": "https://www.fairfieldsfuture.org/page/enrollment-registration/"
+  },
+  "iowa/fort-madison": {
+    "heading": "How do I complete enrollment for the YMCA’s four-year-old preschool in Fort Madison?",
+    "text": "Return the completed registration packet to the Fort Madison Family YMCA. The Y runs its free four-year-old preschool in partnership with the school district and says a place is only confirmed once the packet has been completed and returned.",
+    "source_label": "Y KIDS & Company Preschool – Fort Madison Family YMCA",
+    "source_url": "https://fortmadisony.org/child-care/preschool"
+  },
+  "iowa/keokuk": {
+    "heading": "What are Keokuk’s morning and afternoon preschool hours for 2026–27?",
+    "text": "Keokuk lists the morning session as 8:00 to 11:05 a.m. and the afternoon session as 12:05 to 3:10 p.m. The district flags the change in a school-year note on its School Times page, so use that note when planning pickup.",
+    "source_label": "School Times - Keokuk Community School District",
+    "source_url": "https://keokukschools.org/student-life/school-times/"
   }
 }
