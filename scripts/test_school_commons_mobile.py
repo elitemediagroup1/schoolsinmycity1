@@ -373,6 +373,7 @@ def run_pilot(chrome, source):
              for row in rows.values() for u in row.get("related_routes", [])}
     with TemporaryDirectory(prefix="commons-pilot-") as td:
         site = Path(td) / "site"
+        paths.add("colleges/new-york/index.html")
         seed_site(site, source, sorted(paths))
         generate(site, registry)
         nav_gate(site, True)
@@ -384,7 +385,7 @@ def run_pilot(chrome, source):
         try:
             with sync_playwright() as automation:
                 browser = automation.chromium.launch(executable_path=chrome)
-                for width in (*WIDTHS, 768, 1280):
+                for width in (*WIDTHS, 390, 768, 1280):
                     context = browser.new_context(viewport={"width":width, "height":830},
                                                   is_mobile=width < 768, has_touch=width < 768)
                     blocked = []
@@ -399,6 +400,11 @@ def run_pilot(chrome, source):
                             route.abort()
                     context.route("**/*", intercept)
                     page = context.new_page()
+                    assert page.goto(origin + "/colleges/new-york/").ok
+                    for selector in (".college-hero-copy", ".hero-search-panel", "#collegeSearch", "#collegeTagFilter"):
+                        box = page.locator(selector).bounding_box()
+                        assert box and box["x"] >= -1 and box["x"] + box["width"] <= width + 1, (selector, width, box)
+                    print(f"College search controls fit {width}px", flush=True)
                     assert page.goto(origin + "/school-commons/").ok
                     assert_viewport(page, width)
                     gallery = page.locator("a.gallery-card")
