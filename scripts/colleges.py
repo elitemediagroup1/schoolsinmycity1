@@ -236,6 +236,11 @@ def main():
     args = parser.parse_args()
     existing = json.loads((args.root/"content/college_inventory_three_state.json").read_text())
     records = import_directory(args.archive, existing)
+    notes_file = args.root / "content/college-local.json"
+    editorial = json.loads(notes_file.read_text(encoding="utf-8")) if notes_file.exists() else {}
+    unknown = editorial.keys() - {r["unitid"] for r in records}
+    if unknown:
+        raise ValueError(f"College notes have unknown IPEDS identifiers: {sorted(unknown)}")
     if {r["stateCode"] for r in records} != set(STATES):
         raise ValueError("Incomplete state coverage in IPEDS directory")
     groups = defaultdict(list)
@@ -253,6 +258,19 @@ def main():
             output = re.sub(r"<footer\b",lambda m: note + m[0],output,count=1,flags=re.I)
         else:
             output = render_profile(r)
+        if r["unitid"] in editorial:
+            note = editorial[r["unitid"]]
+            if not all(isinstance(note.get(k),str) and note[k].strip()
+                       for k in ("heading","text","source_label","source_url")):
+                raise ValueError(f"Incomplete college note for {r['unitid']}")
+            source = urlsplit(note["source_url"])
+            if source.scheme != "https" or not source.hostname or source.username or source.password:
+                raise ValueError(f"Invalid college editorial source for {r['unitid']}")
+            section = (f'<section class="wrap"><h2>{esc(note["heading"])}</h2>'
+                       f'<p>{esc(note["text"])}</p><p>{link(note["source_url"],note["source_label"])}</p></section>')
+            output, inserted = re.subn(r"<footer\b", lambda match: section + match[0], output, count=1, flags=re.I)
+            if not inserted:
+                raise ValueError(f"No editorial placement found for {r['path']}")
         peers = nearby_section(r, cities[(r["stateCode"],r["city"].casefold())])
         if peers:
             output = re.sub(r"<footer\b", lambda m: peers + m[0], output, count=1, flags=re.I)
