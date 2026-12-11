@@ -5,7 +5,8 @@ Preview: add --drafts PRIVATE_INPUT.json --preview-output PRIVATE_DIRECTORY.
 A preview never modifies SITE. Draft inputs and previews must be outside the repository and SITE.
 
 Both input files contain an activities array. An activity requires slug, title, answer,
-creator, source_url, materials (strings) and steps (strings). Public entries require
+creator and source_url. Hands-on entries require materials and steps as string lists.
+Observations use kind="observation" and may supply a takeaways string list. Public entries require
 status="approved" and rights={"use":"activity-text","status":"approved","reference":"..."}.
 References are public-safe permission identifiers. Optional intro is a creator-supplied
 tip, related lists relevant approved activity slugs, and related_routes lists editorial
@@ -15,17 +16,22 @@ website-video. Video must specify scope="full" or "clip" matching rights.scope a
 rights.presentation="inline-playback". A separate transcript_rights grant for website-transcript
 must match that scope. Spoken videos require captions_url plus a matching captions_rights
 grant for website-captions; explicitly silent videos may set silent=true. Unlicensed media
-and transcripts are omitted even in previews. An explicitly related draft can appear as a
-companion link only when both records are rendered in the separate private preview.
+and transcripts are omitted even in previews. A type="embed" entry requires provider (youtube or tiktok),
+asset_id, url (the original post), title, credit, and asset-specific website-embed rights
+with the matching provider and asset_id. Native players are lazy-loaded with autoplay off.
+Set illustration to an original artwork filename stem from assets/commons. An explicitly related draft can appear as a
+companion link only when both records are rendered in the separate private preview. Optional featured=true
+selects the approved player to feature on the public landing page.
 """
 import argparse
 from collections import defaultdict
 from html import escape
+from hashlib import sha256
 import json
 from pathlib import Path, PurePosixPath
 import re
 import shutil
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 import xml.etree.ElementTree as ET
 
 BASE = "https://schoolsinmycity.com"
@@ -38,8 +44,7 @@ START, END = "<!-- school-commons-nav -->", "<!-- /school-commons-nav -->"
 FSTART, FEND = "<!-- school-commons-footer -->", "<!-- /school-commons-footer -->"
 RSTART, REND = "<!-- school-commons-related -->", "<!-- /school-commons-related -->"
 MARKER = "<!-- school-commons-generated -->"
-
-
+ART_DIR = Path(__file__).resolve().parent.parent / "assets" / "commons"
 def https(value):
     parts = urlsplit(value)
     if parts.scheme != "https" or not parts.hostname or parts.username or parts.password:
@@ -74,7 +79,13 @@ def load_records(path, public):
         for field in ("title", "answer", "creator", "source_url"):
             required(row, field)
         https(row["source_url"])
-        for field in ("materials", "steps"):
+        kind = row.get("kind","activity")
+        if kind not in ("activity","observation"):
+            raise ValueError(f"Unknown project format: {kind}")
+        fields = ["materials","steps"] if kind == "activity" else [k for k in ("materials","steps") if row.get(k)]
+        if row.get("takeaways"):
+            fields.append("takeaways")
+        for field in fields:
             items = row.get(field)
             if not isinstance(items, list) or not items or any(not isinstance(i, str) or not i.strip() for i in items):
                 raise ValueError(f"{slug} needs explicit {field}")
@@ -94,8 +105,42 @@ def items(tag, values):
     return '<' + tag + '>' + ''.join('<li>' + value + '</li>' for value in values) + '</' + tag + '>'
 
 
+def provider_embed(item):
+    if not cleared(item, "website-embed"):
+        return ""
+    provider, asset = item.get("provider"), item.get("asset_id")
+    rights = item["rights"]
+    if not isinstance(asset,str) or rights.get("provider") != provider or rights.get("asset_id") != asset:
+        return ""
+    source = urlsplit(https(required(item, "url")))
+    if source.port is not None or source.fragment:
+        return ""
+    if provider == "youtube" and re.fullmatch(r"[A-Za-z0-9_-]{11}",asset):
+        original = ((source.hostname in {"youtube.com","www.youtube.com","m.youtube.com"} and
+                     ((source.path == "/watch" and parse_qs(source.query).get("v") == [asset]) or
+                      source.path in {"/shorts/"+asset,"/live/"+asset})) or
+                    (source.hostname == "youtu.be" and source.path == "/"+asset))
+        player, label = "https://www.youtube-nocookie.com/embed/"+asset, "YouTube"
+    elif provider == "tiktok" and re.fullmatch(r"[0-9]{16,20}",asset):
+        original = (source.hostname in {"www.tiktok.com","tiktok.com"}
+                    and re.fullmatch(r"/@[A-Za-z0-9_.]+/(video|photo)/"+asset+r"/?",source.path))
+        player, label = "https://www.tiktok.com/player/v1/"+asset, "TikTok"
+    else:
+        return ""
+    if not original:
+        return ""
+    title, credit = required(item,"title"), required(item,"credit")
+    return ('<figure class="source-media"><div class="embed-shell '+provider+'"><iframe loading="lazy" '
+            'title="'+escape(title,quote=True)+'" src="'+escape(player,quote=True)+'" '
+            'referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen>'
+            '</iframe></div><figcaption>'+escape(credit)+' · '+anchor(item["url"],"Open original on "+label)
+            +'</figcaption></figure>')
+
+
 def media_item(item):
     kind = item.get("type")
+    if kind == "embed":
+        return provider_embed(item)
     if kind not in {"image", "video"} or not cleared(item, "website-" + kind):
         return ""
     if kind == "video":
@@ -124,23 +169,64 @@ def media_item(item):
     return '<figure>' + body + '<figcaption>' + credit + '</figcaption></figure>'
 
 
+def art_name(row):
+    choices = sorted(p.stem for p in ART_DIR.glob("*.svg") if SLUG.fullmatch(p.stem))
+    override = row.get("illustration")
+    if override and override in choices:
+        return override
+    if not choices:
+        return ""
+    digest = sha256(row["slug"].encode()).hexdigest()
+    return choices[int(digest[:8],16) % len(choices)]
+
+
+def art(row, depth, preview):
+    name = art_name(row)
+    prefix = depth+"art/" if preview else "/assets/commons/"
+    bg = ("url("+prefix+name+".svg)" if name else
+          "repeating-conic-gradient(from 22deg,#ce865d 0 25%,#f2cc91 0 50%,#34584f 0 75%,#7c5482 0)")
+    return ('<span aria-hidden="true" class="art-panel" style="background-image:'+bg+'"></span>'
+            '<span class="art-caption">School Commons illustration</span>')
+
+
 def article(row, records, preview):
     href = (lambda slug: "../" + slug + "/index.html") if preview else (lambda slug: "/" + ROOT + slug + "/")
-    source = anchor(row["source_url"], "Original post by " + row["creator"])
-    parts = ['<p class="advisor-lede">' + escape(row["answer"]) + '</p>',
-             '<p>Activity by <strong>' + escape(row["creator"]) + '</strong>. ' + source + '.</p>']
+    provider = urlsplit(row["source_url"]).hostname or ""
+    label = ("Open original on YouTube" if provider in {"youtube.com","www.youtube.com","m.youtube.com","youtu.be"}
+             else "Open original on TikTok" if provider in {"www.tiktok.com","tiktok.com"}
+             else "Open original post")
+    source = '<a class="source-action" href="'+escape(row["source_url"],quote=True)+'">'+label+'</a>'
+    attribution = ""
+    if provider == "artedguru.com" or provider.endswith(".artedguru.com"):
+        attribution = ' · ' + anchor("https://www.firehousepublications.com/", "Firehouse Publications")
+    parts = ['<div class="creator-line"><span>By <strong>' + escape(row["creator"]) + '</strong>' +
+             attribution + '</span>' + source + '</div>']
+    media = [html for item in row.get("media", []) if (html := media_item(item))]
+    parts.extend(media)
+    answer = '<p class="advisor-lede">' + escape(row["answer"]) + '</p>'
     if row.get("intro"):
-        parts.append('<p>' + escape(row["intro"]) + '</p>')
-    parts.extend([block("Materials", items("ul", map(escape, row["materials"]))),
-                  block("Steps", items("ol", map(escape, row["steps"])))])
-    parts.extend(media_item(item) for item in row.get("media", []))
+        answer += '<p>' + escape(row["intro"]) + '</p>'
+    if media:
+        parts.append('<div class="note-body">'+answer+'</div>')
+    else:
+        parts.append('<div class="activity-hero"><div>'+answer+'</div><figure>'+art(row,"../",preview)+'</figure></div>')
+    directions = []
+    if row.get("materials"):
+        directions.append('<section class="materials"><h2>Materials</h2>'+items("ul",map(escape,row["materials"]))+'</section>')
+    if row.get("steps"):
+        directions.append('<section><h2>Steps</h2>'+items("ol",map(escape,row["steps"]))+'</section>')
+    if directions:
+        parts.append('<div class="directions">'+''.join(directions)+'</div>')
+    if row.get("takeaways"):
+        parts.append('<section class="note-body"><h2>What to notice</h2>'
+                     +items("ul",map(escape,row["takeaways"]))+'</section>')
     related = []
     for slug in dict.fromkeys(row.get("related", [])):
         if slug != row["slug"] and slug in records and (
                 preview or (records[slug].get("status") == "approved" and cleared(records[slug], "activity-text"))):
             related.append(anchor(href(slug), records[slug]["title"]))
     if related:
-        parts.append(block("Related activities", items("ul", related)))
+        parts.append('<section class="companions"><h2>Related activities</h2>'+items("ul",related)+'</section>')
     return ''.join(parts)
 
 
@@ -152,7 +238,7 @@ def layout(title, description, body, slug, preview):
                  '<link rel="canonical" href="' + canon + '"><meta property="og:url" content="' + canon + '">')
     if preview:
         css = '<link rel="stylesheet" href="' + depth + 'styles.css">'
-        nav = '<header><div class="wrap nav">' + anchor(home, "School Commons") + '</div></header>'
+        nav = '<header class="preview-head"><div class="wrap">' + anchor(home, "School Commons") + '</div></header>'
         footer = ''
     else:
         css = '<link rel="stylesheet" href="/assets/styles.css">'
@@ -162,23 +248,51 @@ def layout(title, description, body, slug, preview):
                [("/k12.html","K–12"),("/college.html","College"),("/services.html","Services"),("/states/","States"),("/guides.html","Guides"),(home,"School Commons"),("/blueprint.html","My Student Blueprint")]) + '</nav></div></header>')
         footer = '<footer><div class="wrap">' + anchor("/editorial-standards.html","Editorial standards") + ' · ' + anchor("/contact.html","Contact") + '</div></footer>'
     breadcrumb = '<nav aria-label="Breadcrumb">' + anchor(home, "The School Commons") + '</nav>' if slug else ''
+    sheet = '<link rel="stylesheet" href="'+(depth+'commons.css' if preview else '/assets/commons/commons.css')+'">'
+    heading = ('<div class="activity-head"><h1>'+escape(title)+'</h1></div>' if slug else
+               '<section class="landing-head"><h1>'+escape(title)+'</h1><p class="landing-intro">'+escape(INTRO)+'</p></section>')
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>' + escape(title) + ' | Schools In My City</title><meta name="description" content="' + escape(description, quote=True) + '">'
-            + discovery + css + '<style>.commons{max-width:68ch;margin-inline:auto;padding:clamp(1rem,4vw,3rem);overflow-wrap:anywhere}.commons nav[aria-label="Breadcrumb"]{display:block;position:static;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}.commons section{padding:1rem 0}.commons figure{margin:1rem 0}.commons img,.commons video{max-width:100%;height:auto}.commons li{margin:.5em 0}.skip{position:absolute;left:-999em}.skip:focus{left:1rem;z-index:10;background:white}</style>'
-            '</head><body>' + MARKER + '<a class="skip" href="#content">Skip to activity content</a>' + nav
-            + '<main id="content" class="wrap commons">' + breadcrumb + '<h1>' + escape(title) + '</h1>' + body + '</main>' + footer + '</body></html>')
+            + discovery + css + sheet + '</head><body class="commons-screen">' + MARKER + '<a class="skip" href="#content">Skip to activity content</a>' + nav
+            + '<main id="content" class="wrap commons">' + breadcrumb + heading + body + '</main>' + footer + '</body></html>')
 
 
 def render_pages(folder, records, preview):
     folder.mkdir(parents=True, exist_ok=True)
+    dest = folder/"art" if preview else folder.parent/"assets"/"commons"
+    dest.mkdir(parents=True,exist_ok=True)
+    for name in {art_name(row) for row in records.values()} - {""}:
+        target = dest/(name+".svg")
+        if target.resolve() != (ART_DIR/target.name).resolve():
+            shutil.copyfile(ART_DIR/target.name,target)
+    sheet = (folder if preview else dest)/"commons.css"
+    if sheet.resolve() != (ART_DIR/"commons.css").resolve():
+        shutil.copyfile(ART_DIR/"commons.css",sheet)
     links = []
+    featured = ""
+    featured_slug = None
+    candidates = sorted(records.values(), key=lambda r: not r.get("featured",False))
+    for candidate in candidates:
+        players = [provider_embed(m) for m in candidate.get("media",[]) if m.get("type") == "embed"]
+        player = next((value for value in players if value), "")
+        if player:
+            featured_slug = candidate["slug"]
+            href = featured_slug + '/index.html' if preview else '/' + ROOT + featured_slug + '/'
+            featured = ('<section class="featured-project" aria-labelledby="featured-title">'+player+
+                        '<div><p class="gallery-creator">By '+escape(candidate["creator"])+'</p><h2 id="featured-title">'+
+                        escape(candidate["title"])+'</h2><p>'+escape(candidate["answer"])+'</p>'
+                        '<a class="source-action" data-activity-link href="'+escape(href,quote=True)+'">Read the project notes</a></div></section>')
+            break
     for slug, row in records.items():
         href = slug + '/index.html' if preview else '/' + ROOT + slug + '/'
-        links.append(anchor(href, row["title"]) + ' by ' + escape(row["creator"]))
+        if slug != featured_slug:
+            links.append('<li><a data-activity-link class="gallery-card" href="'+escape(href,quote=True)+'">'+art(row,"",preview)+
+                         '<span class="gallery-title">'+escape(row["title"])+'</span><span class="gallery-creator">By '+
+                         escape(row["creator"])+'</span></a></li>')
         target = folder / slug / "index.html"
         target.parent.mkdir(exist_ok=True)
         target.write_text(layout(row["title"], row["answer"], article(row, records, preview), slug, preview), encoding="utf-8")
-    body = '<p>' + escape(INTRO) + '</p>' + items("ul", links)
+    body = featured + ('<ul class="gallery">'+''.join(links)+'</ul>' if links else '')
     (folder / "index.html").write_text(layout("The School Commons", INTRO, body, "", preview), encoding="utf-8")
 
 

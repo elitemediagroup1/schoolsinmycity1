@@ -7,6 +7,7 @@ on:
       - 'scripts/test_school_commons_mobile.py'
       - 'content/school-commons.json'
       - 'assets/styles.css'
+      - 'assets/commons/**'
   workflow_dispatch:
 permissions:
   contents: read
@@ -27,3 +28,5 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Check synthetic draft and published activity at phone widths
         run: python scripts/test_school_commons_mobile.py
+      - name: Check approved creator sources, embedded players and responsive gallery
+        run: python scripts/test_school_commons_mobile.py --pilot

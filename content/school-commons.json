@@ -1,3 +1,379 @@
 {
-  "activities": []
+  "activities": [
+    {
+      "slug": "watercolor-resist-summer-camp",
+      "kind": "observation",
+      "title": "Look closely at a watercolor-resist bird",
+      "topic": "Watercolor",
+      "creator": "Hope Holcer",
+      "status": "approved",
+      "source_url": "https://www.tiktok.com/@madewith_hope/video/7112590859752770858",
+      "answer": "In Hope’s summer-camp example, a blue bird has a striped beak and dark lines against a pale purple wash. The oil-pastel marks stay distinct as the watercolor spreads around them.",
+      "materials": [
+        "Watercolor paint",
+        "Oil pastels"
+      ],
+      "takeaways": [
+        "Follow the edge of the bird with your eye. Where does the line stay sharp? Where do neighboring colors run together?"
+      ],
+      "related": [
+        "cube-tessellation-art"
+      ],
+      "related_routes": [
+        "/guides/how-to-find-a-school-with-strong-arts-programs.html"
+      ],
+      "media": [
+        {
+          "type": "embed",
+          "provider": "tiktok",
+          "asset_id": "7112590859752770858",
+          "url": "https://www.tiktok.com/@madewith_hope/video/7112590859752770858",
+          "title": "Watercolor resist (summercamp addition)",
+          "credit": "Hope Holcer · @madewith_hope",
+          "rights": {
+            "use": "website-embed",
+            "status": "approved",
+            "asset_id": "7112590859752770858",
+            "provider": "tiktok",
+            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+          }
+        }
+      ],
+      "rights": {
+        "use": "activity-text",
+        "status": "approved",
+        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+      },
+      "illustration": "ink-layers",
+      "featured": true
+    },
+    {
+      "slug": "cartoon-skeleton-drawing",
+      "title": "Draw the skeleton inside a cartoon",
+      "creator": "Eric Gibbons",
+      "source_url": "https://www.artedguru.com/home/cartoon-skeletons",
+      "answer": "What would hold up a cartoon character’s enormous head or long ears? Use a real skeleton as a reference, then invent bones that fit inside the character’s silhouette.",
+      "materials": [
+        "Construction paper and white drawing paper",
+        "Character image and human or animal skeleton reference",
+        "Scissors, glue, pencil, permanent marker and colored pencil"
+      ],
+      "steps": [
+        "Trace the character’s outline on construction paper. Cut out the silhouette and glue the surrounding sheet over white drawing paper.",
+        "On scrap paper, sketch the skeleton that could fit. Change the shapes of the skull or ribs to suit the character’s proportions.",
+        "Exchange sketches with a classmate. Check whether the joints explain how the figure might move, then redraw the bones inside the cutout.",
+        "Shade the bones in pencil. Add a light layer of colored pencil to blend the shading."
+      ],
+      "media": [
+        {
+          "type": "embed",
+          "provider": "youtube",
+          "asset_id": "TtbAC6B6QD0",
+          "url": "https://www.youtube.com/watch?v=TtbAC6B6QD0",
+          "title": "Cartoon skeleton lesson",
+          "credit": "Eric Gibbons · Art Ed Guru",
+          "rights": {
+            "status": "approved",
+            "use": "website-embed",
+            "provider": "youtube",
+            "asset_id": "TtbAC6B6QD0",
+            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+          }
+        }
+      ],
+      "rights": {
+        "status": "approved",
+        "use": "activity-text",
+        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+      },
+      "status": "approved",
+      "attribution": "Eric Gibbons, Art Ed Guru. Gibbons credits artist Michael Paulus as his inspiration.",
+      "related": [
+        "acrylic-portrait-from-a-reference"
+      ],
+      "related_routes": [
+        "/states/new-york/cities/new-york-city/services/after-school-enrichment/"
+      ],
+      "topic": "Drawing",
+      "illustration": "motion-study"
+    },
+    {
+      "slug": "fourth-grade-clay-pots",
+      "kind": "observation",
+      "title": "What makes each clay pot different?",
+      "topic": "Clay",
+      "creator": "Hope Holcer",
+      "status": "approved",
+      "source_url": "https://www.tiktok.com/@madewith_hope/video/7085864978716085546",
+      "answer": "Hope’s fourth graders started with clay and ended up with a whole tray of different shapes. Look at the rims first. Some flare outward while others dip toward the center.",
+      "materials": [
+        "Clay"
+      ],
+      "takeaways": [
+        "Pick two pots. Which one looks as if it could hold more? Use the height, width or shape of the opening to explain your guess."
+      ],
+      "related": [
+        "cartoon-still-life-shading"
+      ],
+      "related_routes": [
+        "/states/florida/cities/jacksonville/services/after-school-enrichment/"
+      ],
+      "media": [
+        {
+          "type": "embed",
+          "provider": "tiktok",
+          "asset_id": "7085864978716085546",
+          "url": "https://www.tiktok.com/@madewith_hope/video/7085864978716085546",
+          "title": "Clay pots by my 4th grade art class",
+          "credit": "Hope Holcer · @madewith_hope",
+          "rights": {
+            "use": "website-embed",
+            "status": "approved",
+            "asset_id": "7085864978716085546",
+            "provider": "tiktok",
+            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+          }
+        }
+      ],
+      "rights": {
+        "use": "activity-text",
+        "status": "approved",
+        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+      },
+      "illustration": "clay-study"
+    },
+    {
+      "slug": "fold-a-nine-panel-story",
+      "title": "Fold a nine-panel picture story",
+      "creator": "Eric Gibbons",
+      "source_url": "https://www.artedguru.com/home/a-story-unfolds",
+      "answer": "Tell a story that changes every time somebody opens another fold. A spiral reading order lets one sheet hold nine scenes and reveal them in sequence.",
+      "materials": [
+        "Copy paper for planning",
+        "A larger sheet for the finished story; Gibbons used 18 × 24 inches",
+        "Drawing tools and scissors"
+      ],
+      "steps": [
+        "On your planning sheet, divide the page into three rows and three columns. Mark a spiral path so you know which panel the reader sees next.",
+        "Choose a memory or invent an adventure. Sketch nine moments in reading order, checking that each picture leads into the next.",
+        "On the larger sheet, follow Eric’s cutting diagram. The narrow spiral gap allows the panels to fold without bunching together.",
+        "Add your illustrations, fold the sheet as shown in the original post, and have someone unfold it to see whether the story makes sense."
+      ],
+      "media": [
+        {
+          "type": "embed",
+          "provider": "youtube",
+          "asset_id": "RTpMIhW7ZUE",
+          "url": "https://www.youtube.com/watch?v=RTpMIhW7ZUE",
+          "title": "9 step unfolding illustration.",
+          "credit": "Eric Gibbons · Art Ed Guru",
+          "rights": {
+            "status": "approved",
+            "use": "website-embed",
+            "provider": "youtube",
+            "asset_id": "RTpMIhW7ZUE",
+            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+          }
+        }
+      ],
+      "rights": {
+        "status": "approved",
+        "use": "activity-text",
+        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+      },
+      "status": "approved",
+      "attribution": "Eric Gibbons, Art Ed Guru.",
+      "related": [
+        "first-painting-artist-growth"
+      ],
+      "related_routes": [
+        "/states/new-york/services/"
+      ],
+      "topic": "Paper art",
+      "illustration": "folded-pages"
+    },
+    {
+      "slug": "acrylic-portrait-from-a-reference",
+      "kind": "observation",
+      "title": "Paint an expressive acrylic portrait",
+      "topic": "Portraits",
+      "creator": "Hope Holcer",
+      "status": "approved",
+      "source_url": "https://www.tiktok.com/@madewith_hope/video/6930009821794159877",
+      "answer": "Hope works from a photograph of someone mid-laugh. The closed eyes and open mouth give you two shapes to look for before you worry about getting a whole face right.",
+      "materials": [
+        "Acrylic paint",
+        "Photo reference"
+      ],
+      "takeaways": [
+        "Cover the lower half of the reference photo. Can you still tell the person is laughing? Try the same question with just the mouth visible."
+      ],
+      "related": [
+        "cartoon-skeleton-drawing"
+      ],
+      "related_routes": [],
+      "media": [
+        {
+          "type": "embed",
+          "provider": "tiktok",
+          "asset_id": "6930009821794159877",
+          "url": "https://www.tiktok.com/@madewith_hope/video/6930009821794159877",
+          "title": "Paint one of my favorite tiktok creators with me",
+          "credit": "Hope Holcer · @madewith_hope",
+          "rights": {
+            "use": "website-embed",
+            "status": "approved",
+            "asset_id": "6930009821794159877",
+            "provider": "tiktok",
+            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+          }
+        }
+      ],
+      "rights": {
+        "use": "activity-text",
+        "status": "approved",
+        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+      },
+      "illustration": "grid-study"
+    },
+    {
+      "slug": "cube-tessellation-art",
+      "title": "Wrap a cube in a repeating pattern",
+      "creator": "Eric Gibbons",
+      "source_url": "https://www.artedguru.com/home/3d-tessellations",
+      "answer": "A tessellation can look convincing on flat paper and still break at the corner of a cube. Test a repeating shape first, then see whether the pattern meets as each face turns.",
+      "materials": [
+        "Copy paper for shape tests",
+        "Watercolor paper for the cube, or paper to cover a cardboard or foam-core cube",
+        "Drawing tools"
+      ],
+      "steps": [
+        "Try several square-based shapes using the reflection demonstration in Eric’s lesson.",
+        "Repeat a shape on plain paper. Inspect the joins for gaps or overlapping edges before using the final paper.",
+        "Follow the cube demonstration to carry the repeating shape across the faces. Check the meeting edges as you go.",
+        "Turn the completed cube to inspect the pattern from several angles. Display it flat or tilted to show how it travels around the form."
+      ],
+      "media": [
+        {
+          "type": "embed",
+          "provider": "youtube",
+          "asset_id": "0UamHlcQ0bI",
+          "url": "https://www.youtube.com/watch?v=0UamHlcQ0bI",
+          "title": "Cube tessellation in 3-D",
+          "credit": "Eric Gibbons · Art Ed Guru",
+          "rights": {
+            "status": "approved",
+            "use": "website-embed",
+            "provider": "youtube",
+            "asset_id": "0UamHlcQ0bI",
+            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+          }
+        }
+      ],
+      "rights": {
+        "status": "approved",
+        "use": "activity-text",
+        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+      },
+      "status": "approved",
+      "attribution": "Eric Gibbons, Art Ed Guru. His lesson references M. C. Escher.",
+      "related": [
+        "watercolor-resist-summer-camp"
+      ],
+      "related_routes": [
+        "/guides/how-to-find-a-school-with-strong-arts-programs.html"
+      ],
+      "topic": "Pattern",
+      "illustration": "cube-field"
+    },
+    {
+      "slug": "first-painting-artist-growth",
+      "kind": "observation",
+      "title": "What can your first painting teach you?",
+      "topic": "Sketchbook",
+      "creator": "Hope Holcer",
+      "status": "approved",
+      "source_url": "https://www.tiktok.com/@madewith_hope/video/6949178195224612101",
+      "answer": "Hope puts an early painting of flowers in a vase next to later work. Comparing two pieces gives you something specific to talk about, even when “I got better” is all that comes to mind.",
+      "materials": [],
+      "takeaways": [
+        "Set an older drawing of yours beside a recent one. Point out a color, shape or subject you still love, then find one choice you would make differently today."
+      ],
+      "related": [
+        "fold-a-nine-panel-story"
+      ],
+      "related_routes": [],
+      "media": [
+        {
+          "type": "embed",
+          "provider": "tiktok",
+          "asset_id": "6949178195224612101",
+          "url": "https://www.tiktok.com/@madewith_hope/video/6949178195224612101",
+          "title": "Now vs then",
+          "credit": "Hope Holcer · @madewith_hope",
+          "rights": {
+            "use": "website-embed",
+            "status": "approved",
+            "asset_id": "6949178195224612101",
+            "provider": "tiktok",
+            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+          }
+        }
+      ],
+      "rights": {
+        "use": "activity-text",
+        "status": "approved",
+        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+      },
+      "illustration": "botanical-study"
+    },
+    {
+      "slug": "cartoon-still-life-shading",
+      "title": "Draw a still life from folded cartoons",
+      "creator": "Eric Gibbons",
+      "source_url": "https://www.artedguru.com/home/contorted-cartoons",
+      "answer": "A cartoon looks different as soon as its face bends around a corner. Fold an image into a solid, then use the changing shape and cast shadow to draw it from life.",
+      "materials": [
+        "A hand-sized image or patterned paper",
+        "Cardstock geometric-form template, ruler, scissors and glue",
+        "White paper, markers and colored pencils"
+      ],
+      "steps": [
+        "Color the image and glue it to the reverse side of the printed form template.",
+        "Crease the fold lines with a ruler, then cut and glue the form together.",
+        "Arrange three or four forms on white paper. Use a single light source to make the shadows easy to see.",
+        "Draw the form edges first, then sketch how the images bend around them. Shade the surfaces and add the cast shadows last."
+      ],
+      "media": [
+        {
+          "type": "embed",
+          "provider": "youtube",
+          "asset_id": "Sz6BRyES-Cw",
+          "url": "https://www.youtube.com/watch?v=Sz6BRyES-Cw",
+          "title": "Still LIfe Drawings of Forms with Cartoons",
+          "credit": "Eric Gibbons · Art Ed Guru",
+          "rights": {
+            "status": "approved",
+            "use": "website-embed",
+            "provider": "youtube",
+            "asset_id": "Sz6BRyES-Cw",
+            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+          }
+        }
+      ],
+      "rights": {
+        "status": "approved",
+        "use": "activity-text",
+        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
+      },
+      "status": "approved",
+      "attribution": "Eric Gibbons, Art Ed Guru.",
+      "related": [
+        "fourth-grade-clay-pots"
+      ],
+      "related_routes": [],
+      "topic": "Shading",
+      "illustration": "shape-study"
+    }
+  ]
 }
