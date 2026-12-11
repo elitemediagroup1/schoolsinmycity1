@@ -142,6 +142,10 @@ def collect(root, site, cities, schools, colleges, checked, output):
     school_file = root/'content/school-local.json'
     attach_school_notes(schools,school_file)
     school_notes = read_json(school_file) if school_file.is_file() else {}
+    review_file = root/'content/school-status-review.json'
+    school_status_review = read_json(review_file) if review_file.is_file() else {}
+    if overlap := school_notes.keys() & school_status_review.keys():
+        raise ValueError(f'Unresolved school statuses overlap completed notes: {sorted(overlap)}')
     college_file = root/'content/college-local.json'
     college_notes = read_json(college_file) if college_file.exists() else {}
     legacy = {row['path']: row for row in read_json(root/'content/college_inventory_three_state.json')}
@@ -239,6 +243,9 @@ def collect(root, site, cities, schools, colleges, checked, output):
                 flags['k12_without_directory_source']+=1
             years['k12_'+row['sector'].lower()][str(row.get('year') or 'unknown')]+=1
             note=school_notes.get(ident)
+            review=school_status_review.get(ident)
+            if review:
+                flags['k12_pending_status_reconciliation']+=1
             sectors[row['sector']]['individualized_editorial' if note else 'awaiting_individualized_editorial']+=1
             save('school',row['state'],{
                 'id':ident,'nces_id':row['id'],'sector':row['sector'],'name':row['name'],
@@ -246,6 +253,7 @@ def collect(root, site, cities, schools, colleges, checked, output):
                 'route':route+'#school-'+ident,'district':row.get('district') or None,
                 'source_vintage':row.get('year') or None,'directory_source_url':directory_source,
                 'school_website_candidate':site_url,
+                **({'status_review':review} if review else {}),
             },[citation(note,'content/school-local.json')] if note else [])
         for ident,row in sorted(college_by_id.items(),key=lambda item:(item[1]['stateCode'],item[0])):
             state=row['stateCode']

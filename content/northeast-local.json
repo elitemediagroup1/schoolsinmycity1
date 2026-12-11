@@ -484,5 +484,95 @@
     "text": "Start with the school’s community learning page. It describes a Community Based Learning internship course for grades 10–12 and hands-on courses at Windham Regional Career Center on the same campus. Ask your counselor how each option would fit the rest of your course schedule.",
     "source_label": "Brattleboro Union High School community learning",
     "source_url": "https://buhs.wsesdvt.org/our-community.html"
+  },
+  "maine/farmington": {
+    "heading": "Do Mt. Blue High and Foster Career and Technical Education Center share a campus in Farmington?",
+    "text": "Yes. Mt. Blue Regional School District lists the high school and Foster CTE together at Mt. Blue Campus on Seamon Road. If you’re drawing up next year’s classes, ask how a Foster program would fit around required classes at the high school.",
+    "source_label": "Mt. Blue Regional School District campus overview",
+    "source_url": "https://www.mtbluersd.org/mbc"
+  },
+  "maine/fort-kent": {
+    "heading": "Do all UMaine Fort Kent Early College classes meet on the university campus?",
+    "text": "Some meet at partner high schools. UMaine Fort Kent calls this concurrent enrollment. An approved high school teacher teaches the college course during the regular school day. Check the active course list or ask your counselor which courses are offered at your school and what the application requires.",
+    "source_label": "University of Maine at Fort Kent Early College course options",
+    "source_url": "https://www.umfk.edu/offices/early-college/course-options/"
+  },
+  "maine/ellsworth": {
+    "heading": "Where can an Ellsworth high schooler compare biomedical science and health occupations programs?",
+    "text": "Start with Hancock County Technical Center on Boggy Brook Road. The center lists Biomedical Sciences and Health Occupations as separate career and technical programs. Ask the center or your high school counselor about what each course covers, its prerequisites, and how to apply for the next school year.",
+    "source_label": "Hancock County Technical Center first-year application and program list",
+    "source_url": "https://hancock.ellsworthschools.org/o/hancock-county-technical-center/article/2666745"
+  },
+  "maine/camden": {
+    "heading": "Does Camden use the same school district for middle and high school?",
+    "text": "Camden and Rockport share MSAD 28 for kindergarten through eighth grade. Camden Hills Regional High School belongs to the separate Five Town CSD, which serves grades 9–12. If you’re moving with children in different grades, check the enrollment instructions for each district before gathering paperwork.",
+    "source_label": "Camden–Rockport school district annual report",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5637/Sad/b57c62fb-6950-44d5-8224-238aef253ecb/2026-SAD-Annual-Report.pdf?disposition=inline#page=17"
+  },
+  "maine/rockland": {
+    "heading": "Can a Rockland technical-school student also take an academic class toward graduation?",
+    "text": "Yes. Mid-Coast School of Technology says students in its programs may also take English, math, or social studies to meet graduation requirements. Its Rockland campus lists programs such as Marine Technology. Check the technical and academic options together with your counselor before setting your schedule.",
+    "source_label": "Mid-Coast School of Technology high school programs",
+    "source_url": "https://mcst8.org/cte-programs/"
+  },
+  "vermont/middlebury": {
+    "heading": "What should a Middlebury sophomore finish before pursuing the full IB Diploma?",
+    "text": "Middlebury Union High School requires students to complete the Middle Years Programme Personal Project successfully by the end of tenth grade to be eligible for the full IB Diploma Programme. If you’re considering that route, use your sophomore planning meeting to check the project timeline and discuss junior-year courses.",
+    "source_label": "Middlebury Union High School IB Diploma Programme",
+    "source_url": "https://muhs.acsdvt.org/academics/diploma-program"
+  },
+  "vermont/woodstock": {
+    "heading": "What school comes after fourth grade at Woodstock Elementary?",
+    "text": "The Town of Woodstock lists The Prosper Valley School for fifth and sixth grades. Woodstock Elementary serves pre-K through fourth grade, and Woodstock Union Middle School begins in seventh. Confirm the campus and morning transportation with Mountain Views Supervisory Union when planning the fifth-grade transition.",
+    "source_label": "Town of Woodstock school guide",
+    "source_url": "https://www.townofwoodstock.org/community/schools"
+  },
+  "new-hampshire/littleton": {
+    "heading": "Are there college-credit options at Littleton’s Hugh J. Gallen Career and Technical Center?",
+    "text": "Yes. The Hugh J. Gallen Career and Technical Center says students can earn college credit in most of its programs. It serves Littleton High School and regional schools including Profile and Lisbon. Ask your counselor which programs offer credit and how travel to the center fits your school day.",
+    "source_label": "Hugh J. Gallen Career and Technical Center overview",
+    "source_url": "https://ctc.sau84.org/"
+  },
+  "new-hampshire/hanover": {
+    "heading": "Why does Hanover’s Richmond Middle School include students from Norwich, Vermont?",
+    "text": "Richmond Middle School is in Hanover and serves sixth through eighth graders from both Hanover and Norwich. It belongs to the interstate Dresden School District, which also includes Hanover High School. Start with SAU 70’s school guide if you’re comparing the transition from elementary school on either side of the river.",
+    "source_label": "SAU 70 Hanover and Norwich school guide",
+    "source_url": "https://www.sau70.org/parentportal/my-school"
+  },
+  "new-hampshire/plymouth": {
+    "heading": "Does Plymouth Regional High School serve students from nearby towns?",
+    "text": "Yes. New Hampshire’s high school service-area list includes Plymouth as well as neighboring communities such as Campton, Holderness, Rumney, Thornton, and Wentworth. If you’re comparing homes outside Plymouth, check the district’s enrollment instructions with your full address before relying on a mailing city.",
+    "source_label": "New Hampshire Department of Education high school towns served",
+    "source_url": "https://my.doe.nh.gov/myNHDOE/Help/PublicReports.aspx?ReportName=HighSchoolTowns"
+  },
+  "massachusetts/great-barrington": {
+    "heading": "Where can Great Barrington families follow the Monument Mountain Regional High School building project?",
+    "text": "Use Berkshire Hills Regional School District’s Monument Mountain project website for the project’s latest status and building committee information. The district says the project moved into its next phase after voter approval. Families from Great Barrington, Stockbridge, and West Stockbridge can use the same project site for updates.",
+    "source_label": "Berkshire Hills Regional School District building project",
+    "source_url": "https://monumentbuildingproject.org/"
+  },
+  "new-york/cooperstown": {
+    "heading": "Does submitting a Cooperstown universal pre-K interest form secure a seat?",
+    "text": "For the 2026–27 cycle, Cooperstown Elementary says the interest form entered families in a lottery. Families received written notice of their status after the application window closed. Use the school’s pre-K page to check the process for your enrollment year and contact the school about available places.",
+    "source_label": "Cooperstown Elementary UPK and kindergarten registration",
+    "source_url": "https://cooperstowncs1.smartsiteshost.com/pre-k"
+  },
+  "new-york/potsdam": {
+    "heading": "What’s the difference between SUNY Potsdam’s College in High School and College Advancement programs?",
+    "text": "College in High School courses are taken at a participating high school. The College Advancement Program is for taking classes on the SUNY Potsdam campus as a part-time student while you’re still in high school. Start with the university’s early college office to compare course availability and ask your school counselor about scheduling.",
+    "source_label": "SUNY Potsdam Early College program options",
+    "source_url": "https://www.potsdam.edu/academics/programs-study/early-college-programs"
+  },
+  "pennsylvania/bedford": {
+    "heading": "Does Bedford County Technical Center serve both Bedford and Everett high school students?",
+    "text": "Yes. Bedford County Technical Center describes itself as a shared-time career and technical school for both districts. It also says students can apply for early college credit while at the center. Start with your high school counselor to see which programs fit your graduation plan and when you can apply.",
+    "source_label": "Bedford County Technical Center district and program overview",
+    "source_url": "https://www.bedfordctc.org/page/about-us-summary"
+  },
+  "pennsylvania/jim-thorpe": {
+    "heading": "Which Jim Thorpe Area School District K–8 campus is on Route 903?",
+    "text": "Penn-Kidder is at 2850 State Route 903 in Albrightsville. The district’s K–8 handbook also lists a separate L.B. Morris campus. Use the full campus name when confirming where to report for a school visit, registration appointment, or pickup.",
+    "source_label": "Jim Thorpe Area School District K–8 campus handbook",
+    "source_url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2793/PKC/4731984/25-26_Student_Handbook.pdf#page=1"
   }
 }

@@ -13,6 +13,7 @@ on:
       - 'scripts/editorial_coverage.py'
       - 'scripts/school_*.py'
       - 'content/school-commons.json'
+      - 'content/school-status-review.json'
       - 'assets/commons/**'
       - 'content/*-local.json'
 
