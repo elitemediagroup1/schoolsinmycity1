@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter, defaultdict
 from k12_directory import render_schools
+from cities_support import support_copy
 from html import escape
 import hashlib
 import json
@@ -126,6 +127,21 @@ def college_list(rows):
         for row in sorted(rows, key=lambda r: r['name'].casefold()))) if rows else ''
 
 
+def city_directory(places, topic):
+    groups = defaultdict(list)
+    for place in places:
+        letter = next(iter(ascii_words(place['name'])), 'other')[0].upper()
+        groups[letter].append((city_route(place)+topic+'/', place['name']))
+    if len(places) < 40:
+        return section('Browse by city or mailing locality',links(
+            (city_route(place)+topic+'/', place['name']) for place in places))
+    jump = ' · '.join(link(f'#directory-{letter}', letter) for letter in sorted(groups))
+    body = f'<nav aria-label="Cities by first letter">{jump}</nav>'
+    for letter, entries in sorted(groups.items()):
+        body += f'<h3 id="directory-{letter}">{letter}</h3>' + links(entries)
+    return section('Browse by city or mailing locality',body)
+
+
 def state_name(slug):
     return ' '.join(part.capitalize() for part in slug.split('-'))
 
@@ -173,10 +189,11 @@ class Directory:
                 {'@type':'BreadcrumbList','itemListElement':elements}]}
             schema_json = json.dumps(schema, ensure_ascii=False).replace('<', r'\u003c')
             e_title, e_answer = escape(page_title), escape(answer)
+            description = escape(re.split(r'(?<=[.!?])\s+(?=[A-Z])', answer, maxsplit=1)[0]) if len(answer) > 200 else e_answer
             content = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e_title}</title><meta name="description" content="{e_answer}"><link rel="canonical" href="{canonical}">
-<meta name="robots" content="{meta}"><meta property="og:title" content="{e_title}"><meta property="og:description" content="{e_answer}">
+<title>{e_title}</title><meta name="description" content="{description}"><link rel="canonical" href="{canonical}">
+<meta name="robots" content="{meta}"><meta property="og:title" content="{e_title}"><meta property="og:description" content="{description}">
 <meta property="og:url" content="{canonical}"><meta property="og:type" content="website"><link rel="stylesheet" href="/assets/styles.css">
 <script type="application/ld+json">{schema_json}</script></head><body>{self.header}<main><section class="hero"><div class="wrap">
 <nav aria-label="Breadcrumb">{trail}</nav><h1>{escape(title)}</h1><p class="lede">{e_answer}</p></div></section>{body}</main>{self.footer}</html>'''
@@ -249,53 +266,105 @@ def nearby_section(options, topic, community):
                    + links((city_route(city)+topic+'/', city['name']) for city in options))
 
 
+def fact_name(value):
+    value = str(value or '').strip()
+    if len(value) > 4 and value.isupper():
+        return value.title()
+    return value
+
+
+def school_opening(city, schools, nearby):
+    name = city['name']
+    if not schools:
+        answer = f'No K–12 school in the source directories lists {name}, {city["state"]}, as its address.'
+        if nearby:
+            labels = ' and '.join(place['name'] for place in nearby[:2])
+            verb = 'has' if len(nearby) == 1 else 'have'
+            return answer + f' For your next search, {labels} also {verb} school listings in this part of the state. Ask the district which campus serves your street.'
+        return answer + ' Use the statewide directory to look up a neighboring mailing address or ask the district about your home address.'
+    campuses = sorted(schools, key=lambda r: (not bool(r.get('grade_low') and r.get('grade_high')),
+                                                r['sector'] != 'Public', r['name'].casefold()))
+    example = campuses[0]
+    campus = fact_name(example['name'])
+    district = fact_name(example.get('district'))
+    low, high = example.get('grade_low'), example.get('grade_high')
+    if low and high:
+        grades = f'grade {low}' if low == high else f'grades {low} through {high}'
+        first = f'{campus} in {name} lists {grades}' + (f' in {district}.' if district else '.')
+    elif district:
+        first = f'If you’re looking at {campus} in {name}, start with {district}, the district listed in its school record.'
+    elif example.get('street'):
+        first = f'You’ll find {campus} at {fact_name(example["street"])} in the school directory for {name}.'
+    else:
+        first = f'{campus} lists a {name} address in the national school directory.'
+    counties = sorted({fact_name(row['county']) for row in schools if row.get('county')})
+    zips = sorted({row['zip'] for row in schools if row.get('zip')})
+    other = next((r for r in campuses[1:] if r['sector'] != example['sector']), None)
+    if len(counties) > 1:
+        second = f'Schools using this mailing locality have addresses in more than one county, including {counties[0]} and {counties[1]}. Confirm the district for your street before scheduling a visit.'
+    elif other:
+        second = f'If you’re also considering a {other["sector"].lower()} school, {fact_name(other["name"])} is one local listing to compare.'
+    elif len(zips) > 1:
+        second = f'The local listings span {len(zips)} ZIP codes, including {zips[0]} and {zips[-1]}. Check the campus address and the trip from home when comparing schools.'
+    elif nearby:
+        second = f'For another place to look, the directory also lists schools in nearby {nearby[0]["name"]}. Confirm public school assignment with the district before you plan a transfer.'
+    else:
+        second = 'For public school assignment, give the district your home address before you schedule a visit.'
+    counts = Counter(row['sector'] for row in schools)
+    quantity = ' and '.join(f'{n:,} {sector.lower()}' for sector,n in sorted(counts.items()))
+    return f'{first} {second} The directory lists {quantity} school {"record" if len(schools)==1 else "records"} at {name} addresses.'
+
+
 def local_page(writer, city, schools, colleges, state_label, editorial, nearby_schools, nearby_colleges):
     route = city_route(city)
     state_route = '/states/' + city['state_slug'] + '/'
     label = city_name(city)
     crumbs = [('/states/', 'States'), (state_route, state_label)]
     related = section('Explore ' + city['name'], links((route + slug + '/', title) for slug, title in SECTIONS.items()))
-    sources = []
-    if schools:
-        types = Counter(row['sector'] for row in schools)
-        detail = ' and '.join(f'{n:,} {sector.lower()}' for sector, n in sorted(types.items()))
-        sources.append(f'The national school directories list {detail} school records with a {city["name"]} address.')
-    else:
-        sources.append(f'The source directories returned no K–12 school addresses matched to {city["name"]}, {city["state"]}.')
     place_source = safe_url(city.get('source_url'))
     geography = ''
     if place_source:
+        land = city.get('land_sqmi')
+        footprint = f"The Census Bureau records {land:,.2f} square miles of land for {city['census_name']}. " if land is not None else ''
         geography = section('Which place does this guide cover?',
-                            '<p>For the official geographic boundary, see ' + link(place_source, city.get('census_name') or label)
+                            '<p>' + escape(footprint) + 'For the official geographic boundary, see ' + link(place_source, city.get('census_name') or label)
                             + ' in the U.S. Census Bureau directory. A school mailing address can cover a different area from its attendance zone.</p>')
     elif city.get('postal'):
         geography = section('How to read these addresses',
                             '<p>' + escape(city['name']) + ' is the locality recorded in the school or college mailing address. Ask the district which campus serves your street.</p>')
-    county_names = sorted({row['county'].title() for row in schools if row.get('county')})
-    zip_codes = sorted({row['zip'] for row in schools if row.get('zip')})
-    if len(zip_codes) > 1:
-        sources.append(f"The addresses span {len(zip_codes)} ZIP codes, including {zip_codes[0]} and {zip_codes[-1]}.")
-    elif county_names and schools:
-        example = sorted(schools, key=lambda r: r['name'])[0]
-        sources.append(f"{example['name'].title() if example['name'].isupper() else example['name']} is one place to start your comparison.")
-    school_answer = ' '.join(sources) + ' Check your street address with the district before making enrollment plans.'
+    school_answer = school_opening(city, schools, nearby_schools)
     writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
                  [local_note(editorial), school_list(schools), nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial))
     if colleges:
-        first = sorted(colleges, key=lambda r: r['name'])[0]['name']
-        college_answer = f'{first} lists an address in {label}. Compare the local campus listing with the statewide directory when planning visits.'
+        campuses = sorted(colleges, key=lambda row: row['name'].casefold())
+        first = campuses[0]
+        control = first.get('control')
+        level = first.get('level')
+        street = first.get('street')
+        college_answer = f"{first['name']} lists {fact_name(street)} as its address in {label}." if street else f"{first['name']} lists a campus address in {label}."
+        if control and level:
+            college_answer += f" IPEDS describes it as {control}, with an institutional level of {level}."
+        if len(campuses) > 1:
+            college_answer += f" The city has {len(campuses)} college listings, including {campuses[1]['name']}. Check the teaching location for your intended program before planning a visit."
+        elif nearby_colleges:
+            college_answer += f" If you can commute beyond {city['name']}, compare the listings in {nearby_colleges[0]['name']} too."
     else:
         college_answer = f'The federal college inventory has no campus address matched to {label}. Browse the {state_label} directory to find other campuses.'
     writer.write(route+'colleges/', f'Colleges in {label}', college_answer,
                  [college_list(colleges), section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])), nearby_section(nearby_colleges,'colleges',city['name']), geography, related], crumbs, bool(colleges))
     category_links = links((route + 'services/' + slug + '/', name) for slug, (name, _) in CATEGORIES.items())
+    service_example = support_copy('after-school-enrichment', city, schools, colleges, nearby_schools)
     writer.write(route+'services/', f'Student services in {label}',
-                 f'Find questions to ask about tutoring, after-school care and other student support in {city["name"]}.',
-                 [section('Choose the support you need',category_links), related], crumbs, False)
+                 f'Find questions to ask about tutoring, after-school care and student support in {city["name"]}.',
+                 [section('Planning around the school day', '<p>' + escape(service_example) + '</p>'),
+                  section('Choose the support you need',category_links), related], crumbs, False)
     for slug,(name,guide) in CATEGORIES.items():
-        writer.write(route+'services/'+slug+'/', name+' in '+label, guide,
-                     [section('Where to start',links([(route+'k12/','Find a school in '+city['name']),('/services/'+slug+'/',name+' guide')])),related],
+        local_answer = support_copy(slug, city, schools, colleges, nearby_schools)
+        writer.write(route+'services/'+slug+'/', name+' in '+label, local_answer,
+                     [section('Before you call', '<p>' + escape(guide) + '</p>'),
+                      section('Where to start',links([(route+'k12/','Find a school in '+city['name']),('/services/'+slug+'/',name+' guide')])),related],
                      [*crumbs,(route+'services/','Student services in '+city['name'])],False)
+
 
 
 def render(args):
@@ -317,8 +386,7 @@ def render(args):
         state_colleges = [row for row in colleges if row['stateCode'] == code]
         city_sections = {}
         for topic in SECTIONS:
-            city_sections[topic] = section('Browse by city or mailing locality', links(
-                (city_route(city) + topic + '/', city['name']) for city in places))
+            city_sections[topic] = city_directory(places, topic)
         topic_links = section('Find your directory', links((route + topic + '/', title)
                               for topic,title in [('k12','K–12 schools'),('college','Colleges'),('services','Student services')]))
         writer.write(route, name+' schools, colleges and student services',

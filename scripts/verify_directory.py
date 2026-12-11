@@ -18,15 +18,47 @@ class Page(HTMLParser):
         self.canonicals = []
         self.noindex = False
         self.links = set()
+        self.headings = set()
+        self.heading = None
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
+        if tag == "h2":
+            self.heading = []
         if tag == "link" and "canonical" in (fields.get("rel") or "").lower().split():
             self.canonicals.append(fields.get("href"))
         if tag == "meta" and (fields.get("name") or "").lower() == "robots":
             self.noindex |= "noindex" in (fields.get("content") or "").lower()
         if tag == "a" and fields.get("href"):
             self.links.add(fields["href"])
+
+
+    def handle_data(self, data):
+        if self.heading is not None:
+            self.heading.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "h2" and self.heading is not None:
+            self.headings.add(" ".join("".join(self.heading).split()))
+            self.heading = None
+
+
+def read_page(site, route):
+    page = Page()
+    page.feed((site / route).read_text(encoding="utf-8"))
+    page.close()
+    return page
+
+
+def check_canonical(page, route):
+    if len(page.canonicals) != 1 or local_path(page.canonicals[0] or "") != route:
+        raise ValueError(f"Expected a self-referencing canonical: {route}")
+
+
+def check_note(page, route, note):
+    heading = " ".join(note["heading"].split())
+    if heading not in page.headings or note["source_url"] not in page.links:
+        raise ValueError(f"Local guidance heading or official source link missing: {route}")
 
 
 def local_path(url):
@@ -74,8 +106,20 @@ def verify(site, cities, schools, colleges):
     states = {city["state_slug"] for city in cities}
     if len(states) != 50:
         raise ValueError(f"Expected 50 states in city inventory; found {len(states)}")
+    state_notes = read_json(site / "content/state-local.json")
+    capital_notes = read_json(site / "content/capital-local.json")
+    if set(state_notes) != states:
+        raise ValueError("State notes must cover all 50 states")
+    capital_states = [key.split("/")[0] for key in capital_notes]
+    if len(capital_states) != len(states) or set(capital_states) != states:
+        raise ValueError("Capital notes must cover one city in each of the 50 states")
+    city_keys = {f"{city['state_slug']}/{city['slug']}" for city in cities}
+    if not set(capital_notes) <= city_keys:
+        raise ValueError("Capital note keys are missing from the city inventory")
     expected = set()
     for state in states:
+        route = f"states/{state}/index.html"
+        check_note(read_page(site, route), route, state_notes[state])
         for section in ("", "k12/", "college/", "services/"):
             expected.add(f"states/{state}/{section}index.html")
     service_categories = (
@@ -93,6 +137,7 @@ def verify(site, cities, schools, colleges):
         if path.startswith("/") or ".." in PurePosixPath(path).parts:
             raise ValueError(f"Invalid college path: {path}")
         expected.add(path)
+        check_canonical(read_page(site, path), path)
         if path not in sitemap:
             raise ValueError(f"College profile absent from sitemap: {path}")
     missing = [path for path in sorted(expected) if not (site / path).is_file()]
@@ -111,11 +156,13 @@ def verify(site, cities, schools, colleges):
     k12_paths.extend(state_root.glob("*/cities/*/k12/index.html"))
     for file in k12_paths:
         route = file.relative_to(site).as_posix()
-        page = Page()
-        page.feed(file.read_text(encoding="utf-8"))
-        page.close()
-        if len(page.canonicals) != 1 or local_path(page.canonicals[0] or "") != route:
-            raise ValueError(f"Expected a self-referencing canonical: {route}")
+        page = read_page(site, route)
+        check_canonical(page, route)
+        parts = PurePosixPath(route).parts
+        if len(parts) == 6 and parts[2] == "cities":
+            note = capital_notes.get(f"{parts[1]}/{parts[3]}")
+            if note:
+                check_note(page, route, note)
         if page.noindex == (route in sitemap):
             raise ValueError(f"Sitemap and robots metadata disagree: {route}")
         discovered.update(page.links & school_links)
@@ -127,7 +174,8 @@ def verify(site, cities, schools, colleges):
         "states": len(states), "census_and_existing_localities": len(cities),
         "school_records_by_sector": dict(sector_counts), "school_source_links_found": len(discovered),
         "college_inventory_records": len(colleges), "checked_inventory_routes": len(expected),
-        "checked_k12_pages": files_checked, "sitemap_destinations": len(sitemap),
+        "verified_state_notes": len(state_notes), "verified_capital_notes": len(capital_notes),
+        "verified_college_canonicals": len(colleges), "checked_k12_pages": files_checked, "sitemap_destinations": len(sitemap),
     }
 
 

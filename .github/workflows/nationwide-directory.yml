@@ -5,7 +5,7 @@ on:
   pull_request:
     paths:
       - '.github/workflows/nationwide-directory.yml'
-      - 'scripts/cities.py'
+      - 'scripts/cities*.py'
       - 'scripts/colleges.py'
       - 'scripts/k12*.py'
       - 'scripts/render_directory.py'
