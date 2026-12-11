@@ -1123,3 +1123,14 @@ footer .footer-logo{
 
 /* E-E-A-T credentials cards */
 .eeat-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}.eeat-card{background:#fff;border:1px solid rgba(75,35,132,.13);border-radius:24px;padding:22px;box-shadow:0 14px 34px rgba(32,32,55,.07)}.eeat-card span{display:inline-flex;border-radius:999px;background:#efe7ff;color:#4b2384;padding:7px 11px;font-size:.75rem;font-weight:1000;letter-spacing:.08em}.eeat-card h3{color:#10133f;margin:.7em 0}.eeat-card p{color:#625b72;font-weight:720;line-height:1.62}@media(max-width:720px){.eeat-card-grid{grid-template-columns:1fr}}
+
+/* Native selects can widen the implicit minimum of a 1fr track. */
+.college-hero-grid > *, .hero-search-panel, .hero-search-row > * {min-width:0}
+.hero-search-row input, .hero-search-row select {box-sizing:border-box;width:100%;max-width:100%}
+@media(max-width:740px){
+  .college-hero-grid, .college-hero-grid .hero-search-row {grid-template-columns:minmax(0,1fr)}
+  .college-hero-copy {overflow-wrap:anywhere}
+  .college-hero-grid img {max-width:100%}
+}
+.school-entry-grades summary {cursor:pointer;padding:.75rem 0;font-weight:700}
+.school-entry-grades summary:focus-visible {outline:3px solid var(--purple);outline-offset:2px}
