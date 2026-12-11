@@ -31,10 +31,11 @@ COLUMNS = ["NAME", "STATE", "CITY", "STREET", "ZIP", "NMCNTY", "SCHOOLYEAR"]
 
 
 def read_query(layer, **params):
-    url = f"{SERVICE}/{layer}/FeatureServer/0/query?" + urlencode({"f": "json", **params})
+    url = f"{SERVICE}/{layer}/FeatureServer/0/query"
+    query = urlencode({"f": "json", **params}).encode("ascii")
     for attempt in range(5):
         try:
-            request = Request(url, headers={"User-Agent": "SchoolsInMyCity-NCES-Directory/1"})
+            request = Request(url, data=query, headers={"User-Agent": "SchoolsInMyCity-NCES-Directory/1"})
             with urlopen(request, timeout=90) as response:
                 result = json.load(response)
             if "error" in result:
@@ -42,7 +43,7 @@ def read_query(layer, **params):
             return result
         except HTTPError as exc:
             if exc.code != 429 and not 500 <= exc.code < 600:
-                raise
+                raise ValueError(f"NCES {layer} query {params.get('where', '')} returned HTTP {exc.code}") from exc
             if attempt == 4:
                 raise
         except (URLError, TimeoutError):
@@ -62,12 +63,13 @@ def fetch_schools(sector):
     ids = read_query(layer, where=where, returnIdsOnly="true")["objectIds"]
     if not ids or len(ids) != len(set(ids)):
         raise ValueError(f"Unexpected NCES object ID inventory for {sector}")
+    ids.sort()
     rows = []
     for start in range(0, len(ids), 250):
         batch = ids[start:start + 250]
         response = read_query(
             layer,
-            objectIds=",".join(map(str, batch)),
+            where=f"OBJECTID BETWEEN {batch[0]} AND {batch[-1]} AND {where}",
             outFields=",".join(["OBJECTID", id_field, *COLUMNS]),
             returnGeometry="false",
         )

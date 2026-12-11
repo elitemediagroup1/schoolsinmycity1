@@ -58,7 +58,7 @@ def _rows(source):
     header = data.splitlines()[0]
     reader = csv.DictReader(io.StringIO(data), delimiter="|" if "|" in header else "\t")
     reader.fieldnames = [name.strip() for name in reader.fieldnames]
-    required = {"USPS", "GEOID", "NAME", "INTPTLAT", "INTPTLONG"}
+    required = {"USPS", "GEOID", "NAME", "INTPTLAT", "INTPTLONG", "ALAND_SQMI", "LSAD"}
     if not required.issubset(reader.fieldnames):
         raise ValueError(f"Missing Gazetteer columns: {required.difference(reader.fieldnames)}")
     return reader
@@ -87,6 +87,7 @@ def load_cities(source=None):
             "slug": slugify(name), "geoid": geoid, "census_name": census_name,
             "aliases": sorted(set(aliases) - {name}),
             "latitude": float(row["INTPTLAT"]), "longitude": float(row["INTPTLONG"]),
+            "land_sqmi": float(row["ALAND_SQMI"]), "lsad": row["LSAD"].strip(),
             "source_url": PROFILE + "160XX00US" + geoid,
         })
     absent = set(STATES) - {row["state"] for row in cities}
@@ -96,6 +97,7 @@ def load_cities(source=None):
         "state": "NY", "state_slug": "new-york", "name": "Staten Island",
         "slug": "staten-island", "geoid": None, "census_name": "Staten Island borough",
         "aliases": ["Staten Island borough"], "latitude": None, "longitude": None,
+        "land_sqmi": None, "lsad": None,
         "source_url": PROFILE + "060XX00US3608570915",
     })
     counts = Counter((city["state"], city["slug"]) for city in cities)

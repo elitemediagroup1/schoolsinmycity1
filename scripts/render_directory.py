@@ -5,6 +5,7 @@ from k12_directory import render_schools
 from html import escape
 import hashlib
 import json
+import math
 from pathlib import Path
 import re
 import unicodedata
@@ -212,7 +213,43 @@ class Directory:
         write_xml('sitemap.xml','sitemapindex','sitemap',names)
 
 
-def local_page(writer, city, schools, colleges, state_label, editorial):
+def nearby_options(places, listings):
+    # Use Census reference points only; postal localities don't have a verified centroid.
+    buckets = defaultdict(list)
+    for place in places:
+        if place.get('latitude') is not None and listings.get(city_route(place)):
+            pos = (math.floor(place['latitude']), math.floor(place['longitude']))
+            buckets[pos].append(place)
+    nearby = {}
+    for place in places:
+        if place.get('latitude') is None:
+            continue
+        lat, lon = place['latitude'], place['longitude']
+        options = []
+        for y in range(math.floor(lat)-1, math.floor(lat)+2):
+            for x in range(math.floor(lon)-2, math.floor(lon)+3):
+                for candidate in buckets.get((y,x), []):
+                    if candidate['slug'] == place['slug']:
+                        continue
+                    # Used only to order reasonably close alternatives, never as travel mileage.
+                    delta = math.hypot(candidate['latitude']-lat,
+                                       (candidate['longitude']-lon)*math.cos(math.radians(lat)))
+                    if delta < 0.65:
+                        options.append((delta, candidate['slug'], candidate))
+        nearby[place['slug']] = [item[2] for item in sorted(options)[:3]]
+    return nearby
+
+
+def nearby_section(options, topic, community):
+    if not options:
+        return ''
+    title = 'Other communities with school listings' if topic == 'k12' else 'Other communities with college campuses'
+    return section(title, '<p>If you can travel beyond ' + escape(community) + ', compare these nearby communities. '
+                   'Check the trip from home and confirm enrollment options with the school.</p>'
+                   + links((city_route(city)+topic+'/', city['name']) for city in options))
+
+
+def local_page(writer, city, schools, colleges, state_label, editorial, nearby_schools, nearby_colleges):
     route = city_route(city)
     state_route = '/states/' + city['state_slug'] + '/'
     label = city_name(city)
@@ -243,14 +280,14 @@ def local_page(writer, city, schools, colleges, state_label, editorial):
         sources.append(f"{example['name'].title() if example['name'].isupper() else example['name']} is one place to start your comparison.")
     school_answer = ' '.join(sources) + ' Check your street address with the district before making enrollment plans.'
     writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
-                 [local_note(editorial), school_list(schools), geography, related], crumbs, bool(schools or editorial))
+                 [local_note(editorial), school_list(schools), nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial))
     if colleges:
         first = sorted(colleges, key=lambda r: r['name'])[0]['name']
         college_answer = f'{first} lists an address in {label}. Compare the local campus listing with the statewide directory when planning visits.'
     else:
         college_answer = f'The federal college inventory has no campus address matched to {label}. Browse the {state_label} directory to find other campuses.'
     writer.write(route+'colleges/', f'Colleges in {label}', college_answer,
-                 [college_list(colleges), section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])), geography, related], crumbs, bool(colleges))
+                 [college_list(colleges), section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])), nearby_section(nearby_colleges,'colleges',city['name']), geography, related], crumbs, bool(colleges))
     category_links = links((route + 'services/' + slug + '/', name) for slug, (name, _) in CATEGORIES.items())
     writer.write(route+'services/', f'Student services in {label}',
                  f'Find questions to ask about tutoring, after-school care and other student support in {city["name"]}.',
@@ -300,13 +337,30 @@ def render(args):
         writer.write('/services/'+state_slug+'/', name+' student service directory',
                      f'Choose a {name} community to find resources for your student.',
                      [city_sections['services']], crumbs, False)
+        nearby_schools = nearby_options(places, grouped['schools'])
+        nearby_colleges = nearby_options(places, grouped['colleges'])
         for city in places:
             local_page(writer, city, grouped['schools'][city_route(city)], grouped['colleges'][city_route(city)], name,
-                       capitals.get(state_slug+'/'+city['slug']))
+                       capitals.get(state_slug+'/'+city['slug']), nearby_schools.get(city['slug'], []),
+                       nearby_colleges.get(city['slug'], []))
     writer.write('/states/', 'Explore schools by state',
                  'Choose a state to find local K–12 schools, colleges and student services.',
                  [section('State education hubs',links(sorted(state_links,key=lambda item:item[1])))],
                  [('/','Home')], preserve=False)
+    for filename,topic,title in [('k12.html','k12','K–12 schools'),('college.html','college','Colleges'),('services.html','services','Student services')]:
+        source = args.output / filename
+        if not source.exists():
+            source = args.root / filename
+        html = source.read_text()
+        # A previously staged site may already contain this navigation.
+        html = re.sub(r'<!-- nationwide-directory -->.*?<!-- /nationwide-directory -->', '', html, flags=re.S)
+        block = section(title + ' by state', links((url+topic+'/', state)
+                        for url,state in sorted(state_links, key=lambda item:item[1])))
+        at = html.find('<button aria-label="Ask Rori"')
+        if at < 0:
+            at = html.index('<footer')
+        (args.output / filename).write_text(html[:at] + '<!-- nationwide-directory -->' + block
+                                            + '<!-- /nationwide-directory -->' + html[at:], encoding='utf-8')
     writer.finish_sitemap(colleges)
     print(f'Rendered {writer.count:,} directory pages for {len(states)} states.')
 

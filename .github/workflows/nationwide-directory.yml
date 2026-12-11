@@ -7,10 +7,10 @@ on:
       - '.github/workflows/nationwide-directory.yml'
       - 'scripts/cities.py'
       - 'scripts/colleges.py'
-      - 'scripts/k12_directory.py'
+      - 'scripts/k12*.py'
       - 'scripts/render_directory.py'
       - 'scripts/verify_directory.py'
-      - 'content/state-local.json'
+      - 'content/*-local.json'
 
 permissions:
   contents: read
