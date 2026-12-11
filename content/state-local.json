@@ -1,0 +1,302 @@
+{
+  "alabama": {
+    "heading": "Which Alabama school system should I select?",
+    "text": "Alabama’s report card asks for the year and school system before the school name. If a house listing names a nearby campus, ask the enrollment office which system serves the street address first. Then pull the report for the school your child could actually attend.",
+    "source_label": "Alabama school report card",
+    "source_url": "https://reportcard.alsde.edu/"
+  },
+  "alaska": {
+    "heading": "How can I see what changed between school years?",
+    "text": "Alaska keeps several years of its Report Card to the Public together. Pick one school year for your first comparison. If a number surprises you, open the preceding year and ask the school what changed for the students in that group.",
+    "source_label": "Alaska Report Card to the Public",
+    "source_url": "https://educ.state.ak.us/compass/report-card"
+  },
+  "arizona": {
+    "heading": "What kind of Arizona school am I looking at?",
+    "text": "Arizona’s report cards distinguish district schools, charters and career and technical education district sites. If a teen is interested in a technical program, ask whether they would spend the whole day there or travel from a home campus for particular classes.",
+    "source_label": "Arizona School Report Cards",
+    "source_url": "https://azreportcards.azed.gov/Home"
+  },
+  "arkansas": {
+    "heading": "What is behind an Arkansas school’s letter grade?",
+    "text": "Find the campus in My School Info and open its profile alongside its letter grade. Take one question from the profile to your visit, such as how a teacher notices when a child who usually does well starts falling behind.",
+    "source_label": "Arkansas My School Info",
+    "source_url": "https://myschoolinfo.arkansas.gov/"
+  },
+  "california": {
+    "heading": "Where do California schools explain their own results?",
+    "text": "Look up the campus’s School Accountability Report Card, often called its SARC. Local education agencies submit these reports to the state. Check the year on the report before asking the school which details still describe classrooms this fall.",
+    "source_label": "California SARC search",
+    "source_url": "https://www.sarconline.org/"
+  },
+  "colorado": {
+    "heading": "Where can I see Colorado school and district data together?",
+    "text": "SchoolView is Colorado’s entry point for exploring schools and districts. Start with the campus you would visit, then open its district to give the numbers context. Bring the campus name when you ask about a program offered somewhere in the district.",
+    "source_label": "Colorado SchoolView",
+    "source_url": "https://www.cde.state.co.us/schoolview/explore/welcome"
+  },
+  "connecticut": {
+    "heading": "What does EdSight tell me about my Connecticut town?",
+    "text": "Connecticut publishes school and district data through EdSight. Look up the building your child would enter as well as the district. For a move from elementary to middle school, repeat the search for the receiving school before planning tours.",
+    "source_label": "Connecticut EdSight",
+    "source_url": "https://www.edsight.ct.gov/"
+  },
+  "delaware": {
+    "heading": "Can I look up a Delaware charter by name?",
+    "text": "Delaware’s report card lets families type a charter, district or school name, or browse the full school list. Start with that list when a program uses a nickname. Copy the official name into your tour notes so you call the right campus.",
+    "source_label": "Delaware Report Card resources",
+    "source_url": "https://education.delaware.gov/?page_id=13168"
+  },
+  "florida": {
+    "heading": "How do I compare schools across Florida neighborhoods?",
+    "text": "Open Know Your Schools and choose the district and school, or use the map comparison. Keep the two campus names handy when you call the district about your address. A pin close to home still leaves a practical question about the morning bus ride.",
+    "source_label": "Florida Know Your Schools",
+    "source_url": "https://edudata.fldoe.org/"
+  },
+  "georgia": {
+    "heading": "How can I find a Georgia public school’s latest report?",
+    "text": "In Georgia School Grades, open Search and select the school or its district. The tool covers public elementary, middle and high schools. When a neighborhood feeds several campuses over time, save a separate report for each stage of your child’s school day.",
+    "source_label": "Georgia School Grades",
+    "source_url": "https://public.gosa.ga.gov/noauth/extensions/SchoolGrades-Georgia/SchoolGrades-Georgia.html"
+  },
+  "hawaii": {
+    "heading": "Which Hawaiʻi school report should I read first?",
+    "text": "Hawaiʻi’s education department points families to LEI Kukui for school report cards and also publishes School Status & Improvement Reports. Start with the report for the campus itself. Ask its office how the improvement work shows up in a typical week for your child’s grade.",
+    "source_label": "Hawaiʻi school reports",
+    "source_url": "https://hawaiipublicschools.org/data-reports/school-reports/"
+  },
+  "idaho": {
+    "heading": "Which measures tell me about my Idaho student’s next step?",
+    "text": "The Idaho Report Card brings together assessment, on-track and readiness measures. For a teenager, look at readiness alongside test results. Ask the counselor which classes or experiences a student arriving next term can still join.",
+    "source_label": "Idaho Report Card school search",
+    "source_url": "https://www.idahoreportcard.org/?lang=en"
+  },
+  "illinois": {
+    "heading": "Where can I hear from the principal in an Illinois school report?",
+    "text": "The Illinois Report Card includes highlights supplied by principals alongside data on students, educators and school environment. Pick a highlight that sounds right for your child and ask the school who participates and when the activity actually meets.",
+    "source_label": "Illinois Report Card",
+    "source_url": "https://www.illinois.gov/services/service.view-report-cards.html"
+  },
+  "indiana": {
+    "heading": "What does “corporation” mean in an Indiana school search?",
+    "text": "Indiana’s education data center groups reports under schools and school corporations, the district-level organizations. For a specific building, follow Indiana GPS to its school-level data. Use the corporation records when the question concerns several campuses.",
+    "source_label": "Indiana education data center",
+    "source_url": "https://www.in.gov/doe/it/data-center-and-reports/"
+  },
+  "iowa": {
+    "heading": "How do Iowa families find a public school’s performance profile?",
+    "text": "Iowa School Performance Profiles accepts a district or school name. Use the school name when comparing two buildings in the same district, then check that the profiles cover the same reporting year before comparing measures.",
+    "source_label": "Iowa School Performance Profiles",
+    "source_url": "https://www.iaschoolperformance.gov/"
+  },
+  "kansas": {
+    "heading": "What is a Kansas building report card?",
+    "text": "Kansas calls its school-level resource the Building Report Card. Choose the building your student would walk into. For an incoming kindergartner, use that information to frame a conversation about early reading and how the teacher will share progress with you.",
+    "source_label": "Kansas Building Report Card",
+    "source_url": "https://ksreportcard.ksde.gov/"
+  },
+  "kentucky": {
+    "heading": "When was my Kentucky school’s report published?",
+    "text": "Kentucky schools publish a School Report Card every year. Note the year beside anything you plan to ask about at an open house. That lets a principal explain changes since the report, including programs a new student could join now.",
+    "source_label": "Kentucky School Report Card",
+    "source_url": "https://www.education.ky.gov/AA/distsupp/Pages/SRC.aspx"
+  },
+  "louisiana": {
+    "heading": "Where do I find a Louisiana school’s own performance report?",
+    "text": "Louisiana publishes separate reports for the state, city or parish school systems, and individual schools. Choose the individual school for a campus visit. If your question concerns several campuses in the same parish, open the system report as well.",
+    "source_label": "Louisiana school performance reports",
+    "source_url": "https://doe.louisiana.gov/data-and-reports/performance-scores"
+  },
+  "maine": {
+    "heading": "Can I save a Maine school report to discuss later?",
+    "text": "Maine’s ESSA Dashboard includes instructions for exporting data and a fallback route to school report cards. Save the view for the school and year you are discussing. It makes a phone conversation much easier when both people have the same figures in front of them.",
+    "source_label": "Maine ESSA Dashboard",
+    "source_url": "https://www.maine.gov/doe/index.php/dashboard"
+  },
+  "maryland": {
+    "heading": "How can I distinguish Maryland schools with similar names?",
+    "text": "The Maryland Report Card accepts a school name or ID. If two names look alike, ask the office for the school ID and search again. Keep that identifier with the campus address when comparing listings or moving between school levels.",
+    "source_label": "Maryland Report Card",
+    "source_url": "https://reportcard.msde.maryland.gov/Main/Index"
+  },
+  "massachusetts": {
+    "heading": "Which Massachusetts report should I take to a school visit?",
+    "text": "Massachusetts issues annual report cards for both schools and districts. Search for the school name and bring its report to the tour. Save district-wide questions, such as how students move between buildings, for the central office.",
+    "source_label": "Massachusetts school and district report cards",
+    "source_url": "https://reportcards.doe.mass.edu/"
+  },
+  "michigan": {
+    "heading": "Where should a Michigan family check a claim about school performance?",
+    "text": "MI School Data is the state’s public education data portal. If a brochure quotes a figure, write down the school, year and measure and look for the matching record there. Ask the school to explain the figure in terms of the grade your child will enter.",
+    "source_label": "MI School Data",
+    "source_url": "https://www.michigan.gov/cepi/mischooldata"
+  },
+  "minnesota": {
+    "heading": "How do I find the right Minnesota school office?",
+    "text": "Minnesota’s Data Center gives families access to both education directories and the Minnesota Report Card. Use the directory when you need to reach an office. Open the report card when you want to discuss what the state records for that school.",
+    "source_label": "Minnesota education Data Center",
+    "source_url": "https://education.mn.gov/MDE/Data"
+  },
+  "mississippi": {
+    "heading": "What does the letter beside a Mississippi school mean?",
+    "text": "Mississippi Succeeds reports state accountability grades from A through F for schools and districts. Open the individual campus record before interpreting a letter on a listing. Ask which classroom changes the school has made since that reporting year.",
+    "source_label": "Mississippi Succeeds Report Card",
+    "source_url": "https://msrc.mdek12.org/"
+  },
+  "missouri": {
+    "heading": "Can I use a Missouri directory map to confirm a school boundary?",
+    "text": "Missouri’s School Directory says its maps are for reference and directs families to county authorities for official boundary information. If a move hinges on one street, check the exact address with the county before making plans around a particular building.",
+    "source_label": "Missouri School Directory",
+    "source_url": "https://dese.mo.gov/data-system-management/directory"
+  },
+  "montana": {
+    "heading": "Where can a family read Montana’s school report card?",
+    "text": "Montana publishes school report cards through its Office of Public Instruction and identifies its education data system as GEMS. Start from the public report card link. Bring the school name and a reporting year to a conversation about the numbers you see.",
+    "source_label": "Montana school report cards",
+    "source_url": "https://opi.mt.gov/Innovative-Learning/School-Improvement/Report-Card"
+  },
+  "nebraska": {
+    "heading": "How can I reach a particular Nebraska school employee?",
+    "text": "Nebraska’s Education Directory includes a school staff directory. Look up the building before contacting someone about enrollment or support. If you are planning a transition, ask that office who coordinates the move to the next grade or campus.",
+    "source_label": "Nebraska Education Directory",
+    "source_url": "https://www.education.ne.gov/dataservices/education-directory/"
+  },
+  "nevada": {
+    "heading": "How do I find a Nevada school’s official directory entry?",
+    "text": "Nevada posts its School Directory as a spreadsheet labeled by school year, alongside information about districts and charters. Open the edition for the year your child will attend and check the campus listing before arranging a visit.",
+    "source_label": "Nevada school and district information",
+    "source_url": "https://doe.nv.gov/school-and-district-information"
+  },
+  "new-hampshire": {
+    "heading": "Who do I call in a New Hampshire School Administrative Unit?",
+    "text": "New Hampshire’s iPlatform directory lists schools and School Administrative Units, commonly called SAUs, with administrator names and contact details. Find the school first for a building-level question. Keep the SAU contact handy if the issue spans several schools.",
+    "source_label": "New Hampshire iPlatform directory",
+    "source_url": "https://my.doe.nh.gov/iPlatform/Report/DataReportsSubCategory?reportSubCategoryId=8"
+  },
+  "new-jersey": {
+    "heading": "Can I start a New Jersey school search with a ZIP code?",
+    "text": "New Jersey’s School Performance Reports accept a ZIP code or county as well as a school or district name. Use the ZIP search to discover names while house hunting, then give the district the specific address to confirm which school would enroll your child.",
+    "source_label": "New Jersey School Performance Reports",
+    "source_url": "https://www.nj.gov/education/spr/"
+  },
+  "new-mexico": {
+    "heading": "Where does New Mexico bring its education data together?",
+    "text": "NM Vistas gathers New Mexico’s public education reports in one place. Take the campus name from your registration paperwork and use it when exploring the portal. If you are comparing programs, ask each office which outcomes cover students in that particular program.",
+    "source_label": "NM Vistas",
+    "source_url": "https://nmvistas.org/"
+  },
+  "new-york": {
+    "heading": "How do I look up a New York school report card?",
+    "text": "New York’s education data site offers school, district and statewide records. Use the individual school’s name for a campus comparison. In New York City, keep the school number and borough in your notes so a familiar name takes you to the intended school.",
+    "source_label": "NYSED education data",
+    "source_url": "https://data.nysed.gov/"
+  },
+  "north-carolina": {
+    "heading": "What should I bring to a North Carolina school tour?",
+    "text": "North Carolina’s Department of Public Instruction publishes both school and district report cards. Open the school report before a visit and choose one result you want explained. A question about how the staff supports new sixth graders can start a more specific conversation than asking how the district is doing overall.",
+    "source_label": "North Carolina School Report Cards",
+    "source_url": "https://www.dpi.nc.gov/data-reports/school-report-cards"
+  },
+  "north-dakota": {
+    "heading": "How do I find a North Dakota school without landing on the state summary?",
+    "text": "Insights of North Dakota offers separate starting points for a school, a district and state reports. Choose Find My School when you have a campus in mind. Switch to the district view if your question concerns several schools serving the same community.",
+    "source_label": "North Dakota Education Data Search",
+    "source_url": "https://insights.nd.gov/Education.aspx"
+  },
+  "ohio": {
+    "heading": "Where can I check what an Ohio report card measure means?",
+    "text": "Ohio publishes guides and technical documentation alongside its School Report Cards. If a measure is unfamiliar, open the guide before comparing two schools. Take the definition into your conversation and ask which part the school is working on this year.",
+    "source_label": "Ohio School Report Cards",
+    "source_url": "https://reportcard.education.ohio.gov/"
+  },
+  "oklahoma": {
+    "heading": "Can I browse Oklahoma schools when I know only the county?",
+    "text": "Oklahoma School Report Cards supports a county search as well as a school or district name. Start with the county to identify possible campuses. Once a school interests you, confirm its address and grade span before setting aside time to tour.",
+    "source_label": "Oklahoma School Report Cards",
+    "source_url": "https://oklaschools.com/"
+  },
+  "oregon": {
+    "heading": "How do I compare an Oregon school with its district?",
+    "text": "The Oregon Online Report Card lets you select a school year and shows school results alongside district and state results. Keep the year fixed as you move between views. Then ask the school about the group of students or grade most relevant to your child.",
+    "source_label": "Oregon Online Report Card",
+    "source_url": "https://www.ode.state.or.us/apps/OregonReportCard/"
+  },
+  "pennsylvania": {
+    "heading": "Where can I look for a Pennsylvania private school?",
+    "text": "Pennsylvania’s EdNA directory separates educational entities by type and includes a private and nonpublic section. Choose the category that fits the school you’re considering. Copy its official listing before contacting the office about admissions or a visit.",
+    "source_label": "Pennsylvania EdNA directory",
+    "source_url": "https://www.edna.pa.gov/Screens/wfSearchEntity.aspx"
+  },
+  "rhode-island": {
+    "heading": "Can I find Rhode Island schools by municipality?",
+    "text": "Rhode Island’s report card lets you choose a municipality on a map or type a school or local education agency name. The map is a handy starting point when you know the town better than the school names. Open the campus record before comparing results.",
+    "source_label": "Rhode Island RIDE Report Card",
+    "source_url": "https://reportcard.ride.ri.gov/default"
+  },
+  "south-carolina": {
+    "heading": "Where can I find a particular South Carolina campus report?",
+    "text": "South Carolina’s School Report Cards site offers an advanced search alongside its report viewer. Look up the campus you have in mind and keep its district name with the result. That helps when a neighbor recommends a similarly named school in another community.",
+    "source_label": "South Carolina School Report Cards",
+    "source_url": "https://screportcards.ed.sc.gov/"
+  },
+  "south-dakota": {
+    "heading": "How do I get to the South Dakota school finder?",
+    "text": "South Dakota’s report card guide points families to its School Finder. Start with the district if the school name is uncertain, then choose the building. Confirm the grade your child will attend when you call, particularly if siblings will enroll at different levels.",
+    "source_label": "South Dakota School Finder",
+    "source_url": "https://sdschools.sd.gov/"
+  },
+  "tennessee": {
+    "heading": "Where can I explore Tennessee school funding alongside performance?",
+    "text": "Tennessee’s State Report Card includes school and district performance information. Its 2024–25 edition also includes staff and funding information and a TISA calculator. Check the edition you have open before bringing funding figures to a conversation with the district.",
+    "source_label": "Tennessee State Report Card",
+    "source_url": "https://www.tn.gov/education/families/report-card.html.html"
+  },
+  "texas": {
+    "heading": "What is in a Texas campus report card?",
+    "text": "The Texas Education Agency combines accountability ratings, Texas Academic Performance Reports data and financial information in its School Report Card. Search for the campus by name. For a family comparing two high schools in one district, each campus deserves its own lookup.",
+    "source_label": "Texas Education Agency School Report Cards",
+    "source_url": "https://tea.texas.gov/school-and-district-leaders/accountability/academic-accountability/performance-reporting/school-report-cards"
+  },
+  "utah": {
+    "heading": "Which Utah report should I open for a school comparison?",
+    "text": "Start at the Utah State Board of Education’s School Report Card and look for the individual school. Write down the school year and grade before comparing results. Ask the principal how students entering that grade get extra help during the regular school day.",
+    "source_label": "Utah School Report Card",
+    "source_url": "https://secure-reportcard.schools.utah.gov/"
+  },
+  "vermont": {
+    "heading": "Why does a Vermont education search mention a supervisory union?",
+    "text": "Vermont’s Education Dashboard draws on information collected from school districts and supervisory unions. Check which organization a figure describes before applying it to a small school. Ask the building office who handles enrollment if your paperwork names a supervisory union.",
+    "source_label": "Vermont Education Dashboard",
+    "source_url": "https://education.vermont.gov/accountability-data/vermont-education-dashboard"
+  },
+  "virginia": {
+    "heading": "What can I learn about a Virginia high school beyond test scores?",
+    "text": "Virginia’s School Quality Profiles cover topics including program completion, safety, and college and career readiness. Open the high school’s profile and use one of those sections to plan a counselor conversation about the path your teenager wants to take.",
+    "source_label": "Virginia School Quality Profiles",
+    "source_url": "https://schoolquality.virginia.gov/"
+  },
+  "washington": {
+    "heading": "What if a Washington report card chart is difficult to read?",
+    "text": "Washington’s Office of Superintendent of Public Instruction flags accessibility limitations in some Report Card visualizations. When discussing a chart with the school, give the campus name, measure and year and ask for the underlying figures in a format you can use.",
+    "source_label": "Washington State Report Card",
+    "source_url": "https://reportcard.ospi.k12.wa.us/"
+  },
+  "west-virginia": {
+    "heading": "Where does West Virginia publish its county and school results?",
+    "text": "West Virginia points families to the Balanced Scorecard for county and school performance. Open the school result when your question concerns one building. The county view is a useful companion when you want to discuss support shared across campuses.",
+    "source_label": "West Virginia Accountability System",
+    "source_url": "https://wvde.us/data-school-improvement/accountability/west-virginia-accountability-system"
+  },
+  "wisconsin": {
+    "heading": "Which Wisconsin schools appear under the private-school tab?",
+    "text": "Wisconsin’s report card portal puts charter schools in the public search. Its private search covers schools in choice programs. Pick the appropriate tab first, then select the school year so you know which participation and results the report describes.",
+    "source_label": "Wisconsin DPI Report Card Portal",
+    "source_url": "https://apps6.dpi.wi.gov/reportcards/"
+  },
+  "wyoming": {
+    "heading": "How can I pull up a Wyoming school’s report?",
+    "text": "On Wyoming Measures Up, start with My School, choose a district, then select the school. Knowing the district helps if you’ve heard only a campus nickname. Save the school record before switching to a broader view of how the district is doing.",
+    "source_label": "Wyoming state report card",
+    "source_url": "https://edu.wyoming.gov/transparency/essa-state-report-card/"
+  }
+}

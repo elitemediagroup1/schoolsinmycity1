@@ -1,0 +1,150 @@
+"""Fetch the two NCES EDGE school directories and render location records.
+
+Run python3 scripts/k12_directory.py --output build-data/k12.json before
+building the site. City refers to the reported address locality. The NCES
+location surveys do not define attendance zones or offer admission guidance.
+"""
+
+import argparse
+from html import escape
+import json
+import os
+from pathlib import Path
+import re
+import tempfile
+import time
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode
+from urllib.request import Request, urlopen
+
+STATES = frozenset(
+    "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS "
+    "MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV "
+    "WI WY".split()
+)
+SERVICE = "https://services1.arcgis.com/Ua5sjt3LWTPigjyD/arcgis/rest/services"
+LAYERS = {
+    "Public": ("Public_School_Locations_Current", "NCESSCH", "ccd/schoolsearch/school_detail.asp"),
+    "Private": ("Private_School_Locations_Current", "PPIN", "surveys/pss/privateschoolsearch/school_detail.asp"),
+}
+COLUMNS = ["NAME", "STATE", "CITY", "STREET", "ZIP", "NMCNTY", "SCHOOLYEAR"]
+
+
+def read_query(layer, **params):
+    url = f"{SERVICE}/{layer}/FeatureServer/0/query?" + urlencode({"f": "json", **params})
+    for attempt in range(5):
+        try:
+            request = Request(url, headers={"User-Agent": "SchoolsInMyCity-NCES-Directory/1"})
+            with urlopen(request, timeout=90) as response:
+                result = json.load(response)
+            if "error" in result:
+                raise ValueError(f"NCES query failed for {layer}: {result['error']}")
+            return result
+        except HTTPError as exc:
+            if exc.code != 429 and not 500 <= exc.code < 600:
+                raise
+            if attempt == 4:
+                raise
+        except (URLError, TimeoutError):
+            if attempt == 4:
+                raise
+        time.sleep(2 ** attempt)
+
+
+def clean(attributes, field):
+    return str(attributes.get(field) or "").strip()
+
+
+def fetch_schools(sector):
+    layer, id_field, profile = LAYERS[sector]
+    states_sql = ",".join(f"'{state}'" for state in sorted(STATES))
+    where = f"STATE IN ({states_sql})"
+    ids = read_query(layer, where=where, returnIdsOnly="true")["objectIds"]
+    if not ids or len(ids) != len(set(ids)):
+        raise ValueError(f"Unexpected NCES object ID inventory for {sector}")
+    rows = []
+    for start in range(0, len(ids), 250):
+        batch = ids[start:start + 250]
+        response = read_query(
+            layer,
+            objectIds=",".join(map(str, batch)),
+            outFields=",".join(["OBJECTID", id_field, *COLUMNS]),
+            returnGeometry="false",
+        )
+        attributes = [item["attributes"] for item in response["features"]]
+        returned = [a["OBJECTID"] for a in attributes]
+        if len(returned) != len(batch) or set(returned) != set(batch):
+            raise ValueError(f"Incomplete NCES batch for {sector} at offset {start}")
+        for values in attributes:
+            identifier = clean(values, id_field)
+            row = {
+                "id": identifier,
+                "name": clean(values, "NAME"),
+                "sector": sector,
+                "state": clean(values, "STATE"),
+                "city": clean(values, "CITY"),
+                "street": clean(values, "STREET"),
+                "zip": clean(values, "ZIP"),
+                "county": clean(values, "NMCNTY"),
+                "year": clean(values, "SCHOOLYEAR"),
+                "url": f"https://nces.ed.gov/{profile}?" + urlencode({"ID": identifier}),
+            }
+            if not re.fullmatch(r"[a-zA-Z0-9]+", identifier) or not row["name"] or not row["year"]:
+                raise ValueError(f"Incomplete NCES {sector} record, object {values['OBJECTID']}")
+            rows.append(row)
+    if {row["state"] for row in rows} != STATES:
+        raise ValueError(f"Missing or unexpected states in {sector} directory")
+    if len({row["id"] for row in rows}) != len(rows):
+        raise ValueError(f"Duplicate school identifiers in {sector} directory")
+    return rows
+
+
+def render_schools(rows):
+    """Render supplied NCES records in a crawlable list; caller groups by location."""
+    if not rows:
+        return ""
+    cards = []
+    for row in sorted(rows, key=lambda r: (r["name"].casefold(), r["sector"], r["id"])):
+        profile = escape(row["url"], quote=True)
+        address = ", ".join(filter(None, [
+            row["street"], row["city"], " ".join(filter(None, [row["state"], row["zip"]])),
+        ]))
+        cards.append(
+            f'<li><h3><a href="{profile}">{escape(row["name"])}</a></h3>'
+            f'<p>{escape(address)}</p><p>{escape(row["sector"])} school'
+            f' · NCES {escape(row["year"])}</p></li>'
+        )
+    return (
+        '<section aria-label="School directory"><h2>Schools listed at local addresses</h2>'
+        '<p>These addresses come from the National Center for Education Statistics. '
+        'Check public school assignment with the district for your home address.</p>'
+        '<ul class="school-results">' + "".join(cards) + '</ul></section>'
+    )
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, required=True)
+    output = parser.parse_args().output
+    schools = []
+    for sector in LAYERS:
+        schools.extend(fetch_schools(sector))
+    schools.sort(key=lambda r: (r["state"], r["city"], r["name"], r["sector"], r["id"]))
+    output.parent.mkdir(parents=True, exist_ok=True)
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w", encoding="utf-8", dir=output.parent, delete=False
+        ) as handle:
+            temporary = Path(handle.name)
+            json.dump(schools, handle, ensure_ascii=False, separators=(",", ":"))
+            handle.write("\n")
+        os.replace(temporary, output)
+    finally:
+        if temporary:
+            temporary.unlink(missing_ok=True)
+    print(f"Saved {len(schools):,} NCES school records from {len(STATES)} states.")
+
+
+if __name__ == "__main__":
+    main()

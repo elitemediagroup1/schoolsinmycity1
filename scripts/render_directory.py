@@ -1,0 +1,318 @@
+"""Render the nationwide directory against the existing static site's templates."""
+import argparse
+from collections import Counter, defaultdict
+from k12_directory import render_schools
+from html import escape
+import hashlib
+import json
+from pathlib import Path
+import re
+import unicodedata
+from urllib.parse import urlsplit
+import xml.etree.ElementTree as ET
+
+BASE = "https://schoolsinmycity.com"
+CATEGORIES = {
+    "tutoring": ("Tutoring and academic support", "Bring a recent assignment and ask how the tutor would work through the part your child found difficult."),
+    "iep-504-support": ("IEP and 504 support", "Ask your school for the name of the person who coordinates support meetings. Gather the current plan and one example of what happens during the school day."),
+    "therapy-wellness": ("Therapy, speech and occupational therapy", "Ask who coordinates school-based support and whether an outside provider can communicate with that person with your permission."),
+    "after-school-enrichment": ("After-school programs", "Start with dismissal time. Ask which campuses the program serves, who handles pickup, and what happens on early-release days."),
+    "college-career-planning": ("College and career planning", "Bring a transcript and a short list of interests. Ask what your student can try this semester before choosing a program."),
+    "transportation-wraparound-help": ("Transportation and wraparound help", "Give the transportation office the exact address, campus and dismissal time. Ask separately about the ride home from afternoon activities."),
+}
+SECTIONS = {"k12": "K–12 schools", "colleges": "Colleges", "services": "Student services"}
+SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
+SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+
+
+def read_json(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def ascii_words(value):
+    decomposed = unicodedata.normalize("NFKD", str(value or "")).casefold()
+    return re.findall(r"[a-z0-9]+", decomposed.encode("ascii", "ignore").decode())
+
+
+def key(value):
+    return " ".join(ascii_words(value))
+
+
+def safe_url(url):
+    url = str(url or "")
+    return url if urlsplit(url).scheme in {"http", "https"} and urlsplit(url).netloc else ""
+
+
+def link(url, label):
+    return f'<a href="{escape(url, quote=True)}">{escape(str(label))}</a>'
+
+
+def section(title, body):
+    return f'<section><div class="wrap"><h2>{escape(title)}</h2>{body}</div></section>'
+
+
+def links(items):
+    return '<ul>' + ''.join('<li>' + link(url, name) + '</li>' for url, name in items) + '</ul>'
+
+
+def city_route(city):
+    return f"/states/{city['state_slug']}/cities/{city['slug']}/"
+
+
+def city_name(city):
+    return city['name'] + ', ' + city['state']
+
+
+def make_localities(cities, schools, colleges):
+    by_state = defaultdict(list)
+    by_name = defaultdict(set)
+    routes = {}
+    for city in cities:
+        if not SLUG.fullmatch(city['state_slug']) or not SLUG.fullmatch(city['slug']):
+            raise ValueError(f"Invalid place route for {city['name']}")
+        route = city_route(city)
+        if route in routes:
+            raise ValueError(f"Duplicate place route {route}")
+        routes[route] = city
+        by_state[city['state']].append(city)
+        for label in [city['name'], *city.get('aliases', [])]:
+            if key(label):
+                by_name[city['state'], key(label)].add(route)
+
+    grouped = {'schools': defaultdict(list), 'colleges': defaultdict(list)}
+    unmatched = {'schools': defaultdict(list), 'colleges': defaultdict(list)}
+    for kind, records, state_field in [('schools', schools, 'state'), ('colleges', colleges, 'stateCode')]:
+        for row in records:
+            state, name = row[state_field], str(row.get('city') or '').strip()
+            if state not in by_state:
+                continue
+            matches = by_name[state, key(name)]
+            if not matches and key(name):
+                seed = by_state[state][0]
+                slug = '-'.join(ascii_words(name))
+                place = dict(name=name.title() if name.isupper() else name, slug=slug, state=state,
+                             state_slug=seed['state_slug'], postal=True)
+                if city_route(place) in routes:
+                    suffix = hashlib.sha256((state + key(name)).encode()).hexdigest()[:8]
+                    place['slug'] += '-postal-' + suffix
+                route = city_route(place)
+                routes[route] = place
+                by_state[state].append(place)
+                matches.add(route)
+            if len(matches) == 1:
+                grouped[kind][next(iter(matches))].append(row)
+            else:
+                unmatched[kind][state].append(row)
+    return by_state, grouped, unmatched
+
+
+def local_note(note):
+    if not note:
+        return ''
+    return section(note['heading'], '<p>' + escape(note['text']) + '</p><p>'
+                   + link(note['source_url'], note['source_label']) + '</p>')
+
+
+def school_list(rows):
+    if not rows:
+        return ''
+    return '<div class="wrap">' + render_schools(rows) + '</div>'
+
+
+def college_list(rows):
+    return section('Colleges listed at local addresses', links(
+        ('/' + row['path'].lstrip('/').removesuffix('index.html'), row['name'])
+        for row in sorted(rows, key=lambda r: r['name'].casefold()))) if rows else ''
+
+
+def state_name(slug):
+    return ' '.join(part.capitalize() for part in slug.split('-'))
+
+
+class Directory:
+    def __init__(self, root, output):
+        self.root, self.output = root, output
+        self.sitemap = set()
+        self.excluded = set()
+        template = (root / 'states/index.html').read_text()
+        self.header = self.chrome(template, '<header>', '</header>')
+        self.footer = self.chrome(template, '<button aria-label="Ask Rori"', '</body>')
+        self.count = 0
+
+    @staticmethod
+    def chrome(template, start, end):
+        result = template[template.index(start):template.index(end, template.index(start)) + len(end)]
+        return re.sub(r'(href|src)="\.\./', r'\1="/', result)
+
+    def write(self, route, title, answer, parts, crumbs, indexed=True, preserve=True):
+        relative = route.strip('/') + '/index.html'
+        path = self.output / relative
+        original = self.root / relative
+        page_title = title + ' | Schools In My City'
+        canonical = BASE + route
+        body = ''.join(parts)
+        if preserve and original.is_file():
+            content = original.read_text()
+            # Replace the import-ready dummy school search when real records exist.
+            if 'class="school-results"' in body:
+                content = re.sub(r'<aside class="k12-search-card" data-school-directory=""[^>]*>.*?</aside>', '', content, flags=re.S)
+            needle = '<button aria-label="Ask Rori"'
+            at = content.find(needle)
+            if at < 0:
+                at = content.index('<footer')
+            content = content[:at] + body + content[at:]
+            indexed = not re.search(r'<meta\b[^>]*noindex[^>]*>', content, re.I)
+        else:
+            meta = 'index,follow' if indexed else 'noindex,follow'
+            trail = ' › '.join(link(url, label) for url, label in crumbs)
+            elements = [{'@type': 'ListItem', 'position': i, 'name': label, 'item': BASE + url}
+                        for i, (url, label) in enumerate([*crumbs, (route, title)], 1)]
+            schema = {'@context':'https://schema.org','@graph':[
+                {'@type':'CollectionPage','name':title,'description':answer,'url':canonical},
+                {'@type':'BreadcrumbList','itemListElement':elements}]}
+            schema_json = json.dumps(schema, ensure_ascii=False).replace('<', r'\u003c')
+            e_title, e_answer = escape(page_title), escape(answer)
+            content = f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e_title}</title><meta name="description" content="{e_answer}"><link rel="canonical" href="{canonical}">
+<meta name="robots" content="{meta}"><meta property="og:title" content="{e_title}"><meta property="og:description" content="{e_answer}">
+<meta property="og:url" content="{canonical}"><meta property="og:type" content="website"><link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{schema_json}</script></head><body>{self.header}<main><section class="hero"><div class="wrap">
+<nav aria-label="Breadcrumb">{trail}</nav><h1>{escape(title)}</h1><p class="lede">{e_answer}</p></div></section>{body}</main>{self.footer}</html>'''
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding='utf-8')
+        (self.sitemap if indexed else self.excluded).add(canonical)
+        self.count += 1
+
+    def finish_sitemap(self, colleges):
+        def import_map(path):
+            document = ET.parse(path).getroot()
+            for node in document.findall(f'.//{{{SITEMAP_NS}}}loc'):
+                if document.tag.endswith('sitemapindex'):
+                    import_map(self.root / urlsplit(node.text).path.lstrip('/'))
+                else:
+                    self.sitemap.add(node.text)
+        import_map(self.root / 'sitemap.xml')
+        self.sitemap.update(BASE+'/colleges/'+state+'/' for state in {row['stateSlug'] for row in colleges})
+        self.sitemap.update(BASE + '/' + row['path'].lstrip('/').removesuffix('index.html') for row in colleges)
+        locations = sorted(self.sitemap - self.excluded)
+        def write_xml(name, tag, child, values):
+            document = ET.Element(tag, xmlns=SITEMAP_NS)
+            for value in values:
+                ET.SubElement(ET.SubElement(document, child), 'loc').text = value
+            ET.ElementTree(document).write(self.output / name, encoding='utf-8', xml_declaration=True)
+        if len(locations) <= 45000:
+            write_xml('sitemap.xml','urlset','url',locations)
+            return
+        names = []
+        for start in range(0, len(locations), 45000):
+            filename = f'sitemap-directory-{start // 45000 + 1}.xml'
+            write_xml(filename, 'urlset', 'url', locations[start:start+45000])
+            names.append(BASE + '/' + filename)
+        write_xml('sitemap.xml','sitemapindex','sitemap',names)
+
+
+def local_page(writer, city, schools, colleges, state_label, editorial):
+    route = city_route(city)
+    state_route = '/states/' + city['state_slug'] + '/'
+    label = city_name(city)
+    crumbs = [('/states/', 'States'), (state_route, state_label)]
+    related = section('Explore ' + city['name'], links((route + slug + '/', title) for slug, title in SECTIONS.items()))
+    sources = []
+    if schools:
+        types = Counter(row['sector'] for row in schools)
+        detail = ' and '.join(f'{n:,} {sector.lower()}' for sector, n in sorted(types.items()))
+        sources.append(f'The national school directories list {detail} school records with a {city["name"]} address.')
+    else:
+        sources.append(f'The source directories returned no K–12 school addresses matched to {city["name"]}, {city["state"]}.')
+    place_source = safe_url(city.get('source_url'))
+    geography = ''
+    if place_source:
+        geography = section('Which place does this guide cover?',
+                            '<p>For the official geographic boundary, see ' + link(place_source, city.get('census_name') or label)
+                            + ' in the U.S. Census Bureau directory. A school mailing address can cover a different area from its attendance zone.</p>')
+    elif city.get('postal'):
+        geography = section('How to read these addresses',
+                            '<p>' + escape(city['name']) + ' is the locality recorded in the school or college mailing address. Ask the district which campus serves your street.</p>')
+    county_names = sorted({row['county'].title() for row in schools if row.get('county')})
+    zip_codes = sorted({row['zip'] for row in schools if row.get('zip')})
+    if len(zip_codes) > 1:
+        sources.append(f"The addresses span {len(zip_codes)} ZIP codes, including {zip_codes[0]} and {zip_codes[-1]}.")
+    elif county_names and schools:
+        example = sorted(schools, key=lambda r: r['name'])[0]
+        sources.append(f"{example['name'].title() if example['name'].isupper() else example['name']} is one place to start your comparison.")
+    school_answer = ' '.join(sources) + ' Check your street address with the district before making enrollment plans.'
+    writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
+                 [local_note(editorial), school_list(schools), geography, related], crumbs, bool(schools or editorial))
+    if colleges:
+        first = sorted(colleges, key=lambda r: r['name'])[0]['name']
+        college_answer = f'{first} lists an address in {label}. Compare the local campus listing with the statewide directory when planning visits.'
+    else:
+        college_answer = f'The federal college inventory has no campus address matched to {label}. Browse the {state_label} directory to find other campuses.'
+    writer.write(route+'colleges/', f'Colleges in {label}', college_answer,
+                 [college_list(colleges), section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])), geography, related], crumbs, bool(colleges))
+    category_links = links((route + 'services/' + slug + '/', name) for slug, (name, _) in CATEGORIES.items())
+    writer.write(route+'services/', f'Student services in {label}',
+                 f'Find questions to ask about tutoring, after-school care and other student support in {city["name"]}.',
+                 [section('Choose the support you need',category_links), related], crumbs, False)
+    for slug,(name,guide) in CATEGORIES.items():
+        writer.write(route+'services/'+slug+'/', name+' in '+label, guide,
+                     [section('Where to start',links([(route+'k12/','Find a school in '+city['name']),('/services/'+slug+'/',name+' guide')])),related],
+                     [*crumbs,(route+'services/','Student services in '+city['name'])],False)
+
+
+def render(args):
+    writer = Directory(args.root, args.output)
+    cities, schools, colleges = (read_json(path) for path in (args.cities, args.schools, args.colleges))
+    notes = read_json(args.root / 'content/state-local.json')
+    capital_file = args.root / 'content/capital-local.json'
+    capitals = read_json(capital_file) if capital_file.is_file() else {}
+    states, grouped, unmatched = make_localities(cities, schools, colleges)
+    state_links = []
+    for code, places in sorted(states.items()):
+        state_slug = places[0]['state_slug']
+        name = state_name(state_slug)
+        route = '/states/' + state_slug + '/'
+        state_links.append((route, name))
+        places.sort(key=lambda p: (p['name'].casefold(), p['slug']))
+        crumbs = [('/states/', 'States')]
+        note = local_note(notes.get(state_slug))
+        state_colleges = [row for row in colleges if row['stateCode'] == code]
+        city_sections = {}
+        for topic in SECTIONS:
+            city_sections[topic] = section('Browse by city or mailing locality', links(
+                (city_route(city) + topic + '/', city['name']) for city in places))
+        topic_links = section('Find your directory', links((route + topic + '/', title)
+                              for topic,title in [('k12','K–12 schools'),('college','Colleges'),('services','Student services')]))
+        writer.write(route, name+' schools, colleges and student services',
+                     f'Browse school addresses, college campuses and family support guides across {len(places):,} communities in {name}.',
+                     [note, topic_links, city_sections['k12']], crumbs)
+        for topic,title in [('k12','K–12 schools'),('college','Colleges'),('services','Student services')]:
+            city_topic = 'colleges' if topic == 'college' else topic
+            extra = ''
+            if topic == 'college':
+                extra = section('State college directory',links([('/colleges/'+state_slug+'/',name+' college profiles')])) + college_list(state_colleges)
+            elif topic == 'k12':
+                extra = school_list(unmatched['schools'][code])
+            writer.write(route + topic + '/', title + ' in ' + name,
+                         f'Browse {title.lower()} by local address in {name}.',
+                         [note if topic == 'k12' else '', extra, city_sections[city_topic]], [*crumbs, (route, name)])
+        writer.write('/services/'+state_slug+'/', name+' student service directory',
+                     f'Choose a {name} community to find resources for your student.',
+                     [city_sections['services']], crumbs, False)
+        for city in places:
+            local_page(writer, city, grouped['schools'][city_route(city)], grouped['colleges'][city_route(city)], name,
+                       capitals.get(state_slug+'/'+city['slug']))
+    writer.write('/states/', 'Explore schools by state',
+                 'Choose a state to find local K–12 schools, colleges and student services.',
+                 [section('State education hubs',links(sorted(state_links,key=lambda item:item[1])))],
+                 [('/','Home')], preserve=False)
+    writer.finish_sitemap(colleges)
+    print(f'Rendered {writer.count:,} directory pages for {len(states)} states.')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    for flag in ('root','output','cities','schools','colleges'):
+        parser.add_argument('--'+flag, required=True, type=Path)
+    render(parser.parse_args())

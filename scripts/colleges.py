@@ -1,0 +1,245 @@
+"""Build Schools In My City's degree-granting institution directory from NCES HD2024.
+
+Run with --archive HD2024.zip --root SOURCE --out STAGED_SITE. The output site
+must already contain the existing static site. The inventory is pegged to the
+2024–25 IPEDS directory; an open status is always attributed to that vintage.
+"""
+import argparse
+import csv
+import html
+import io
+import json
+import re
+import unicodedata
+import zipfile
+from collections import defaultdict
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ORIGIN = "https://schoolsinmycity.com"
+DIRECTORY = "https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?gotoReportId=7&amp;year=2024"
+STATES = dict(line.split(":", 1) for line in (
+    "AL:Alabama|AK:Alaska|AZ:Arizona|AR:Arkansas|CA:California|CO:Colorado|CT:Connecticut|DE:Delaware|FL:Florida|GA:Georgia|HI:Hawaii|ID:Idaho|IL:Illinois|IN:Indiana|IA:Iowa|KS:Kansas|KY:Kentucky|LA:Louisiana|ME:Maine|MD:Maryland|MA:Massachusetts|MI:Michigan|MN:Minnesota|MS:Mississippi|MO:Missouri|MT:Montana|NE:Nebraska|NV:Nevada|NH:New Hampshire|NJ:New Jersey|NM:New Mexico|NY:New York|NC:North Carolina|ND:North Dakota|OH:Ohio|OK:Oklahoma|OR:Oregon|PA:Pennsylvania|RI:Rhode Island|SC:South Carolina|SD:South Dakota|TN:Tennessee|TX:Texas|UT:Utah|VT:Vermont|VA:Virginia|WA:Washington|WV:West Virginia|WI:Wisconsin|WY:Wyoming"
+).split("|"))
+# Existing editorial names whose canonical NCES campus names or namesakes differ.
+LEGACY_IDS = {
+    "Baruch College": "190512", "Brooklyn College": "190549",
+    "College of Mount Saint Vincent": "193399", "Cooper Union": "190372",
+    "CUNY College of Staten Island": "190558", "Hobart and William Smith Colleges": "191630",
+    "Manhattan College": "192703", "Marist College": "192819", "St. John's University": "195809",
+    "SUNY Albany": "196060", "SUNY Empire State University": "196264",
+    "SUNY Environmental Science and Forestry": "196103", "SUNY Fredonia": "196158",
+    "SUNY New Paltz": "196176", "SUNY Purchase College": "196219",
+    "College of Saint Elizabeth": "186618", "Fairleigh Dickinson University": "184603",
+    "William Paterson University": "187444", "Rowan College of South Jersey": "184791",
+    "Union College of Union County, NJ": "187198", "Embry-Riddle Aeronautical University": "133553",
+    "Florida A&M University": "133650", "Keiser University": "135081",
+    "St. Johns River State College": "137281", "Berkeley College": "183789",
+}
+CONTROL = {"1": "public", "2": "private nonprofit", "3": "private for-profit"}
+LEVEL = {"1": "four-year or above", "2": "at least two but fewer than four years", "3": "fewer than two years"}
+LOCALES = {
+    "11":"large city","12":"midsize city","13":"small city",
+    "21":"suburb of a large city","22":"suburb of a midsize city","23":"suburb of a small city",
+    "31":"fringe town","32":"distant town","33":"remote town",
+    "41":"fringe rural area","42":"distant rural area","43":"remote rural area",
+}
+SIZE = {"1":"under 1,000", "2":"1,000 to 4,999", "3":"5,000 to 9,999",
+        "4":"10,000 to 19,999", "5":"20,000 or more"}
+RESOURCES = {"website":"WEBADDR","admissions":"ADMINURL","aid":"FAIDURL","calculator":"NPRICURL","access":"DISAURL"}
+LABELS = {"website":"Institution website","admissions":"Admissions","aid":"Financial aid",
+          "calculator":"Net price calculator","access":"Accessibility services"}
+
+def slug(value):
+    text = unicodedata.normalize("NFKD", value.replace("&", " and ")).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+def external(value):
+    value = value.strip()
+    if not value or any(ord(c) < 32 for c in value):
+        return ""
+    if "://" not in value:
+        value = "https://" + value
+    try:
+        parts = urlsplit(value)
+        if parts.scheme in {"http", "https"} and parts.hostname and "." in parts.hostname and not parts.username:
+            return value.replace(" ", "%20")
+    except ValueError:
+        pass
+    return ""
+
+def load_rows(archive):
+    path = Path(archive)
+    if path.suffix.lower() == ".zip":
+        with zipfile.ZipFile(path) as data:
+            files = [n for n in data.namelist() if Path(n).name.lower() == "hd2024.csv"]
+            if len(files) != 1:
+                raise ValueError("Expected exactly one hd2024.csv in NCES archive")
+            raw = data.read(files[0])
+    else:
+        raw = path.read_bytes()
+    try:
+        text = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        text = raw.decode("cp1252")
+    reader = csv.DictReader(io.StringIO(text))
+    required = {"UNITID","INSTNM","STABBR","CITY","ADDR","ZIP","COUNTYNM","CONTROL","DEGGRANT",
+                "CYACTIVE","OPENPUBL","ICLEVEL","INSTSIZE","LOCALE","IALIAS",*RESOURCES.values()}
+    if missing := required.difference(reader.fieldnames or ()):
+        raise ValueError(f"Missing HD2024 columns: {sorted(missing)}")
+    return [r for r in reader if r["STABBR"] in STATES and r["DEGGRANT"] == r["OPENPUBL"] == r["CYACTIVE"] == "1"]
+
+def import_directory(archive, existing=()):
+    rows = sorted(load_rows(archive), key=lambda r: r["UNITID"])
+    aliases = defaultdict(set)
+    for r in rows:
+        for name in [r["INSTNM"], *r["IALIAS"].split(";")]:
+            if name.strip():
+                aliases[(STATES[r["STABBR"]], slug(name.strip()))].add(r["UNITID"])
+    reserved = {r["path"] for r in existing}
+    preserved = {}
+    for old in existing:
+        key = (old["state"], slug(old["name"]))
+        ids = aliases.get(key, set())
+        if len(ids) == 1:
+            unitid = next(iter(ids))
+        else:
+            unitid = LEGACY_IDS.get(old["name"])
+        if unitid:
+            if unitid in preserved:
+                raise ValueError(f"Multiple legacy profiles mapped to {unitid}")
+            preserved[unitid] = old["path"]
+    records = []
+    seen = set()
+    for r in rows:
+        code, unitid, name = r["STABBR"], r["UNITID"], r["INSTNM"].strip()
+        if not re.fullmatch(r"[0-9]+", unitid) or unitid in seen or not name:
+            raise ValueError(f"Invalid institution identifier or name: {unitid}")
+        seen.add(unitid)
+        state = STATES[code]
+        state_slug = slug(state)
+        base = f"colleges/{state_slug}/{slug(name)}"
+        path = preserved.get(unitid)
+        if not path:
+            path = f"{base}/index.html"
+            if path in reserved:
+                path = f"{base}-{unitid}/index.html"
+            if path in reserved:
+                raise ValueError(f"Duplicate college route: {path}")
+        if not path.startswith(f"colleges/{state_slug}/"):
+            raise ValueError(f"Legacy match belongs to different state: {unitid}")
+        reserved.add(path)
+        records.append({
+            "unitid":unitid, "name":name, "city":r["CITY"].strip(), "state":state, "stateCode":code,
+            "stateSlug":state_slug, "path":path, "canonical":ORIGIN + "/" + path.removesuffix("index.html"),
+            "source":"https://nces.ed.gov/collegenavigator/?id=" + unitid, "vintage":"IPEDS HD2024 (2024–25)",
+            "street":r["ADDR"].strip(),"zip":r["ZIP"].strip(),"county":r["COUNTYNM"].strip(),
+            "control":CONTROL.get(r["CONTROL"],""),"level":LEVEL.get(r["ICLEVEL"],""),
+            "setting":LOCALES.get(r["LOCALE"],""),"size":SIZE.get(r["INSTSIZE"],""),
+            "resources":{k:url for k,col in RESOURCES.items() if (url := external(r[col]))},
+        })
+    return sorted(records, key=lambda r:(r["state"],r["city"].casefold(),r["name"].casefold(),r["unitid"]))
+
+esc = html.escape
+
+def link(url, label):
+    return f'<a href="{esc(url)}">{esc(label)}</a>'
+
+def metadata(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj,ensure_ascii=False).replace("<","\\u003c") + '</script>'
+
+def page(title, description, canonical, content, schema=""):
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)} | Schools In My City</title><meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{esc(canonical)}"><meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}">
+<link rel="stylesheet" href="/assets/styles.css">{schema}</head><body class="school-hub-page premium-school-hub">
+<header><div class="wrap nav"><a class="brand" href="/index.html"><img src="/assets/schools-logo-transparent.png" alt="Schools In My City"></a><button class="menu-btn" onclick="document.body.classList.toggle('nav-open')">Menu</button><nav><a href="/k12.html">K–12</a><a href="/college.html">College</a><a href="/services.html">Services</a><a href="/states/index.html">States</a><a href="/guides.html">Guides</a><a class="btn" href="/blueprint.html">My Student Blueprint</a></nav></div></header>
+<main class="wrap">{content}</main><footer><div class="wrap"><a href="/editorial-standards.html">Editorial standards</a> · <a href="/contact.html">Contact</a></div></footer></body></html>'''
+
+def render_profile(r):
+    name, city, state, code = (r[k] for k in ("name","city","state","stateCode"))
+    address = ", ".join(x for x in (r["street"], city, (code+" "+r["zip"]).strip()) if x)
+    state_url = "/colleges/"+r["stateSlug"]+"/"
+    intro = f'{name} is in {city}, {state}.'
+    if r["control"]:
+        intro = f'{name} is a {r["control"]} institution in {city}, {state}.'
+    description = intro + " Find its reported address and official planning resources."
+    schema = {"@context":"https://schema.org","@type":"CollegeOrUniversity","name":name,
+              "url":r["canonical"],"address":{"@type":"PostalAddress","addressLocality":city,
+              "addressRegion":code,"addressCountry":"US"}}
+    if r["street"]:
+        schema["address"]["streetAddress"] = r["street"]
+    if r["zip"]:
+        schema["address"]["postalCode"] = r["zip"]
+    if "website" in r["resources"]:
+        schema["sameAs"] = r["resources"]["website"]
+    body = f'<nav class="breadcrumb" aria-label="Breadcrumb">{link("/college.html","College")} / {link(state_url,state)} / {esc(name)}</nav><h1>{esc(name)}</h1><p class="advisor-lede">{esc(intro)}</p>'
+    body += f'<section><h2>Where is {esc(name)}?</h2><p>The address listed in the 2024–25 federal directory is <strong>{esc(address)}</strong>.'
+    if r["county"]:
+        body += f' The directory places it in {esc(r["county"])}.'
+    body += ' For a visit, confirm your building and entrance with the school before using this address for directions.</p></section>'
+    facts = {"Institution type":r["control"],"Institution level":r["level"],"Campus setting":r["setting"],
+             "Reported student population":r["size"]}
+    body += '<section><h2>Campus at a glance</h2><dl>' + ''.join(
+        f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k,v in facts.items() if v) + '</dl></section>'
+    body += '<section><h2>Plan your next step</h2><ul>'
+    for k,url in r["resources"].items():
+        body += f'<li>{link(url,LABELS[k])}</li>'
+    body += f'<li>{link(r["source"],"NCES College Navigator profile")}</li></ul></section>'
+    body += f'<p>Source: <a href="{DIRECTORY}">NCES IPEDS 2024–25 institutional directory</a>, institution {esc(r["unitid"])}. Confirm current programs and deadlines directly with the institution.</p>'
+    return page(name+" in "+city+", "+code,description,r["canonical"],body,metadata(schema))
+
+def directory_section(state, records):
+    by_city = defaultdict(list)
+    for r in records:
+        by_city[r["city"]].append(r)
+    body = f'<section class="wrap" id="ipeds-institutions"><h2>Degree-granting institutions in {esc(state)} by city</h2><p>The 2024–25 NCES directory lists {len(records):,} degree-granting institutions open to the public in {esc(state)}.</p>'
+    for city,group in by_city.items():
+        body += '<h3>'+esc(city)+'</h3><ul>'
+        body += ''.join('<li>'+link("/"+r["path"].removesuffix("index.html"),r["name"])+'</li>' for r in group)
+        body += '</ul>'
+    return body+'</section>'
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--archive",type=Path,required=True)
+    parser.add_argument("--root",type=Path,required=True)
+    parser.add_argument("--out",type=Path,required=True)
+    args = parser.parse_args()
+    existing = json.loads((args.root/"content/college_inventory_three_state.json").read_text())
+    records = import_directory(args.archive, existing)
+    if {r["stateCode"] for r in records} != set(STATES):
+        raise ValueError("Incomplete state coverage in IPEDS directory")
+    groups = defaultdict(list)
+    for r in records:
+        p = args.out/r["path"]
+        p.parent.mkdir(parents=True,exist_ok=True)
+        if not (args.root/r["path"]).exists():
+            p.write_text(render_profile(r),encoding="utf-8")
+        groups[r["state"]].append(r)
+    for state,group in groups.items():
+        path = Path("colleges")/slug(state)/"index.html"
+        source = args.root/path
+        section = directory_section(state,group)
+        if source.exists():
+            original = source.read_text(encoding="utf-8")
+            if 'id="ipeds-institutions"' in original:
+                raise ValueError("Use clean source site for directory rebuild")
+            end = re.search(r"<footer\b|</body>",original,re.I)
+            if not end:
+                raise ValueError(f"Missing directory footer in {source}")
+            output = original[:end.start()] + section + original[end.start():]
+        else:
+            title = "Colleges in "+state
+            nav = '<nav class="breadcrumb">'+link("/college.html","College")+' / '+esc(state)+'</nav>'
+            output = page(title, f"Find degree-granting institutions in {state} by city, with verified institutional directory details.",
+                          ORIGIN+"/colleges/"+slug(state)+"/",nav+"<h1>"+esc(title)+"</h1>"+section)
+        (args.out/path).write_text(output,encoding="utf-8")
+    dest = args.out/"content/college_inventory_nationwide.json"
+    dest.parent.mkdir(parents=True,exist_ok=True)
+    dest.write_text(json.dumps(records,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
+    print(f"{len(records):,} colleges in {len(groups)} states")
+
+if __name__ == "__main__":
+    main()
