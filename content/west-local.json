@@ -148,5 +148,149 @@
     "text": "Natrona County School District says it accepts copies of the student’s birth certificate and vaccination record through the Enrollment Office or school, and allows documents by email, but does not accept photos of them. Check the district’s instructions before sending files so the office can use the copies you provide.",
     "source_label": "Natrona County school enrollment",
     "source_url": "https://www.natronaschools.org/apps/pages/index.jsp?pREC_ID=2118289&type=d&uREC_ID=2049615"
+  },
+  "alaska/sitka": {
+    "heading": "How do we get a child’s school records when leaving Keet Gooshi Heen in Sitka?",
+    "text": "Keet Gooshi Heen Elementary lists a records-request link for transferring students alongside its enrollment link. Use the records route when a receiving school needs a file. If your family is moving into Sitka instead, start with enrollment and tell the office which school holds the child’s records.",
+    "source_label": "Keet Gooshi Heen Elementary’s family links",
+    "source_url": "https://kgh.sitkaschools.org/en-US"
+  },
+  "alaska/kodiak": {
+    "heading": "Can my family start Kodiak school enrollment in a language other than English?",
+    "text": "Kodiak Island Borough School District offers its new-student enrollment link in English, Spanish and Filipino. The same page has a separate preschool section. If you’re enrolling siblings, check the preschool guidance for the younger child before opening the school-age form.",
+    "source_label": "Kodiak Island Borough new-student enrollment",
+    "source_url": "https://www.kibsd.org/enrollment/"
+  },
+  "arizona/flagstaff": {
+    "heading": "Is kindergarten registration enough to join Puente de Hózhó in Flagstaff?",
+    "text": "Puente de Hózhó lists a program application, Flagstaff Unified kindergarten registration and a school orientation among its admission steps. For its Spanish-English and Navajo options, the school considers application dates and family language when filling kindergarten seats. Ask the office how to respond when it offers a place.",
+    "source_label": "Puente de Hózhó program admissions",
+    "source_url": "https://pdh.fusd1.org/250633_2"
+  },
+  "arizona/chandler": {
+    "heading": "Where should a Chandler family start if its preferred school is across a boundary?",
+    "text": "Chandler Unified asks families outside the district or the desired school’s attendance area to begin with open enrollment. Pick the intended school year on the district page. If a younger sibling will enter preschool, use the preschool and pre-K section for that child.",
+    "source_label": "Chandler Unified enrollment",
+    "source_url": "https://www.cusd80.com/parents-students/enroll"
+  },
+  "california/oakland": {
+    "heading": "Does entering a school on an Oakland Unified application reserve a seat?",
+    "text": "Oakland Unified makes offers at requested schools when space permits. If you’re entering or re-entering OUSD, think through which campuses you could actually reach each morning before listing them. Check the district’s enrollment instructions for what to do once an offer arrives.",
+    "source_label": "Oakland Unified application process",
+    "source_url": "https://www.ousd.org/enroll/faqs/enrollment-application-process"
+  },
+  "california/long-beach": {
+    "heading": "Are Long Beach eighth graders ranking high schools or programs?",
+    "text": "Long Beach Unified asks families to select and rank high school program choices through ParentVUE. Read the pathway descriptions before putting them in order, even when two are on the same campus. Placement results also appear in ParentVUE, so keep the account accessible after submitting.",
+    "source_label": "Long Beach Unified High School Choice",
+    "source_url": "https://www.lbschools.net/departments/school-choice/8th-to-9th-grade-transition"
+  },
+  "california/bakersfield": {
+    "heading": "Is online registration the last step for a new Bakersfield City School District student?",
+    "text": "The district follows the online enrollment form with in-person verification at the assigned school or district office. Have the residency, age and immunization documents listed on its enrollment page ready for that visit. Families can start this process during the school year, including after a move.",
+    "source_label": "Bakersfield City School District new-student enrollment",
+    "source_url": "https://www.bcsd.com/enrollment/new-student-enrollment"
+  },
+  "colorado/boulder": {
+    "heading": "If one sibling gets a Boulder Valley choice offer, what happens to the other?",
+    "text": "Boulder Valley gives a sibling higher waitlist preference when both apply to the same school and intend to attend together that school year. A place for the second child still depends on availability. Check both children’s notices before changing a shared ride or after-school arrangement.",
+    "source_label": "Boulder Valley choice enrollment FAQ",
+    "source_url": "https://www.bvsd.org/parents-students/enrollment-center/choice-enrollment/frequently-asked-questions"
+  },
+  "colorado/grand-junction": {
+    "heading": "Can a student living outside District 51 apply for a Grand Junction program?",
+    "text": "Mesa County Valley School District 51 allows nonresident families to apply through School of Choice. District residents can also use that window to request a program outside their assigned attendance area. Give the office the program name and your home district so it can explain the relevant process.",
+    "source_label": "District 51 School of Choice FAQ",
+    "source_url": "https://www.d51schools.org/academics01/school-of-choice/school-of-choice-faq"
+  },
+  "hawaii/kapolei": {
+    "heading": "Which form should I ask about if I live outside Kapolei High’s attendance area?",
+    "text": "Kapolei High’s new-student guidance directs a parent or legal guardian seeking an exception to complete a Geographic Exception form. Ask the registrar about that step before scheduling registration, and mention whether your student is coming from Kapolei Middle or another school.",
+    "source_label": "Kapolei High new-student guidance",
+    "source_url": "https://www.kapoleihigh.org/pdfs/NEW%20STUDENT%20ENROLLMENT.pdf#page=2"
+  },
+  "idaho/twin-falls": {
+    "heading": "What if my child is coming to Twin Falls as an out-of-state first grader?",
+    "text": "Twin Falls School District gives out-of-state first graders a dedicated section in its enrollment FAQ, alongside sections on residency, age documents and records from a previous school. Read that grade-specific guidance and tell the registrar where your child attended kindergarten.",
+    "source_label": "Twin Falls enrollment FAQ",
+    "source_url": "https://www.tfsd.org/page/enrolling-your-student"
+  },
+  "idaho/pocatello": {
+    "heading": "Can I check the school bus stop for a Pocatello address before the first day?",
+    "text": "Pocatello-Chubbuck School District 25’s enrollment map includes bus-stop icons. Select the icon closest to the address to check stop details. The district recommends arriving five minutes early. Confirm your child’s own stop and route when organizing the first morning.",
+    "source_label": "District 25 enrollment and stop lookup",
+    "source_url": "https://www.sd25.us/find-my-enrollment"
+  },
+  "montana/bozeman": {
+    "heading": "Does a home inside a Bozeman attendance area guarantee a seat at that elementary school?",
+    "text": "Bozeman School District 7 cautions that enrollment pressure can affect placement at attendance-area elementary and middle schools. If two rentals are under consideration, take the addresses and grade levels to the enrollment office. Ask which placements it can confirm before planning on a particular walk to school.",
+    "source_label": "Bozeman School District enrollment",
+    "source_url": "https://www.bsd7.org/our-district/enrollment"
+  },
+  "montana/great-falls": {
+    "heading": "Which Great Falls students need proof of birth date for first-time registration?",
+    "text": "Great Falls Public Schools specifically calls for proof of birth date for kindergartners and for first graders who did not attend kindergarten. Its registration page lists examples including a birth certificate, passport or baptismal certificate. Check the same page for the other records to gather.",
+    "source_label": "Great Falls Public Schools student registration",
+    "source_url": "https://gfps.k12.mt.us/parents-students/boundaries-registration"
+  },
+  "nevada/henderson": {
+    "heading": "Is Henderson’s Brown Academy a whole-school magnet?",
+    "text": "Clark County School District lists Mahlon Brown Academy of International Studies as a grades 6–8 magnet program within a school. If that program is the reason you are looking at Brown, ask about magnet admission as well as the process for students attending the campus through their neighborhood assignment.",
+    "source_label": "Clark County magnet school directory",
+    "source_url": "https://magnet.ccsd.net/find-a-magnet-school/"
+  },
+  "nevada/elko": {
+    "heading": "Do returning students in Elko County need an annual registration update?",
+    "text": "Elko County School District asks families to complete annual registration so emergency contacts, health information and required forms stay current. Returning families do this in the Infinite Campus Parent Portal. Set aside time to check the phone numbers the school would use during the day.",
+    "source_label": "Elko County School District annual registration notice",
+    "source_url": "https://sage.ecsdnv.net/o/wcs/article/2758729"
+  },
+  "new-mexico/farmington": {
+    "heading": "Can I register a new Farmington student from my phone?",
+    "text": "Farmington Municipal Schools recommends using a desktop, laptop or Chromebook for registration. Its page has separate instructions for families new to Farmington and those returning. Pick the matching section first so an existing student’s record can be updated rather than started again.",
+    "source_label": "Farmington Municipal Schools registration",
+    "source_url": "https://www.farmingtonschools.us/registration"
+  },
+  "oregon/bend": {
+    "heading": "When do I submit a Bend-La Pine attendance-area change for next school year?",
+    "text": "Bend-La Pine’s ParentVUE guide tells families to enroll the student for the coming school year before beginning an Attendance Area Change Request. Once signed in, look for the enrollment-update section. If the next year is missing, check with the district before submitting a request for the wrong year.",
+    "source_label": "Bend-La Pine attendance-area request guide",
+    "source_url": "https://www.bend.k12.or.us/application/files/2016/4373/2836/QR_Next_Year_ACR.pdf#page=1"
+  },
+  "oregon/corvallis": {
+    "heading": "Can a child continue Corvallis dual immersion beyond elementary school?",
+    "text": "Corvallis School District says its two-way immersion program spans kindergarten through grade 12. Students study subjects such as math and science while building skills in two languages. If you’re moving in after kindergarten, ask the coordinator which campus serves your grade and how later entry works.",
+    "source_label": "Corvallis School District multilingual programs",
+    "source_url": "https://www.csd509j.net/departments/student-growth-and-experience/multilingual-programs/"
+  },
+  "utah/logan": {
+    "heading": "Who receives a request to attend another Logan City school?",
+    "text": "Logan City School District directs an open-enrollment application to the administrative assistant at the school the family wants to attend. Its early window is intended for the following school year, while late or provisional enrollment generally concerns the current year. Choose the route that matches the move.",
+    "source_label": "Logan City School District school choice",
+    "source_url": "https://www.loganschools.org/schoolchoice"
+  },
+  "washington/tacoma": {
+    "heading": "How do Tacoma families request a non-neighborhood school for next year?",
+    "text": "Tacoma Public Schools provides a ParentVUE application for in-district K–12 families seeking non-neighborhood enrollment. Check the year on the application before opening it. If your move also changes your home district, contact Enrollment Services to find out which process applies.",
+    "source_label": "Tacoma non-neighborhood choice enrollment",
+    "source_url": "https://www.tacomaschools.org/departments/enrollment/choice-enrollment"
+  },
+  "washington/bellingham": {
+    "heading": "What kind of transfer is a Bellingham family asking for after a move?",
+    "text": "Bellingham Public Schools distinguishes a change between attendance areas inside the district from a nonresident transfer into the district. Use the new home address when talking to the enrollment office. Mention the grade transition too, especially if you want to keep a student with classmates at the next level.",
+    "source_label": "Bellingham school transfer FAQ",
+    "source_url": "https://www.bellinghamschools.org/families/transfers/transfers-faq"
+  },
+  "wyoming/laramie": {
+    "heading": "Where do I send the documents after kindergarten pre-registration in Laramie?",
+    "text": "Albany County School District 1 directs families to identify their neighborhood school with its address map and then pre-register. The neighborhood school receives the listed birth and immunization records by email or in person. Keep its name with your confirmation so you know where to deliver the copies.",
+    "source_label": "Albany County School District 1 enrollment",
+    "source_url": "https://www.acsd1.org/page/student-enrollment/"
+  },
+  "california/santa-cruz": {
+    "heading": "Can I add a younger sibling while renewing Santa Cruz City Schools registration?",
+    "text": "Santa Cruz City Schools lets an existing family add a new student at the end of a returning child’s registration in Infinite Campus. Start from the existing family account. If the returning student option is missing, the district says an interdistrict transfer approval may be needed.",
+    "source_label": "Santa Cruz City Schools enrollment and transfers",
+    "source_url": "https://www.sccs.net/enroll"
   }
 }

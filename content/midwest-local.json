@@ -148,5 +148,125 @@
     "text": "South Bend Community School Corporation uses its enrollment application for current students seeking a different school or magnet program as well as for new students. Use the application for the year you want the change to start. The district’s school-choice directions distinguish magnet and district-wide programs from home-address assignments.",
     "source_label": "South Bend Community School Corporation enrollment",
     "source_url": "https://www.sb.school/prospective/enrollment-link/"
+  },
+  "illinois/champaign": {
+    "heading": "When can I get my three-year-old on the Unit 4 preschool screening list?",
+    "text": "In Champaign Unit 4, you can put your child on the screening waitlist starting on their third birthday. Screening is the first step for the state-funded pre-K program, so you can ask for it even if kindergarten registration is the notice you’ve seen around town.",
+    "source_label": "Champaign Unit 4 student registration",
+    "source_url": "https://www.champaignschools.org/page/enrollment-information/"
+  },
+  "illinois/evanston": {
+    "heading": "If we move to Evanston midyear, when can our kindergartner start in District 65?",
+    "text": "District 65 says to allow two to three business days after registration is finalized. Your home address determines the attendance-area school. If you’re scheduling child care around the move, count from the day registration is complete.",
+    "source_label": "Evanston/Skokie District 65 kindergarten registration",
+    "source_url": "https://www.district65.net/register/student-registration/kindergarten"
+  },
+  "indiana/bloomington": {
+    "heading": "Can Bloomington families use the district preschool benefit at a partner program?",
+    "text": "Yes. For 2026–27, Monroe County Community School Corporation says district families at or below 225% of the federal poverty level can choose free district preschool for a three-year-old or a stipend toward a partner program. Start with the district’s early learning enrollment page to see the two routes.",
+    "source_label": "MCCSC early learning enrollment",
+    "source_url": "https://www.mccsc.edu/reg"
+  },
+  "indiana/lafayette": {
+    "heading": "Who handles enrollment if I move to Lafayette with an elementary student and a fifth grader?",
+    "text": "Lafayette School Corporation directs families with children in kindergarten through fourth grade to check the elementary boundary map, then contact the assigned school for an appointment or registration event. For a fifth grader, contact the school directly for its enrollment procedure.",
+    "source_label": "Lafayette School Corporation new student guide",
+    "source_url": "https://lsc.ss7.sharpschool.com/parents/informational_resources/registration_information/new_to_lsc"
+  },
+  "iowa/davenport": {
+    "heading": "Where do I add a Davenport kindergartner if an older sibling already attends district school?",
+    "text": "Open your existing Davenport Community School District parent portal and select “New Student” in the registration application. Use that option for the incoming kindergartner even though someone in the household already attends a district school.",
+    "source_label": "Davenport Community School District kindergarten registration",
+    "source_url": "https://www.davenportschools.org/about/departments/administration/enrollment-and-registration/kindergarten-registration"
+  },
+  "iowa/iowa-city": {
+    "heading": "Should we wait for Iowa City’s kindergarten round-up before registering?",
+    "text": "Register first through Infinite Campus or ask your assigned elementary school for help. Iowa City sends round-up information after registration begins. The spring visit gives your child a chance to see the building and meet staff.",
+    "source_label": "Iowa City Community School District kindergarten registration",
+    "source_url": "https://www.iowacityschools.org/students-families/kindergarten"
+  },
+  "kansas/olathe": {
+    "heading": "Which map tells me where to take my child for kindergarten enrollment in Olathe?",
+    "text": "Olathe Public Schools directs families to the Johnson County AIMS locator to identify their elementary school. Contact that school for enrollment details. If you attend an event in the building, bring your own identification along with your child’s paperwork.",
+    "source_label": "Olathe Public Schools kindergarten enrollment",
+    "source_url": "https://www.olatheschools.org/students-and-families/enrollment/kindergarten-enrollment"
+  },
+  "kansas/manhattan": {
+    "heading": "Do returning Manhattan-Ogden students register each year?",
+    "text": "Yes. USD 383 requires annual online registration for students in kindergarten through grade 12. Contact your zoned school with midyear registration questions. Families using Manhattan Virtual Academy or Early Learning should ask their program directly for instructions.",
+    "source_label": "Manhattan-Ogden USD 383 student registration",
+    "source_url": "https://usd383.org/registration"
+  },
+  "michigan/kalamazoo": {
+    "heading": "Why does the year my child enrolls in Kalamazoo Public Schools matter for the Kalamazoo Promise?",
+    "text": "KPS explains that the tuition benefit depends on consecutive years living in the district and attending its schools through graduation from a KPS high school. If you’re moving here partway through school, your child’s entry year and district residency both matter when looking into the Promise.",
+    "source_label": "Kalamazoo Public Schools enrollment and Promise information",
+    "source_url": "https://www.kalamazoopublicschools.com/departments/student-services/enrollment"
+  },
+  "michigan/traverse-city": {
+    "heading": "Where can I compare junior kindergarten and Montessori before registering in Traverse City?",
+    "text": "The TCAPS kindergarten page groups junior kindergarten, Montessori Primary, traditional kindergarten and virtual kindergarten in one place. Families who missed the elementary information nights can read the presentation there. TCAPS directs families to complete kindergarten and junior kindergarten registration online.",
+    "source_label": "Traverse City Area Public Schools kindergarten programs",
+    "source_url": "https://www.tcaps.net/page/tcaps-kindergarten-program"
+  },
+  "minnesota/rochester": {
+    "heading": "Does enrolling in Rochester Public Schools put my child in the pool for a districtwide school?",
+    "text": "Enrollment assigns your child to a neighborhood school. To be considered for a Districtwide Options school or program, submit the separate online application. Rochester keeps a waiting pool at grade levels where applications exceed available seats.",
+    "source_label": "Rochester Public Schools districtwide options",
+    "source_url": "https://www.rochesterschools.org/page/districtwide-schools-and-application-process/"
+  },
+  "minnesota/mankato": {
+    "heading": "Which birth certificate should I bring to kindergarten registration in Mankato?",
+    "text": "Bring the official state-issued certificate. Mankato Area Public Schools says staff make a copy and return the original. The keepsake hospital certificate with footprints won’t meet the district’s documentation requirement.",
+    "source_label": "Mankato Area Public Schools kindergarten checklist",
+    "source_url": "https://resources.finalsite.net/images/v1578323900/isd77org/zefkm6plqkuiubbwef8r/KindergartenRegistrationChecklist_2.pdf#page=1"
+  },
+  "missouri/columbia": {
+    "heading": "Can I register a kindergartner in person in Columbia Public Schools?",
+    "text": "Yes. Use the district’s School Locator to find the school serving your address, complete a paper form and make an appointment with that school. The same attendance-area lookup tells you which kindergarten open house to attend.",
+    "source_label": "Columbia Public Schools kindergarten enrollment",
+    "source_url": "https://www.cpsk12.org/family-resources/enroll/kindergarten"
+  },
+  "missouri/springfield": {
+    "heading": "How do I schedule a free screening when my child is starting kindergarten in Springfield?",
+    "text": "Springfield Public Schools encourages families registering for the next kindergarten class to call 417-523-1333 for a free developmental screening appointment. Elementary enrollment is open throughout the year, and you can start it through the district enrollment page.",
+    "source_label": "Springfield Public Schools student handbook",
+    "source_url": "https://www.sps.org/students-families/resources/handbook"
+  },
+  "nebraska/kearney": {
+    "heading": "Can we count on a transfer to a different Kearney elementary school for kindergarten?",
+    "text": "For 2026–27, Kearney Public Schools warns that projected enrollment can limit or close approvals for voluntary transfers and option students. If an older child already attends KPS, use your existing Parent Portal for the incoming kindergartner and check the status of the requested placement.",
+    "source_label": "Kearney Public Schools kindergarten enrollment",
+    "source_url": "https://brightfutures.kearneypublicschools.org/resources/enrollment/kindergarten"
+  },
+  "north-dakota/minot": {
+    "heading": "How can I get back to an unfinished Minot Public Schools enrollment application?",
+    "text": "Save the application number from Infinite Campus when you submit the pre-registration form. Minot’s enrollment staff can use that number to locate the application if you need to return to it. Families who need in-person help can visit the district office at 215 2nd Street SE.",
+    "source_label": "Minot Public Schools enrollment services",
+    "source_url": "https://www.minot.k12.nd.us/en-US/enrollment-services-368901fb"
+  },
+  "ohio/akron": {
+    "heading": "How recent do my address documents need to be for Akron kindergarten registration?",
+    "text": "Akron Public Schools’ online enrollment guide asks for two documents dated within the last 60 days. Its examples include a utility bill, bank statement and postal change of address. Gather the two documents along with your photo ID before you open the new-student form.",
+    "source_label": "Akron Public Schools kindergarten enrollment guide",
+    "source_url": "https://www.akronschools.com/uploaded/APS-OnlineReg-NewFamilies2024_Kindergarten.pdf#page=1"
+  },
+  "south-dakota/brookings": {
+    "heading": "When will my Brookings kindergartner get a classroom assignment?",
+    "text": "The district says families receive the assignment at the end of the second week of school. In those opening weeks, the kindergarten teams spend time with children during play, classroom activities and assessments to understand how each child learns.",
+    "source_label": "Brookings School District kindergarten registration",
+    "source_url": "https://www.brookings.k12.sd.us/page/kindergarten-screening"
+  },
+  "wisconsin/appleton": {
+    "heading": "What information should I have nearby for annual school registration in Appleton?",
+    "text": "Along with emergency contacts, Appleton Area School District asks for your child’s doctor’s name and phone number, medical information and language information. Current kindergarten through grade 12 students complete annual registration. Families entering Appleton Community 4K can follow the separate 4K enrollment link.",
+    "source_label": "Appleton Area School District enrollment and registration",
+    "source_url": "https://www.aasd.k12.wi.us/families/school-year-basics/enrollment-registration"
+  },
+  "wisconsin/eau-claire": {
+    "heading": "Should I look at Eau Claire 4 Tomorrow or Head Start for my preschooler?",
+    "text": "Use your child’s age on September 1 as a starting point. Eau Claire Area School District directs families of three-year-olds to the Head Start eligibility requirements. At four, a child may qualify for Eau Claire 4 Tomorrow, Head Start or both. The district’s early learning page links to each program.",
+    "source_label": "Eau Claire Area School District early learning registration",
+    "source_url": "https://www.ecasd.us/enrollment/early-learning"
   }
 }

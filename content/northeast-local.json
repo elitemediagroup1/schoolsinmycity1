@@ -148,5 +148,131 @@
     "text": "Portland Public Schools directs families who use a language other than English at home to the Family Welcome Center. Registration there is by appointment. Call 207-874-8135 and ask for an interpreter when you book, so someone who speaks your language can help you through the visit.",
     "source_label": "Portland Public Schools Family Welcome Center",
     "source_url": "https://www.portlandschools.org/department/mlc/family-welcome-center"
+  },
+  "maine/bangor": {
+    "heading": "Can my child use last year’s Bangor bus stop and pickup time?",
+    "text": "Check the current Bangor School Department route before the next ride. The department flagged changes to stops and times because of Fairmount School’s relocation and bridge work around the city. Even if your family stayed at the same address, look up both the pickup location and the time.",
+    "source_label": "Bangor School Department bus routes",
+    "source_url": "https://www.bangorschools.net/page/bus-routes"
+  },
+  "maine/south-portland": {
+    "heading": "Does a South Portland district pre-K student need a new kindergarten application for 2026–27?",
+    "text": "South Portland says children already enrolled in its own pre-K program can move into kindergarten without another registration form. Families coming from another preschool should use the district’s kindergarten application. The registrar can help distinguish the two situations at 207-767-3266, extension 3941.",
+    "source_label": "South Portland School Department kindergarten registration",
+    "source_url": "https://www.spsd.org/article/2126297"
+  },
+  "new-hampshire/dover": {
+    "heading": "Which Dover school registration details can I update electronically?",
+    "text": "Dover uses its online student registration system for demographic details, emergency information and some medication information. Keep the supporting paperwork handy after submitting online. The district says it still needs some paper forms and documents, and its registration page explains which enrollment instructions apply for the school year.",
+    "source_label": "Dover School District student registration",
+    "source_url": "https://www.sau11.nh.gov/apps/pages/index.jsp?pREC_ID=2163322&type=d&uREC_ID=2140303"
+  },
+  "new-hampshire/keene": {
+    "heading": "Where should a student transferring into Keene High School take their records?",
+    "text": "Keene asks families to register at their neighborhood school. For a high school transfer, bring transcripts from the previous high school along with the district’s other registration documents. Those transcripts are a separate item on the Keene High transfer checklist, so request them while arranging the move.",
+    "source_label": "Keene School District family FAQ",
+    "source_url": "https://www.keeneschoolsnh.org/families"
+  },
+  "vermont/south-burlington": {
+    "heading": "How do I choose the right elementary school on South Burlington’s online form?",
+    "text": "Use Find My School on the district registration page before selecting an elementary school. A child arriving from another district, state or country uses the new-student form. If you need a computer, internet access or translation to finish the form, the district asks you to contact the school.",
+    "source_label": "South Burlington School District registration",
+    "source_url": "https://www.sbschools.net/page/school-registration/"
+  },
+  "vermont/winooski": {
+    "heading": "Which form starts Winooski enrollment if one child is in preschool and another is a teenager?",
+    "text": "Winooski uses the same New Student Pre-Registration form from preschool through grade 12. Start there for each child joining the district. The registration page has a separate set of directions for annual student forms, which is useful if another child in your household already attends.",
+    "source_label": "Winooski School District registration",
+    "source_url": "https://winooski.k12.vt.us/register/"
+  },
+  "massachusetts/somerville": {
+    "heading": "How many schools can our family rank for a K–8 placement in Somerville?",
+    "text": "List five schools in order of preference. Under Somerville’s Controlled Choice process, placement priorities such as a sibling already attending apply to the first choice. Put the school you actually prefer first and check the district’s sibling rules and deadline before submitting your list.",
+    "source_label": "Somerville Public Schools assignment priorities",
+    "source_url": "https://www.somerville.k12.ma.us/schools/enrollment/school-assignment/"
+  },
+  "massachusetts/lynn": {
+    "heading": "My child attended Lynn Public Schools before. Where do we go to re-enroll?",
+    "text": "Start with the Lynn Welcome Center if there was a break in enrollment. The center also handles students entering Lynn schools for the first time and families seeking a transfer between two Lynn schools. Tell the center which situation applies so you use the correct process.",
+    "source_label": "Lynn Public Schools Welcome Center",
+    "source_url": "https://www.lynnschools.org/217355_3"
+  },
+  "massachusetts/quincy": {
+    "heading": "Can I look up Quincy school assignments before choosing an apartment?",
+    "text": "Yes. Quincy Public Schools links its Street Directory from the student registration page and bases school assignments on the student’s home address. Look up the exact address of each apartment. When you’re ready to enroll, the district asks families to document where the student lives.",
+    "source_label": "Quincy Public Schools student registration",
+    "source_url": "https://www.quincypublicschools.com/cms/one.aspx?pageId=23457634&portalId=22782402"
+  },
+  "massachusetts/new-bedford": {
+    "heading": "Can I read New Bedford’s school registration packet in Cape Verdean Creole?",
+    "text": "Yes. The Family Welcome Center lists a packet labeled “CV CRIOULO” alongside its English, Spanish, Portuguese and Haitian packets. That distinction helps if someone sends you the Portuguese form but Cape Verdean Creole is easier for your family to read together.",
+    "source_label": "New Bedford Public Schools Family Welcome Center",
+    "source_url": "https://www.newbedfordschools.org/family-welcome-center-home"
+  },
+  "rhode-island/warwick": {
+    "heading": "When will I find out my Warwick school assignment after registering online?",
+    "text": "Expect a phone appointment with Warwick’s Student Registration team after you submit the online K–12 form. During the call, staff review the application, determine the assignment and answer questions. Your address is the starting point, though grade capacity and certain services can affect placement.",
+    "source_label": "Warwick Public Schools student registration",
+    "source_url": "https://www.warwickschools.org/page/student-enrollment"
+  },
+  "rhode-island/woonsocket": {
+    "heading": "Can I drop off paper registration packets for two children in Woonsocket?",
+    "text": "Yes. Bring them to the McFee Administration Building at 108 High Street. For more than one packet, the district asks families to arrive before 2 p.m. The office also lists a midday closure, so check the posted hours before taking time away from work.",
+    "source_label": "Woonsocket Education Department student registration",
+    "source_url": "https://www.woonsocketschools.com/student-registration.html"
+  },
+  "connecticut/norwalk": {
+    "heading": "Where do kindergarten documents go after I finish Norwalk’s online registration?",
+    "text": "Bring the supporting paperwork to the NPS Family Center at 46 Concord Street. If you still need to identify the school serving your home, Norwalk links a street-by-street school assignment list from the kindergarten registration page. The page also offers registration in English and Spanish.",
+    "source_label": "Norwalk Public Schools kindergarten registration",
+    "source_url": "https://www.norwalkps.org/for-families/student-registration/kindergarten-registration"
+  },
+  "connecticut/waterbury": {
+    "heading": "Where is Waterbury’s Welcome Center if I want to talk about school registration in person?",
+    "text": "The Welcome Center is on the first floor of 1 Jefferson Square, at 185 South Main Street. Waterbury lists weekday hours of 8 a.m. to 4 p.m. for both the center and the registration office. The center can also connect families with district and community resources.",
+    "source_label": "Waterbury Public Schools Welcome Center",
+    "source_url": "https://www.waterbury.k12.ct.us/welcome-center"
+  },
+  "new-york/utica": {
+    "heading": "Where do bilingual or multilingual families register for school in Utica?",
+    "text": "Utica directs bilingual and multilingual families and English learners to the Family Welcome Center at Conkling Elementary, 1115 Mohawk Street. Its phone is 315-368-6819. If your child also has an IEP, call ahead, since the district separately directs IEP registrations to Central Administration.",
+    "source_label": "Utica City School District registration requirements",
+    "source_url": "https://www.uticaschools.org/departments/registration/registration-requirements"
+  },
+  "new-york/troy": {
+    "heading": "Can I re-enroll a student in Troy City Schools from my phone?",
+    "text": "Yes. Troy’s online process works from any device for new and returning students, including those entering kindergarten. If you need someone to help in person, book through the district’s registration calendar or call 518-328-5431. Families with appointments get priority at the office.",
+    "source_label": "Troy City School District registration",
+    "source_url": "https://www.troycsd.org/district-services/registration/"
+  },
+  "new-jersey/paterson": {
+    "heading": "What school records should I request before a midyear move to Paterson?",
+    "text": "Ask the previous school for a transfer card, the latest report card or grades through the departure date, and transcripts. Paterson also lists IEP or 504 records when applicable. Central Registration at 90 Delaware Avenue can help you check what you have before making the trip.",
+    "source_label": "Paterson Public Schools registration requirements",
+    "source_url": "https://www.paterson.k12.nj.us/parents/central-registration/registration-requirements-and-forms"
+  },
+  "new-jersey/clifton": {
+    "heading": "When is my child in line for a Clifton public preschool place?",
+    "text": "Clifton says preschool availability is first come, first served once the entire registration process is complete. For a child applying for free full-day preschool, work through the district checklist and check with Registration Services if a document is outstanding. Opening the form alone does not establish a place.",
+    "source_label": "Clifton Public Schools registration services",
+    "source_url": "https://www.clifton.k12.nj.us/registration-services"
+  },
+  "pennsylvania/erie": {
+    "heading": "Who can help me upload my child’s enrollment papers in Erie?",
+    "text": "Call the Child Accounting and Student Enrollment office at 814-874-6150 if the online form or document upload is giving you trouble. The same district page has separate pre-K and K–12 instructions and a school-assignment link, so choose the grade group before gathering documents.",
+    "source_label": "Erie’s Public Schools student enrollment",
+    "source_url": "https://www.eriesd.org/page/child-accounting-student-enrollment/"
+  },
+  "pennsylvania/lancaster": {
+    "heading": "What if one of my documents won’t upload in Lancaster’s ParentVUE enrollment form?",
+    "text": "Bring it to your enrollment appointment. The School District of Lancaster uses ParentVUE to collect information and schedule a visit to sign the paperwork. The district specifically allows families to bring documents they couldn’t upload. For help completing the online portion, call 717-291-6140.",
+    "source_label": "School District of Lancaster enrollment",
+    "source_url": "https://sdlancaster.org/enroll-your-child/"
+  },
+  "pennsylvania/scranton": {
+    "heading": "Where do I check my assigned school before opening Scranton’s registration application?",
+    "text": "Start with “Identify your Assigned School” on the district registration page. Scranton then directs families to collect supporting documents and use its Infinite Campus registration portal. A walkthrough video on the same page shows the online process if this is your first student in the district.",
+    "source_label": "Scranton School District registration",
+    "source_url": "https://www.scrsd.org/departments/registration"
   }
 }
