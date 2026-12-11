@@ -7,8 +7,10 @@
     "reason": "Deschutes River High School identifies Realms High School and Bend Tech Academy as its predecessors. The district opened the successor in fall 2026. The successor NCES ID and the statuses of the two older records remain unresolved.",
     "source_urls": [
       "https://deschutesriver.blschools.org/about-our-school/school-welcome",
-      "https://www.bend.k12.or.us/download_file/view/20860/25006#page=2"
-    ]
+      "https://www.bend.k12.or.us/download_file/view/20860/25006#page=2",
+      "https://www.oregon.gov/ode/about-us/Documents/CombinedDirectory_20260922_034305.pdf#page=27"
+    ],
+    "successor_oregon_institution_id": "5951"
   },
   "public-410198000688": {
     "name": "Bend Tech Academy",
@@ -18,7 +20,9 @@
     "reason": "Deschutes River High School identifies Realms High School and Bend Tech Academy as its predecessors. The district opened the successor in fall 2026. The successor NCES ID and the statuses of the two older records remain unresolved.",
     "source_urls": [
       "https://deschutesriver.blschools.org/about-our-school/school-welcome",
-      "https://www.bend.k12.or.us/download_file/view/20860/25006#page=2"
-    ]
+      "https://www.bend.k12.or.us/download_file/view/20860/25006#page=2",
+      "https://www.oregon.gov/ode/about-us/Documents/CombinedDirectory_20260922_034305.pdf#page=27"
+    ],
+    "successor_oregon_institution_id": "5951"
   }
 }
