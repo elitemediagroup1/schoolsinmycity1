@@ -355,6 +355,12 @@ def inspect_page(site,route,files,pages,sitemap,rules,known,reachable,rep,db,fra
     page_url=BASE+display(route)
     base=urljoin(page_url,doc.base) if doc.base else page_url
     titles=[clean("".join(t)) for t in doc.titles]
+    viewports = doc.metas["viewport"]
+    if len(viewports) != 1 or not re.search(r"\bwidth\s*=\s*device-width\b", viewports[0], re.I):
+        rep.add("warning","mobile_viewport_missing_or_conflicting",route,str(viewports))
+    for viewport in viewports:
+        if re.search(r"user-scalable\s*=\s*(?:no|0)\b|maximum-scale\s*=\s*1(?:\.0+)?(?:\s*[,;]|$)", viewport, re.I):
+            rep.add("warning","mobile_zoom_restricted",route,viewport)
     descriptions=doc.metas["description"]
     directives={name:{word for content in doc.metas[name] for word in re.split(r"[,\s]+",content.lower())} for name in ("robots","googlebot","oai-searchbot")}
     noindex=bool((directives["robots"]|directives["googlebot"]) & {"noindex","none"})
