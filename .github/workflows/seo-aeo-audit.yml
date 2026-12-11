@@ -1,0 +1,142 @@
+name: Audit generated directory SEO and AEO
+
+on:
+  workflow_dispatch:
+    inputs:
+      phase:
+        description: Audit checkpoint
+        type: choice
+        options: [baseline, final]
+        default: baseline
+        required: true
+      build_run_id:
+        description: Successful nationwide directory run ID (blank selects latest successful build on this branch)
+        type: string
+      baseline_run_id:
+        description: Earlier SEO audit run ID for comparison (optional)
+        type: string
+  push:
+    branches: [editorial/nationwide-schools]
+    paths:
+      - 'scripts/audit_seo_aeo.py'
+      - '.github/workflows/seo-aeo-audit.yml'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: seo-aeo-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PHASE: ${{ inputs.phase || 'baseline' }}
+      BUILD_ID: ${{ inputs.build_run_id }}
+      BASELINE_ID: ${{ inputs.baseline_run_id }}
+      SOURCE_BRANCH: ${{ github.head_ref || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Select an existing completed build
+        id: source
+        shell: bash
+        run: |
+          set -euo pipefail
+          select_archive() {
+            local run_id="$1" prefix="$2"
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts?per_page=100" |
+              jq -r --arg prefix "$prefix" '[.artifacts[] | select(.expired == false and (.name | startswith($prefix)))] | sort_by(.created_at, .id) | last | .name // empty'
+          }
+          build="$BUILD_ID"
+          if [[ -z "$build" ]]; then
+            # A generator-only editorial PR never triggers this separate audit. When audit
+            # tooling changes, use the latest successful archived build of this same branch.
+            runs="$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/runs" -f status=success -f branch="$SOURCE_BRANCH" -f per_page=100)"
+            while read -r id; do
+              if [[ -n "$(select_archive "$id" "nationwide-school-directory-$id-")" ]]; then
+                build="$id"
+                break
+              fi
+            done < <(jq -r '.workflow_runs[] | select(.path | startswith(".github/workflows/nationwide-directory.yml")) | .id' <<< "$runs")
+          fi
+          if [[ ! "$build" =~ ^[0-9]+$ ]]; then
+            echo "::error::No unexpired successful nationwide build found for the selected branch. Specify its run ID after a directory build has completed."
+            exit 1
+          fi
+          source_run="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$build")"
+          jq -e '.conclusion=="success" and (.path | startswith(".github/workflows/nationwide-directory.yml"))' <<< "$source_run" >/dev/null
+          archive="$(select_archive "$build" "nationwide-school-directory-$build-")"
+          test -n "$archive"
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+          echo "archive=$archive" >> "$GITHUB_OUTPUT"
+          echo "sha=$(jq -r .head_sha <<< "$source_run")" >> "$GITHUB_OUTPUT"
+          if [[ -n "$BASELINE_ID" ]]; then
+            [[ "$BASELINE_ID" =~ ^[0-9]+$ ]]
+            previous="$(select_archive "$BASELINE_ID" "seo-aeo-audit-baseline-$BASELINE_ID-")"
+            test -n "$previous"
+            echo "previous=$previous" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Download selected site artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ steps.source.outputs.archive }}
+          run-id: ${{ steps.source.outputs.build }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/download
+      - name: Download earlier baseline findings
+        if: steps.source.outputs.previous != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ steps.source.outputs.previous }}
+          run-id: ${{ inputs.baseline_run_id }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/baseline
+
+      - name: Extract the generated HTML and crawl it
+        shell: bash
+        env:
+          ARCHIVE_NAME: ${{ steps.source.outputs.archive }}
+          ARCHIVE_SHA: ${{ steps.source.outputs.sha }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os, tarfile
+          from pathlib import Path, PurePosixPath
+          root=Path(os.environ["RUNNER_TEMP"])
+          target=root/"audit-site"
+          target.mkdir()
+          with tarfile.open(root/"download/site.tar.gz","r|gz") as archive:
+              for member in archive:
+                  if not (member.isfile() or member.isdir()) or PurePosixPath(member.name).is_absolute() or ".." in PurePosixPath(member.name).parts:
+                      raise ValueError(f"Unexpected archive member: {member.name}")
+                  archive.extract(member,target,filter="data")
+          PY
+          rm "$RUNNER_TEMP/download/site.tar.gz"
+          extra=()
+          if [[ -n "$BASELINE_ID" ]]; then
+            extra+=(--baseline-summary "$RUNNER_TEMP/baseline/summary.json")
+          fi
+          python scripts/audit_seo_aeo.py --site "$RUNNER_TEMP/audit-site" \
+            --output "$RUNNER_TEMP/seo-audit" --phase "$PHASE" \
+            --artifact "$ARCHIVE_NAME ($ARCHIVE_SHA)" "${extra[@]}"
+          cat "$RUNNER_TEMP/seo-audit/summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save crawl findings
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-aeo-audit-${{ env.PHASE }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/seo-audit/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 30
