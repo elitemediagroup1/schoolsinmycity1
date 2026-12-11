@@ -268,5 +268,77 @@
     "text": "Use your child’s age on September 1 as a starting point. Eau Claire Area School District directs families of three-year-olds to the Head Start eligibility requirements. At four, a child may qualify for Eau Claire 4 Tomorrow, Head Start or both. The district’s early learning page links to each program.",
     "source_label": "Eau Claire Area School District early learning registration",
     "source_url": "https://www.ecasd.us/enrollment/early-learning"
+  },
+  "illinois/naperville": {
+    "heading": "Where can I check the walking route to my Naperville 203 elementary school?",
+    "text": "Start with the school's walking map on Naperville 203’s Boundaries & Maps page. The district lists separate maps for schools including Ellsworth, Prairie and Ranch View, and links to the city's broader collection of walking routes and traffic plans. If you just moved, use the attendance-area map first to confirm which building to look up.",
+    "source_label": "Naperville 203 attendance area and walking maps",
+    "source_url": "https://www.naperville203.org/departments-services/enrollment/boundaries-maps"
+  },
+  "iowa/ames": {
+    "heading": "Where can I check the boundary of Ames Community School District before a move?",
+    "text": "Open Iowa’s Ames Community School District map and look for the neighborhood you’re considering. The map covers the district perimeter. Once you have a street address, check with Ames CSD for the particular school your child would attend. That’s especially useful when comparing homes near the district edge.",
+    "source_label": "Iowa Department of Education’s Ames district map",
+    "source_url": "https://educate.iowa.gov/media/7758/download?inline="
+  },
+  "nebraska/bellevue": {
+    "heading": "Can a military family use Bellevue Public Schools’ Early Childhood Center?",
+    "text": "Yes. Bellevue’s Early Childhood Center welcomes active-duty military families as well as families living in the district’s attendance area. It serves children from birth through age eight at the Bellevue Public Schools Welcome Center. Plan to stay with your child during the activities and check the center’s hours against the school calendar before heading over.",
+    "source_label": "Bellevue Public Schools Early Childhood Center",
+    "source_url": "https://www.bellevuepublicschools.org/departments/early-childhood/early-childhood-center"
+  },
+  "ohio/athens": {
+    "heading": "Where do I check an Athens City Schools bus route after a move?",
+    "text": "Start with the bus route communication on the Athens City School District transportation page. For help matching a new address to a stop, contact the district’s bus garage on Johnson Road in The Plains. The transportation page links to the current school-year route information and lists the garage’s phone and email.",
+    "source_label": "Athens City School District transportation",
+    "source_url": "https://www.athenscsd.org/administration/transportation"
+  },
+  "ohio/dayton": {
+    "heading": "What should my family plan for preschool pickup in Dayton Public Schools?",
+    "text": "Plan to handle transportation unless your child’s Individualized Education Program includes it. Dayton Public Schools spells out that arrangement in its 2026 preschool enrollment packet. If someone else will be doing pickup, check the packet’s pickup and attendance instructions before the first day.",
+    "source_label": "Dayton Public Schools preschool enrollment packet",
+    "source_url": "https://dps.k12.oh.us/wp-content/uploads/2026/04/2026-Preschool-Enrollment-Document-English.pdf#page=5"
+  },
+  "michigan/flint": {
+    "heading": "Where do I start if my child is entering kindergarten in Flint Community Schools?",
+    "text": "Open Flint Community Schools’ kindergarten page through Early Childhood Programs to see what the district covers in a first year of school. Then follow the district’s student enrollment process to register. Keep the kindergarten page handy if you have questions about the move from preschool or learning at home into a classroom.",
+    "source_label": "Flint Community Schools kindergarten enrollment",
+    "source_url": "https://www.flintschools.org/o/ecp/page/kindergarten-enrollment"
+  },
+  "wisconsin/oshkosh": {
+    "heading": "Do current Oshkosh families and newcomers use the same 4K registration steps?",
+    "text": "Oshkosh’s Ready 4 Learning page gives current district families and newcomers separate directions for online registration. If you already have a child in Oshkosh schools, start with the current-family instructions. If someone in your household is enrolling for the first time, use the new-family directions and review the required documents. The district calls its tuition-free program Ready 4 Learning.",
+    "source_label": "Oshkosh Early Learning 4K registration",
+    "source_url": "https://oshkosh-early-learning.oshkosh.k12.wi.us/about-us/4k-enrollment-and-registration"
+  },
+  "minnesota/st-cloud": {
+    "heading": "Where does District 742 offer Spanish immersion for elementary students?",
+    "text": "St. Cloud Area School District lists Clearview Elementary in Clear Lake for southside families and Kennedy Community School in St. Joseph for northside families beginning in 2026–27. The program covers kindergarten through fifth grade, with subjects including math and science taught in Spanish. Check the district’s campus contacts as you compare the school day and commute.",
+    "source_label": "District 742 Spanish dual-language immersion",
+    "source_url": "https://www.isd742.org/enroll/kindergarten/dual-language-immersion/spanish-immersion"
+  },
+  "indiana/elkhart": {
+    "heading": "How does an Elkhart-area high school student ask about the Area Career Center?",
+    "text": "Start with your high school counselor if your school is on the Elkhart Area Career Center’s partner list. The center serves students from participating districts on both sides of the Indiana–Michigan line and also describes options for private, online and homeschooled students. Have a program in mind when you ask so you can talk through scheduling and travel together.",
+    "source_label": "Elkhart Area Career Center partnering schools",
+    "source_url": "https://eacc.elkhart.k12.in.us/about/partnering-schools"
+  },
+  "michigan/northville": {
+    "heading": "Do Northville Young 5s students need to enroll again for kindergarten?",
+    "text": "Northville Public Schools says students already in its Young 5s program do not need to enroll again for kindergarten in 2026–27. If your child is coming from a different preschool or is new to the district, use the new-student enrollment instructions. Check the school year on the enrollment page before applying.",
+    "source_label": "Northville Public Schools new-student enrollment",
+    "source_url": "https://www.northvilleschools.org/enrollment-services-15/new-student"
+  },
+  "north-dakota/west-fargo": {
+    "heading": "What’s the first step for kindergarten registration in West Fargo?",
+    "text": "Enter your street address in West Fargo Public Schools’ school lookup before starting the kindergarten forms. The district asks for proof of identity, residency and immunization records. Its registration page also explains how to return to a saved application, so you can start gathering the paperwork before sitting down to finish.",
+    "source_label": "West Fargo Public Schools kindergarten registration",
+    "source_url": "https://www.west-fargo.k12.nd.us/families/registration/kindergarten"
+  },
+  "missouri/independence": {
+    "heading": "How can an Independence family compare high school career academies?",
+    "text": "Use Independence School District’s Capstone Catalog to see how the Freshman Academy leads into five career academies. The 2025–26 catalog introduces options such as Industrial Technology, Public Service and STEM and is available in English and Spanish. Bring a couple of interests to your scheduling conversation and ask which courses, dual-credit options or certifications are available in the upcoming year.",
+    "source_label": "Independence School District Capstone Catalog",
+    "source_url": "https://www.isdschools.org/education/curriculum/high-school-curriculum/isd-academies/capstone-catalog"
   }
 }

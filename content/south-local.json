@@ -304,5 +304,77 @@
     "text": "Deer Park Elementary’s focus is environmental science, while Discovery STEM Academy brings together science, technology, engineering and math. The district’s open-house list identifies the specialty for each campus. Ask each school for an example of a recent class project to see which approach fits your child’s interests.",
     "source_label": "Newport News Public Schools magnet visit guide",
     "source_url": "https://sbo.nn.k12.va.us/magnet/openhouse.html"
+  },
+  "alabama/dothan": {
+    "heading": "What if my street is missing from Dothan’s school bus schedules?",
+    "text": "If you already turned in a bus form, call your child’s school and ask them to check the address on file. Dothan City Schools gives that as the next step when a street or neighborhood doesn’t appear in the published routes. Once you have the assigned time, plan to be at the stop five minutes early.",
+    "source_label": "Dothan City Schools bus routes",
+    "source_url": "https://www.dothan.k12.al.us/departments/transportation-services/busroutes"
+  },
+  "arkansas/bentonville": {
+    "heading": "Can I tell when my Bentonville student gets on the school bus?",
+    "text": "Bentonville Schools uses Bus Compass to send real-time bus updates, including boarding and exit notifications. Start with the district’s Bus Information page to find stop details and setup instructions for the app. That’s the place to check both the morning pickup and the afternoon ride home.",
+    "source_label": "Bentonville Schools bus information",
+    "source_url": "https://www.bentonvillek12.org/parents-students/bus-information"
+  },
+  "florida/cape-coral": {
+    "heading": "Where can I check which elementary enrollment zone covers my Cape Coral address?",
+    "text": "Start with the School District of Lee County’s elementary enrollment map. It divides the county’s elementary enrollment area into lettered zones, so locate your actual street on the map before comparing school options. Pull up the map alongside your address if you’re comparing two rentals in different parts of Cape Coral.",
+    "source_label": "School District of Lee County elementary enrollment zone map",
+    "source_url": "https://www.leeschools.net/common/pages/DisplayFile.aspx?itemId=69350772"
+  },
+  "georgia/marietta": {
+    "heading": "Where should I start for Marietta City Schools pre-K?",
+    "text": "Start with the Emily Lembeck Early Learning Center. Its program page gives the age cutoff for the application year. For 2026–27, the center lists September 1 as the date by which a child must turn four. Check the program’s current enrollment instructions before gathering paperwork, especially if you have a Marietta mailing address near the city line.",
+    "source_label": "Emily Lembeck Early Learning Center program overview",
+    "source_url": "https://elc.marietta-city.org/about-the-early-learning-center"
+  },
+  "kentucky/paducah": {
+    "heading": "Where can a Paducah high school student explore healthcare careers?",
+    "text": "Ask the school counselor about the health science pathways at Paducah’s Innovation Hub. The district describes a program for Hub graduates to gain experience at Baptist Health Paducah while pursuing degrees through participating colleges. Start by asking which high school courses come first and how they fit around the rest of your schedule.",
+    "source_label": "Paducah Innovation Hub healthcare career pathway",
+    "source_url": "https://www.paducah.kyschools.us/o/innovation-hub/article/2677357"
+  },
+  "louisiana/kenner": {
+    "heading": "How can a Kenner family see openings at Jefferson Parish’s Advanced Study Academies?",
+    "text": "Check Jefferson Parish Schools’ Advanced Study Academies page for the seat list and the application cycle. The district posts open and projected seats by academy, plus updates on admissions testing. Use the list to check options for your child’s grade before you build a school shortlist.",
+    "source_label": "Jefferson Parish Schools Advanced Study Academies",
+    "source_url": "https://www.jpschools.org/families/asa-school-choice-program/advanced-study-academies"
+  },
+  "mississippi/southaven": {
+    "heading": "Where can Southaven students learn what Career Tech West offers?",
+    "text": "Look at the DeSoto County Career Tech West program list before talking with your high school counselor. The campus lists eight programs, including digital media, automotive and welding. The school’s homepage also links to the application, so you can check the next cycle and ask how a class at the center would fit your regular schedule.",
+    "source_label": "DeSoto County Schools Career Tech West",
+    "source_url": "https://ctcw.desotocountyschools.org/"
+  },
+  "north-carolina/cary": {
+    "heading": "Can a Cary family choose its track at a Wake County year-round school?",
+    "text": "You can rank your track preferences, and the school makes the final assignment. Wake County says families typically hear their track assignments in the spring. Check the calendar for each track before booking summer care or trying to line up the breaks for siblings at different schools.",
+    "source_label": "Wake County Public School System year-round schools",
+    "source_url": "https://www.wcpss.net/enroll/year-round"
+  },
+  "oklahoma/lawton": {
+    "heading": "Where can a Lawton student try an aviation class in high school?",
+    "text": "Ask your counselor about Aviation I at Lawton Public Schools’ Life Ready Center. The district shows students testing parachute designs in the class. If that sounds like your kind of school day, ask how to fit the center’s course into your schedule and when to sign up.",
+    "source_label": "Lawton Public Schools Life Ready Center Aviation I",
+    "source_url": "https://www.lawtonps.org/article/3096110"
+  },
+  "south-carolina/summerville": {
+    "heading": "How do Summerville families in Dorchester Two start the 4K process?",
+    "text": "Start with Dorchester Two’s registration instructions and submit the requested documents so staff can verify them. The district offers full-day 4K at its elementary schools for children who meet state criteria. Children must turn four by September 1 of the school year to be eligible for screening.",
+    "source_label": "Dorchester School District Two parent and student handbook",
+    "source_url": "https://www.ddtwo.org/parent-student-handbook"
+  },
+  "tennessee/murfreesboro": {
+    "heading": "Where do Murfreesboro City Schools families look for before-school care?",
+    "text": "Start with the district’s Extended School Program, usually called ESP. It provides before- and after-school programming for Murfreesboro City Schools students. Use the ESP site to check the current registration information before planning a morning drop-off or an afternoon pickup.",
+    "source_label": "Murfreesboro City Schools Extended School Program",
+    "source_url": "https://www.cityschoolsesp.net/"
+  },
+  "texas/plano": {
+    "heading": "Where should I compare Plano ISD’s high school academies?",
+    "text": "Start with Plano ISD’s Academy Programs page. It brings together options for project-based learning, health sciences, an associate degree, electrical engineering and the International Baccalaureate diploma. Once you have a shortlist, follow each program’s application instructions and ask your counselor which courses you would take first.",
+    "source_label": "Plano ISD Academy Programs",
+    "source_url": "https://www.pisd.edu/students-families-a6/academy-programs"
   }
 }

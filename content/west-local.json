@@ -364,5 +364,23 @@
     "text": "Call the academy office to start registration for its kindergarten through sixth-grade virtual program. The Campbell County district page lists separate phone contacts and links to the academy handbook. If you’re weighing a switch from your Gillette classroom, review the handbook before you call so you can ask how a regular school day works online.",
     "source_label": "Campbell County School District’s Virtual Academy registration",
     "source_url": "https://www.ccsd.k12.wy.us/our-schools/campbell-county-virtual-school"
+  },
+  "washington/everett": {
+    "heading": "Where should Everett students update their High School and Beyond Plan?",
+    "text": "Look for SchooLinks. Everett Public Schools announced the switch from Naviance for September 2026. Students start the plan in middle school and revisit it each year as their interests change. If you’re choosing ninth-grade classes together, use the plan to talk through which courses fit your student’s current goals.",
+    "source_label": "Everett Public Schools High School and Beyond Plan",
+    "source_url": "https://www.everettsd.org/college-career-readiness/high-school-and-beyond-plan"
+  },
+  "washington/port-angeles": {
+    "heading": "Do Port Angeles families have to renew an in-district school transfer each year?",
+    "text": "Yes. Port Angeles School District approves in-district transfers one school year at a time. Families who want to stay at a school outside their home boundary must submit another In-District Variance Request. The district considers space and its transfer policy, so send the request before making next year’s pickup plans.",
+    "source_label": "Port Angeles School District change-school requests",
+    "source_url": "https://www.portangelesschools.org/families/change-school-request"
+  },
+  "washington/sequim": {
+    "heading": "How do I tell which Sequim school bus to look for?",
+    "text": "Look for the route number on the placard beside the bus door. Sequim School District uses numbers in place of route names and can move the placard display to the correct number when a substitute bus runs the route. Check the route finder on the transportation page for your student’s stop, especially during the first week when pickup times can shift.",
+    "source_label": "Sequim School District transportation",
+    "source_url": "https://www.sequimschools.org/page/transportation/"
   }
 }
