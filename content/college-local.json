@@ -5,11 +5,47 @@
     "source_url": "https://www.uab.edu/service-research/expo",
     "text": "Yes. UAB’s Expo accepts undergraduate creative work alongside research and other scholarship. Check the presentation formats for the next expo, then work backward from the abstract deadline. Submitting the abstract also registers the student, so a finished poster or performance alone won’t put a name on the program."
   },
+  "100724": {
+    "heading": "Which Alabama State University tour covers student civil rights activism in Montgomery?",
+    "text": "Look for the student protest tour offered through Alabama State’s National Center for the Study of Civil Rights and African American Culture. It covers student involvement in the Montgomery Bus Boycott, the 1960 sit-ins and efforts to desegregate the city’s public libraries. Check the center’s tour options before making plans for a class visit.",
+    "source_label": "Alabama State University National Center tours",
+    "source_url": "https://www.lib.alasu.edu/natctr/tours-and-presentations.html"
+  },
   "100858": {
     "heading": "What happens to an Auburn engineering student’s enrollment during a co-op work term?",
     "source_label": "Auburn Engineering co-op work-term guide",
     "source_url": "https://www.eng.auburn.edu/cdcr/co-op/co-op-additional.html",
     "text": "Auburn Engineering has students register for a COOP course while they are working. The work term carries surveys and an evaluation, and the college directs scholarship recipients to confirm how their awards will be held. Ask the engineering career coach to map the return to classes before agreeing to an employer’s dates."
+  },
+  "101480": {
+    "heading": "Can I study emergency management at Jacksonville State without commuting to campus every week?",
+    "text": "Jacksonville State describes its emergency management courses as online and designed so students can complete coursework at a time and place that suits them, within assignment and exam deadlines. If you work shifts, use the bachelor’s program information to ask how a full or part-time term would fit around your schedule.",
+    "source_label": "Jacksonville State University Emergency Management",
+    "source_url": "https://www.jsu.edu/emergency-management/"
+  },
+  "101587": {
+    "heading": "Where in Livingston can students learn about fossils from Alabama’s Black Belt?",
+    "text": "Start with the Black Belt Museum at 100 North Washington Street. The University of West Alabama says the collection includes fossils alongside geological, archaeological, botanical and archival materials from the Black Belt. Check the museum’s site before heading over to see which exhibits or programs are available.",
+    "source_label": "University of West Alabama Black Belt Museum",
+    "source_url": "https://www.uwa.edu/university-departments/black-belt-museum/"
+  },
+  "101879": {
+    "heading": "What would a University of North Alabama nursing student practice in the Assessment Lab?",
+    "text": "Students practice collecting and interpreting information about a patient. The Assessment Lab has eight exam tables and helps students develop evidence-based assessment and clinical reasoning. The Simulation Center page also has a lab tour, which makes a good starting point if you are visiting the Florence campus and want to ask how the labs fit into the curriculum.",
+    "source_label": "University of North Alabama nursing Simulation Center",
+    "source_url": "https://www.una.edu/nursing/simulation.html"
+  },
+  "102368": {
+    "heading": "Can I join Troy University’s marching band as a non-music major?",
+    "text": "Yes. Troy’s Sound of the South welcomes students from all majors. If you plan to play at Veterans Memorial Stadium while taking courses outside music, ask the university band office about auditions, rehearsal commitments and any scholarship options before setting your fall class schedule.",
+    "source_label": "Troy University Sound of the South",
+    "source_url": "https://www.troy.edu/academics/colleges-schools/college-arts-humanities/departments/john-m-long-school-music/sound-of-the-south/index.html/Bands/"
+  },
+  "102553": {
+    "heading": "How can I compare the flight-training costs of UAA’s two piloting degrees?",
+    "text": "Start with the Aviation Technology Division’s comparison of the Professional Piloting AAS and the Aviation Technology BS. The associate degree concentrates on flight training and FAA credentials. The bachelor’s option adds a broader aviation curriculum and has a different route to restricted airline transport pilot eligibility. Ask the aviation department for a program-specific flight cost estimate before comparing the two tuition totals.",
+    "source_label": "UAA Professional Piloting",
+    "source_url": "https://www.uaa.alaska.edu/academics/community-and-technical-college/departments/aviation-technology/professional-piloting/index.cshtml"
   },
   "102614": {
     "heading": "Where can a Fairbanks undergraduate find a first research project?",
@@ -23,11 +59,59 @@
     "source_url": "https://catalog.uas.alaska.edu/certificate-degree-programs/certificates/outdoor-skills-leadership-certificate/",
     "text": "The University of Alaska Southeast’s Outdoor Skills and Leadership certificate pairs activities such as kayaking, climbing and camping with risk management and leadership. Students also do academic work in subjects such as communication and Alaska history. Ask the program how much time a field course requires away from Juneau."
   },
+  "102669": {
+    "heading": "Can an Alaska Pacific student rent camping gear for a weekend?",
+    "text": "Yes. Call the Outdoor Programs Equipment Room to reserve gear such as a tent, and use its rental brochure to check rates. APU students can rent without a deposit. Check the condition at pickup and leave time for gear to dry before returning it, since the room charges for equipment returned wet or dirty.",
+    "source_label": "Alaska Pacific Outdoor Programs equipment rentals",
+    "source_url": "https://www.alaskapacific.edu/student-life/outdoor-programs/equipment-rentals/"
+  },
+  "104346": {
+    "heading": "Can prior welding experience count toward entry to Central Arizona’s advanced structural welding certificate?",
+    "text": "Central Arizona College lists prior-learning equivalent credit or documented industry experience as alternatives to its Fundamentals of Structural Welding certificate for entry. Bring records of your training or work when you ask the Signal Peak Campus about eligibility. The advanced certificate covers reading detail drawings, fabrication and thermal cutting.",
+    "source_label": "Central Arizona College Advanced Structural Welding and Fabrication certificate map",
+    "source_url": "https://centralaz.edu/resources/AOI/AdvancedStructuralWeldingFabricationCertmap.pdf"
+  },
+  "105525": {
+    "heading": "How do Pima’s aircraft mechanic certificate courses fit into the Aviation Technology associate degree?",
+    "text": "The Aviation Technology AAS combines general education with the Aircraft Airframe and Powerplant Mechanics certificate courses. Pima says the airframe and powerplant instruction follows FAA-approved training. If you’re choosing between the routes, compare the general education requirements and ask the aviation department how to time them with your technical courses.",
+    "source_label": "Pima Community College Aviation Technology associate degree",
+    "source_url": "https://www.pima.edu/academics-programs/degrees-certificates/imc/aviation/aas/index"
+  },
+  "106148": {
+    "heading": "Can Yavapai viticulture students learn in a working vineyard?",
+    "text": "Yes. The Southwest Wine Center includes an estate vineyard, a teaching winery and an operating tasting room. Yavapai describes training from growing grapes through making and selling wine. Ask which classes work in the vineyard if plant care and harvest are what you most want to learn.",
+    "source_label": "Yavapai College viticulture and enology",
+    "source_url": "https://www.yc.edu/v6/schools/cate/wine.html?locale=en"
+  },
   "106397": {
     "heading": "When does a new engineering student in Fayetteville choose a specialty?",
     "source_label": "University of Arkansas first-year engineering curriculum",
     "source_url": "https://engineering.uark.edu/student-experience/first-year-engineering/",
     "text": "At the University of Arkansas, incoming engineering freshmen start with a shared first-year curriculum. The introduction to engineering course lets them explore fields before selecting a major in spring. A student torn between two departments can use that first semester to compare the courses each expects in year two."
+  },
+  "106467": {
+    "heading": "Where can an Arkansas Tech student borrow interview clothes in Russellville?",
+    "text": "Use the ATU Career Closet through Norman Career Services. Students can borrow professional clothing free of charge for interviews, career fairs or networking events. Review the posted walk-in hours or use the appointment link if you need to fit a visit around a lab or class.",
+    "source_label": "Arkansas Tech University Career Closet",
+    "source_url": "https://www.atu.edu/career/careercloset.php"
+  },
+  "106704": {
+    "heading": "What should a UCA student bring to the Bear Essentials Food Pantry?",
+    "text": "Bring your UCA ID. The pantry says current students and employees can visit for household needs. Check the pantry site for the current schedule before walking over from class, especially around finals or winter break when the hours can change. The site also lists other food resources for times when campus is closed.",
+    "source_label": "University of Central Arkansas Bear Essentials Food Pantry",
+    "source_url": "https://uca.edu/foodpantry/"
+  },
+  "107044": {
+    "heading": "Is Harding’s Florence study-abroad program available in summer?",
+    "text": "Yes. Harding lists Florence terms in spring, summer and fall and caps the group at 35 students. If you need a course that is only offered in Searcy during the regular year, compare the Florence summer course options with your degree plan and ask the study abroad office about how to apply.",
+    "source_label": "Harding University in Florence",
+    "source_url": "https://www.harding.edu/academics/study-abroad/programs/huf/"
+  },
+  "107983": {
+    "heading": "Does Southern Arkansas University’s pre-vet path let me finish an agriculture degree first?",
+    "text": "Yes. Southern Arkansas offers pre-veterinary preparation as an agricultural science bachelor’s degree in Magnolia. The university says the pre-vet requirements can take about two years, while many students finish the broader degree before applying to veterinary school. Bring the prerequisites for the schools you’re considering to your agriculture advisor.",
+    "source_label": "Southern Arkansas University Agriculture Pre-Veterinary option",
+    "source_url": "https://www.saumag.edu/academics/program/agricultural-science-pre-veterinary-option/"
   },
   "115755": {
     "heading": "Is Cal Poly Humboldt’s marine lab on the main campus in Arcata?",
@@ -41,6 +125,12 @@
     "source_url": "https://www.taftcollege.edu/academics/academic-divisions/career-technical-education/program-areas/dental-hygiene/_files/Pre-Admission-Observation-Form.pdf#page=1",
     "text": "Yes, for part of the requirement. Taft’s pre-admission form says students can count up to three hours as a patient at the college clinic, even if the appointment takes several visits. The form asks applicants to arrange dental-office observation themselves and have the dental hygienist document their time."
   },
+  "126207": {
+    "heading": "Where do Aims Community College’s pilot students go for flight training?",
+    "text": "Go to the Flight Training Center at Northern Colorado Regional Airport. Aims places both the Professional Pilot and General Aviation Pilot programs at 6350 Aviation Circle. Use the airport address when planning your first visit or estimating your commute from the Greeley campus.",
+    "source_label": "Aims Flight Training Center",
+    "source_url": "https://www.aims.edu/locations/flight-training-center"
+  },
   "126775": {
     "heading": "How do the first two Cornerstone Design courses at Colorado School of Mines differ?",
     "source_label": "Colorado School of Mines Cornerstone Design projects",
@@ -52,6 +142,30 @@
     "source_label": "Fort Lewis Outdoor Pursuits equipment checkout",
     "source_url": "https://www.fortlewis.edu/life-at-flc/sports-recreation/outdoor-pursuits/gear-facilities/equipment-rental",
     "text": "Outdoor Pursuits members can borrow gear through the college’s equipment program. The member checks it out with a SkyCard and current membership sticker. Look at the return schedule when choosing a weekend trip, and contact Outdoor Pursuits directly about gear needed over a college break."
+  },
+  "127556": {
+    "heading": "Where can a Colorado Mesa student get equipment for an outdoor trip?",
+    "text": "Start at the Outdoor Program’s rental shop. The program rents equipment and also organizes trips, outings and courses, so you can look at equipment availability and guided options in the same place. Check the activity schedule and the rental calendar before making weekend plans from Grand Junction.",
+    "source_label": "Colorado Mesa University Outdoor Program",
+    "source_url": "https://www.coloradomesa.edu/outdoor-program/index.html"
+  },
+  "127565": {
+    "heading": "Can I check my credits before transferring to MSU Denver?",
+    "text": "Yes. Use Transferology through the Transfer Toolbox to see how earlier coursework might apply. Keep a copy of the result to discuss with admissions or an advisor. After admission, have each issuing institution send official transcripts so MSU Denver can make the official credit evaluation.",
+    "source_label": "MSU Denver Transfer Toolbox",
+    "source_url": "https://www.msudenver.edu/admissions/transfer-toolbox/"
+  },
+  "127741": {
+    "heading": "Can I use UNC’s first-generation program if my parents attended some college?",
+    "text": "Yes, if your parents have yet to complete a four-year college degree. The University of Northern Colorado’s SOAR First Generation Program offers academic coaching, advising and help connecting to campus resources. Bring a draft class schedule or a question about your first term when you get in touch.",
+    "source_label": "University of Northern Colorado SOAR First Generation",
+    "source_url": "https://www.unco.edu/soar/first-generation/"
+  },
+  "128391": {
+    "heading": "Do I need to move to Gunnison for Western Colorado University’s Outdoor Industry MBA?",
+    "text": "Western delivers the Outdoor Industry MBA online. It applies subjects such as finance, strategy and operations to outdoor brands and recreation organizations. If you’re weighing it alongside a job, ask about the term schedule and use the program page to see how closely the concentration fits the work you want to do.",
+    "source_label": "Western Colorado University Outdoor Industry MBA",
+    "source_url": "https://western.edu/graduate/outdoor-industry-mba/"
   },
   "128902": {
     "heading": "Where can a Connecticut College student see what an Integrative Pathway leads to?",
@@ -76,6 +190,12 @@
     "source_label": "Wesleyan University open curriculum",
     "source_url": "https://www.wesleyan.edu/academics/undergraduate-academics/open-curriculum/",
     "text": "Wesleyan’s General Education Expectations give students a framework for exploring subjects while leaving room to combine fields. If you’re torn between two interests when you arrive in Middletown, bring a course from each to an advising conversation and ask how they might fit together over the year."
+  },
+  "130934": {
+    "heading": "Can Delaware State aviation students practice on a simulator without an extra charge?",
+    "text": "Delaware State says its ATC-610/710 flight training device is available without charge to students enrolled in the aviation program. The university describes it as a place to focus on a particular exercise before bringing it into the cockpit. Ask the aviation department how students arrange simulator time.",
+    "source_label": "Delaware State University flight simulators",
+    "source_url": "https://www.desu.edu/academics/academic-affairs/aviation/flight-simulators"
   },
   "132903": {
     "heading": "Does DirectConnect to UCF secure a place in my intended major?",
@@ -113,11 +233,41 @@
     "source_url": "https://hilo.hawaii.edu/pacrc/courses.php",
     "text": "UH Hilo’s Pacific Aquaculture and Coastal Resources Center gives students hands-on experience in both aquaculture research and production. If you’re curious about growing aquatic species, ask which undergraduate course first gets students into the facility and what they’ll be responsible for during a lab."
   },
+  "141680": {
+    "heading": "Where is Honolulu Community College’s Marine Education and Training Center?",
+    "text": "Use the Sand Island location. Honolulu Community College lists the center as Building 50 at 10 Sand Island Parkway. Check the off-campus map before leaving for an appointment so you can map the right site from wherever you are coming from on Oʻahu.",
+    "source_label": "Honolulu Community College campus maps",
+    "source_url": "https://www.honolulu.hawaii.edu/services/campus-map/"
+  },
   "141796": {
     "heading": "Can we include Ka ʻIkena Lauaʻe in a visit to Kapiʻolani Community College?",
     "source_label": "Kapiʻolani campus dining",
     "source_url": "https://www.kapiolani.hawaii.edu/support-and-campus-life/food/",
     "text": "The college lists Ka ʻIkena Lauaʻe on its campus dining page and directs visitors to service dates, menus and reservations. Check those before choosing your tour date. If your student is considering culinary arts, ask the program which parts of that day’s service its students are learning."
+  },
+  "141802": {
+    "heading": "Does Kauaʻi Community College offer a short credential in tropical agriculture?",
+    "text": "Yes. The Plant Biology and Tropical Agriculture Certificate of Competence is 17 credits. It includes practical work in both field and lab settings, and lists Plants in the Hawaiian Environment among the courses. Check the fall and spring course sequence before choosing how to fit the certificate into your schedule.",
+    "source_label": "Kauaʻi Community College Plant Biology and Tropical Agriculture",
+    "source_url": "https://www.kauai.hawaii.edu/Plant-Biology-Tropical-Agriculture"
+  },
+  "142285": {
+    "heading": "Where do University of Idaho students stay during Semester in the Wild?",
+    "text": "Students and faculty live at Taylor Wilderness Research Station in central Idaho’s Frank Church–River of No Return Wilderness. The station is the program’s field base. Start with its Semester in the Wild information before working out how a term away from Moscow would fit your course plan.",
+    "source_label": "University of Idaho Taylor Wilderness Research Station",
+    "source_url": "https://www.uidaho.edu/natural-resources/outdoor-classrooms/taylor-wilderness-research-station"
+  },
+  "142294": {
+    "heading": "Where can a College of Idaho student present a first research project?",
+    "text": "Look at the Student Research Conference. The College of Idaho points students to the annual campus conference as a place to share work in scientific or creative fields. If you’re still choosing a project, ask an instructor in that field about mentoring and what you could finish in time for the conference.",
+    "source_label": "College of Idaho undergraduate research",
+    "source_url": "https://collegeofidaho.edu/academics/undergrad/high-impact-practices/research/"
+  },
+  "142443": {
+    "heading": "Is North Idaho College’s Outdoor Recreation Leadership program mostly field-based?",
+    "text": "Yes. North Idaho College describes the Coeur d’Alene program as primarily field-based and focused on leadership development. Review the degree requirements along with the admission checklist before planning a first term. The program lists placement or transcript options, and its career and technical education advisor can discuss courses to take before entry.",
+    "source_label": "North Idaho College Outdoor Recreation Leadership",
+    "source_url": "https://nic.edu/programs/outdoor-recreation-leadership/"
   },
   "142559": {
     "heading": "Can a family visiting the College of Southern Idaho use the observatory in Twin Falls?",
@@ -131,11 +281,23 @@
     "source_label": "Blackburn College Work Program policy",
     "source_url": "https://blackburn.edu/wp-content/uploads/2026/10/2026-2027-Work-Program-Policy.pdf#page=13"
   },
+  "144564": {
+    "heading": "What safety training can Danville Area Community College wind and solar students work toward?",
+    "text": "The Danville program lists climb and rescue, OSHA 10, first aid, and electrical arc-flash safety among the certifications students may earn. If you’re comparing technician programs, ask which certifications are offered to your cohort and when they fit into the lab schedule.",
+    "source_label": "DACC Wind Technician program",
+    "source_url": "https://dacc.edu/depts/tech/programs/windtech"
+  },
   "144865": {
     "heading": "Can I finish a College of DuPage 3+1 degree without moving for the fourth year?",
     "source_label": "College of DuPage 3+1 programs",
     "source_url": "https://cod.edu/academics/transfer/3plus1.html",
     "text": "Possibly. You take three years of coursework at College of DuPage. The partner university teaches the final year and awards the bachelor’s degree. Depending on the particular program, those final classes can meet at COD, at another site, online or in a hybrid format. Check the fourth-year location before you commit to a commute."
+  },
+  "145521": {
+    "heading": "Where is Highland Community College’s automotive training in Illinois?",
+    "text": "Start with Highland’s Freeport campus on West Pearl City Road. The college describes a two-year training route for people entering automotive repair. Use the program page to contact Highland and ask which shop courses run in the term you plan to start.",
+    "source_label": "Highland automotive training",
+    "source_url": "https://highland.edu/automotive-training-at-highland/"
   },
   "145682": {
     "heading": "Can I practice on a simulator in Illinois Central College’s truck driver training?",
@@ -143,11 +305,23 @@
     "source_url": "https://icc.edu/programs/truck-driver-training-certificate/",
     "text": "Yes. Illinois Central offers simulator practice as part of its truck driver training certificate. The college lists a four-week full-time option, so compare the published schedule with your work hours before signing up. The program page also links to the catalog for course details."
   },
+  "145831": {
+    "heading": "How much time should I set aside for Illinois Valley Community College truck driver training?",
+    "text": "The college lists 160 hours for the training program. It divides the work between TDT 1201 for theory and TDT 1202 for behind-the-wheel driving. Ask for the next section calendar if you need to plan driving sessions around work or childcare.",
+    "source_label": "IVCC Truck Driver Training",
+    "source_url": "https://www.ivcc.edu/programsbyareaofstudy/truckdrivertraining/index.php"
+  },
   "146296": {
     "heading": "Which Joliet Junior College program should a first-time firefighter or EMS student choose?",
     "source_label": "Joliet Junior College Fire Science and EMS enrollment",
     "source_url": "https://jjc.edu/choose-your-path/health-public-safety-human-services/fire-scienceems",
     "text": "Start with the EMS AAS and meet with a faculty advisor. Joliet Junior College tells entry-level applicants to choose that degree when enrolling. An advisor can then move you into the combined Fire Science and EMS degree if appropriate. The Fire and Emergency Services Professional degree is for working firefighters."
+  },
+  "146348": {
+    "heading": "Does Kankakee Community College offer renewable energy within electrical technology?",
+    "text": "Yes. The college lists Renewable Energy Technology as a specialization alongside Industrial Instrumentation and Process Control and Industrial Machinery Maintenance. If you’re already taking electrical courses, compare the specialization requirements before you choose your next lab.",
+    "source_label": "Kankakee electrical engineering technology",
+    "source_url": "https://wwwnew.kcc.edu/academics/programs/stem/electrical-engineering-technology-aas/"
   },
   "146427": {
     "heading": "What classes do you take during Knox College’s Green Oaks Term?",
@@ -155,11 +329,35 @@
     "source_label": "Knox College Green Oaks coursework and research",
     "source_url": "https://www.knox.edu/academics/immersion-experiences/green-oaks-term/coursework-and-research"
   },
+  "146603": {
+    "heading": "What subjects does Lewis and Clark’s proposed Manufacturing Training Academy cover?",
+    "text": "The college’s September 2026 announcement names automation, industrial maintenance systems, process control, and robotics. If you’re planning classes, ask the college which courses are open now and when the new academy will start accepting students.",
+    "source_label": "Lewis and Clark Manufacturing Training Academy announcement",
+    "source_url": "https://www.lc.edu/news/2026/09/lc-awarded-grant-for-new-manufacturing-training-academy.html"
+  },
   "147703": {
     "heading": "Will Northern Illinois use the weighted GPA on my high school transcript?",
     "source_label": "Northern Illinois University first-year GPA policy",
     "source_url": "https://apply.niu.edu/admissions/path/first-year/test-free.shtml",
     "text": "Yes. NIU considers a weighted GPA when your high school includes it on the transcript. Its first-year policy guarantees general admission at 3.0 or above. Some programs have additional requirements, so check your intended major as well as the university admission decision."
+  },
+  "148292": {
+    "heading": "Can I visit Richland Community College’s student farm before choosing a program?",
+    "text": "Start with the Richland Student Farms page, which lists the Michael D. Andreas Agriculture Building on the Decatur campus and describes the summer farmers markets. Check the current market dates if you’d like to visit, and ask the agriculture program separately about student farm work.",
+    "source_label": "Richland Student Farms",
+    "source_url": "https://www.richland.edu/student-life/richland-student-farms/"
+  },
+  "148672": {
+    "heading": "When do Sauk Valley radiologic technology students start clinical coursework?",
+    "text": "Clinical Experience I is listed in the first semester, alongside Radiologic Technology Anatomy and Positioning I. Later clinical courses continue through the summer and second year. Before committing to a work schedule, review the sequence and ask the program how clinical shifts and locations are assigned.",
+    "source_label": "Sauk Valley radiologic technology schedule",
+    "source_url": "https://www.svcc.edu/academics/programs/radiologic-technology/program-schedule.html"
+  },
+  "148821": {
+    "heading": "What kind of welding does Shawnee Community College’s shielded metal arc certificate teach?",
+    "text": "The certificate covers the manual process often called stick welding, which uses a flux-covered electrode. If a job posting names a specific process, bring it to advising and compare this certificate with Shawnee’s other welding programs before you register.",
+    "source_label": "Shawnee shielded metal arc welding certificate",
+    "source_url": "https://shawneecc.edu/academics/programs/cbe-shielded-metal-arc-welding/"
   },
   "150163": {
     "heading": "When should a Butler first-year student declare pre-pharmacy for the Direct Pathway?",
@@ -221,11 +419,41 @@
     "source_url": "https://kirkwood.edu/programs/degrees/health-wellness/nursing",
     "text": "Attend before or during your first semester of prerequisites. Kirkwood requires the conference before Introduction to Nursing, and you need your Kirkwood k-number and password to register. It is also a chance to bring program-admission questions directly to a nursing adviser."
   },
+  "154129": {
+    "heading": "Does Northwest Iowa’s heavy-equipment program teach maintenance as well as operation?",
+    "text": "Yes. The Sheldon program combines operation of construction equipment with preventive maintenance and repair. If you’re choosing between field operation and shop work, look at the program’s course list and ask how much time students spend in each setting before enrolling.",
+    "source_label": "Northwest Iowa Community College Heavy Equipment Operation and Maintenance",
+    "source_url": "https://nwicc.edu/academics/programs-of-study/heavy-equipment-operation-maintenance/"
+  },
+  "154396": {
+    "heading": "Which Iowa Southwestern campus offers the Professional Music program?",
+    "text": "Professional Music is based at the Creston campus through the School for Music Vocations. The college lists a two-year Associate of Applied Arts route. Use the program page to review the curriculum before arranging a music department visit, especially if you want to ask how it supports performance and teaching interests.",
+    "source_label": "Southwestern Community College Professional Music",
+    "source_url": "https://www.swcciowa.edu/academics/areas-of-study/professional-music"
+  },
   "154800": {
     "heading": "Does Butler Community College offer dealership experience to its auto tech students?",
     "source_label": "Butler Community College Automotive Technology",
     "source_url": "https://acquia.butlercc.edu/academics/degrees-certificates/automotive-technology",
     "text": "Yes. Butler’s Automotive Technology program describes a paid internship where students rotate through partner dealerships. The program names Rusty Eck Ford among its partners. Ask the program about the rotation schedule when working out how to get to class and the shops."
+  },
+  "154907": {
+    "heading": "Can I study drone mapping in Cloud County Community College’s remote pilot certificate?",
+    "text": "The college’s certificate map pairs unmanned aircraft ground school and applications with GIS and GPS coursework. Look for the Small Unmanned Aircraft Systems Remote Pilot plan when comparing the program with a short flight course. Ask a Cloud County advisor which map applies to your start term and when the mapping course meets.",
+    "source_label": "Cloud County Community College remote pilot certificate academic map",
+    "source_url": "https://www.cloud.edu/Assets/pdfs/academics/advising/academic-maps/2526-sUAS-30-Hour-Certificate-Academic-Map-Detailed.pdf"
+  },
+  "154998": {
+    "heading": "Can a Dodge City Community College agriculture student study crops and livestock together?",
+    "text": "Yes. Farm and Ranch Management combines animal production, crop production and agribusiness courses. Dodge City also lists meat science as a way to extend the animal science curriculum. Bring your goals for a farm, ranch or agricultural job to advising when you decide which courses to emphasize.",
+    "source_label": "Dodge City Community College Agriculture and Farm and Ranch Management",
+    "source_url": "https://dc3.edu/future-students/degrees-certificates/agriculture-farm-ranch-management/"
+  },
+  "155104": {
+    "heading": "Do Garden City Community College animal science students train in a meat lab?",
+    "text": "Yes. Garden City uses its Meat Lab and industry partnerships for practical training. The livestock curriculum also covers nutrition, reproduction, welfare and food safety. If you’re planning a transfer, ask which lab and livestock courses fit the requirements at the four-year program you have in mind.",
+    "source_label": "Garden City Community College Animal Science",
+    "source_url": "https://www.gcccks.edu/academics/programs/animal-science.html"
   },
   "155210": {
     "heading": "How does a Johnson County Community College dental hygiene student get clinical experience?",
@@ -251,11 +479,35 @@
     "source_url": "https://www.berea.edu/the-great-commitments/the-dignity-of-labor",
     "text": "Berea’s Labor Program requires at least ten hours of campus work each week. Put that time on a sample first-semester timetable alongside classes and labs. On a visit, ask a student how they arranged their shifts during a week with exams."
   },
+  "156620": {
+    "heading": "Where are Eastern Kentucky University flight labs held?",
+    "text": "EKU bases flight training at Central Kentucky Regional Airport. The School of Aviation puts it about 15 minutes south of campus. Leave room for that trip when you build a schedule with flight labs and classes in Richmond, and check the school’s aviation page for the training location before visiting.",
+    "source_label": "Eastern Kentucky University School of Aviation",
+    "source_url": "https://www.eku.edu/jsms/aviation/"
+  },
+  "156790": {
+    "heading": "What credential options does Hazard’s Kentucky School of Bluegrass and Traditional Music list?",
+    "text": "The school lists a Bluegrass and Traditional Music specialization in the Professional Studio Artist associate degree, plus certificate options. Compare their course lists before deciding whether you want a shorter credential or the broader degree. The program description covers performance and production as well as business and marketing for working artists.",
+    "source_label": "Hazard Community and Technical College bluegrass music program offerings",
+    "source_url": "https://ksbtm.hazard.kctcs.edu/Program_Offerings.aspx"
+  },
   "157085": {
     "heading": "How do I request a Living Learning Program at the University of Kentucky?",
     "source_label": "University of Kentucky Living Learning Program application",
     "source_url": "https://studentsuccess.uky.edu/residence-life/living-learning-program",
     "text": "After admission, use the housing and dining application in myUK to rank up to three Living Learning Programs. Watch your email for an offer, then return to myUK to accept it. The residence-life page lists separate deadlines for the application and acceptance, which matters if you’re waiting on a roommate decision."
+  },
+  "157386": {
+    "heading": "Does Morehead State’s Space Systems Engineering degree require a capstone?",
+    "text": "Yes. The degree catalog lists a Capstone Design Project as part of how Morehead State assesses technical and professional skills. Its degree requirements also list a two-course Satellites and Space Systems sequence. Use those courses as a starting point when you ask an engineering advisor how early classes build toward the capstone.",
+    "source_label": "Morehead State University Space Systems Engineering catalog",
+    "source_url": "https://moreheadstate.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/greene-college-of-science-and-engineering/engineering-sciences-department/space-systems-engineering/space-systems-engineering-area-bachelor-of-science"
+  },
+  "157401": {
+    "heading": "Can a Murray State equine science student take riding classes for the program?",
+    "text": "Yes. Murray State lists Basic and Intermediate Riding alongside courses such as Equine Health Management and Horse Science. Ask the Hutson School of Agriculture which riding level and course sequence match your experience, and look at its equine clubs if you also want time with horses outside class.",
+    "source_label": "Murray State University equine science",
+    "source_url": "https://www.murraystate.edu/programs/soa/tech-equine-science.aspx"
   },
   "157447": {
     "heading": "How can an NKU student spot hands-on courses while building a schedule?",
@@ -263,11 +515,47 @@
     "source_url": "https://www.nku.edu/gero/outreach-and-engagement/experiential-learning/",
     "text": "Look for the HIP column in MyNKU. Northern Kentucky uses it to flag courses with experiences such as field placements, service learning or research. If you want a placement with an employer, NKU also points students to Handshake. Ask the department how the work fits around the rest of your semester."
   },
+  "157553": {
+    "heading": "Which Big Sandy campus has the East Kentucky Science Center and Varia Planetarium?",
+    "text": "Go to the Prestonsburg campus. The Science Center has a hands-on STEM exhibit hall and a planetarium with a 40-foot dome. The college lists astronomy, planetarium and laser shows, and asks visitors to confirm the schedule before coming because special events can change the hours.",
+    "source_label": "Big Sandy Community and Technical College East Kentucky Science Center",
+    "source_url": "https://bigsandy.kctcs.edu/community/eksc/"
+  },
+  "157711": {
+    "heading": "Can I study 3D printing at Somerset Community College without starting a full associate degree?",
+    "text": "Yes. Somerset lists short credentials such as Additive Application Fundamentals and 3D Printing Technician Level I. The program page says its certificate options span six to 18 credit hours. Ask an advisor which certificate covers the skills you need and when those courses are offered.",
+    "source_label": "Somerset Community College Additive Manufacturing Engineering",
+    "source_url": "https://somerset.kctcs.edu/education-training/program-finder/digital-printing-technology-3d-printing.aspx"
+  },
+  "157739": {
+    "heading": "Who handles mine-safety workforce training at Southeast Kentucky Community and Technical College?",
+    "text": "Start with the college’s Kentucky Coal Academy contact. The academy works with industry partners to train workers on mining health, safety and production hazards. When calling, tell the workforce office what kind of training your employer asked for so it can identify the right offering.",
+    "source_label": "Southeast Kentucky Community and Technical College Kentucky Coal Academy",
+    "source_url": "https://southeast.kctcs.edu/workforce-solutions/kentucky-coal-academy.aspx"
+  },
+  "157951": {
+    "heading": "How can a WKU geology student get field experience during the degree?",
+    "text": "Western Kentucky lists two starting points: faculty-mentored field research and field courses such as Introduction to Field Techniques. WKU lists that course as required for the Geology track and a possible elective for the Environmental Earth Science track. Check which option counts toward your track before you plan a summer field course.",
+    "source_label": "Western Kentucky University geology field experiences",
+    "source_url": "https://www.wku.edu/geology/get_involved/field/field_experiences.php"
+  },
   "159391": {
     "heading": "Which LSU residence halls should a first-year agriculture or business student tour?",
     "source_label": "LSU Residential Life housing options",
     "source_url": "https://www.lsu.edu/housing/options/",
     "text": "LSU lists its agriculture residential college in Camellia Hall near the Student Recreation Center, and its business residential college in Pelican Hall. These communities group first-year students with related majors. On a housing tour, compare the residence tied to your academic interest with a traditional hall and check each room and bathroom layout."
+  },
+  "159647": {
+    "heading": "Can prospective Louisiana Tech students see engineering projects from first-year students?",
+    "text": "Yes. The College of Engineering and Science runs a First-Year Design showcase as part of its Design and Research Conference. The 2026 event brought Living with the Lab and Living with Cyber projects to the Integrated Engineering and Science Building in Ruston. Use the conference site to check when the next showcase is posted.",
+    "source_label": "Louisiana Tech University Design and Research Conference",
+    "source_url": "https://web2025.latech.edu/engineering-science/current-students/undergraduate-students/design-and-research-conference/index.php"
+  },
+  "159966": {
+    "heading": "Can I see Nicholls culinary students run a restaurant in Thibodaux?",
+    "text": "Yes. Advanced students at the Chef John Folse Culinary Institute develop menus and serve guests at Bistro Ruth. It operates in the Lanny D. Ledet Building at Highway 1 and Bowie Road. Check the dinner reservations page for dates and menu details before planning a campus visit around it.",
+    "source_label": "Nicholls State University Bistro Ruth",
+    "source_url": "https://www.nicholls.edu/academics/degrees/colleges-schools/culinary3/bistro-ruth/"
   },
   "160755": {
     "heading": "How should an incoming Tulane student plan for the public-service requirement?",
@@ -292,6 +580,12 @@
     "source_label": "Bowdoin Outing Club gear rentals",
     "source_url": "https://www.bowdoin.edu/outing/about/index.html",
     "text": "Bowdoin Outing Club members can borrow equipment for personal camping trips as well as club outings. Before hauling a tent to Brunswick on move-in day, email bocGearRoom@bowdoin.edu to ask what the club has and whether it will be available for the weekend you have in mind."
+  },
+  "161138": {
+    "heading": "Can I study cabinet making at Eastern Maine Community College for just one year?",
+    "text": "Yes. The Fine Woodworking and Cabinet Making concentration lists one- and two-year options. Students learn to work from shop drawings and apply course material by building different types of cabinets. If you already have some shop experience, compare the options and ask which sequence would add the skills you need.",
+    "source_label": "Eastern Maine Community College Fine Woodworking and Cabinet Making",
+    "source_url": "https://www.emcc.edu/academics/programs/programs-of-study/fine-woodworking-cabinet-making/"
   },
   "161226": {
     "heading": "Can UMaine Farmington students borrow outdoor gear for free?",
@@ -341,11 +635,29 @@
     "source_url": "https://www.wpi.edu/project-based-learning/interactive-qualifying-project/outcomes",
     "text": "The Interactive Qualifying Project is a general education requirement. At WPI, the team investigates a real-world problem and considers the people affected by the decisions it makes. Expect to do research, write about the work and resolve problems with teammates and the project advisor."
   },
+  "168607": {
+    "heading": "Where do Alpena Community College students get hands-on concrete testing experience?",
+    "text": "The Concrete Technology associate degree uses the World Center for Concrete Technology. Alpena describes the two-year program as a combination of coursework and practice with equipment, including concrete testing. Use the college’s curriculum link to see when testing courses fall in the sequence before you plan a visit.",
+    "source_label": "Alpena Community College Concrete Technology",
+    "source_url": "https://container.alpenacc.edu/concretetech.php"
+  },
+  "169974": {
+    "heading": "Does the Glen Oaks agricultural equipment certificate cover precision systems?",
+    "text": "Yes. Glen Oaks lists precision systems alongside diagnostics, repairs, and hydraulics. If you want to troubleshoot modern equipment on a farm or at a dealership, ask which courses cover electronic diagnostics and how much lab time to plan for.",
+    "source_label": "Glen Oaks Agricultural Equipment Technology Certificate",
+    "source_url": "https://www.glenoaks.edu/programs-training/academic-programs/agriculture/agricultural-equipment-technology-certificate.php"
+  },
   "169983": {
     "heading": "How long are the work and class blocks in Kettering’s co-op schedule?",
     "text": "Kettering’s catalog lays out 11-week academic terms alternating with 12-week work terms at an approved employer. Use those blocks when planning a lease or commute in Flint, especially if your employer is based away from campus.",
     "source_label": "Kettering University co-op catalog",
     "source_url": "https://catalog.kettering.edu/undergrad/cooperative-experiential-education/cooperative-experiential-education.pdf#page=1"
+  },
+  "169992": {
+    "heading": "Do Gogebic ski area management students train at Mt. Zion before their resort internship?",
+    "text": "Yes. The college uses its Mt. Zion Recreation Complex in Ironwood as a training lab during the early part of the degree. The capstone is a five-month cooperative work placement at a resort. Review the program schedule and driver’s license requirement before planning around the internship period.",
+    "source_label": "Gogebic Community College Ski Area Management",
+    "source_url": "https://gogebic.edu/programs/ski_area_mngt.html"
   },
   "170082": {
     "heading": "Do I need to buy a ticket between Grand Valley State’s Allendale and Grand Rapids campuses?",
@@ -359,17 +671,35 @@
     "source_label": "Kalamazoo College registrar project planning",
     "source_url": "https://registrar.kzoo.edu/academic-planning/academic-planning-2/sip-planning/"
   },
+  "170587": {
+    "heading": "Can Kirtland’s forestry associate degree lead to a Michigan State forestry bachelor’s?",
+    "text": "Yes. Kirtland describes a transfer route to Michigan State’s forestry bachelor’s degree and says the credits from its completed Forest Technology AAS transfer to MSU. The Kirtland program combines online coursework with in-person lab and field sessions. Confirm your course plan with both schools if the transfer is your goal.",
+    "source_label": "Kirtland Community College Forest Technology",
+    "source_url": "https://www.kirtland.edu/programs-we-offer/forest-technology-program/"
+  },
   "171128": {
     "heading": "How soon can a Michigan Tech student join an Enterprise project team?",
     "source_label": "Michigan Tech Enterprise team enrollment",
     "source_url": "https://www.mtu.edu/enterprise/involved/how-to-join/",
     "text": "Michigan Tech says students can join as early as their second semester. Contact the faculty adviser or team lead and ask to attend a meeting. After a team accepts you, register for Enterprise course credit and check with your academic adviser about how it fits your plan."
   },
+  "171234": {
+    "heading": "Is Montcalm’s Welding Job Training Program the only welding option?",
+    "text": "No. Montcalm also lists a welding certificate and a welding associate degree. Compare the job-training schedule with the credit-bearing options before enrolling, especially if you want to continue toward a degree. Ask the college how any courses you take would apply.",
+    "source_label": "Montcalm Welding Job Training Program",
+    "source_url": "https://www.montcalm.edu/programs/welding-job-training-program/"
+  },
   "172699": {
     "heading": "Can a first-year Western Michigan applicant start Aviation Flight Science in spring?",
     "text": "Plan for fall entry. Western Michigan lists Aviation Flight Science as a competitive program and publishes an early-action deadline for first-year applicants. Check the competitive admissions page for your cycle and make sure all required materials arrive by the flight science deadline.",
     "source_label": "Western Michigan University competitive admission programs",
     "source_url": "https://wmich.edu/apply/competitive"
+  },
+  "173735": {
+    "heading": "Which Minnesota North campus offers the Natural Resource Technology Forestry and Wildlife degree?",
+    "text": "The plan lists the Vermilion campus in Ely for Natural Resource Technology with the Forestry and Wildlife emphasis. Minnesota North also has natural resources options at other campuses. Look for the Vermilion program planner when you check forestry and wildlife courses so you can budget for the right campus travel.",
+    "source_label": "Minnesota North College Forestry and Wildlife program planner",
+    "source_url": "https://minnesotanorth.edu/wp-content/uploads/2026/03/Natural-Resource-Technology-Forestry-Wildlife-AAS-2026.pdf"
   },
   "173920": {
     "heading": "Can one Mankato student collect a Memorial Library study-room key for the whole group?",
@@ -395,6 +725,12 @@
     "source_url": "https://www.ucmo.edu/offices/skyhaven-airport/",
     "text": "UCM’s training airport is Swisher Skyhaven, about three miles northwest of Warrensburg. If you are visiting the university to see the aviation program, put the airport itself on your itinerary. A main-campus tour and a visit to the training facility are two separate stops."
   },
+  "180197": {
+    "heading": "Where can a prospective Flathead Valley culinary student see students serve a meal?",
+    "text": "Look for the Chef’s Table series at the Culinary Institute of Montana. Student teams prepare and serve a multi-course meal in the instructional kitchen at the Arts & Technology Building on Grandview Drive in Kalispell. Use the event listing to check current dinner dates and reservations before scheduling a campus visit.",
+    "source_label": "Flathead Valley Community College Chef’s Table",
+    "source_url": "https://www.fvcc.edu/news/fvccs-culinary-institute-of-montana-holds-chefs-table-dining-experiences"
+  },
   "180416": {
     "heading": "What can a student investigate in Montana Tech’s underground mine in Butte?",
     "source_label": "Montana Tech Underground Mine Education Center",
@@ -407,17 +743,41 @@
     "source_url": "https://naturalresources.skc.edu/",
     "text": "The forestry program connects forest management to tribal sovereignty and cultural preservation. The same division offers hydrology with an emphasis on water resources on Tribal lands. A prospective student interested in a watershed can ask how a forestry class and a hydrology class would approach that same place."
   },
+  "181312": {
+    "heading": "Can Mid-Plains restoration students work on their own classic car?",
+    "text": "Mid-Plains says students may work on a project of their own or help with the college’s annual classic car restoration. The program combines two semesters of automotive technology and two semesters of auto body training. If you have a car or truck in mind, ask the program about project scope and shop expectations before bringing it.",
+    "source_label": "Mid-Plains Community College Classic Car Restoration",
+    "source_url": "https://mpcc.edu/academics/programs/classic-car-restoration.php"
+  },
   "181394": {
     "heading": "How can a UNO student pick up groceries between classes?",
     "source_label": "University of Nebraska Omaha Maverick Food Pantry",
     "source_url": "https://www.unomaha.edu/maverick-food-pantry/for-pantry-guests/how-to-use-the-pantry.php",
     "text": "The Maverick Food Pantry offers open shopping, a packed order for pickup inside, and curbside pickup. For a packed order, complete the request form and wait for the email saying your bag is ready. If you would rather select items yourself, go during the pantry’s posted open-shopping hours."
   },
+  "181491": {
+    "heading": "What kind of farm technology do Northeast Community College precision agriculture students use?",
+    "text": "Northeast lists hands-on work with GPS, GIS, sensors, drones and automated equipment. The associate degree teaches students to collect and apply field data alongside agricultural practices. When you talk with the program, bring an example of a decision you want to make with farm data, such as comparing results from different parts of a field.",
+    "source_label": "Northeast Community College Precision Agriculture",
+    "source_url": "https://northeast.edu/Degrees-and-Programs/precision-agriculture"
+  },
+  "182005": {
+    "heading": "Do I book advising or take orientation first for a limited-entry health program at CSN?",
+    "text": "Finish Health Programs Orientation first, online or in person, then schedule a full Health Programs Advising appointment. Bring previous coursework and your target program so the advisor can go over prerequisites. The college specifies that express advising does not fulfill this meeting requirement.",
+    "source_label": "College of Southern Nevada Health Sciences entry steps",
+    "source_url": "https://www.csn.edu/health-sciences"
+  },
   "182306": {
     "heading": "Can a Great Basin College welding student pursue an AWS credential?",
     "source_label": "Great Basin College welding technology degree",
     "source_url": "https://www.gbcnv.edu/programs/cte/aas_weld/index.html",
     "text": "Great Basin says its welding program has Certified Welding Inspectors on staff so students can pursue American Welding Society certification. Ask the Elko program which qualification test fits the kind of welding you want to do and how test preparation fits into the associate degree."
+  },
+  "182500": {
+    "heading": "How long is Truckee Meadows Community College’s diesel service technician certificate?",
+    "text": "The Diesel General Service Technician Certificate of Achievement is designed for three semesters. The catalog describes training for medium- and heavy-duty transportation work. Pull up the program’s course sequence when you meet with an advisor, especially if you need to schedule shop classes around work.",
+    "source_label": "TMCC Diesel General Service Technician certificate catalog",
+    "source_url": "https://catalog.tmcc.edu/degrees-certificates/diesel-general-service-technician-ca/"
   },
   "182670": {
     "heading": "Can I join Dartmouth’s First-Year Trips if I’ve never camped?",
@@ -443,6 +803,12 @@
     "source_url": "https://drew.edu/academics/economics/economics-department/local-global-experiences/",
     "text": "The program takes students into New York City two days each week. Afternoon visits bring them inside financial institutions, with examples including the New York Stock Exchange and the Federal Reserve Bank of New York. Factor those two city days into your plans for work or activities back in Madison."
   },
+  "187532": {
+    "heading": "Can my CNM Ingenuity Adobe training count toward a CNM degree?",
+    "text": "CNM lists Adobe Photoshop and Illustrator training among its options for Credit for Prior Learning. Apply to CNM and declare your major, then open the request form for that training and send it with the listed documents to Enrollment Services or the Grad & Eval Office. Ask your advisor where the credit fits into your program.",
+    "source_label": "Central New Mexico Community College prior learning credit",
+    "source_url": "https://www.cnm.edu/depts/enrollment/admissions/transfer-students/earn-credit-for-what-you-know/cnm-ingenuity-unmudl-non-credit"
+  },
   "187897": {
     "heading": "Can a media arts student at Highlands prepare for work in a museum?",
     "source_label": "Highlands media arts internships",
@@ -455,11 +821,47 @@
     "source_url": "https://www.nmjc.edu/museum/education/tours.aspx",
     "text": "Yes. The Western Heritage Museum and Lea County Cowboy Hall of Fame lists free admission for New Mexico Junior College students. It is at the Hobbs campus address on Thunderbird Circle. You can go through on your own or contact the museum in advance to arrange a tour."
   },
+  "187958": {
+    "heading": "What should I bring to borrow equipment or a study room at UNM–Gallup?",
+    "text": "Bring your LoboCard. Zollinger Library requires it for UNM–Gallup students, faculty and staff to borrow equipment, check out materials or use a study room. If you plan to use the computer lab for an assignment, check the library’s schedule first since campus events or training can interrupt lab access.",
+    "source_label": "UNM–Gallup Zollinger Library",
+    "source_url": "https://www.gallup.unm.edu/library/"
+  },
   "187967": {
     "heading": "Does a New Mexico Tech student need a full-length talk to present research in Socorro?",
     "source_label": "New Mexico Tech Student Research Symposium",
     "source_url": "https://www.nmt.edu/srs/",
     "text": "A poster is one option at New Mexico Tech’s annual Student Research Symposium. Students can present to classmates, researchers, engineers and members of the Socorro community. For a first presentation, ask your adviser which result would make the clearest poster and what question you want visitors to ask."
+  },
+  "187976": {
+    "heading": "How much time does UNM–Los Alamos list for EMT clinical training?",
+    "text": "The campus describes 84 clinical hours in healthcare settings. EMT classes also use simulated settings such as an ambulance, an emergency room and a home to practice with equipment before clinical work. Ask about the clinical schedule alongside the published class times if you’re planning around a job.",
+    "source_label": "UNM–Los Alamos Emergency Medical Services associate degree",
+    "source_url": "https://losalamos.unm.edu/academics/programs/as-ems.html"
+  },
+  "187985": {
+    "heading": "Do I need a poster to share research at UNM’s undergraduate conference?",
+    "text": "You can present a poster, give a ten-minute talk or enter the 180-second research presentation at the Undergraduate Research Opportunity Conference. Decide how much of your work readers need to see in figures before choosing a format. Check the conference page for submission instructions and the current cycle’s timing.",
+    "source_label": "UNM Undergraduate Research Opportunity Conference",
+    "source_url": "https://uresearch.unm.edu/uroc/index.html"
+  },
+  "188049": {
+    "heading": "Who provides required textbooks for a UNM–Valencia dual-credit class?",
+    "text": "Your high school provides the required textbooks. Contact its dual-credit coordinator once you know your class. UNM–Valencia says students cover optional books, course or lab fees, and materials, so check the syllabus for those expenses when you plan the semester.",
+    "source_label": "UNM–Valencia dual-credit application steps",
+    "source_url": "https://valencia.unm.edu/admissions/dual-credit-program/how-to-apply.html"
+  },
+  "188225": {
+    "heading": "Where can a Taos-area resident get one-on-one help with digital skills through UNM–Taos?",
+    "text": "Contact the HIVE. UNM–Taos lists individual coaching for technical writing and computer support among the center’s education services. It also offers workshops and programming tied to digital certifications. If you are working on a specific task, describe it when you reach out so staff can point you to a session.",
+    "source_label": "UNM–Taos HIVE",
+    "source_url": "https://taos.unm.edu/community/hive/"
+  },
+  "188304": {
+    "heading": "Is there a field-based outdoor leadership minor at Western New Mexico University?",
+    "text": "Yes. The Outdoor Leadership Studies minor uses Silver City’s proximity to the Gila National Forest for field learning alongside classroom work. Its curriculum covers outdoor skills, stewardship, leadership and risk management. Ask an advisor how field courses fit around the classes for your major.",
+    "source_label": "WNMU Outdoor Leadership Studies minor",
+    "source_url": "https://natsci.wnmu.edu/outdoor-leadership-studies/"
   },
   "189547": {
     "heading": "How much time should I set aside for SUNY Broome’s dental hygiene teaching clinic?",
@@ -509,17 +911,83 @@
     "source_url": "https://parking.appstate.edu/transportation",
     "text": "AppalCART runs fare-free service around App State, Boone and Watauga County. When comparing apartments, check the route from each address against the time of your earliest class and your last ride home. Travel off the mountain is a separate decision: the university lists intercity buses and a Charlotte airport shuttle on the same transportation page."
   },
+  "197887": {
+    "heading": "Is A-B Tech’s brewing program at the main Asheville campus or Enka?",
+    "text": "The Craft Beverage Institute is at A-B Tech Enka, at 1465 Sand Hill Road. A-B Tech directs applicants to the Bailey Student Services Center on the main Asheville campus to enroll and apply. Use the main campus for the admissions visit and the Enka address when visiting the program itself.",
+    "source_label": "A-B Tech Brewing, Distillation, and Fermentation associate degree",
+    "source_url": "https://abtech.edu/program/brewing-distillation-and-fermentation-aas"
+  },
+  "198039": {
+    "heading": "Where can I buy plants grown through Blue Ridge Community College’s horticulture program?",
+    "text": "Watch the North Carolina college’s Horticulture page for plant-sale announcements. The sales support hands-on work by students. The college has held greenhouse sales on the Henderson County Campus and also lists a holiday poinsettia sale, so check the location and ordering instructions for the sale you want.",
+    "source_label": "Blue Ridge Community College Horticulture Technology",
+    "source_url": "https://www.blueridge.edu/programs-courses/horticulture/"
+  },
+  "198118": {
+    "heading": "Where do Caldwell’s Hudson truck-driver training classes and orientation meet?",
+    "text": "Use the Transportation and Public Services Center at 3030 Hickory Boulevard in Hudson for the college’s Hudson orientation. The schedule lists class locations and lengths by section. If you need to keep working while you train, compare the posted sections and confirm the orientation date before committing to one.",
+    "source_label": "Caldwell Community College and Technical Institute truck-driver training schedule",
+    "source_url": "https://cccti.edu/programs/all-programs/truck-driver-training-schedule/"
+  },
+  "198668": {
+    "heading": "Who is the Pottery Open Studio at Haywood Community College for?",
+    "text": "It is intended for people who have taken an introductory or intermediate throwing class, hand-building basics or equivalent training elsewhere. Students pick a project or a skill to work on and proceed at their own pace. The course page lists the Sycamore Building room and current sections, so check it before visiting the Clyde campus.",
+    "source_label": "Haywood Community College Pottery Open Studio",
+    "source_url": "https://www.haywood.edu/continuing-education/creative-arts/classes/clay/pottery-open-studio.php"
+  },
+  "198710": {
+    "heading": "Does Isothermal Community College offer a certificate for podcasting and streaming?",
+    "text": "Yes. Isothermal lists a Podcast Streaming Certificate through Audio and Video Production Technology. Its broader curriculum covers script writing, production planning, editing and using audio equipment. Compare the podcast certificate’s requirements with the basic audio certificate if you want to focus your time on a first podcast.",
+    "source_label": "Isothermal Community College Audio and Video Production Technology",
+    "source_url": "https://isothermal.edu/academics/audio-video-production-technology/index.html"
+  },
+  "198914": {
+    "heading": "Do I need a ticket to use the telescopes at Mayland’s Bare Dark Sky Observatory?",
+    "text": "Yes. Buy a ticket in advance for an observatory event if you want access to the telescopes in the building. For a visit with your own equipment or unaided viewing, the Earth to Sky Park parking area near Burnsville is open for stargazing around the clock. Check the observatory page for weather and event policies.",
+    "source_label": "Mayland Community College Bare Dark Sky Observatory",
+    "source_url": "https://www.mayland.edu/foundation/foundation-events/earth-to-sky-observatory/"
+  },
   "199193": {
     "heading": "Where does an NC State student actually apply to switch majors?",
     "source_label": "NC State Student Services CODA instructions",
     "source_url": "https://studentservices.ncsu.edu/academics/degrees/coda/",
     "text": "Use the Change of Degree Application, known on campus as CODA. In MyPack Portal, open Planning & Enrollment from the Student Homepage and choose the option to manage majors and minors. Before submitting, bring your current course plan to an adviser so you can see how the change would affect the next semester."
   },
+  "199731": {
+    "heading": "What leadership skills does Southwestern Community College teach for outdoor work?",
+    "text": "SCC lists group dynamics, conflict resolution, program planning and management alongside technical outdoor skills. Those skills are relevant if you want to guide youth groups or work in Western North Carolina adventure tourism. Use the Outdoor Experience page to identify a class that aligns with the kind of group you want to lead.",
+    "source_label": "Southwestern Community College Outdoor Experience",
+    "source_url": "https://www.southwesterncc.edu/workforce-innovations/outdoor-experience/"
+  },
+  "199795": {
+    "heading": "Where does Tri-County Community College list its Digital Media Production study option?",
+    "text": "Look under Information Technology Support. Tri-County lists Digital Media Production as a specialty within IT, with training in areas such as interactive media and using information systems to solve technical problems. Bring an example of the kind of work you want to create when you ask an advisor about the course sequence.",
+    "source_label": "Tri-County Community College Information Technology Support Digital Media Production",
+    "source_url": "https://www.tricountycc.edu/academics/programs-of-study/information-technology-support-digital-media-production/"
+  },
   "200022": {
     "heading": "Does Bismarck State’s Power Process Technology program require work at a physical site?",
     "source_label": "Bismarck State College practical applications agreement",
     "source_url": "https://bismarckstate.edu/forms/practicalapps/",
     "text": "Yes. Its final-semester Practical Applications course includes a competency workbook completed through job shadowing or lab work at an energy site or the National Energy Center of Excellence lab in Bismarck. Students pursuing a worksite placement should contact the instructor in the first week of that semester."
+  },
+  "200086": {
+    "heading": "Who can I contact about the community garden at Nueta Hidatsa Sahnish College?",
+    "text": "The college’s Food Sovereignty page lists a Local Foods Coordinator and Garden Manager at its New Town campus. It also points to NHSC Holistic Gardening & Wellness. Use the contact listing to ask about local gardening activities or events before heading over.",
+    "source_label": "Nueta Hidatsa Sahnish College Food Sovereignty",
+    "source_url": "https://nhsc.edu/community/food-sovereignty/"
+  },
+  "200192": {
+    "heading": "How many credits is the wind energy technician certificate at Lake Region State?",
+    "text": "The certificate requires 33 credits. Early coursework covers electricity, hydraulics and computer applications before moving into turbine troubleshooting and maintenance. Compare it with Lake Region’s associate degree option if you may want to continue after learning the entry-level skills.",
+    "source_label": "Lake Region State College Wind Energy Technician Certificate",
+    "source_url": "https://www.lrsc.edu/programs/wind-energy-technician-certificate"
+  },
+  "200208": {
+    "heading": "Does Cankdeska Cikana Community College have a Dakota language certificate?",
+    "text": "Yes. Cankdeska Cikana lists an 18-credit Dakota Language Certificate. The courses introduce the language and build speaking competency through intensive study. Use the program’s course list to ask which class you should take first and when the next part of the sequence will be offered.",
+    "source_label": "Cankdeska Cikana Community College Dakota Language Certificate",
+    "source_url": "https://www.littlehoop.edu/academics/dakota-language/"
   },
   "200332": {
     "heading": "Can an NDSU student take an undergraduate course offered only across the Fargo–Moorhead metro?",
@@ -551,6 +1019,12 @@
     "source_url": "https://academicaffairs.okstate.edu/scholars/undergraduate-research/freshmen/current",
     "text": "Selected scholars take a fall course in university research, choose a faculty mentor and outline their spring plan in a progress report. The mentor confirms the arrangement. If you’re weighing the program in Stillwater, ask which faculty might fit your question and how much time to reserve for the work in your first semester."
   },
+  "208390": {
+    "heading": "Where are Chemeketa’s wine studies programs based?",
+    "text": "Start at Chemeketa’s Eola campus in Salem. It houses the Northwest Wine Studies Center, which offers wine-industry degree programs and continuing education. Use the program finder to pick your area of study and check the address before planning your class commute.",
+    "source_label": "Chemeketa Wine Studies program finder",
+    "source_url": "https://www.chemeketa.edu/programs-classes/program-finder/wine-studies/"
+  },
   "208406": {
     "heading": "What should I study at Clackamas Community College if I want to work with trees?",
     "source_label": "Clackamas Community College horticulture department",
@@ -563,17 +1037,53 @@
     "source_url": "https://www.clatsopcc.edu/preserving-the-past-building-the-future-ccc-alumnus-builds-business-with-historic-preservation-skills/",
     "text": "Clatsop Community College profiles a Historic Preservation and Restoration graduate who took window-restoration workshops and went on to run Astoria Wood Windows. For a student drawn to hands-on work, that gives you a specific question for the program: which upcoming workshops involve repairing an existing wooden window?"
   },
+  "208822": {
+    "heading": "When do George Fox engineering students get a team design project before senior capstone?",
+    "text": "George Fox describes Servant Engineering as its junior design experience. Students work with professionals to research and build solutions for humanitarian needs before taking the senior design course. If you’re planning a transfer into engineering, ask an advisor when that project fits into your sequence.",
+    "source_label": "George Fox University Servant Engineering",
+    "source_url": "https://www.georgefox.edu/college-admissions/academics/article/engineering-servant.html"
+  },
+  "209074": {
+    "heading": "Which Linn-Benton mechatronics credential is geared toward industrial automation?",
+    "text": "LBCC describes its two-year degree as preparation for industrial automation technician work. It also lists a one-year Industrial and Building Mechanic certificate with a focus on troubleshooting, maintenance and energy efficiency. Compare both plans with the type of equipment you want to work on before selecting courses.",
+    "source_label": "Linn-Benton Community College Mechatronics",
+    "source_url": "https://www.linnbenton.edu/future-students/explore-lb/programs/mechatronics.php"
+  },
+  "209250": {
+    "heading": "Do Mt. Hood Community College fisheries students work in a hatchery?",
+    "text": "Yes. The Fisheries Technology associate degree combines biological science courses with field projects and hands-on work assisting at the campus fish hatchery. If you are interested in a hatchery technician role, use the catalog’s education plan to see how practical training fits alongside science classes.",
+    "source_label": "Mt. Hood Community College Fisheries Technology catalog",
+    "source_url": "https://catalog.mhcc.edu/programs-majors/fisheries-technology-degree/"
+  },
   "209506": {
     "heading": "Can I study renewable energy engineering at either Oregon Tech campus?",
     "source_label": "Oregon Tech engineering degrees by campus",
     "source_url": "https://www.oit.edu/academics/engineering-technology-management/eere",
     "text": "Oregon Tech lists its bachelor’s in renewable energy engineering in both Klamath Falls and Wilsonville’s Portland-Metro campus. But the table lists the combined renewable energy engineering and environmental sciences option only in Klamath Falls. Check the precise degree combination against the campus before planning a move."
   },
+  "209612": {
+    "heading": "When can I apply for Pacific University’s guaranteed optometry admission pathway?",
+    "text": "You can apply once you commit to Pacific as an undergraduate or transfer student, or during your junior year. Incoming students can ask their admissions counselor for the application code. Review the bachelor's degree, GPA and recommendation requirements before choosing your first term’s classes because the held seat depends on completing those conditions.",
+    "source_label": "Pacific University optometry guaranteed admission",
+    "source_url": "https://www.pacificu.edu/optometry-od/admissions/optometry-guaranteed-admission"
+  },
+  "209746": {
+    "heading": "How can Portland Community College students choose general education classes for an Oregon public university transfer?",
+    "text": "Use PCC’s Core Transfer Map to plan a block of courses that transfers toward at least 30 general education credits at Oregon public universities. Take the map to an advisor with the major you want to pursue. Some options can also meet a lower-division requirement for that major.",
+    "source_label": "Portland Community College Core Transfer Maps catalog",
+    "source_url": "https://catalog.pcc.edu/degreecertificateandcourseoverview/coretransfermaps/"
+  },
   "209922": {
     "heading": "What happens at Reed after a senior submits the initial thesis?",
     "source_label": "Reed College Thesis Hub",
     "source_url": "https://www.reed.edu/academics/thesis-hub.html",
     "text": "Reed’s process includes an oral exam with a board, followed by any requested content and formatting corrections before the final PDF is filed. The college publishes deadlines by term. Leave time for the oral and revisions when planning the final weeks of senior year in Portland."
+  },
+  "209940": {
+    "heading": "How much of Rogue Community College’s diesel program is spent in the shop?",
+    "text": "Rogue estimates that about two-thirds of the Diesel Technology associate program is hands-on work in diesel labs. The two-year program meets at Table Rock Campus and moves from basic shop tasks to diagnosing and repairing equipment. Ask about lab times when planning a work schedule around classes in White City.",
+    "source_label": "Rogue Community College Diesel Technology",
+    "source_url": "https://roguecc.edu/degrees-and-programs/degrees-and-certificates/applied-technology-pathway/diesel-technology/"
   },
   "211273": {
     "heading": "Where do I catch the Blue Bus from Bryn Mawr to Haverford?",
@@ -641,6 +1151,18 @@
     "source_url": "https://www.lakeareatech.edu/paying-for-college/ways-to-pay-for-college/scholarships/build-dakota-scholarship/",
     "text": "Recipients agree to study full-time in a qualifying program and then work full-time in their field in South Dakota for at least three years after graduation. Lake Area Tech says the award covers tuition, fees, books and required program items. Check whether your intended program qualifies before including the scholarship in your budget."
   },
+  "219189": {
+    "heading": "Does Mitchell Tech’s power line program include climbing and field lab practice?",
+    "text": "Yes. Mitchell Tech lists pole climbing, setting poles and operating a digger derrick among fieldwork in Power Line Construction and Maintenance. Work outside the classroom accompanies coursework on how electrical distribution and transmission systems work. Check the program requirements and equipment information before you apply.",
+    "source_label": "Mitchell Technical College Power Line Construction and Maintenance",
+    "source_url": "https://www.mitchelltech.edu/programs/power-line-construction-maintenance/"
+  },
+  "221643": {
+    "heading": "Which Pellissippi State campuses offer Audio Production Engineering?",
+    "text": "The college lists Hardin Valley and Magnolia Avenue for its Audio Production Engineering concentration. The program covers studio recording as well as live sound, field recording, editing and mixing. Compare section locations when you register so you leave enough time to move between Knoxville campuses if your schedule requires it.",
+    "source_label": "Pellissippi State Community College Audio Production Engineering",
+    "source_url": "https://www.pstcc.edu/academics/areas-of-study/media-technology/ape/"
+  },
   "221759": {
     "heading": "Where can a new Tennessee student in Knoxville find the people assigned to help them?",
     "source_label": "UT Knoxville Vol Success Teams",
@@ -659,11 +1181,35 @@
     "source_url": "https://engineering.tamu.edu/academics/undergraduate/entry-to-a-major/application-preview.html",
     "text": "List at least three majors and up to five, in the order you would actually accept them. Texas A&M considers academic performance, the application and available capacity. The college says students cannot decline placement in a major they listed, so look closely at the courses in a third choice before submitting the ranking."
   },
+  "230171": {
+    "heading": "What should I do before reserving a machine at Utah Tech’s makerspace?",
+    "text": "Complete the free training first, then use the reservation link for the machine you want. The makerspace is in Atwood Innovation Plaza and opens its prototyping equipment to the public. Check the available training and reservation slots before planning time for a class project.",
+    "source_label": "Utah Tech University Atwood Innovation Plaza makerspace",
+    "source_url": "https://innovation.utahtech.edu/makerspace/"
+  },
   "230603": {
     "heading": "Does Southern Utah University’s outdoor recreation degree include a work placement?",
     "source_label": "Southern Utah University outdoor recreation degree",
     "source_url": "https://www.suu.edu/degrees/bachelor/outdoor-recreation-parks-tourism.html",
     "text": "The Cedar City bachelor’s program in Outdoor Recreation in Parks and Tourism requires an internship. If a student is deciding between guiding visitors and working in park operations, ask the department for an example of each kind of placement and when students usually complete it."
+  },
+  "230737": {
+    "heading": "How far is UVU’s aviation campus from its main campus?",
+    "text": "The School of Aviation Sciences is based at Provo Airport, about seven miles south of the main campus. Its hangars contain classrooms, simulators and briefing rooms, with access to the flight line. Use the airport campus location when fitting an aviation class or flight block around classes in Orem.",
+    "source_label": "Utah Valley University aviation fleet and facilities",
+    "source_url": "https://www.uvu.edu/aviation/about/fleet.html"
+  },
+  "230746": {
+    "heading": "Where can an SLCC psychology student see a plan to transfer to the University of Utah?",
+    "text": "Go to the University Transfer Center’s University of Utah page and find the Psychology track in the transfer-plan tables. Check the plan’s academic year and bring your completed courses to an advising meeting before registering. The page also keeps past plans so you can compare against the year you started.",
+    "source_label": "Salt Lake Community College University of Utah transfer plans",
+    "source_url": "https://www.slcc.edu/transfercenter/4-5-year-plans/uu.aspx"
+  },
+  "230782": {
+    "heading": "Can I reserve ski or snowboard gear through Weber State for a day near Ogden?",
+    "text": "Yes. The Weber State Outdoor Program lists a gear-reservation phone number on its winter rentals page and offers ski and snowboard fittings. Check the equipment options and rates before calling, and give yourself time to get fitted before heading toward Snowbasin, Powder Mountain or Nordic Valley.",
+    "source_label": "Weber State Outdoor Program winter rentals",
+    "source_url": "https://www.weber.edu/outdoor/winter-rentals.html"
   },
   "230816": {
     "heading": "Who can help me find my first Field Work Term placement at Bennington?",
@@ -671,11 +1217,23 @@
     "source_url": "https://www.bennington.edu/welcome/your-first-year/welcome-field-work-term",
     "text": "The Career Development and Field Work Term Office offers one-on-one advising in Barn 112. You can go in with an interest and no placement yet. Advisors help students plan a search, review application materials and practice for interviews. The office also shares examples of past students’ experiences."
   },
+  "230861": {
+    "heading": "Can I finish my Vermont high school diploma while taking classes at CCV senior year?",
+    "text": "Yes. Community College of Vermont’s Early College students enroll full time in fall and spring while completing high school requirements. The program is tuition-free, and students cover textbooks and applicable fees. Set up a conversation with your high school counselor about what you still need for graduation before selecting CCV classes.",
+    "source_label": "Community College of Vermont Early College",
+    "source_url": "https://ccv.edu/academics/programs-for-middle-high-school-students/early-college/"
+  },
   "230959": {
     "heading": "Can a January internship earn Winter Term credit at Middlebury?",
     "source_label": "Middlebury Winter Term internships",
     "source_url": "https://elc.middlebury.edu/experiences/winter-term-internships/",
     "text": "Yes, through Middlebury’s Winter Term internship approval process. First secure the internship, then apply for academic credit by the deadline for that winter. If an employer offers you a place, check the college’s instructions before assuming the placement will count toward your degree."
+  },
+  "233116": {
+    "heading": "Does PVCC’s Network2Work help job seekers outside Charlottesville?",
+    "text": "Yes. Piedmont Virginia Community College says Network2Work also serves Albemarle, Buckingham, Fluvanna, Greene, Louisa and Nelson counties. It connects job seekers with training and other resources geared toward local employment. Contact the program with your county and the type of work you want to learn about.",
+    "source_label": "Piedmont Virginia Community College Network2Work",
+    "source_url": "https://www.pvcc.edu/community-business/network2work"
   },
   "233921": {
     "heading": "What summer commitment comes with switching into a Virginia Tech design major?",
@@ -683,11 +1241,35 @@
     "source_url": "https://design.vt.edu/future-students/internal-major-change.html",
     "text": "Virginia Tech students accepted through an internal change into industrial design, interior design or landscape architecture take the two Summer Foundation Design Laboratories. The labs run across the first and second summer sessions and involve drawing and model-making. Check that calendar before committing to a summer job away from Blacksburg."
   },
+  "234669": {
+    "heading": "Can I apply to Bellevue College’s Radiation and Imaging Sciences program without an imaging credential?",
+    "text": "Bellevue directs applicants who lack an imaging credential to start in an Associate of Applied Science program. Before applying to Radiation and Imaging Sciences, use the virtual information session to check how the credential and other requirements apply to you. If you completed math or English elsewhere, review Bellevue’s prerequisite clearance steps.",
+    "source_label": "Bellevue College Radiation and Imaging Sciences application",
+    "source_url": "https://www.bellevuecollege.edu/imaging/apply/"
+  },
+  "234696": {
+    "heading": "Which hatcheries do Bellingham Technical College fisheries students train at?",
+    "text": "The college lists the student-run Whatcom Creek and Bellingham hatcheries among the training locations. Its program combines salmon and trout hatchery work with outdoor field skills such as habitat surveys. If you want to see that part of the program before enrolling, ask the department which facility is available for a visit.",
+    "source_label": "Bellingham Technical College Fisheries and Aquaculture Sciences",
+    "source_url": "https://www.btc.edu/Academics/AreasofStudy/FisheriesandAquacultureSciences.html"
+  },
+  "234951": {
+    "heading": "Which Clover Park campus should I visit for an aviation program?",
+    "text": "Go to the South Hill Campus at Thun Field in Puyallup. Clover Park bases its aviation programs beside the runway there. The college’s directions page lists the maintenance hangar and a bus stop about half a mile away, so check that page when you plan a visit by transit.",
+    "source_label": "Clover Park Technical College South Hill Campus directions",
+    "source_url": "https://www.cptc.edu/about/Locations-South-Hill"
+  },
   "235167": {
     "heading": "What does a student write during Evaluation Week at Evergreen?",
     "source_label": "Evergreen narrative evaluations",
     "source_url": "https://www.evergreen.edu/our-learning-approach/narrative-evaluations",
     "text": "Evergreen students write a self-evaluation and evaluate their faculty. Faculty write a separate account of the student’s academic work, often identifying specific examples of progress. Ask to see a sample evaluation for a program that interests you so you can see what the written feedback looks like."
+  },
+  "235316": {
+    "heading": "Where can prospective Gonzaga students see what engineering seniors build?",
+    "text": "Look for the Design Expo run through the Center for Engineering Design and Entrepreneurship. Project teams show a poster and any prototype to the public at the end of Senior Design. If you visit, ask how each team used feedback from faculty, industry mentors and its sponsor to change the final design.",
+    "source_label": "Gonzaga Center for Engineering Design and Entrepreneurship",
+    "source_url": "https://www.gonzaga.edu/school-of-engineering-applied-science/student-experiences/cede/about"
   },
   "235750": {
     "heading": "Can I start diesel classes at Lower Columbia College before buying a complete toolkit?",
@@ -695,11 +1277,47 @@
     "source_url": "https://lowercolumbia.edu/programs/trades/diesel-technology/",
     "text": "Ask Lower Columbia’s diesel program about its shared lab tools. The college says it can provide a general set for students who need assistance, and that set stays in the lab. The program page also lists required items such as safety glasses and coveralls, so check the costs before your first class in Longview."
   },
+  "236513": {
+    "heading": "Does Seattle Central’s Marine Deck Technology program include time at sea?",
+    "text": "Yes. Seattle Maritime Academy combines classroom instruction with simulation and vessel practice, then has students apply those skills in an at-sea internship. The program covers navigation, vessel handling and deck equipment. Check the cohort application on the program page before arranging work or travel around the training.",
+    "source_label": "Seattle Central College Seattle Maritime Academy Marine Deck Technology",
+    "source_url": "https://maritime.seattlecentral.edu/programs/marine-deck-technology"
+  },
+  "236595": {
+    "heading": "How long do Seattle University Project Center senior design teams work on a project?",
+    "text": "They work on it for an academic year. The Project Center pairs teams with assignments from businesses, public agencies or nonprofits. If you are mapping out senior year, check the timeline for your discipline and ask how team meetings, sponsor presentations and Projects Day fit around your other classes.",
+    "source_label": "Seattle University Project Center FAQ",
+    "source_url": "https://www.seattleu.edu/science-engineering/project-center/faqs/"
+  },
+  "236638": {
+    "heading": "Where does Skagit Valley College teach marine mechanics and boat electrical systems?",
+    "text": "The Marine Maintenance Technology associate degree is based at the Anacortes Campus. It covers both marine mechanics and marine electrical systems. When you talk with the program, tell them which work you’re most interested in and ask how that skill fits into the first year.",
+    "source_label": "Skagit Valley College Marine Maintenance Technology associate degree",
+    "source_url": "https://skagit.edu/academics/degrees-certificates/marine-maintenance-technology-aas.html"
+  },
+  "236656": {
+    "heading": "How often do South Puget Sound craft brewing students have to go to Tumwater?",
+    "text": "The program lists three on-site weekends each quarter at its Tumwater facility. Students learn from area brewers, distillers and cider makers. Check the current weekend dates against work and travel plans before enrolling, especially if you’ll be coming from outside Thurston County.",
+    "source_label": "South Puget Sound Community College Craft Brewing and Distilling",
+    "source_url": "https://spscc.edu/food-beverage-arts-hospitality/craft-brewing-distilling"
+  },
   "237011": {
     "heading": "How do Western Washington students get from Bellingham to Shannon Point?",
     "source_label": "Western Washington’s guide to Shannon Point",
     "source_url": "https://spmc.wwu.edu/prospective-students",
     "text": "Shannon Point Marine Center is in Anacortes. Western says students taking a course or doing research there often carpool for the roughly hour-long drive. Some Marine and Coastal Science opportunities include a week living on site. Ask which format applies to the particular course before planning a class schedule."
+  },
+  "237066": {
+    "heading": "Can Whitworth students study away for academic credit during Jan Term?",
+    "text": "Yes. Whitworth lists faculty-led Jan Term programs for academic credit, with options in the United States and abroad. Use the faculty-led programs page to find a course tied to your interests, then search for its name in Whitworth’s study abroad portal to see the application details.",
+    "source_label": "Whitworth University faculty-led off-campus programs",
+    "source_url": "https://www.whitworth.edu/cms/academics/off-campus-programs/faculty-led-programs/"
+  },
+  "238014": {
+    "heading": "Does West Virginia Northern offer a separate welding credential for pipe work?",
+    "text": "Yes. West Virginia Northern lists a Welding Combination Pipe advanced skills set and an Oil & Gas Pipe Certificate in Applied Science. Compare those two options on the career pathways page, then ask which training site and class times are available for the credential you choose.",
+    "source_label": "West Virginia Northern Community College construction and manufacturing career pathways",
+    "source_url": "https://www.wvncc.edu/career-pathways-and-programs/construction-manufacturing-energy-transportation/8936"
   },
   "238476": {
     "heading": "Can a first-year Carthage student go on a January Term study tour?",
@@ -737,539 +1355,11 @@
     "source_url": "https://kb.uwstout.edu/52642",
     "text": "It can. UW–Stout assigns Mac or Windows laptops by major. If your new program uses the other platform, record the major change in AccessStout first. The university then emails exchange instructions. Students pursuing two majors on different platforms can choose between the two machines."
   },
-  "240727": {
-    "heading": "What do students actually record at the University of Wyoming archaeology field school?",
-    "source_label": "University of Wyoming anthropology field schools",
-    "source_url": "https://www.uwyo.edu/anthropology/fieldschool/index.html",
-    "text": "In ANTH 4140, students practice surface survey and excavation, read soil layers and record finds. The work can also include taking sediment samples and mapping a site with survey instruments. Ask about the field dates and physical setup for the coming session before arranging a summer job."
-  },
-  "244446": {
-    "heading": "Which Georgia Piedmont Technical College film course lets students practice production assistant work?",
-    "source_label": "Georgia Piedmont Technical College film practicum catalog",
-    "source_url": "https://www.gptc.edu/college-catalog/current/courses/film-2550d",
-    "text": "Look for GFA Film Practicum/Internship, FILM 2550D, in Georgia Piedmont’s catalog. The six-credit course describes supervised experience in a professional production setting, with roles such as camera, grip, lighting or locations. Ask the program how its internship selection works when you plan your film courses."
-  },
-  "102553": {
-    "heading": "How can I compare the flight-training costs of UAA’s two piloting degrees?",
-    "text": "Start with the Aviation Technology Division’s comparison of the Professional Piloting AAS and the Aviation Technology BS. The associate degree concentrates on flight training and FAA credentials. The bachelor’s option adds a broader aviation curriculum and has a different route to restricted airline transport pilot eligibility. Ask the aviation department for a program-specific flight cost estimate before comparing the two tuition totals.",
-    "source_label": "UAA Professional Piloting",
-    "source_url": "https://www.uaa.alaska.edu/academics/community-and-technical-college/departments/aviation-technology/professional-piloting/index.cshtml"
-  },
-  "102669": {
-    "heading": "Can an Alaska Pacific student rent camping gear for a weekend?",
-    "text": "Yes. Call the Outdoor Programs Equipment Room to reserve gear such as a tent, and use its rental brochure to check rates. APU students can rent without a deposit. Check the condition at pickup and leave time for gear to dry before returning it, since the room charges for equipment returned wet or dirty.",
-    "source_label": "Alaska Pacific Outdoor Programs equipment rentals",
-    "source_url": "https://www.alaskapacific.edu/student-life/outdoor-programs/equipment-rentals/"
-  },
-  "126207": {
-    "heading": "Where do Aims Community College’s pilot students go for flight training?",
-    "text": "Go to the Flight Training Center at Northern Colorado Regional Airport. Aims places both the Professional Pilot and General Aviation Pilot programs at 6350 Aviation Circle. Use the airport address when planning your first visit or estimating your commute from the Greeley campus.",
-    "source_label": "Aims Flight Training Center",
-    "source_url": "https://www.aims.edu/locations/flight-training-center"
-  },
-  "127556": {
-    "heading": "Where can a Colorado Mesa student get equipment for an outdoor trip?",
-    "text": "Start at the Outdoor Program’s rental shop. The program rents equipment and also organizes trips, outings and courses, so you can look at equipment availability and guided options in the same place. Check the activity schedule and the rental calendar before making weekend plans from Grand Junction.",
-    "source_label": "Colorado Mesa University Outdoor Program",
-    "source_url": "https://www.coloradomesa.edu/outdoor-program/index.html"
-  },
-  "127565": {
-    "heading": "Can I check my credits before transferring to MSU Denver?",
-    "text": "Yes. Use Transferology through the Transfer Toolbox to see how earlier coursework might apply. Keep a copy of the result to discuss with admissions or an advisor. After admission, have each issuing institution send official transcripts so MSU Denver can make the official credit evaluation.",
-    "source_label": "MSU Denver Transfer Toolbox",
-    "source_url": "https://www.msudenver.edu/admissions/transfer-toolbox/"
-  },
-  "127741": {
-    "heading": "Can I use UNC’s first-generation program if my parents attended some college?",
-    "text": "Yes, if your parents have yet to complete a four-year college degree. The University of Northern Colorado’s SOAR First Generation Program offers academic coaching, advising and help connecting to campus resources. Bring a draft class schedule or a question about your first term when you get in touch.",
-    "source_label": "University of Northern Colorado SOAR First Generation",
-    "source_url": "https://www.unco.edu/soar/first-generation/"
-  },
-  "128391": {
-    "heading": "Do I need to move to Gunnison for Western Colorado University’s Outdoor Industry MBA?",
-    "text": "Western delivers the Outdoor Industry MBA online. It applies subjects such as finance, strategy and operations to outdoor brands and recreation organizations. If you’re weighing it alongside a job, ask about the term schedule and use the program page to see how closely the concentration fits the work you want to do.",
-    "source_label": "Western Colorado University Outdoor Industry MBA",
-    "source_url": "https://western.edu/graduate/outdoor-industry-mba/"
-  },
-  "142285": {
-    "heading": "Where do University of Idaho students stay during Semester in the Wild?",
-    "text": "Students and faculty live at Taylor Wilderness Research Station in central Idaho’s Frank Church–River of No Return Wilderness. The station is the program’s field base. Start with its Semester in the Wild information before working out how a term away from Moscow would fit your course plan.",
-    "source_label": "University of Idaho Taylor Wilderness Research Station",
-    "source_url": "https://www.uidaho.edu/natural-resources/outdoor-classrooms/taylor-wilderness-research-station"
-  },
-  "182005": {
-    "heading": "Do I book advising or take orientation first for a limited-entry health program at CSN?",
-    "text": "Finish Health Programs Orientation first, online or in person, then schedule a full Health Programs Advising appointment. Bring previous coursework and your target program so the advisor can go over prerequisites. The college specifies that express advising does not fulfill this meeting requirement.",
-    "source_label": "College of Southern Nevada Health Sciences entry steps",
-    "source_url": "https://www.csn.edu/health-sciences"
-  },
-  "182500": {
-    "heading": "How long is Truckee Meadows Community College’s diesel service technician certificate?",
-    "text": "The Diesel General Service Technician Certificate of Achievement is designed for three semesters. The catalog describes training for medium- and heavy-duty transportation work. Pull up the program’s course sequence when you meet with an advisor, especially if you need to schedule shop classes around work.",
-    "source_label": "TMCC Diesel General Service Technician certificate catalog",
-    "source_url": "https://catalog.tmcc.edu/degrees-certificates/diesel-general-service-technician-ca/"
-  },
-  "187958": {
-    "heading": "What should I bring to borrow equipment or a study room at UNM–Gallup?",
-    "text": "Bring your LoboCard. Zollinger Library requires it for UNM–Gallup students, faculty and staff to borrow equipment, check out materials or use a study room. If you plan to use the computer lab for an assignment, check the library’s schedule first since campus events or training can interrupt lab access.",
-    "source_label": "UNM–Gallup Zollinger Library",
-    "source_url": "https://www.gallup.unm.edu/library/"
-  },
-  "187985": {
-    "heading": "Do I need a poster to share research at UNM’s undergraduate conference?",
-    "text": "You can present a poster, give a ten-minute talk or enter the 180-second research presentation at the Undergraduate Research Opportunity Conference. Decide how much of your work readers need to see in figures before choosing a format. Check the conference page for submission instructions and the current cycle’s timing.",
-    "source_label": "UNM Undergraduate Research Opportunity Conference",
-    "source_url": "https://uresearch.unm.edu/uroc/index.html"
-  },
-  "188049": {
-    "heading": "Who provides required textbooks for a UNM–Valencia dual-credit class?",
-    "text": "Your high school provides the required textbooks. Contact its dual-credit coordinator once you know your class. UNM–Valencia says students cover optional books, course or lab fees, and materials, so check the syllabus for those expenses when you plan the semester.",
-    "source_label": "UNM–Valencia dual-credit application steps",
-    "source_url": "https://valencia.unm.edu/admissions/dual-credit-program/how-to-apply.html"
-  },
-  "188304": {
-    "heading": "Is there a field-based outdoor leadership minor at Western New Mexico University?",
-    "text": "Yes. The Outdoor Leadership Studies minor uses Silver City’s proximity to the Gila National Forest for field learning alongside classroom work. Its curriculum covers outdoor skills, stewardship, leadership and risk management. Ask an advisor how field courses fit around the classes for your major.",
-    "source_label": "WNMU Outdoor Leadership Studies minor",
-    "source_url": "https://natsci.wnmu.edu/outdoor-leadership-studies/"
-  },
-  "208390": {
-    "heading": "Where are Chemeketa’s wine studies programs based?",
-    "text": "Start at Chemeketa’s Eola campus in Salem. It houses the Northwest Wine Studies Center, which offers wine-industry degree programs and continuing education. Use the program finder to pick your area of study and check the address before planning your class commute.",
-    "source_label": "Chemeketa Wine Studies program finder",
-    "source_url": "https://www.chemeketa.edu/programs-classes/program-finder/wine-studies/"
-  },
-  "208822": {
-    "heading": "When do George Fox engineering students get a team design project before senior capstone?",
-    "text": "George Fox describes Servant Engineering as its junior design experience. Students work with professionals to research and build solutions for humanitarian needs before taking the senior design course. If you’re planning a transfer into engineering, ask an advisor when that project fits into your sequence.",
-    "source_label": "George Fox University Servant Engineering",
-    "source_url": "https://www.georgefox.edu/college-admissions/academics/article/engineering-servant.html"
-  },
-  "209612": {
-    "heading": "When can I apply for Pacific University’s guaranteed optometry admission pathway?",
-    "text": "You can apply once you commit to Pacific as an undergraduate or transfer student, or during your junior year. Incoming students can ask their admissions counselor for the application code. Review the bachelor's degree, GPA and recommendation requirements before choosing your first term’s classes because the held seat depends on completing those conditions.",
-    "source_label": "Pacific University optometry guaranteed admission",
-    "source_url": "https://www.pacificu.edu/optometry-od/admissions/optometry-guaranteed-admission"
-  },
-  "209746": {
-    "heading": "How can Portland Community College students choose general education classes for an Oregon public university transfer?",
-    "text": "Use PCC’s Core Transfer Map to plan a block of courses that transfers toward at least 30 general education credits at Oregon public universities. Take the map to an advisor with the major you want to pursue. Some options can also meet a lower-division requirement for that major.",
-    "source_label": "Portland Community College Core Transfer Maps catalog",
-    "source_url": "https://catalog.pcc.edu/degreecertificateandcourseoverview/coretransfermaps/"
-  },
-  "230171": {
-    "heading": "What should I do before reserving a machine at Utah Tech’s makerspace?",
-    "text": "Complete the free training first, then use the reservation link for the machine you want. The makerspace is in Atwood Innovation Plaza and opens its prototyping equipment to the public. Check the available training and reservation slots before planning time for a class project.",
-    "source_label": "Utah Tech University Atwood Innovation Plaza makerspace",
-    "source_url": "https://innovation.utahtech.edu/makerspace/"
-  },
-  "441900": {
-    "heading": "Which building houses Nevada State’s on-campus speech-language training clinic?",
-    "text": "The campus clinic is in the Christiansen Education Building in Henderson. Nevada State also runs a RiteCare clinic in the Scottish Rite building in Las Vegas. Check the location when arranging a visit, and use the university’s clinic page to reach the right site.",
-    "source_label": "Nevada State University speech-language clinic locations",
-    "source_url": "https://nevadastate.edu/academics/soe/speech-language-pathology/clinic-info/"
-  },
-  "455114": {
-    "heading": "Who can help me plan which College of Western Idaho courses to take before Boise State?",
-    "text": "Start with your CWI advisor and ask about BroncoConnect, the college’s Boise State transfer partnership. Bring your intended major and a list of courses you’ve already taken. CWI also recommends speaking with your destination school, so confirm which courses fit that major before you register for the next term.",
-    "source_label": "College of Western Idaho transfer partnerships",
-    "source_url": "https://cwi.edu/students/registration-records/transferring-cwi"
-  },
-  "142294": {
-    "heading": "Where can a College of Idaho student present a first research project?",
-    "text": "Look at the Student Research Conference. The College of Idaho points students to the annual campus conference as a place to share work in scientific or creative fields. If you’re still choosing a project, ask an instructor in that field about mentoring and what you could finish in time for the conference.",
-    "source_label": "College of Idaho undergraduate research",
-    "source_url": "https://collegeofidaho.edu/academics/undergrad/high-impact-practices/research/"
-  },
-  "187532": {
-    "heading": "Can my CNM Ingenuity Adobe training count toward a CNM degree?",
-    "text": "CNM lists Adobe Photoshop and Illustrator training among its options for Credit for Prior Learning. Apply to CNM and declare your major, then open the request form for that training and send it with the listed documents to Enrollment Services or the Grad & Eval Office. Ask your advisor where the credit fits into your program.",
-    "source_label": "Central New Mexico Community College prior learning credit",
-    "source_url": "https://www.cnm.edu/depts/enrollment/admissions/transfer-students/earn-credit-for-what-you-know/cnm-ingenuity-unmudl-non-credit"
-  },
-  "187976": {
-    "heading": "How much time does UNM–Los Alamos list for EMT clinical training?",
-    "text": "The campus describes 84 clinical hours in healthcare settings. EMT classes also use simulated settings such as an ambulance, an emergency room and a home to practice with equipment before clinical work. Ask about the clinical schedule alongside the published class times if you’re planning around a job.",
-    "source_label": "UNM–Los Alamos Emergency Medical Services associate degree",
-    "source_url": "https://losalamos.unm.edu/academics/programs/as-ems.html"
-  },
-  "188225": {
-    "heading": "Where can a Taos-area resident get one-on-one help with digital skills through UNM–Taos?",
-    "text": "Contact the HIVE. UNM–Taos lists individual coaching for technical writing and computer support among the center’s education services. It also offers workshops and programming tied to digital certifications. If you are working on a specific task, describe it when you reach out so staff can point you to a session.",
-    "source_label": "UNM–Taos HIVE",
-    "source_url": "https://taos.unm.edu/community/hive/"
-  },
-  "230737": {
-    "heading": "How far is UVU’s aviation campus from its main campus?",
-    "text": "The School of Aviation Sciences is based at Provo Airport, about seven miles south of the main campus. Its hangars contain classrooms, simulators and briefing rooms, with access to the flight line. Use the airport campus location when fitting an aviation class or flight block around classes in Orem.",
-    "source_label": "Utah Valley University aviation fleet and facilities",
-    "source_url": "https://www.uvu.edu/aviation/about/fleet.html"
-  },
-  "230746": {
-    "heading": "Where can an SLCC psychology student see a plan to transfer to the University of Utah?",
-    "text": "Go to the University Transfer Center’s University of Utah page and find the Psychology track in the transfer-plan tables. Check the plan’s academic year and bring your completed courses to an advising meeting before registering. The page also keeps past plans so you can compare against the year you started.",
-    "source_label": "Salt Lake Community College University of Utah transfer plans",
-    "source_url": "https://www.slcc.edu/transfercenter/4-5-year-plans/uu.aspx"
-  },
-  "230782": {
-    "heading": "Can I reserve ski or snowboard gear through Weber State for a day near Ogden?",
-    "text": "Yes. The Weber State Outdoor Program lists a gear-reservation phone number on its winter rentals page and offers ski and snowboard fittings. Check the equipment options and rates before calling, and give yourself time to get fitted before heading toward Snowbasin, Powder Mountain or Nordic Valley.",
-    "source_label": "Weber State Outdoor Program winter rentals",
-    "source_url": "https://www.weber.edu/outdoor/winter-rentals.html"
-  },
-  "234669": {
-    "heading": "Can I apply to Bellevue College’s Radiation and Imaging Sciences program without an imaging credential?",
-    "text": "Bellevue directs applicants who lack an imaging credential to start in an Associate of Applied Science program. Before applying to Radiation and Imaging Sciences, use the virtual information session to check how the credential and other requirements apply to you. If you completed math or English elsewhere, review Bellevue’s prerequisite clearance steps.",
-    "source_label": "Bellevue College Radiation and Imaging Sciences application",
-    "source_url": "https://www.bellevuecollege.edu/imaging/apply/"
-  },
-  "235316": {
-    "heading": "Where can prospective Gonzaga students see what engineering seniors build?",
-    "text": "Look for the Design Expo run through the Center for Engineering Design and Entrepreneurship. Project teams show a poster and any prototype to the public at the end of Senior Design. If you visit, ask how each team used feedback from faculty, industry mentors and its sponsor to change the final design.",
-    "source_label": "Gonzaga Center for Engineering Design and Entrepreneurship",
-    "source_url": "https://www.gonzaga.edu/school-of-engineering-applied-science/student-experiences/cede/about"
-  },
-  "236513": {
-    "heading": "Does Seattle Central’s Marine Deck Technology program include time at sea?",
-    "text": "Yes. Seattle Maritime Academy combines classroom instruction with simulation and vessel practice, then has students apply those skills in an at-sea internship. The program covers navigation, vessel handling and deck equipment. Check the cohort application on the program page before arranging work or travel around the training.",
-    "source_label": "Seattle Central College Seattle Maritime Academy Marine Deck Technology",
-    "source_url": "https://maritime.seattlecentral.edu/programs/marine-deck-technology"
-  },
-  "236595": {
-    "heading": "How long do Seattle University Project Center senior design teams work on a project?",
-    "text": "They work on it for an academic year. The Project Center pairs teams with assignments from businesses, public agencies or nonprofits. If you are mapping out senior year, check the timeline for your discipline and ask how team meetings, sponsor presentations and Projects Day fit around your other classes.",
-    "source_label": "Seattle University Project Center FAQ",
-    "source_url": "https://www.seattleu.edu/science-engineering/project-center/faqs/"
-  },
-  "237066": {
-    "heading": "Can Whitworth students study away for academic credit during Jan Term?",
-    "text": "Yes. Whitworth lists faculty-led Jan Term programs for academic credit, with options in the United States and abroad. Use the faculty-led programs page to find a course tied to your interests, then search for its name in Whitworth’s study abroad portal to see the application details.",
-    "source_label": "Whitworth University faculty-led off-campus programs",
-    "source_url": "https://www.whitworth.edu/cms/academics/off-campus-programs/faculty-led-programs/"
-  },
-  "100724": {
-    "heading": "Which Alabama State University tour covers student civil rights activism in Montgomery?",
-    "text": "Look for the student protest tour offered through Alabama State’s National Center for the Study of Civil Rights and African American Culture. It covers student involvement in the Montgomery Bus Boycott, the 1960 sit-ins and efforts to desegregate the city’s public libraries. Check the center’s tour options before making plans for a class visit.",
-    "source_label": "Alabama State University National Center tours",
-    "source_url": "https://www.lib.alasu.edu/natctr/tours-and-presentations.html"
-  },
-  "101480": {
-    "heading": "Can I study emergency management at Jacksonville State without commuting to campus every week?",
-    "text": "Jacksonville State describes its emergency management courses as online and designed so students can complete coursework at a time and place that suits them, within assignment and exam deadlines. If you work shifts, use the bachelor’s program information to ask how a full or part-time term would fit around your schedule.",
-    "source_label": "Jacksonville State University Emergency Management",
-    "source_url": "https://www.jsu.edu/emergency-management/"
-  },
-  "101587": {
-    "heading": "Where in Livingston can students learn about fossils from Alabama’s Black Belt?",
-    "text": "Start with the Black Belt Museum at 100 North Washington Street. The University of West Alabama says the collection includes fossils alongside geological, archaeological, botanical and archival materials from the Black Belt. Check the museum’s site before heading over to see which exhibits or programs are available.",
-    "source_label": "University of West Alabama Black Belt Museum",
-    "source_url": "https://www.uwa.edu/university-departments/black-belt-museum/"
-  },
-  "101879": {
-    "heading": "What would a University of North Alabama nursing student practice in the Assessment Lab?",
-    "text": "Students practice collecting and interpreting information about a patient. The Assessment Lab has eight exam tables and helps students develop evidence-based assessment and clinical reasoning. The Simulation Center page also has a lab tour, which makes a good starting point if you are visiting the Florence campus and want to ask how the labs fit into the curriculum.",
-    "source_label": "University of North Alabama nursing Simulation Center",
-    "source_url": "https://www.una.edu/nursing/simulation.html"
-  },
-  "102368": {
-    "heading": "Can I join Troy University’s marching band as a non-music major?",
-    "text": "Yes. Troy’s Sound of the South welcomes students from all majors. If you plan to play at Veterans Memorial Stadium while taking courses outside music, ask the university band office about auditions, rehearsal commitments and any scholarship options before setting your fall class schedule.",
-    "source_label": "Troy University Sound of the South",
-    "source_url": "https://www.troy.edu/academics/colleges-schools/college-arts-humanities/departments/john-m-long-school-music/sound-of-the-south/index.html/Bands/"
-  },
-  "106467": {
-    "heading": "Where can an Arkansas Tech student borrow interview clothes in Russellville?",
-    "text": "Use the ATU Career Closet through Norman Career Services. Students can borrow professional clothing free of charge for interviews, career fairs or networking events. Review the posted walk-in hours or use the appointment link if you need to fit a visit around a lab or class.",
-    "source_label": "Arkansas Tech University Career Closet",
-    "source_url": "https://www.atu.edu/career/careercloset.php"
-  },
-  "106704": {
-    "heading": "What should a UCA student bring to the Bear Essentials Food Pantry?",
-    "text": "Bring your UCA ID. The pantry says current students and employees can visit for household needs. Check the pantry site for the current schedule before walking over from class, especially around finals or winter break when the hours can change. The site also lists other food resources for times when campus is closed.",
-    "source_label": "University of Central Arkansas Bear Essentials Food Pantry",
-    "source_url": "https://uca.edu/foodpantry/"
-  },
-  "107044": {
-    "heading": "Is Harding’s Florence study-abroad program available in summer?",
-    "text": "Yes. Harding lists Florence terms in spring, summer and fall and caps the group at 35 students. If you need a course that is only offered in Searcy during the regular year, compare the Florence summer course options with your degree plan and ask the study abroad office about how to apply.",
-    "source_label": "Harding University in Florence",
-    "source_url": "https://www.harding.edu/academics/study-abroad/programs/huf/"
-  },
-  "107983": {
-    "heading": "Does Southern Arkansas University’s pre-vet path let me finish an agriculture degree first?",
-    "text": "Yes. Southern Arkansas offers pre-veterinary preparation as an agricultural science bachelor’s degree in Magnolia. The university says the pre-vet requirements can take about two years, while many students finish the broader degree before applying to veterinary school. Bring the prerequisites for the schools you’re considering to your agriculture advisor.",
-    "source_label": "Southern Arkansas University Agriculture Pre-Veterinary option",
-    "source_url": "https://www.saumag.edu/academics/program/agricultural-science-pre-veterinary-option/"
-  },
-  "156620": {
-    "heading": "Where are Eastern Kentucky University flight labs held?",
-    "text": "EKU bases flight training at Central Kentucky Regional Airport. The School of Aviation puts it about 15 minutes south of campus. Leave room for that trip when you build a schedule with flight labs and classes in Richmond, and check the school’s aviation page for the training location before visiting.",
-    "source_label": "Eastern Kentucky University School of Aviation",
-    "source_url": "https://www.eku.edu/jsms/aviation/"
-  },
-  "157386": {
-    "heading": "Does Morehead State’s Space Systems Engineering degree require a capstone?",
-    "text": "Yes. The degree catalog lists a Capstone Design Project as part of how Morehead State assesses technical and professional skills. Its degree requirements also list a two-course Satellites and Space Systems sequence. Use those courses as a starting point when you ask an engineering advisor how early classes build toward the capstone.",
-    "source_label": "Morehead State University Space Systems Engineering catalog",
-    "source_url": "https://moreheadstate.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/greene-college-of-science-and-engineering/engineering-sciences-department/space-systems-engineering/space-systems-engineering-area-bachelor-of-science"
-  },
-  "157401": {
-    "heading": "Can a Murray State equine science student take riding classes for the program?",
-    "text": "Yes. Murray State lists Basic and Intermediate Riding alongside courses such as Equine Health Management and Horse Science. Ask the Hutson School of Agriculture which riding level and course sequence match your experience, and look at its equine clubs if you also want time with horses outside class.",
-    "source_label": "Murray State University equine science",
-    "source_url": "https://www.murraystate.edu/programs/soa/tech-equine-science.aspx"
-  },
-  "157951": {
-    "heading": "How can a WKU geology student get field experience during the degree?",
-    "text": "Western Kentucky lists two starting points: faculty-mentored field research and field courses such as Introduction to Field Techniques. WKU lists that course as required for the Geology track and a possible elective for the Environmental Earth Science track. Check which option counts toward your track before you plan a summer field course.",
-    "source_label": "Western Kentucky University geology field experiences",
-    "source_url": "https://www.wku.edu/geology/get_involved/field/field_experiences.php"
-  },
-  "159647": {
-    "heading": "Can prospective Louisiana Tech students see engineering projects from first-year students?",
-    "text": "Yes. The College of Engineering and Science runs a First-Year Design showcase as part of its Design and Research Conference. The 2026 event brought Living with the Lab and Living with Cyber projects to the Integrated Engineering and Science Building in Ruston. Use the conference site to check when the next showcase is posted.",
-    "source_label": "Louisiana Tech University Design and Research Conference",
-    "source_url": "https://web2025.latech.edu/engineering-science/current-students/undergraduate-students/design-and-research-conference/index.php"
-  },
-  "159966": {
-    "heading": "Can I see Nicholls culinary students run a restaurant in Thibodaux?",
-    "text": "Yes. Advanced students at the Chef John Folse Culinary Institute develop menus and serve guests at Bistro Ruth. It operates in the Lanny D. Ledet Building at Highway 1 and Bowie Road. Check the dinner reservations page for dates and menu details before planning a campus visit around it.",
-    "source_label": "Nicholls State University Bistro Ruth",
-    "source_url": "https://www.nicholls.edu/academics/degrees/colleges-schools/culinary3/bistro-ruth/"
-  },
-  "156790": {
-    "heading": "What credential options does Hazard’s Kentucky School of Bluegrass and Traditional Music list?",
-    "text": "The school lists a Bluegrass and Traditional Music specialization in the Professional Studio Artist associate degree, plus certificate options. Compare their course lists before deciding whether you want a shorter credential or the broader degree. The program description covers performance and production as well as business and marketing for working artists.",
-    "source_label": "Hazard Community and Technical College bluegrass music program offerings",
-    "source_url": "https://ksbtm.hazard.kctcs.edu/Program_Offerings.aspx"
-  },
-  "157553": {
-    "heading": "Which Big Sandy campus has the East Kentucky Science Center and Varia Planetarium?",
-    "text": "Go to the Prestonsburg campus. The Science Center has a hands-on STEM exhibit hall and a planetarium with a 40-foot dome. The college lists astronomy, planetarium and laser shows, and asks visitors to confirm the schedule before coming because special events can change the hours.",
-    "source_label": "Big Sandy Community and Technical College East Kentucky Science Center",
-    "source_url": "https://bigsandy.kctcs.edu/community/eksc/"
-  },
-  "157711": {
-    "heading": "Can I study 3D printing at Somerset Community College without starting a full associate degree?",
-    "text": "Yes. Somerset lists short credentials such as Additive Application Fundamentals and 3D Printing Technician Level I. The program page says its certificate options span six to 18 credit hours. Ask an advisor which certificate covers the skills you need and when those courses are offered.",
-    "source_label": "Somerset Community College Additive Manufacturing Engineering",
-    "source_url": "https://somerset.kctcs.edu/education-training/program-finder/digital-printing-technology-3d-printing.aspx"
-  },
-  "157739": {
-    "heading": "Who handles mine-safety workforce training at Southeast Kentucky Community and Technical College?",
-    "text": "Start with the college’s Kentucky Coal Academy contact. The academy works with industry partners to train workers on mining health, safety and production hazards. When calling, tell the workforce office what kind of training your employer asked for so it can identify the right offering.",
-    "source_label": "Southeast Kentucky Community and Technical College Kentucky Coal Academy",
-    "source_url": "https://southeast.kctcs.edu/workforce-solutions/kentucky-coal-academy.aspx"
-  },
-  "197887": {
-    "heading": "Is A-B Tech’s brewing program at the main Asheville campus or Enka?",
-    "text": "The Craft Beverage Institute is at A-B Tech Enka, at 1465 Sand Hill Road. A-B Tech directs applicants to the Bailey Student Services Center on the main Asheville campus to enroll and apply. Use the main campus for the admissions visit and the Enka address when visiting the program itself.",
-    "source_label": "A-B Tech Brewing, Distillation, and Fermentation associate degree",
-    "source_url": "https://abtech.edu/program/brewing-distillation-and-fermentation-aas"
-  },
-  "198039": {
-    "heading": "Where can I buy plants grown through Blue Ridge Community College’s horticulture program?",
-    "text": "Watch the North Carolina college’s Horticulture page for plant-sale announcements. The sales support hands-on work by students. The college has held greenhouse sales on the Henderson County Campus and also lists a holiday poinsettia sale, so check the location and ordering instructions for the sale you want.",
-    "source_label": "Blue Ridge Community College Horticulture Technology",
-    "source_url": "https://www.blueridge.edu/programs-courses/horticulture/"
-  },
-  "198118": {
-    "heading": "Where do Caldwell’s Hudson truck-driver training classes and orientation meet?",
-    "text": "Use the Transportation and Public Services Center at 3030 Hickory Boulevard in Hudson for the college’s Hudson orientation. The schedule lists class locations and lengths by section. If you need to keep working while you train, compare the posted sections and confirm the orientation date before committing to one.",
-    "source_label": "Caldwell Community College and Technical Institute truck-driver training schedule",
-    "source_url": "https://cccti.edu/programs/all-programs/truck-driver-training-schedule/"
-  },
-  "198668": {
-    "heading": "Who is the Pottery Open Studio at Haywood Community College for?",
-    "text": "It is intended for people who have taken an introductory or intermediate throwing class, hand-building basics or equivalent training elsewhere. Students pick a project or a skill to work on and proceed at their own pace. The course page lists the Sycamore Building room and current sections, so check it before visiting the Clyde campus.",
-    "source_label": "Haywood Community College Pottery Open Studio",
-    "source_url": "https://www.haywood.edu/continuing-education/creative-arts/classes/clay/pottery-open-studio.php"
-  },
-  "198710": {
-    "heading": "Does Isothermal Community College offer a certificate for podcasting and streaming?",
-    "text": "Yes. Isothermal lists a Podcast Streaming Certificate through Audio and Video Production Technology. Its broader curriculum covers script writing, production planning, editing and using audio equipment. Compare the podcast certificate’s requirements with the basic audio certificate if you want to focus your time on a first podcast.",
-    "source_label": "Isothermal Community College Audio and Video Production Technology",
-    "source_url": "https://isothermal.edu/academics/audio-video-production-technology/index.html"
-  },
-  "198914": {
-    "heading": "Do I need a ticket to use the telescopes at Mayland’s Bare Dark Sky Observatory?",
-    "text": "Yes. Buy a ticket in advance for an observatory event if you want access to the telescopes in the building. For a visit with your own equipment or unaided viewing, the Earth to Sky Park parking area near Burnsville is open for stargazing around the clock. Check the observatory page for weather and event policies.",
-    "source_label": "Mayland Community College Bare Dark Sky Observatory",
-    "source_url": "https://www.mayland.edu/foundation/foundation-events/earth-to-sky-observatory/"
-  },
-  "199731": {
-    "heading": "What leadership skills does Southwestern Community College teach for outdoor work?",
-    "text": "SCC lists group dynamics, conflict resolution, program planning and management alongside technical outdoor skills. Those skills are relevant if you want to guide youth groups or work in Western North Carolina adventure tourism. Use the Outdoor Experience page to identify a class that aligns with the kind of group you want to lead.",
-    "source_label": "Southwestern Community College Outdoor Experience",
-    "source_url": "https://www.southwesterncc.edu/workforce-innovations/outdoor-experience/"
-  },
-  "199795": {
-    "heading": "Where does Tri-County Community College list its Digital Media Production study option?",
-    "text": "Look under Information Technology Support. Tri-County lists Digital Media Production as a specialty within IT, with training in areas such as interactive media and using information systems to solve technical problems. Bring an example of the kind of work you want to create when you ask an advisor about the course sequence.",
-    "source_label": "Tri-County Community College Information Technology Support Digital Media Production",
-    "source_url": "https://www.tricountycc.edu/academics/programs-of-study/information-technology-support-digital-media-production/"
-  },
-  "221643": {
-    "heading": "Which Pellissippi State campuses offer Audio Production Engineering?",
-    "text": "The college lists Hardin Valley and Magnolia Avenue for its Audio Production Engineering concentration. The program covers studio recording as well as live sound, field recording, editing and mixing. Compare section locations when you register so you leave enough time to move between Knoxville campuses if your schedule requires it.",
-    "source_label": "Pellissippi State Community College Audio Production Engineering",
-    "source_url": "https://www.pstcc.edu/academics/areas-of-study/media-technology/ape/"
-  },
-  "233116": {
-    "heading": "Does PVCC’s Network2Work help job seekers outside Charlottesville?",
-    "text": "Yes. Piedmont Virginia Community College says Network2Work also serves Albemarle, Buckingham, Fluvanna, Greene, Louisa and Nelson counties. It connects job seekers with training and other resources geared toward local employment. Contact the program with your county and the type of work you want to learn about.",
-    "source_label": "Piedmont Virginia Community College Network2Work",
-    "source_url": "https://www.pvcc.edu/community-business/network2work"
-  },
-  "238014": {
-    "heading": "Does West Virginia Northern offer a separate welding credential for pipe work?",
-    "text": "Yes. West Virginia Northern lists a Welding Combination Pipe advanced skills set and an Oil & Gas Pipe Certificate in Applied Science. Compare those two options on the career pathways page, then ask which training site and class times are available for the credential you choose.",
-    "source_label": "West Virginia Northern Community College construction and manufacturing career pathways",
-    "source_url": "https://www.wvncc.edu/career-pathways-and-programs/construction-manufacturing-energy-transportation/8936"
-  },
-  "104346": {
-    "heading": "Can prior welding experience count toward entry to Central Arizona’s advanced structural welding certificate?",
-    "text": "Central Arizona College lists prior-learning equivalent credit or documented industry experience as alternatives to its Fundamentals of Structural Welding certificate for entry. Bring records of your training or work when you ask the Signal Peak Campus about eligibility. The advanced certificate covers reading detail drawings, fabrication and thermal cutting.",
-    "source_label": "Central Arizona College Advanced Structural Welding and Fabrication certificate map",
-    "source_url": "https://centralaz.edu/resources/AOI/AdvancedStructuralWeldingFabricationCertmap.pdf"
-  },
-  "105525": {
-    "heading": "How do Pima’s aircraft mechanic certificate courses fit into the Aviation Technology associate degree?",
-    "text": "The Aviation Technology AAS combines general education with the Aircraft Airframe and Powerplant Mechanics certificate courses. Pima says the airframe and powerplant instruction follows FAA-approved training. If you’re choosing between the routes, compare the general education requirements and ask the aviation department how to time them with your technical courses.",
-    "source_label": "Pima Community College Aviation Technology associate degree",
-    "source_url": "https://www.pima.edu/academics-programs/degrees-certificates/imc/aviation/aas/index"
-  },
-  "106148": {
-    "heading": "Can Yavapai viticulture students learn in a working vineyard?",
-    "text": "Yes. The Southwest Wine Center includes an estate vineyard, a teaching winery and an operating tasting room. Yavapai describes training from growing grapes through making and selling wine. Ask which classes work in the vineyard if plant care and harvest are what you most want to learn.",
-    "source_label": "Yavapai College viticulture and enology",
-    "source_url": "https://www.yc.edu/v6/schools/cate/wine.html?locale=en"
-  },
-  "142443": {
-    "heading": "Is North Idaho College’s Outdoor Recreation Leadership program mostly field-based?",
-    "text": "Yes. North Idaho College describes the Coeur d’Alene program as primarily field-based and focused on leadership development. Review the degree requirements along with the admission checklist before planning a first term. The program lists placement or transcript options, and its career and technical education advisor can discuss courses to take before entry.",
-    "source_label": "North Idaho College Outdoor Recreation Leadership",
-    "source_url": "https://nic.edu/programs/outdoor-recreation-leadership/"
-  },
-  "180197": {
-    "heading": "Where can a prospective Flathead Valley culinary student see students serve a meal?",
-    "text": "Look for the Chef’s Table series at the Culinary Institute of Montana. Student teams prepare and serve a multi-course meal in the instructional kitchen at the Arts & Technology Building on Grandview Drive in Kalispell. Use the event listing to check current dinner dates and reservations before scheduling a campus visit.",
-    "source_label": "Flathead Valley Community College Chef’s Table",
-    "source_url": "https://www.fvcc.edu/news/fvccs-culinary-institute-of-montana-holds-chefs-table-dining-experiences"
-  },
-  "209074": {
-    "heading": "Which Linn-Benton mechatronics credential is geared toward industrial automation?",
-    "text": "LBCC describes its two-year degree as preparation for industrial automation technician work. It also lists a one-year Industrial and Building Mechanic certificate with a focus on troubleshooting, maintenance and energy efficiency. Compare both plans with the type of equipment you want to work on before selecting courses.",
-    "source_label": "Linn-Benton Community College Mechatronics",
-    "source_url": "https://www.linnbenton.edu/future-students/explore-lb/programs/mechatronics.php"
-  },
-  "209250": {
-    "heading": "Do Mt. Hood Community College fisheries students work in a hatchery?",
-    "text": "Yes. The Fisheries Technology associate degree combines biological science courses with field projects and hands-on work assisting at the campus fish hatchery. If you are interested in a hatchery technician role, use the catalog’s education plan to see how practical training fits alongside science classes.",
-    "source_label": "Mt. Hood Community College Fisheries Technology catalog",
-    "source_url": "https://catalog.mhcc.edu/programs-majors/fisheries-technology-degree/"
-  },
-  "209940": {
-    "heading": "How much of Rogue Community College’s diesel program is spent in the shop?",
-    "text": "Rogue estimates that about two-thirds of the Diesel Technology associate program is hands-on work in diesel labs. The two-year program meets at Table Rock Campus and moves from basic shop tasks to diagnosing and repairing equipment. Ask about lab times when planning a work schedule around classes in White City.",
-    "source_label": "Rogue Community College Diesel Technology",
-    "source_url": "https://roguecc.edu/degrees-and-programs/degrees-and-certificates/applied-technology-pathway/diesel-technology/"
-  },
-  "234696": {
-    "heading": "Which hatcheries do Bellingham Technical College fisheries students train at?",
-    "text": "The college lists the student-run Whatcom Creek and Bellingham hatcheries among the training locations. Its program combines salmon and trout hatchery work with outdoor field skills such as habitat surveys. If you want to see that part of the program before enrolling, ask the department which facility is available for a visit.",
-    "source_label": "Bellingham Technical College Fisheries and Aquaculture Sciences",
-    "source_url": "https://www.btc.edu/Academics/AreasofStudy/FisheriesandAquacultureSciences.html"
-  },
-  "234951": {
-    "heading": "Which Clover Park campus should I visit for an aviation program?",
-    "text": "Go to the South Hill Campus at Thun Field in Puyallup. Clover Park bases its aviation programs beside the runway there. The college’s directions page lists the maintenance hangar and a bus stop about half a mile away, so check that page when you plan a visit by transit.",
-    "source_label": "Clover Park Technical College South Hill Campus directions",
-    "source_url": "https://www.cptc.edu/about/Locations-South-Hill"
-  },
-  "236638": {
-    "heading": "Where does Skagit Valley College teach marine mechanics and boat electrical systems?",
-    "text": "The Marine Maintenance Technology associate degree is based at the Anacortes Campus. It covers both marine mechanics and marine electrical systems. When you talk with the program, tell them which work you’re most interested in and ask how that skill fits into the first year.",
-    "source_label": "Skagit Valley College Marine Maintenance Technology associate degree",
-    "source_url": "https://skagit.edu/academics/degrees-certificates/marine-maintenance-technology-aas.html"
-  },
-  "236656": {
-    "heading": "How often do South Puget Sound craft brewing students have to go to Tumwater?",
-    "text": "The program lists three on-site weekends each quarter at its Tumwater facility. Students learn from area brewers, distillers and cider makers. Check the current weekend dates against work and travel plans before enrolling, especially if you’ll be coming from outside Thurston County.",
-    "source_label": "South Puget Sound Community College Craft Brewing and Distilling",
-    "source_url": "https://spscc.edu/food-beverage-arts-hospitality/craft-brewing-distilling"
-  },
   "240505": {
     "heading": "Can I learn both manual machining and CNC at Casper College?",
     "text": "Yes. The Machine Tool Technology program lists manual equipment such as band saws and milling machines as well as multi-axis CNC turning centers. Compare the certificate and associate degree requirements, then use the campus visit link to ask which machines students use first and how shop time is scheduled.",
     "source_label": "Casper College Machine Tool Technology",
     "source_url": "https://caspercollege.edu/program/machine-tool-technology/"
-  },
-  "240620": {
-    "heading": "What do I need to complete before Laramie County’s wind energy technician diploma?",
-    "text": "Finish the one-semester Foundations of Skilled Trades credit diploma before enrolling in Wind Energy Technology courses. At the Cheyenne Campus, the wind energy program includes maintenance practice on an actual turbine nacelle and rotor, plus climb-safety training. Plan for the prerequisite term when you work out a start date.",
-    "source_label": "Laramie County Community College Wind Energy",
-    "source_url": "https://www.lccc.wy.edu/pathways/tradesTechnical/windEnergyProgram/index.aspx"
-  },
-  "420723": {
-    "heading": "What Tillamook Bay degree teaches agricultural equipment and robotics troubleshooting?",
-    "text": "Look at the Agricultural Technology Associate of Applied Science. The college describes the degree as preparation for farm technician work, including troubleshooting and repair of farm robotics and work in precision agriculture. Review the course sequence with an advisor if you want to build on farm work you already do.",
-    "source_label": "Tillamook Bay Community College Agricultural Technology catalog",
-    "source_url": "https://catalog.tillamookbaycc.edu/agriculture/associate-of-applied-science/agricultural-technology"
-  },
-  "130934": {
-    "heading": "Can Delaware State aviation students practice on a simulator without an extra charge?",
-    "text": "Delaware State says its ATC-610/710 flight training device is available without charge to students enrolled in the aviation program. The university describes it as a place to focus on a particular exercise before bringing it into the cockpit. Ask the aviation department how students arrange simulator time.",
-    "source_label": "Delaware State University flight simulators",
-    "source_url": "https://www.desu.edu/academics/academic-affairs/aviation/flight-simulators"
-  },
-  "141680": {
-    "heading": "Where is Honolulu Community College’s Marine Education and Training Center?",
-    "text": "Use the Sand Island location. Honolulu Community College lists the center as Building 50 at 10 Sand Island Parkway. Check the off-campus map before leaving for an appointment so you can map the right site from wherever you are coming from on Oʻahu.",
-    "source_label": "Honolulu Community College campus maps",
-    "source_url": "https://www.honolulu.hawaii.edu/services/campus-map/"
-  },
-  "141802": {
-    "heading": "Does Kauaʻi Community College offer a short credential in tropical agriculture?",
-    "text": "Yes. The Plant Biology and Tropical Agriculture Certificate of Competence is 17 credits. It includes practical work in both field and lab settings, and lists Plants in the Hawaiian Environment among the courses. Check the fall and spring course sequence before choosing how to fit the certificate into your schedule.",
-    "source_label": "Kauaʻi Community College Plant Biology and Tropical Agriculture",
-    "source_url": "https://www.kauai.hawaii.edu/Plant-Biology-Tropical-Agriculture"
-  },
-  "161138": {
-    "heading": "Can I study cabinet making at Eastern Maine Community College for just one year?",
-    "text": "Yes. The Fine Woodworking and Cabinet Making concentration lists one- and two-year options. Students learn to work from shop drawings and apply course material by building different types of cabinets. If you already have some shop experience, compare the options and ask which sequence would add the skills you need.",
-    "source_label": "Eastern Maine Community College Fine Woodworking and Cabinet Making",
-    "source_url": "https://www.emcc.edu/academics/programs/programs-of-study/fine-woodworking-cabinet-making/"
-  },
-  "200086": {
-    "heading": "Who can I contact about the community garden at Nueta Hidatsa Sahnish College?",
-    "text": "The college’s Food Sovereignty page lists a Local Foods Coordinator and Garden Manager at its New Town campus. It also points to NHSC Holistic Gardening & Wellness. Use the contact listing to ask about local gardening activities or events before heading over.",
-    "source_label": "Nueta Hidatsa Sahnish College Food Sovereignty",
-    "source_url": "https://nhsc.edu/community/food-sovereignty/"
-  },
-  "200192": {
-    "heading": "How many credits is the wind energy technician certificate at Lake Region State?",
-    "text": "The certificate requires 33 credits. Early coursework covers electricity, hydraulics and computer applications before moving into turbine troubleshooting and maintenance. Compare it with Lake Region’s associate degree option if you may want to continue after learning the entry-level skills.",
-    "source_label": "Lake Region State College Wind Energy Technician Certificate",
-    "source_url": "https://www.lrsc.edu/programs/wind-energy-technician-certificate"
-  },
-  "200208": {
-    "heading": "Does Cankdeska Cikana Community College have a Dakota language certificate?",
-    "text": "Yes. Cankdeska Cikana lists an 18-credit Dakota Language Certificate. The courses introduce the language and build speaking competency through intensive study. Use the program’s course list to ask which class you should take first and when the next part of the sequence will be offered.",
-    "source_label": "Cankdeska Cikana Community College Dakota Language Certificate",
-    "source_url": "https://www.littlehoop.edu/academics/dakota-language/"
-  },
-  "219189": {
-    "heading": "Does Mitchell Tech’s power line program include climbing and field lab practice?",
-    "text": "Yes. Mitchell Tech lists pole climbing, setting poles and operating a digger derrick among fieldwork in Power Line Construction and Maintenance. Work outside the classroom accompanies coursework on how electrical distribution and transmission systems work. Check the program requirements and equipment information before you apply.",
-    "source_label": "Mitchell Technical College Power Line Construction and Maintenance",
-    "source_url": "https://www.mitchelltech.edu/programs/power-line-construction-maintenance/"
-  },
-  "230861": {
-    "heading": "Can I finish my Vermont high school diploma while taking classes at CCV senior year?",
-    "text": "Yes. Community College of Vermont’s Early College students enroll full time in fall and spring while completing high school requirements. The program is tuition-free, and students cover textbooks and applicable fees. Set up a conversation with your high school counselor about what you still need for graduation before selecting CCV classes.",
-    "source_label": "Community College of Vermont Early College",
-    "source_url": "https://ccv.edu/academics/programs-for-middle-high-school-students/early-college/"
   },
   "240514": {
     "heading": "Where do Central Wyoming College’s Outdoor Education and Leadership students base their field studies?",
@@ -1283,82 +1373,52 @@
     "source_label": "Eastern Wyoming College veterinary technology observation form",
     "source_url": "https://ewc.wy.edu/wp-content/uploads/2024/01/Clinical-Observation-Verification-Form-Fall24.pdf"
   },
-  "434584": {
-    "heading": "How can I see which construction trades Iḷisaġvik College is teaching this semester?",
-    "text": "Start with the current spring or fall schedule linked from Construction Technologies. Iḷisaġvik lists training in carpentry, electrical work, plumbing, scaffolding, pipeline insulation, pipefitting and welding. Check the schedule for the trade you want before you plan time away from work or arrange travel to attend.",
-    "source_label": "Iḷisaġvik College Construction Technologies",
-    "source_url": "https://ilisagvik.edu/programs/construction-tech.html"
+  "240620": {
+    "heading": "What do I need to complete before Laramie County’s wind energy technician diploma?",
+    "text": "Finish the one-semester Foundations of Skilled Trades credit diploma before enrolling in Wind Energy Technology courses. At the Cheyenne Campus, the wind energy program includes maintenance practice on an actual turbine nacelle and rotor, plus climb-safety training. Plan for the prerequisite term when you work out a start date.",
+    "source_label": "Laramie County Community College Wind Energy",
+    "source_url": "https://www.lccc.wy.edu/pathways/tradesTechnical/windEnergyProgram/index.aspx"
   },
-  "154129": {
-    "heading": "Does Northwest Iowa’s heavy-equipment program teach maintenance as well as operation?",
-    "text": "Yes. The Sheldon program combines operation of construction equipment with preventive maintenance and repair. If you’re choosing between field operation and shop work, look at the program’s course list and ask how much time students spend in each setting before enrolling.",
-    "source_label": "Northwest Iowa Community College Heavy Equipment Operation and Maintenance",
-    "source_url": "https://nwicc.edu/academics/programs-of-study/heavy-equipment-operation-maintenance/"
+  "240727": {
+    "heading": "What do students actually record at the University of Wyoming archaeology field school?",
+    "source_label": "University of Wyoming anthropology field schools",
+    "source_url": "https://www.uwyo.edu/anthropology/fieldschool/index.html",
+    "text": "In ANTH 4140, students practice surface survey and excavation, read soil layers and record finds. The work can also include taking sediment samples and mapping a site with survey instruments. Ask about the field dates and physical setup for the coming session before arranging a summer job."
   },
-  "154396": {
-    "heading": "Which Iowa Southwestern campus offers the Professional Music program?",
-    "text": "Professional Music is based at the Creston campus through the School for Music Vocations. The college lists a two-year Associate of Applied Arts route. Use the program page to review the curriculum before arranging a music department visit, especially if you want to ask how it supports performance and teaching interests.",
-    "source_label": "Southwestern Community College Professional Music",
-    "source_url": "https://www.swcciowa.edu/academics/areas-of-study/professional-music"
-  },
-  "154907": {
-    "heading": "Can I study drone mapping in Cloud County Community College’s remote pilot certificate?",
-    "text": "The college’s certificate map pairs unmanned aircraft ground school and applications with GIS and GPS coursework. Look for the Small Unmanned Aircraft Systems Remote Pilot plan when comparing the program with a short flight course. Ask a Cloud County advisor which map applies to your start term and when the mapping course meets.",
-    "source_label": "Cloud County Community College remote pilot certificate academic map",
-    "source_url": "https://www.cloud.edu/Assets/pdfs/academics/advising/academic-maps/2526-sUAS-30-Hour-Certificate-Academic-Map-Detailed.pdf"
-  },
-  "154998": {
-    "heading": "Can a Dodge City Community College agriculture student study crops and livestock together?",
-    "text": "Yes. Farm and Ranch Management combines animal production, crop production and agribusiness courses. Dodge City also lists meat science as a way to extend the animal science curriculum. Bring your goals for a farm, ranch or agricultural job to advising when you decide which courses to emphasize.",
-    "source_label": "Dodge City Community College Agriculture and Farm and Ranch Management",
-    "source_url": "https://dc3.edu/future-students/degrees-certificates/agriculture-farm-ranch-management/"
-  },
-  "155104": {
-    "heading": "Do Garden City Community College animal science students train in a meat lab?",
-    "text": "Yes. Garden City uses its Meat Lab and industry partnerships for practical training. The livestock curriculum also covers nutrition, reproduction, welfare and food safety. If you’re planning a transfer, ask which lab and livestock courses fit the requirements at the four-year program you have in mind.",
-    "source_label": "Garden City Community College Animal Science",
-    "source_url": "https://www.gcccks.edu/academics/programs/animal-science.html"
-  },
-  "168607": {
-    "heading": "Where do Alpena Community College students get hands-on concrete testing experience?",
-    "text": "The Concrete Technology associate degree uses the World Center for Concrete Technology. Alpena describes the two-year program as a combination of coursework and practice with equipment, including concrete testing. Use the college’s curriculum link to see when testing courses fall in the sequence before you plan a visit.",
-    "source_label": "Alpena Community College Concrete Technology",
-    "source_url": "https://container.alpenacc.edu/concretetech.php"
-  },
-  "169992": {
-    "heading": "Do Gogebic ski area management students train at Mt. Zion before their resort internship?",
-    "text": "Yes. The college uses its Mt. Zion Recreation Complex in Ironwood as a training lab during the early part of the degree. The capstone is a five-month cooperative work placement at a resort. Review the program schedule and driver’s license requirement before planning around the internship period.",
-    "source_label": "Gogebic Community College Ski Area Management",
-    "source_url": "https://gogebic.edu/programs/ski_area_mngt.html"
-  },
-  "170587": {
-    "heading": "Can Kirtland’s forestry associate degree lead to a Michigan State forestry bachelor’s?",
-    "text": "Yes. Kirtland describes a transfer route to Michigan State’s forestry bachelor’s degree and says the credits from its completed Forest Technology AAS transfer to MSU. The Kirtland program combines online coursework with in-person lab and field sessions. Confirm your course plan with both schools if the transfer is your goal.",
-    "source_label": "Kirtland Community College Forest Technology",
-    "source_url": "https://www.kirtland.edu/programs-we-offer/forest-technology-program/"
-  },
-  "173735": {
-    "heading": "Which Minnesota North campus offers the Natural Resource Technology Forestry and Wildlife degree?",
-    "text": "The plan lists the Vermilion campus in Ely for Natural Resource Technology with the Forestry and Wildlife emphasis. Minnesota North also has natural resources options at other campuses. Look for the Vermilion program planner when you check forestry and wildlife courses so you can budget for the right campus travel.",
-    "source_label": "Minnesota North College Forestry and Wildlife program planner",
-    "source_url": "https://minnesotanorth.edu/wp-content/uploads/2026/03/Natural-Resource-Technology-Forestry-Wildlife-AAS-2026.pdf"
-  },
-  "181312": {
-    "heading": "Can Mid-Plains restoration students work on their own classic car?",
-    "text": "Mid-Plains says students may work on a project of their own or help with the college’s annual classic car restoration. The program combines two semesters of automotive technology and two semesters of auto body training. If you have a car or truck in mind, ask the program about project scope and shop expectations before bringing it.",
-    "source_label": "Mid-Plains Community College Classic Car Restoration",
-    "source_url": "https://mpcc.edu/academics/programs/classic-car-restoration.php"
-  },
-  "181491": {
-    "heading": "What kind of farm technology do Northeast Community College precision agriculture students use?",
-    "text": "Northeast lists hands-on work with GPS, GIS, sensors, drones and automated equipment. The associate degree teaches students to collect and apply field data alongside agricultural practices. When you talk with the program, bring an example of a decision you want to make with farm data, such as comparing results from different parts of a field.",
-    "source_label": "Northeast Community College Precision Agriculture",
-    "source_url": "https://northeast.edu/Degrees-and-Programs/precision-agriculture"
+  "244446": {
+    "heading": "Which Georgia Piedmont Technical College film course lets students practice production assistant work?",
+    "source_label": "Georgia Piedmont Technical College film practicum catalog",
+    "source_url": "https://www.gptc.edu/college-catalog/current/courses/film-2550d",
+    "text": "Look for GFA Film Practicum/Internship, FILM 2550D, in Georgia Piedmont’s catalog. The six-credit course describes supervised experience in a professional production setting, with roles such as camera, grip, lighting or locations. Ask the program how its internship selection works when you plan your film courses."
   },
   "380368": {
     "heading": "Where can I learn about Fond du Lac Tribal and Community College’s Ojibwe immersion work?",
     "text": "Start with the college’s Ojibwemotaadidaa Omaa Gidakiiminaang page. It describes immersion work involving elder first speakers, teachers, learners and college staff in Cloquet. It also explains how the program uses recording and publishing alongside speaking practice, which can help you decide what to ask about current participation.",
     "source_label": "Fond du Lac Tribal and Community College Ojibwe immersion program",
     "source_url": "https://fdltcc.edu/ojibwemotaadidaa-omaa-gidakiiminaang-oog/"
+  },
+  "420723": {
+    "heading": "What Tillamook Bay degree teaches agricultural equipment and robotics troubleshooting?",
+    "text": "Look at the Agricultural Technology Associate of Applied Science. The college describes the degree as preparation for farm technician work, including troubleshooting and repair of farm robotics and work in precision agriculture. Review the course sequence with an advisor if you want to build on farm work you already do.",
+    "source_label": "Tillamook Bay Community College Agricultural Technology catalog",
+    "source_url": "https://catalog.tillamookbaycc.edu/agriculture/associate-of-applied-science/agricultural-technology"
+  },
+  "434584": {
+    "heading": "How can I see which construction trades Iḷisaġvik College is teaching this semester?",
+    "text": "Start with the current spring or fall schedule linked from Construction Technologies. Iḷisaġvik lists training in carpentry, electrical work, plumbing, scaffolding, pipeline insulation, pipefitting and welding. Check the schedule for the trade you want before you plan time away from work or arrange travel to attend.",
+    "source_label": "Iḷisaġvik College Construction Technologies",
+    "source_url": "https://ilisagvik.edu/programs/construction-tech.html"
+  },
+  "441900": {
+    "heading": "Which building houses Nevada State’s on-campus speech-language training clinic?",
+    "text": "The campus clinic is in the Christiansen Education Building in Henderson. Nevada State also runs a RiteCare clinic in the Scottish Rite building in Las Vegas. Check the location when arranging a visit, and use the university’s clinic page to reach the right site.",
+    "source_label": "Nevada State University speech-language clinic locations",
+    "source_url": "https://nevadastate.edu/academics/soe/speech-language-pathology/clinic-info/"
+  },
+  "455114": {
+    "heading": "Who can help me plan which College of Western Idaho courses to take before Boise State?",
+    "text": "Start with your CWI advisor and ask about BroncoConnect, the college’s Boise State transfer partnership. Bring your intended major and a list of courses you’ve already taken. CWI also recommends speaking with your destination school, so confirm which courses fit that major before you register for the next term.",
+    "source_label": "College of Western Idaho transfer partnerships",
+    "source_url": "https://cwi.edu/students/registration-records/transferring-cwi"
   }
 }
