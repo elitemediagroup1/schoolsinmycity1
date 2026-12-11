@@ -164,7 +164,7 @@ def layout(title, description, body, slug, preview):
     breadcrumb = '<nav aria-label="Breadcrumb">' + anchor(home, "The School Commons") + '</nav>' if slug else ''
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>' + escape(title) + ' | Schools In My City</title><meta name="description" content="' + escape(description, quote=True) + '">'
-            + discovery + css + '<style>.commons{max-width:68ch;margin-inline:auto;padding:clamp(1rem,4vw,3rem);overflow-wrap:anywhere}.commons section{padding:1rem 0}.commons figure{margin:1rem 0}.commons img,.commons video{max-width:100%;height:auto}.commons li{margin:.5em 0}.skip{position:absolute;left:-999em}.skip:focus{left:1rem;z-index:10;background:white}</style>'
+            + discovery + css + '<style>.commons{max-width:68ch;margin-inline:auto;padding:clamp(1rem,4vw,3rem);overflow-wrap:anywhere}.commons nav[aria-label="Breadcrumb"]{display:block;position:static;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}.commons section{padding:1rem 0}.commons figure{margin:1rem 0}.commons img,.commons video{max-width:100%;height:auto}.commons li{margin:.5em 0}.skip{position:absolute;left:-999em}.skip:focus{left:1rem;z-index:10;background:white}</style>'
             '</head><body>' + MARKER + '<a class="skip" href="#content">Skip to activity content</a>' + nav
             + '<main id="content" class="wrap commons">' + breadcrumb + '<h1>' + escape(title) + '</h1>' + body + '</main>' + footer + '</body></html>')
 
