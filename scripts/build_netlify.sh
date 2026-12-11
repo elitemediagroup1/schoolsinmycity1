@@ -2,7 +2,24 @@
 set -euo pipefail
 RUNNER_TEMP=$(mktemp -d)
 trap 'rm -rf "$RUNNER_TEMP"' EXIT
-test ! -e dist
+if [[ -e dist ]]; then
+  echo "Staging fresh output separately from the prior dist directory"
+  if [[ -f dist/school-commons/index.html && -f dist/sitemap.xml ]]; then
+    mv dist "$RUNNER_TEMP/previous-dist"
+  else
+    echo "Unrecognized dist folder" >&2
+    exit 1
+  fi
+fi
+retry_data() {
+  local attempt
+  for attempt in 1 2 3; do
+    if "$@"; then return 0; fi
+    echo "Source fetch failed on attempt $attempt; retrying after a short delay" >&2
+    sleep $((attempt * 10))
+  done
+  return 1
+}
 mkdir -p "$RUNNER_TEMP/site" "$RUNNER_TEMP/inventory" "$RUNNER_TEMP/delivery"
 python3 - "$RUNNER_TEMP/site" <<'PY'
 from pathlib import Path
@@ -13,8 +30,10 @@ for src in Path.cwd().iterdir():
     dest = Path(sys.argv[1])/src.name
     (shutil.copytree if src.is_dir() else shutil.copy2)(src,dest)
 PY
-python3 scripts/cities.py --output "$RUNNER_TEMP/inventory/cities.json"
-python3 scripts/k12_directory.py --output "$RUNNER_TEMP/inventory/k12.json"
+echo 'Reading Census places'
+retry_data python3 scripts/cities.py --output "$RUNNER_TEMP/inventory/cities.json"
+echo 'Reading NCES schools'
+retry_data python3 scripts/k12_directory.py --output "$RUNNER_TEMP/inventory/k12.json"
 archive="$RUNNER_TEMP/inventory/HD2024.zip"
 for base in https://nces.ed.gov/ipeds/datacenter/data https://nces.ed.gov/ipeds/data/zip; do
   if curl --fail --silent --show-error --location --retry 3 --max-time 300 "$base/HD2024.zip" -o "$archive" && unzip -tq "$archive"; then
