@@ -1,15 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
-RUNNER_TEMP=$(mktemp -d)
+RUNNER_TEMP=$(mktemp -d "$PWD/.school-build.XXXXXXXX")
 trap 'rm -rf "$RUNNER_TEMP"' EXIT
-if [[ -e dist ]]; then
-  echo "Staging fresh output separately from the prior dist directory"
-  if [[ -f dist/school-commons/index.html && -f dist/sitemap.xml ]]; then
-    mv dist "$RUNNER_TEMP/previous-dist"
-  else
-    echo "Unrecognized dist folder" >&2
-    exit 1
-  fi
+if [[ -e dist && ( ! -f dist/school-commons/index.html || ! -f dist/sitemap.xml ) ]]; then
+  echo "Unrecognized dist folder" >&2
+  exit 1
 fi
 retry_data() {
   local attempt
@@ -51,4 +46,9 @@ python3 scripts/verify_directory.py --site "$RUNNER_TEMP/site" \
   --cities "$RUNNER_TEMP/inventory/cities.json" --schools "$RUNNER_TEMP/inventory/k12.json" \
   --report "$RUNNER_TEMP/delivery/coverage.json"
 test -s "$RUNNER_TEMP/site/school-commons/index.html"
-mv "$RUNNER_TEMP/site" dist
+# Keep the last verified site intact until the replacement passes validation.
+if [[ -e dist ]]; then mv dist "$RUNNER_TEMP/previous-dist"; fi
+if ! mv "$RUNNER_TEMP/site" dist; then
+  if [[ -e "$RUNNER_TEMP/previous-dist" ]]; then mv "$RUNNER_TEMP/previous-dist" dist; fi
+  exit 1
+fi

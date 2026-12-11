@@ -490,6 +490,41 @@ def extend_college_search(html, colleges):
     return html
 
 
+def guide_resources(site):
+    """Add topic-specific verification steps to the legacy guide library."""
+    sources = {"504":"https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/frequently-asked-questions-section-504-free-appropriate-public-education-fape","pub":"https://nces.ed.gov/ccd/schoolsearch/?lv=true","priv":"https://nces.ed.gov/surveys/pss/privateschoolsearch/index.asp","nav":"https://nces.ed.gov/collegenavigator/","ide":"https://sites.ed.gov/idea/regs/b/d/300.320/a","care":"https://www.childcare.gov/state-resources"}
+    for page in (site / 'guides').glob('*.html'):
+        html = page.read_text(encoding='utf-8')
+        if '</article>' not in html or 'data-check-resources' in html:
+            continue
+        key = page.stem
+        if 'bullying' in key:
+            url, label, advice = 'https://www.stopbullying.gov/resources/get-help-now', 'StopBullying.gov', 'Use the situation-specific contacts to decide whom to reach. Keep dates and a copy of the response from the school.'
+        elif 'iep-vs-504' in key:
+            url, label, advice = sources['504'], 'Department of Education guidance on Section 504', 'Bring your questions to the school team. For the IEP side of the comparison, also read the federal definition linked below.'
+        elif '504' in key:
+            url, label, advice = sources['504'], 'Department of Education guidance on Section 504', 'Use the federal questions and answers to prepare for a conversation with the district coordinator.'
+        elif re.search('iep|autism|special-education|learning-differences', key):
+            url, label, advice = sources['ide'], 'Federal IEP definition', 'Look for the parts about goals and progress reports. Ask the school for an example of how it tracks progress in a classroom.'
+        elif re.search('preschool|after-school-care', key):
+            url, label, advice = sources['care'], 'ChildCare.gov state resources', 'Choose your state and look up the program. Check the site address and ages served before arranging a visit.'
+        elif re.search('fafsa|scholarships|college-costs', key):
+            url, label, advice = 'https://studentaid.gov/h/apply-for-aid/fafsa', 'Federal Student Aid FAFSA page', 'Confirm the application year and compare it with the dates in each college’s aid instructions.'
+        elif re.search('major|trade-school|undecided', key):
+            url, label, advice = 'https://www.bls.gov/ooh/', 'Occupational Outlook Handbook', 'Compare the entry requirements for two occupations you are considering. Ask a program adviser which classes prepare you for each path.'
+        elif re.search('college|dual-enrollment|reach-target', key):
+            url, label, advice = sources['nav'], 'NCES College Navigator', 'Look up the exact campus and check its programs, enrollment and cost data. Compare the reporting year with the year you plan to attend.'
+        elif re.search('private|montessori', key):
+            url, label, advice = sources['priv'], 'NCES private school search', 'Match the school name and town before comparing grades. Contact the campus directly for current tuition and places available.'
+        else:
+            url, label, advice = sources['pub'], 'NCES public school search', 'Check the campus address and district before calling. The directory identifies the school. Ask the district to confirm current programs and eligibility at your address.'
+        links_html = link(url, label)
+        if 'iep-vs-504' in key:
+            links_html += ' · ' + link(sources['ide'], 'Federal IEP definition')
+        block = '<section data-check-resources><h2>Where to verify details</h2><p>'+escape(advice)+'</p><p>'+links_html+'</p></section>'
+        page.write_text(html.replace('</article>', block+'</article>', 1), encoding='utf-8')
+
+
 def render(args):
     writer = Directory(args.root, args.output)
     cities, schools, colleges = (read_json(path) for path in (args.cities, args.schools, args.colleges))
@@ -598,6 +633,7 @@ def render(args):
             at = html.index('</main>')
         (args.output / filename).write_text(html[:at] + '<!-- nationwide-directory -->' + block
                                             + '<!-- /nationwide-directory -->' + html[at:], encoding='utf-8')
+    guide_resources(args.output)
     writer.finish_sitemap(colleges)
     print(f"NCES record comparisons: {sum(comparison_counts.values()):,} schools ({dict(comparison_counts)}).")
     print(f'Rendered {writer.count:,} directory pages for {len(states)} states.')
