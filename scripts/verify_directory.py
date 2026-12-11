@@ -20,11 +20,14 @@ class Page(HTMLParser):
         self.links = set()
         self.headings = set()
         self.heading = None
+        self.school_ids = set()
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
-        if tag == "h2":
+        if tag in ("h2", "h4"):
             self.heading = []
+        if tag == "li" and (fields.get("id") or "").startswith("school-"):
+            self.school_ids.add(fields["id"][7:])
         if tag == "link" and "canonical" in (fields.get("rel") or "").lower().split():
             self.canonicals.append(fields.get("href"))
         if tag == "meta" and (fields.get("name") or "").lower() == "robots":
@@ -38,7 +41,7 @@ class Page(HTMLParser):
             self.heading.append(data)
 
     def handle_endtag(self, tag):
-        if tag == "h2" and self.heading is not None:
+        if tag in ("h2", "h4") and self.heading is not None:
             self.headings.add(" ".join("".join(self.heading).split()))
             self.heading = None
 
@@ -108,6 +111,14 @@ def verify(site, cities, schools, colleges):
         raise ValueError(f"Expected 50 states in city inventory; found {len(states)}")
     state_notes = read_json(site / "content/state-local.json")
     capital_notes = read_json(site / "content/capital-local.json")
+    city_notes = capital_notes.copy()
+    for region in ("west", "midwest", "south", "northeast"):
+        batch = site / "content" / f"{region}-local.json"
+        if batch.exists():
+            city_notes.update(read_json(batch))
+    school_file = site / "content/school-local.json"
+    school_notes = read_json(school_file) if school_file.exists() else {}
+    checked_school_notes = set()
     if set(state_notes) != states:
         raise ValueError("State notes must cover all 50 states")
     capital_states = [key.split("/")[0] for key in capital_notes]
@@ -160,9 +171,12 @@ def verify(site, cities, schools, colleges):
         check_canonical(page, route)
         parts = PurePosixPath(route).parts
         if len(parts) == 6 and parts[2] == "cities":
-            note = capital_notes.get(f"{parts[1]}/{parts[3]}")
+            note = city_notes.get(f"{parts[1]}/{parts[3]}")
             if note:
                 check_note(page, route, note)
+        for school_id in page.school_ids & school_notes.keys():
+            check_note(page, route, school_notes[school_id])
+            checked_school_notes.add(school_id)
         if page.noindex == (route in sitemap):
             raise ValueError(f"Sitemap and robots metadata disagree: {route}")
         discovered.update(page.links & school_links)
@@ -170,11 +184,14 @@ def verify(site, cities, schools, colleges):
     uncovered = sorted(school_links - discovered)
     if uncovered:
         raise ValueError(f"{len(uncovered)} school links missing; first: {uncovered[:8]}")
+    if checked_school_notes != school_notes.keys():
+        raise ValueError(f"Unrendered school notes: {sorted(school_notes.keys() - checked_school_notes)}")
     return {
         "states": len(states), "census_and_existing_localities": len(cities),
         "school_records_by_sector": dict(sector_counts), "school_source_links_found": len(discovered),
         "college_inventory_records": len(colleges), "checked_inventory_routes": len(expected),
         "verified_state_notes": len(state_notes), "verified_capital_notes": len(capital_notes),
+        "regional_city_notes": len(city_notes) - len(capital_notes), "verified_school_notes": len(checked_school_notes),
         "verified_college_canonicals": len(colleges), "checked_k12_pages": files_checked, "sitemap_destinations": len(sitemap),
     }
 

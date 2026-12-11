@@ -1,0 +1,152 @@
+{
+  "illinois/chicago": {
+    "heading": "Does my child need GoCPS for a program inside our neighborhood school?",
+    "text": "In Chicago, the neighborhood K–8 program guarantees a seat to children at addresses it serves. The same building can also house a GoCPS program with its own application. Look at the program name on the tour information before assuming the offer comes with your address.",
+    "source_label": "Chicago Public Schools neighborhood K–8 programs",
+    "source_url": "https://www.cps.edu/gocps/elementary-school/explore/neighborhood-programs/"
+  },
+  "illinois/peoria": {
+    "heading": "How do I add a younger child to our Peoria Public Schools account?",
+    "text": "Use the family account you already have and select New Student Online Registration for the child joining Peoria Public Schools. The older child’s enrollment verification is a separate task. Checking both entries helps you avoid updating the returning student and leaving the younger one off the roster.",
+    "source_label": "Peoria Public Schools enrollment",
+    "source_url": "https://www.peoriapublicschools.org/page/enrollment"
+  },
+  "illinois/rockford": {
+    "heading": "Where should a family new to Rockford Public Schools start?",
+    "text": "Head to the RPS 205 Welcome Center on the first floor at 501 7th Street for a new student’s enrollment. The annual online registration page is for returning students. If you have a new lease and a first day approaching, start with the Welcome Center.",
+    "source_label": "Rockford Public Schools registration",
+    "source_url": "https://www.rps205.com/page/registration"
+  },
+  "ohio/cleveland": {
+    "heading": "We just moved to Cleveland. Should we wait for School Choice?",
+    "text": "Use Cleveland Metropolitan School District’s current-year enrollment link if your child needs a classroom now. The School Choice window is for a later placement. An eighth grader planning ahead can use the School Finder on the same page to compare high schools and their programs.",
+    "source_label": "Cleveland Metropolitan School District enrollment",
+    "source_url": "https://www.clevelandmetroschools.org/services/registration-and-enrollment"
+  },
+  "ohio/cincinnati": {
+    "heading": "Where can I complete a Cincinnati magnet application without a home computer?",
+    "text": "Cincinnati Public Schools runs its School Selection application through Focus. You can use a computer at a school or at the Customer Care Centralized Enrollment Center, 2651 Burnet Avenue. If someone mentions the old lottery, School Selection is the name to look for now.",
+    "source_label": "Cincinnati Public Schools selection process",
+    "source_url": "https://www.cps-k12.org/our-district/school-selection-process"
+  },
+  "ohio/toledo": {
+    "heading": "My child attended a TPS preschool. How do we register for kindergarten?",
+    "text": "Toledo Public Schools directs families who attended TPS preschool last year to finish kindergarten registration in the parent portal. Start with that existing record before filling out new-student forms. The district keeps the portal instructions alongside its enrollment forms.",
+    "source_label": "Toledo Public Schools registration forms",
+    "source_url": "https://www.tps.org/students_parents/important_forms"
+  },
+  "michigan/detroit": {
+    "heading": "Can a student already at a Detroit high school apply to an exam high school?",
+    "text": "Yes. Detroit Public Schools Community District has a transfer route for current high school students, including neighborhood students at King and Southeastern. Eighth graders use the incoming ninth-grade route instead. Exam-school admission includes an online application and an entrance exam, so check the instructions for your child’s entry point.",
+    "source_label": "Detroit examination high schools",
+    "source_url": "https://www.detroitk12.org/enroll/examination-schools"
+  },
+  "michigan/grand-rapids": {
+    "heading": "We accepted a Grand Rapids theme-school seat. Is registration finished?",
+    "text": "You still need to register. The GRPS theme application is how you ask for a seat in an application-based program. After acceptance, use ParentVUE to complete enrollment. Returning families register each year, including those staying at the same theme school.",
+    "source_label": "Grand Rapids Public Schools enrollment FAQ",
+    "source_url": "https://grps.org/departments/css/enrollment/"
+  },
+  "michigan/ann-arbor": {
+    "heading": "Can a family outside the Ann Arbor district apply for an AAPS seat?",
+    "text": "Ann Arbor Public Schools makes a limited number of seats available at designated buildings through Schools of Choice. Eligibility depends in part on the intermediate school district where you live. Check your home district against AAPS’s list, then check which buildings and grades are accepting applications.",
+    "source_label": "Ann Arbor Public Schools Schools of Choice",
+    "source_url": "https://www.a2schools.org/about-aaps/new-enrollment/school-of-choice"
+  },
+  "wisconsin/milwaukee": {
+    "heading": "Does having an older child at an MPS school help with kindergarten placement?",
+    "text": "Milwaukee Public Schools gives kindergarten priority to siblings of students already attending the school or enrolled for the coming year. Start with your younger child’s age group, K3, K4 or K5. Check the school’s offering for that age before putting it down for both children.",
+    "source_label": "Milwaukee Public Schools kindergarten enrollment",
+    "source_url": "https://www.milwaukeepublicschools.org/enrollment/process/kindergarten"
+  },
+  "wisconsin/green-bay": {
+    "heading": "One child transferred to another Green Bay school. Can a sibling follow?",
+    "text": "Apply separately for the sibling. Green Bay Area Public School District gives siblings preference for an intra-district transfer, but approval depends on space at the school, grade and program. The district does not provide transportation for these transfers, so work out the pickup plan as well.",
+    "source_label": "Green Bay Area Public School District transfer FAQ",
+    "source_url": "https://www.gbaps.org/enroll/intra-district-transfer"
+  },
+  "minnesota/minneapolis": {
+    "heading": "Can I request both our Minneapolis community school and a citywide magnet?",
+    "text": "Yes. Minneapolis Public Schools lets families request their address-based community school, a citywide magnet or a combination. Check the attendance area at your child’s next grade level. The district identifies community schools separately for elementary, middle and high school.",
+    "source_label": "Minneapolis Public Schools placement FAQ",
+    "source_url": "https://exploremps.org/FAQ"
+  },
+  "minnesota/duluth": {
+    "heading": "Can someone help me enroll in Duluth if I only have my phone?",
+    "text": "Duluth Public Schools recommends using a computer for its online application. The Student Enrollment Center can help you complete it in person at the District Office by appointment. If you live outside the district, start with the open-enrollment process linked on the same page.",
+    "source_label": "Duluth Public Schools enrollment center",
+    "source_url": "https://www.isd709.org/families/enroll"
+  },
+  "nebraska/omaha": {
+    "heading": "What is a partner school in Omaha’s school selection process?",
+    "text": "A partner school where your child qualifies for transportation can give them placement priority after neighborhood students and siblings. In Omaha Public Schools, the relevant partner zone depends on the home address and grade level. Use the district’s elementary, middle or high school assignment plan to check your choices.",
+    "source_label": "Omaha Public Schools selection and partner zones",
+    "source_url": "https://www.ops.org/students-families/school-selection-guide"
+  },
+  "iowa/cedar-rapids": {
+    "heading": "If we get a Cedar Rapids magnet permit, who handles the school trip?",
+    "text": "The family arranges transportation for a Cedar Rapids Community School District permit placement, including a magnet placement. Apply through the school choice permit process and map the morning and afternoon trips before accepting a seat. A permit depends on room in the building or program.",
+    "source_label": "Cedar Rapids Community Schools choice permits",
+    "source_url": "https://www.crschools.us/families-resources/register/school-choice-permits"
+  },
+  "kansas/wichita": {
+    "heading": "Does Wichita magnet preschool automatically lead into kindergarten at that school?",
+    "text": "If the Wichita magnet is outside your child’s assigned neighborhood school, preschool attendance there does not carry a kindergarten seat. Wichita Public Schools tells those preschool families to apply for placement. Check the magnet application before planning another year at the same building.",
+    "source_label": "Wichita Public Schools magnet applications",
+    "source_url": "https://www.usd259.org/learning-services/magnet-schools"
+  },
+  "kansas/lawrence": {
+    "heading": "Does a Lawrence USD 497 preschooler use new-student enrollment for kindergarten?",
+    "text": "Yes. Lawrence Public Schools includes children moving from a USD 497 preschool in its new-student kindergarten process. Their preschool enrollment does not roll over. Use the kindergarten instructions even if your family has already spent a year in a district classroom.",
+    "source_label": "Lawrence Public Schools new-student enrollment",
+    "source_url": "https://www.usd497.org/parents-and-students/enroll/new-student-enrollment"
+  },
+  "south-dakota/sioux-falls": {
+    "heading": "We moved within Sioux Falls. Where do we update the school address?",
+    "text": "During the Sioux Falls School District annual update, upload a recent address document in the parent or guardian’s name. The district lists options such as a lease, utility bill or renters insurance dated within 30 days. If the update window is closed, contact the child’s school directly.",
+    "source_label": "Sioux Falls School District registration and address changes",
+    "source_url": "https://www.sf.k12.sd.us/page/school-registration/"
+  },
+  "south-dakota/rapid-city": {
+    "heading": "Which Rapid City enrollment instructions apply to a child transferring midyear?",
+    "text": "For a student entering Rapid City Area Schools for the first time in grades 1–12, use the district’s new-student enrollment page. It lists the documents to gather, including a state-certified birth certificate. Check that grade range before starting. The kindergarten process has its own instructions.",
+    "source_label": "Rapid City Area Schools new-student enrollment",
+    "source_url": "https://www.rcas.org/page/new-student-enrollment"
+  },
+  "north-dakota/fargo": {
+    "heading": "Which Fargo kindergarten form should we use if an older child already attends?",
+    "text": "Add the new kindergartner through Campus Parent using Fargo Public Schools’ returning-family instructions. If no child in the household is currently enrolled in FPS, take the new-family route instead. That route includes confirming the school before starting online registration.",
+    "source_label": "Fargo Public Schools kindergarten registration",
+    "source_url": "https://www.fargo.k12.nd.us/registration/kindergarten-registration"
+  },
+  "north-dakota/grand-forks": {
+    "heading": "When does a new Grand Forks family receive its PowerSchool code?",
+    "text": "Grand Forks Public Schools sends the code after you pre-register and submit the requested documents. Use the district’s list to find the contact at the relevant school office. Watch for the confirmation email before trying to set up PowerSchool for the first time.",
+    "source_label": "Grand Forks Public Schools registration",
+    "source_url": "https://www.gfschools.org/link-2/registration"
+  },
+  "missouri/kansas-city": {
+    "heading": "Is a KCPS signature school free for a family outside the district?",
+    "text": "Kansas City Public Schools says its Missouri signature schools are tuition-free for district residents. Families living outside KCPS boundaries may apply for a tuition-paying place. Check your district boundary and the specific signature school’s admissions requirements before treating it as a free neighborhood option.",
+    "source_label": "Kansas City Public Schools signature-school admissions",
+    "source_url": "https://www.kcpublicschools.org/o/kcps/page/signature-schools"
+  },
+  "missouri/st-louis": {
+    "heading": "Where can a St. Louis City family start with gifted identification?",
+    "text": "Saint Louis Public Schools offers gifted testing to city residents from age three years and six months through age 18. The district also screens second graders each school year. If you are exploring a gifted magnet, start with the district’s identification page and ask which testing step applies to your child.",
+    "source_label": "Saint Louis Public Schools gifted identification",
+    "source_url": "https://www.slps.org/departments/academics/gifted-education/gifted-identification"
+  },
+  "indiana/fort-wayne": {
+    "heading": "Will Fort Wayne Community Schools provide a bus if we choose another school?",
+    "text": "FWCS says students who transfer to another school generally arrange their own transportation. The district identifies magnet enrollment as an exception. Check how the proposed transfer is classified before choosing a school across town. Ask about the specific route before committing to an after-school pickup.",
+    "source_label": "Fort Wayne Community Schools choice lottery",
+    "source_url": "https://www.fortwayneschools.org/families/school-choice-lottery"
+  },
+  "indiana/south-bend": {
+    "heading": "Our child already attends a South Bend school. How do we request a magnet?",
+    "text": "South Bend Community School Corporation uses its enrollment application for current students seeking a different school or magnet program as well as for new students. Use the application for the year you want the change to start. The district’s school-choice directions distinguish magnet and district-wide programs from home-address assignments.",
+    "source_label": "South Bend Community School Corporation enrollment",
+    "source_url": "https://www.sb.school/prospective/enrollment-link/"
+  }
+}

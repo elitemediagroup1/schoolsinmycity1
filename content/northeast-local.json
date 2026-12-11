@@ -1,0 +1,152 @@
+{
+  "pennsylvania/philadelphia": {
+    "heading": "Does my child need Philly’s School Selection application to attend our neighborhood school?",
+    "text": "Your home address determines your child’s catchment school. If that’s where you want to enroll, use neighborhood registration. School Selection is the route for requesting another district school with an open seat. A charter-school student applying to a district school uses the non-district applicant link.",
+    "source_label": "School District of Philadelphia school selection",
+    "source_url": "https://www.philasd.org/studentplacement/school-selection/"
+  },
+  "pennsylvania/pittsburgh": {
+    "heading": "Which Pittsburgh school goes with an address I’m considering for next fall?",
+    "text": "Pittsburgh Public Schools has a separate SchoolSearch map for 2027–28. Enter the prospective home address in the map for the year your child will attend and check their grade. A magnet program is a separate option, so keep the assigned school on your list while you explore it.",
+    "source_label": "Pittsburgh Public Schools magnet and attendance maps",
+    "source_url": "https://www.pghschools.org/about/enrollment/magnet-schools-homepage"
+  },
+  "pennsylvania/allentown": {
+    "heading": "My child turns five in January. Can we still ask about kindergarten in Allentown?",
+    "text": "Yes. For 2026–27, Allentown School District lists February 1, 2027 as the fifth-birthday cutoff for children who live within its boundaries. The district offers the enrollment form in English and Spanish. Use the kindergarten form if that cutoff fits your child’s birthday.",
+    "source_label": "Allentown School District enrollment",
+    "source_url": "https://www.allentownsd.org/families-and-students/enrollment-dropdown/enrollment"
+  },
+  "pennsylvania/reading": {
+    "heading": "Who can help me register an elementary student and a teenager in Reading?",
+    "text": "Start by entering your home address in Reading’s School Locator Map. You can call each assigned school directly. If you need district help, Elementary Education handles the younger child’s questions at 484-258-7032, and Secondary Education handles the older student’s at 484-258-7041.",
+    "source_label": "Reading School District enrollment and locator",
+    "source_url": "https://www.readingsd.org/o/rsd/page/enroll-in-rsd"
+  },
+  "pennsylvania/bethlehem": {
+    "heading": "My child attended a cyber charter while we lived in Bethlehem. Which registration form do we use?",
+    "text": "Bethlehem Area School District directs previously resident students to its Returning Student Registration form, including children who attended a cyber charter, other charter, or nonpublic school while living in the district. That prior address matters even if your child has never sat in a BASD classroom.",
+    "source_label": "Bethlehem Area School District returning student registration",
+    "source_url": "https://www.basdschools.org/our-district/departments/child-accounting/2026-2027-kindergarten-registration"
+  },
+  "new-jersey/camden": {
+    "heading": "Where do I enroll a child in a Camden City School District school now?",
+    "text": "Use Camden City School District’s own online registration portal. The district introduced this route on December 1, 2026. Families with a child already enrolled can leave that registration in place. The district’s Solution Center & Welcome Center can walk you through the paperwork for a new student.",
+    "source_label": "Camden City School District enrollment update",
+    "source_url": "https://camdencityschools.org/enroll-today/"
+  },
+  "new-jersey/elizabeth": {
+    "heading": "Which Elizabeth welcome center should I visit if my children are in different grades?",
+    "text": "For a child in kindergarten through eighth grade, contact the Children’s Welcome Center at 507 Westminster Avenue. High school enrollment has its own Welcome Center at 600 Pearl Street. If you’re registering siblings on either side of that grade split, call both offices before planning the trip.",
+    "source_label": "Elizabeth Public Schools welcome center directory",
+    "source_url": "https://www.epsnj.org/students-and-families/contact-information"
+  },
+  "new-york/ithaca": {
+    "heading": "We live in the Ithaca district and chose a private school. Does the district still want a registration?",
+    "text": "Yes. Ithaca City School District asks resident families to register school-age children who attend private or charter schools as well. If you’re moving in and your child will stay at their current school, tell the district registrar that when you submit the registration so the office knows your plans.",
+    "source_label": "Ithaca City School District registration",
+    "source_url": "https://www.ithacacityschools.org/o/icsd/page/icsd-registration"
+  },
+  "new-york/syracuse": {
+    "heading": "My Syracuse eighth grader wants a career and technical program. Is that part of regular registration?",
+    "text": "Start with your eighth grader’s guidance counselor and the district’s High School Choice and CTE applications. Syracuse lists a separate grade-nine choice window on its registration page. Look under Grade 9 when planning for next fall, even though your child is still in eighth grade.",
+    "source_label": "Syracuse City School District registration and high school choice",
+    "source_url": "https://www.syracusecityschools.com/registration"
+  },
+  "new-york/new-rochelle": {
+    "heading": "Where do I send proof of my New Rochelle address when registering a child?",
+    "text": "Upload it at the end of the City School District of New Rochelle’s online application, along with the other documents listed under Registration Process. Have those files ready before you start. Central Registration can help with the upload, and the district lists separate links for its pre-K and magnet lotteries.",
+    "source_label": "City School District of New Rochelle registration",
+    "source_url": "https://www.nred.org/page/registration"
+  },
+  "new-york/white-plains": {
+    "heading": "What happens after I submit a White Plains kindergarten choice application?",
+    "text": "Save the application number. A staff member from the Family Information Center follows up to finish registration. For families applying for 2027–28, the published Kindergarten Choice window runs from January 11 through February 22, 2027. The same page links school tours if you want to see the buildings first.",
+    "source_label": "White Plains Public Schools kindergarten choice registration",
+    "source_url": "https://www.whiteplainspublicschools.org/district-offices/family-info-center/kindergarten/controlled-parents-choice-kindergarten-registration"
+  },
+  "connecticut/new-haven": {
+    "heading": "Can I bring enrollment documents to an office in New Haven if I can’t upload them?",
+    "text": "Yes. New Haven registers incoming students through its online application, but families can deliver the supporting documents to the Office of School Choice & Enrollment on the first floor at 54 Meadow Street. This also applies when you’re enrolling an incoming kindergartner.",
+    "source_label": "New Haven Public Schools online student registration",
+    "source_url": "https://www.nhps.net/page/online-student-registration"
+  },
+  "connecticut/stamford": {
+    "heading": "How do I find the Stamford school for our new address, and what if we want another one?",
+    "text": "Start with School Look Up on Stamford’s registration page. Once you have the assigned school, look for Out of Attendance Zone Placement if you want to request another attendance area. Magnet Schools has its own link on the same page. Knowing which route you need saves a second application search.",
+    "source_label": "Stamford Public Schools student registration",
+    "source_url": "https://www.stamfordpublicschools.org/departments/office-of-family-community-engagement/student-registration"
+  },
+  "connecticut/bridgeport": {
+    "heading": "We just moved to Bridgeport during the school year. Where can we register in person?",
+    "text": "Bridgeport accepts enrollment year-round. Make an appointment at the Enrollment Center in Beacon Hall at Housatonic CT State College, 900 Lafayette Boulevard. A parent or legal guardian needs to attend. Use the district’s appointment link before heading downtown, since appointment times can differ from office hours.",
+    "source_label": "Bridgeport Public Schools Enrollment Center",
+    "source_url": "https://www.bridgeportedu.net/information/student-registration/student-registration-home"
+  },
+  "massachusetts/cambridge": {
+    "heading": "If we move to Cambridge midway through kindergarten, do we need to wait for January’s lottery?",
+    "text": "No. Cambridge says age-eligible children who move to the city or enter school midyear can register at any time. The January Kindergarten Lottery serves a different timetable. Tell the Student Registration Center when your child needs to start so you get the right instructions.",
+    "source_label": "Cambridge Public Schools kindergarten registration",
+    "source_url": "https://www.cpsd.us/administration/student-registration-center/registering-for/kindergarten-registration"
+  },
+  "massachusetts/worcester": {
+    "heading": "Does a Worcester preschooler need a new registration for kindergarten?",
+    "text": "It depends on the preschool. Worcester asks families with children in Head Start to register for kindergarten. Children already enrolled in Worcester Public Schools’ own preschool continue into the next school year without a fresh district registration. The Parent Information Center on Main Street can help if you’re unsure which applies.",
+    "source_label": "Worcester Public Schools enrollment",
+    "source_url": "https://www.worcesterschools.org/page/enrollment"
+  },
+  "massachusetts/springfield": {
+    "heading": "We moved across Springfield. Who handles the school address change?",
+    "text": "Use Address Change through Springfield Public Schools’ Student Assignment Services Center. That office handles both address updates and school assignments. Give the team your new street address and your child’s current school, and ask whether the move changes where they should report.",
+    "source_label": "Springfield Public Schools Student Assignment Services Center",
+    "source_url": "https://www.springfieldpublicschools.com/departments/student_assignment_services"
+  },
+  "massachusetts/lowell": {
+    "heading": "Can we include a Lowell kindergarten outside our zone on our list?",
+    "text": "Lowell asks families to identify three school choices. Start with schools in your own zone, then consider the citywide schools, which families in either zone can select. If your child already attends a Lowell Public Schools preschool, you still need to complete kindergarten registration.",
+    "source_label": "Lowell Public Schools kindergarten registration",
+    "source_url": "https://www.lowell.k12.ma.us/departments/family-resource-center/kindergarten-registration"
+  },
+  "vermont/burlington": {
+    "heading": "Does living near a Burlington elementary school guarantee my child a place there?",
+    "text": "Burlington uses school choice for its six elementary schools. Families list their first, second, and third preferences, and an address alone does not guarantee a placement. If one school works especially well for your morning commute, rank it first and think through the trip to your next two choices as well.",
+    "source_label": "Burlington School District elementary placement guide",
+    "source_url": "https://www.bsdvt.org/wp-content/uploads/2022/10/How-elementary-school-placement-is-decided.pdf#page=1"
+  },
+  "vermont/rutland": {
+    "heading": "Is Rutland’s Kindergarten Child Count Form the same as school registration?",
+    "text": "Rutland Northwest Primary lists two separate links for families. One is the Kindergarten Child Count Form. The other opens Rutland City Public Schools’ enrollment application for pre-K through grade 12. To enroll your child, use the school-year registration link. Northwest’s office can help if you’ve already filled out the count form.",
+    "source_label": "Rutland Northwest Primary registration",
+    "source_url": "https://northwest.rutlandcitypublicschools.org/families/registration"
+  },
+  "rhode-island/pawtucket": {
+    "heading": "I started a Pawtucket Skyward account but can’t log in. What should I check?",
+    "text": "New families receive their password by email from Skyward. Check your spam folder before creating another account. Families who already have a Pawtucket Skyward login can go straight to Begin Registration. Preschool has its own contact on the page, separate from the kindergarten–grade 12 team.",
+    "source_label": "Pawtucket School Department central registration",
+    "source_url": "https://sites.google.com/psdri.net/pawtucketschooldepartment/central-registration"
+  },
+  "rhode-island/cranston": {
+    "heading": "My teenager wants Cranston’s Apprenticeship Exploration School. Where does the application start?",
+    "text": "The school takes applications through EnrollRI for its grades 9–12 lottery, open to Rhode Island students. If your child receives and accepts an offer, the next step is to register with Cranston Public Schools. Keep an eye on the email address you used to apply because the school sends acceptance letters there.",
+    "source_label": "Apprenticeship Exploration School admissions",
+    "source_url": "https://aes.cpsed.net/apps/pages/index.jsp?pREC_ID=1804247&type=d&uREC_ID=1657327"
+  },
+  "new-hampshire/manchester": {
+    "heading": "Where can I get help in my language with Manchester school enrollment?",
+    "text": "Manchester’s district Welcome Center helps families with registration and language interpretation. It’s at 148 Concord Street, across from the city library. If you’re registering a child new to the district and the online form stalls, that’s a place to get help from a person.",
+    "source_label": "Manchester School District registration and Welcome Center",
+    "source_url": "https://wilson.mansd.org/article/2775173"
+  },
+  "new-hampshire/nashua": {
+    "heading": "Do I take Nashua kindergarten paperwork to my neighborhood elementary school?",
+    "text": "For 2026–27, Nashua processes K–12 registrations through its Welcome Center in the portables at Birch Hill Elementary, 17 Birch Hill Drive. That’s the registration office even if your family lives in another elementary attendance area. Franklin Street preschool has a separate registration link.",
+    "source_label": "Nashua School District enrollment and registration",
+    "source_url": "https://www.nashua.edu/families-community/enrollment"
+  },
+  "maine/portland": {
+    "heading": "Our family speaks another language at home. Where do we register a child in Portland?",
+    "text": "Portland Public Schools directs families who use a language other than English at home to the Family Welcome Center. Registration there is by appointment. Call 207-874-8135 and ask for an interpreter when you book, so someone who speaks your language can help you through the visit.",
+    "source_label": "Portland Public Schools Family Welcome Center",
+    "source_url": "https://www.portlandschools.org/department/mlc/family-welcome-center"
+  }
+}
