@@ -1,5 +1,26 @@
 # Nationwide release checkpoint · 2026-12-11
 
+## December 11 editorial expansion and verification
+
+The branch build at `6eafe55` reconciled 50 state guides, 754 city guides, 561 K–12 school guides and 482 college guides. Its 528 new entries passed the inventory and source-placement checks. Two school records overlapped another editor’s work and were excluded before committing. All six approved School Commons activities were present. On the Netlify preview, Eric Gibbons’s cartoon skeleton activity opened with the original YouTube player, source links, materials and written steps. Playback advancement was unconfirmed in the browser check. [Coverage artifact](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48882980010/artifacts/16573205835) · [Mobile checks](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48882980072) · [School Commons preview](https://deploy-preview-1--schoolsinmycity.netlify.app/school-commons/)
+
+The following batch adds 641 individually sourced entries. It also documents 39 confirmed historical exceptions with institution, district, government or accreditor evidence. The new coverage format keeps those IDs in the directory inventory, displays the evidence on their original pages and assigns zero editorial credit to the exception. The projected counts below are reconciled by the next nationwide build.
+
+| Entity | Individually sourced | Confirmed historical exceptions | Remaining research | Historical inventory |
+|---|---:|---:|---:|---:|
+| State | 50 | 0 | 0 | 50 |
+| City | 980 | 0 | 34,256 | 35,236 |
+| K–12 | 789 | 9 | 122,598 | 123,396 |
+| College | 669 | 30 | 3,248 | 3,947 |
+
+Two Oregon predecessor school IDs remain in the research queue pending a federal successor match. Saint Augustine’s University in Raleigh (IPEDS 199582) also remains outstanding. Its registrar provides student-record services, while reporting on the fall 2026 class suspension leaves future instruction unresolved. California College of the Arts (110370) now has a sourced student transition guide. Recheck its operating status in June 2027, the closure date announced by its president. [Saint Augustine’s registrar](https://st-aug.edu/office-of-the-registrar/) · [Raleigh court reporting](https://abc11.com/post/saint-augustines-university-provides-bankruptcy-update-during-court-hearing/19739194/) · [CCA transition update](https://portal.cca.edu/transition/students/student-communications/end-of-semester-message-from-president-howse/)
+
+For the next batch, download the latest successful nationwide coverage artifact. Run `python scripts/editorial_batch.py school --coverage coverage --list-districts --limit 25` from the current checkout to find districts with uncovered schools and official website leads. Select a district with `--district`, or a private-school cohort with `--sector Private --state XX`. For cities or colleges, select the matching entity and state. Before integration, run the same command with `--validate` and the proposed batch files. This checks current registry occupancy, reviewed records, stable queue IDs, sources and repeated answer text. Confirm school-specific facts on the cited pages before crediting original editorial.
+
+The final SEO/AEO and accessibility review is pending nationwide editorial coverage. The technical baseline found no error-level flags in 321,448 staged pages. A separate verification of all 96 affected service pages in the packaged build confirmed removal of the unsupported FAQ markup while retaining the visible heading, canonical and remaining structured data. Current automatic crawl findings and artifacts are attached to each nationwide run. [Technical baseline](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48878622097/artifacts/16570024604) · [Packaged build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48870810679)
+
+## Earlier release checkpoints
+
 Work on editorial/nationwide-schools, PR #1. Production main 7356e40. Preserve the Loop tracker.
 Run 48877651156 at 970ae4b passed directory checks and uploaded editorial inventory before cancellation during final packaging with 25,573 sitemap destinations. Mobile preview 48877651113 passed. Six approved School Commons activities use Hope Holcer and Eric Gibbons embeds. Keep unapproved media out of the site.
 

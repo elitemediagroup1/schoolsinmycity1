@@ -1,6 +1,7 @@
 """Select uncovered research records or preflight researched notes before merging.
 
 Examples (unzip the nationwide-editorial-coverage artifact into coverage first):
+  python scripts/editorial_batch.py school --coverage coverage --state WA --list-districts --limit 10
   python scripts/editorial_batch.py school --coverage coverage --state WA --district 5307710 --limit 40
   python scripts/editorial_batch.py school --coverage coverage --validate drafts/*.json
 
@@ -45,11 +46,15 @@ def main():
     parser.add_argument("--coverage", type=Path, required=True)
     parser.add_argument("--content", type=Path, default=Path("content"), help="registries from the current branch head")
     parser.add_argument("--state", action="append", default=[], help="two-letter state code (repeatable)")
+    parser.add_argument("--list-districts", action="store_true",
+                        help="rank public districts by uncovered school count; includes reported source leads")
     parser.add_argument("--sector", choices=["Public", "Private"], help="select a K–12 school sector")
     parser.add_argument("--district", help="seven-digit public NCES district ID")
     parser.add_argument("--limit", type=int, help="maximum selection size")
     parser.add_argument("--validate", type=Path, nargs="+", metavar="BATCH", help="validate all proposed files together")
     args = parser.parse_args()
+    if args.list_districts and (args.entity != "school" or args.validate or args.sector == "Private"):
+        parser.error("--list-districts is for selecting uncovered public school records")
     if args.sector and args.entity != "school":
         parser.error("--sector applies only to school records")
     if args.district and (args.entity != "school" or len(args.district) != 7 or not args.district.isdigit()):
@@ -71,6 +76,7 @@ def main():
     queue = args.coverage / f"remaining-{QUEUES[args.entity]}.jsonl"
     states = {state.upper() for state in args.state}
     ids = set()
+    districts = {}
     with queue.open(encoding="utf-8") as stream:
         for line in stream:
             row = json.loads(line)
@@ -81,11 +87,31 @@ def main():
                 continue
             if args.district and not key.startswith("public-" + args.district):
                 continue
+            if args.list_districts:
+                nces = row.get("nces_id", "")
+                if row["sector"] != "Public" or len(nces) != 12 or not nces.isdigit():
+                    continue
+                lea = nces[:7]
+                district = districts.setdefault((row["state"], lea), {
+                    "state": row["state"], "district_id": lea, "district": row.get("district"),
+                    "uncovered_schools": 0, "reported_websites": set(),
+                })
+                district["uncovered_schools"] += 1
+                if row.get("school_website_candidate"):
+                    district["reported_websites"].add(row["school_website_candidate"])
+                continue
             ids.add(key)
             if not args.validate:
                 print(line.rstrip("\n"))
                 if len(ids) == args.limit:
                     break
+
+    if args.list_districts:
+        ranked = sorted(districts.values(), key=lambda d: (-d["uncovered_schools"], d["state"], d["district_id"]))
+        for district in ranked[:args.limit]:
+            sites = sorted(district.pop("reported_websites"))
+            print(json.dumps({**district, "distinct_reported_websites": len(sites),
+                              "school_website_candidates": sites[:3]}, ensure_ascii=False))
 
     if args.validate:
         checked = set()

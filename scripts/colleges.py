@@ -15,6 +15,7 @@ import zipfile
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
+from school_status import attach_status_reviews, status_label, status_section
 
 ORIGIN = "https://schoolsinmycity.com"
 MEDAILLE_ARCHIVE = Path("colleges/new-york/medaille-university/index.html")
@@ -177,6 +178,22 @@ def render_profile(r, distinguish=False):
     name, city, state, code = (r[k] for k in ("name","city","state","stateCode"))
     address = ", ".join(x for x in (r["street"], city, (code+" "+r["zip"]).strip()) if x)
     state_url = "/colleges/"+r["stateSlug"]+"/"
+    facts = {"Institution type":r["control"],"Institution level":r["level"],"Campus setting":r["setting"],
+             "Reported student population":r["size"]}
+    fact_list = '<dl>' + ''.join(f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k,v in facts.items() if v) + '</dl>'
+    if review := r.get("status_review"):
+        title = name + " – " + status_label(review)
+        body = (f'<nav class="breadcrumb" aria-label="Breadcrumb">{link("/college.html","College")} / '
+                f'{link(state_url,state)} / {esc(name)}</nav><h1>{esc(name)}</h1>'
+                + status_section(review, "h2")
+                + f'<section><h2>Historical federal directory record</h2><p>IPEDS listed {esc(name)} '
+                  f'at {esc(address)} in 2024–25. Its institution ID is {esc(r["unitid"])}.</p>'
+                + fact_list
+                + f'<p>{link(r["source"], "NCES College Navigator record")} · '
+                + f'{link(state_url,"Explore other college records in "+state)}</p></section>')
+        schema = metadata({"@context":"https://schema.org","@type":"WebPage","name":title,
+                           "description":review["reason"],"url":r["canonical"],"citation":review["source_urls"]})
+        return page(title,review["reason"],r["canonical"],body,schema)
     intro = f'{name} is in {city}, {state}.'
     if r["control"]:
         intro = f'{name} is a {r["control"]} institution in {city}, {state}.'
@@ -194,10 +211,7 @@ def render_profile(r, distinguish=False):
     if r["county"]:
         body += f' The directory places it in {esc(r["county"])}.'
     body += ' For a visit, confirm your building and entrance with the school before using this address for directions.</p></section>'
-    facts = {"Institution type":r["control"],"Institution level":r["level"],"Campus setting":r["setting"],
-             "Reported student population":r["size"]}
-    body += '<section><h2>Campus at a glance</h2><dl>' + ''.join(
-        f'<dt>{esc(k)}</dt><dd>{esc(v)}</dd>' for k,v in facts.items() if v) + '</dl></section>'
+    body += '<section><h2>Campus at a glance</h2>' + fact_list + '</section>'
     body += '<section><h2>Plan your next step</h2><ul>'
     for k,url in r["resources"].items():
         body += f'<li>{link(url,LABELS[k])}</li>'
@@ -237,8 +251,25 @@ def visit_questions(record):
             + ''.join('<li>'+item+'</li>' for item in items)+'</ul></section>')
 
 
+def insert_college_section(content, section, after_lede=False):
+    main = re.search(r'<main\b[^>]*>(.*?)</main\s*>', content, re.I | re.S)
+    if main:
+        point = main.end(1)
+        if after_lede:
+            lede = re.search(r'<p\b[^>]*\bclass=["\'][^"\']*\badvisor-lede\b[^"\']*["\'][^>]*>.*?</p>',
+                             main[1], re.I | re.S)
+            if lede:
+                point = main.start(1) + lede.end()
+    else:
+        # Older authored profiles may use sections without a main landmark.
+        footer = re.search(r'<footer\b', content, re.I)
+        if not footer:
+            raise ValueError("Missing college profile section placement")
+        point = footer.start()
+    return content[:point] + section + content[point:]
+
 def nearby_section(record, neighbors):
-    peers = [r for r in neighbors if r["unitid"] != record["unitid"]]
+    peers = [r for r in neighbors if r["unitid"] != record["unitid"] and not r.get("status_review")]
     if not peers:
         return ""
     peers.sort(key=lambda r: (r["level"] != record["level"], r["control"] != record["control"], r["name"].casefold()))
@@ -265,12 +296,14 @@ def directory_section(state, records):
             label = r["name"]
             if names.count(label.casefold()) > 1:
                 label += " — " + (" ".join((r["street"] or "").split()) or "IPEDS "+r["unitid"])
+            if review := r.get("status_review"):
+                label += " – " + status_label(review)
             body += '<li>'+link("/"+r["path"].removesuffix("index.html"),label)+'</li>'
         body += '</ul>'
     return body+'</section>'
 
-def remove_medaille_recruitment_card(content):
-    path = re.escape(MEDAILLE_ARCHIVE.as_posix())
+def remove_recruitment_card(content, path):
+    path = re.escape(path)
     return re.sub(
         rf'<a\b(?=[^>]*\bclass="[^"]*\ball-college-card\b)(?=[^>]*\bhref="(?:\.\./|/)*{path}")[^>]*>.*?</a>',
         "", content, flags=re.S,
@@ -283,6 +316,9 @@ def restore_landmarks(markup):
     return re.sub(r"(</h1>(?:(?!<h[1-6]\b).)*?)<h3>(.*?)</h3>", r"\1<h2>\2</h2>", markup, count=1, flags=re.S)
 
 
+def remove_medaille_recruitment_card(content):
+    return remove_recruitment_card(content, MEDAILLE_ARCHIVE.as_posix())
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive",type=Path,required=True)
@@ -291,6 +327,7 @@ def main():
     args = parser.parse_args()
     existing = json.loads((args.root/"content/college_inventory_three_state.json").read_text())
     records = import_directory(args.archive, existing)
+    attach_status_reviews(records, args.root/"content/college-status-review.json", lambda r: r["unitid"])
     notes_file = args.root / "content/college-local.json"
     editorial = json.loads(notes_file.read_text(encoding="utf-8")) if notes_file.exists() else {}
     unknown = editorial.keys() - {r["unitid"] for r in records}
@@ -306,11 +343,11 @@ def main():
         p = args.out/r["path"]
         p.parent.mkdir(parents=True,exist_ok=True)
         original = args.root/r["path"]
-        if original.exists():
-            output = legacy_profile(original.read_text(encoding="utf-8"),r)
+        if original.exists() and not r.get("status_review"):
+            output = restore_landmarks(legacy_profile(original.read_text(encoding="utf-8"),r))
             address = ", ".join(v for v in (r["street"],r["city"],r["stateCode"]+" "+r["zip"]) if v)
             note = '<section class="wrap"><h2>Federal directory record</h2><p>The 2024–25 NCES institutional directory lists '+esc(r["name"])+' at '+esc(address)+'. '+link(r["source"],"View the College Navigator record")+'.</p></section>'
-            output = re.sub(r"<footer\b",lambda m: note + m[0],output,count=1,flags=re.I)
+            output = insert_college_section(output, note)
         else:
             peers = cities[(r["stateCode"],r["city"].casefold())]
             output = render_profile(r, any(peer["unitid"] != r["unitid"] and peer["name"].casefold() == r["name"].casefold() for peer in peers))
@@ -324,16 +361,15 @@ def main():
                 raise ValueError(f"Invalid college editorial source for {r['unitid']}")
             section = (f'<section class="wrap"><h2>{esc(note["heading"])}</h2>'
                        f'<p>{esc(note["text"])}</p><p>{link(note["source_url"],note["source_label"])}</p></section>')
-            output, inserted = re.subn(r"<footer\b", lambda match: section + match[0], output, count=1, flags=re.I)
-            if not inserted:
-                raise ValueError(f"No editorial placement found for {r['path']}")
-        if r["unitid"] not in editorial:
+            output = insert_college_section(output, section, after_lede=True)
+        elif not r.get("status_review"):
             questions = visit_questions(r)
-            output = re.sub(r"</main>|<footer\b", lambda m: questions + m[0], output, count=1, flags=re.I)
+            if questions:
+                output = insert_college_section(output, questions)
         peers = nearby_section(r, cities[(r["stateCode"],r["city"].casefold())])
         if peers:
-            output = re.sub(r"<footer\b", lambda m: peers + m[0], output, count=1, flags=re.I)
-        p.write_text(restore_landmarks(output),encoding="utf-8")
+            output = insert_college_section(output, peers)
+        p.write_text(output,encoding="utf-8")
         groups[r["state"]].append(r)
     for state,group in groups.items():
         path = Path("colleges")/slug(state)/"index.html"
@@ -341,6 +377,9 @@ def main():
         section = directory_section(state,group)
         if source.exists():
             original = source.read_text(encoding="utf-8")
+            for r in group:
+                if r.get("status_review"):
+                    original = remove_recruitment_card(original, r["path"])
             if state == "New York" and (args.root/MEDAILLE_ARCHIVE).is_file():
                 original = remove_medaille_recruitment_card(original)
                 archive_url = "/" + MEDAILLE_ARCHIVE.as_posix().removesuffix("index.html")

@@ -24,5 +24,95 @@
       "https://www.oregon.gov/ode/about-us/Documents/CombinedDirectory_20260922_034305.pdf#page=27"
     ],
     "successor_oregon_institution_id": "5951"
+  },
+  "public-080336000424": {
+    "name": "Castro Elementary School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "DPS records a board-approved closure and a split of the former Castro attendance boundary.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336000329": {
+    "name": "Columbian Elementary School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The district names Columbian among the elementary closures and describes the replacement Far Northwest enrollment zone.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336000362": {
+    "name": "International Academy of Denver at Harrington",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The district retired the school and added the area to the Greater Five Points/Central zone.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336000390": {
+    "name": "Palmer Elementary School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "DPS closed the elementary school. Its June 2025 follow-up describes the building’s conversion into an early childhood center serving three- and four-year-olds.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336000401": {
+    "name": "Schmitt Elementary School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The district voted to close Schmitt and establish a Southwest/Central enrollment zone.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336006640": {
+    "name": "Denver School of Innovation and Sustainable Design",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The superintendent identifies this high school by name among the secondary schools approved for closure.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336006547": {
+    "name": "West Middle School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "DPS distinguishes the closed West Middle School campus from the continuing West Middle School Enrollment Zone.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "private-00699844": {
+    "name": "ST ALPHONSUS CATHOLIC School",
+    "status": "closed",
+    "effective_school_year": "2024–25",
+    "reason": "Brooklyn Center’s 2026 planning documents describe the campus as a former Catholic school that closed in May 2024. Staff give May 31, 2024 as the closure announcement date and discuss a different school’s proposed reuse of the building.",
+    "source_urls": [
+      "https://www.brooklyncentermn.gov/home/showpublisheddocument/7135/639113009678375802#page=28",
+      "https://www.brooklyncentermn.gov/home/showpublisheddocument/7133/639112973136653514#page=3"
+    ]
+  },
+  "public-465982001421": {
+    "name": "Rapid City Online High School - 92",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The board approved its consent agenda on April 1, 2025. The educational structure change directs closure of the standalone Online High School because the state now requires virtual student data to be reported within a regular school. This concerns the independent school record and does not establish that online instruction ended.",
+    "source_urls": [
+      "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5207/Rcas/1673bb57-8794-4014-bb77-b3754f6fae3a/2025-04-01_Board_of_Education_Minutes.pdf?disposition=inline#page=22",
+      "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5207/Rcas/1673bb57-8794-4014-bb77-b3754f6fae3a/2025-04-01_Board_of_Education_Minutes.pdf?disposition=inline#page=10"
+    ]
   }
 }

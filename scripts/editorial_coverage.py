@@ -18,7 +18,7 @@ from cities import SOURCE as CENSUS_DOWNLOAD
 from colleges import MEDAILLE_ARCHIVE, MEDAILLE_CLOSURE_DATE, MEDAILLE_CLOSURE_SOURCE
 from k12_directory import attach_school_notes
 from render_directory import CITY_EDITORIAL_BATCHES, city_route, load_city_notes, make_localities, read_json
-from verify_directory import check_note, read_page
+from verify_directory import build_revisions, check_note, read_page
 
 
 FILES = {
@@ -26,7 +26,15 @@ FILES = {
     'school': 'remaining-k12-schools.jsonl',
     'college': 'remaining-colleges.jsonl',
     'covered': 'individualized-editorial.jsonl',
+    'reviewed': 'reviewed-status-exceptions.jsonl',
     'legacy': 'legacy-colleges-outside-ipeds-scope.jsonl',
+}
+
+# Pending records still require research and remain in their normal queue.
+PENDING_STATUSES = {'pending_successor_id'}
+CONFIRMED_STATUSES = {
+    'school': {'closed'},
+    'college': {'closed', 'merged', 'degree_programs_ended', 'system_administrative_office'},
 }
 
 
@@ -137,15 +145,41 @@ def school_id(row):
     return f'{row["sector"].lower()}-{row["id"]}'
 
 
+def load_status_reviews(root, entity, inventory, notes):
+    path = root/'content'/f'{entity}-status-review.json'
+    if not path.exists():
+        return {}
+
+    def unique_keys(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError(f'Duplicate key {key!r} in {path}')
+            result[key] = value
+        return result
+
+    reviews = json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique_keys)
+    if not isinstance(reviews, dict):
+        raise ValueError(f'Expected reviews keyed by inventory ID in {path}')
+    if overlap := reviews.keys() & notes.keys():
+        raise ValueError(f'{entity} status reviews overlap completed notes: {sorted(overlap)}')
+    for ident, review in reviews.items():
+        if ident not in inventory or not isinstance(review, dict) or review.get('name') != inventory[ident]['name']:
+            raise ValueError(f'{path}: inventory ID/name mismatch for {ident}')
+        sources = review.get('source_urls')
+        reason = review.get('reason')
+        if (not isinstance(review.get('status'), str) or review['status'] not in CONFIRMED_STATUSES[entity] | PENDING_STATUSES
+                or not isinstance(reason, str) or not reason.strip()
+                or not isinstance(sources, list) or not sources or not all(url(source) for source in sources)):
+            raise ValueError(f'{path}: invalid status or missing evidence for {ident}')
+    return reviews
+
+
 def collect(root, site, cities, schools, colleges, checked, output):
     state_notes = read_json(root/'content/state-local.json')
     school_file = root/'content/school-local.json'
     attach_school_notes(schools,school_file)
     school_notes = read_json(school_file) if school_file.is_file() else {}
-    review_file = root/'content/school-status-review.json'
-    school_status_review = read_json(review_file) if review_file.is_file() else {}
-    if overlap := school_notes.keys() & school_status_review.keys():
-        raise ValueError(f'Unresolved school statuses overlap completed notes: {sorted(overlap)}')
     college_file = root/'content/college-local.json'
     college_notes = read_json(college_file) if college_file.exists() else {}
     legacy = {row['path']: row for row in read_json(root/'content/college_inventory_three_state.json')}
@@ -159,6 +193,8 @@ def collect(root, site, cities, schools, colleges, checked, output):
     college_by_id = {r['unitid']: r for r in colleges}
     if len(schools)!=len(school_by_id) or len(colleges)!=len(college_by_id):
         raise ValueError('Nonunique school or college identifier')
+    school_reviews = load_status_reviews(root, 'school', school_by_id, school_notes)
+    college_reviews = load_status_reviews(root, 'college', college_by_id, college_notes)
     if missing := college_notes.keys()-college_by_id.keys():
         raise ValueError(f'Unknown college editorial UNITIDs: {sorted(missing)}')
     # Require exact agreement with the verifier and sources for this build, so a
@@ -177,16 +213,21 @@ def collect(root, site, cities, schools, colleges, checked, output):
     with ExitStack() as stack:
         files={key:stack.enter_context((output/name).open('w',encoding='utf-8')) for key,name in FILES.items()}
 
-        def save(entity,state,row,evidence):
-            status='individualized_editorial' if evidence else 'awaiting_individualized_editorial'
+        def save(entity,state,row,evidence,review=None):
+            if review:
+                row['status_review'] = review
+            if evidence:
+                status, destination = 'individualized_editorial', 'covered'
+                row['editorial_evidence'] = evidence
+            elif review and review['status'] in CONFIRMED_STATUSES[entity]:
+                status, destination = 'reviewed_status_exception', 'reviewed'
+            else:
+                status, destination = 'awaiting_individualized_editorial', entity
             totals[entity][status]+=1
             per_state[state][entity][status]+=1
             row.update(entity=entity,state=state,editorial_status=status)
-            if evidence:
-                row['editorial_evidence']=evidence
-                write_line(files['covered'],row)
-            else:
-                write_line(files[entity],row)
+            write_line(files[destination],row)
+            return status
 
         placements={'schools':{},'colleges':{}}
         for state, places in sorted(states.items()):
@@ -243,18 +284,17 @@ def collect(root, site, cities, schools, colleges, checked, output):
                 flags['k12_without_directory_source']+=1
             years['k12_'+row['sector'].lower()][str(row.get('year') or 'unknown')]+=1
             note=school_notes.get(ident)
-            review=school_status_review.get(ident)
-            if review:
+            review=school_reviews.get(ident)
+            if review and review['status'] in PENDING_STATUSES:
                 flags['k12_pending_status_reconciliation']+=1
-            sectors[row['sector']]['individualized_editorial' if note else 'awaiting_individualized_editorial']+=1
-            save('school',row['state'],{
+            status=save('school',row['state'],{
                 'id':ident,'nces_id':row['id'],'sector':row['sector'],'name':row['name'],
                 'address_locality':row.get('city') or None,'city_id':city_id,'geography':geo,
                 'route':route+'#school-'+ident,'district':row.get('district') or None,
                 'source_vintage':row.get('year') or None,'directory_source_url':directory_source,
                 'school_website_candidate':site_url,
-                **({'status_review':review} if review else {}),
-            },[citation(note,'content/school-local.json')] if note else [])
+            },[citation(note,'content/school-local.json')] if note else [],review)
+            sectors[row['sector']][status]+=1
         for ident,row in sorted(college_by_id.items(),key=lambda item:(item[1]['stateCode'],item[0])):
             state=row['stateCode']
             path=row['path']
@@ -263,9 +303,9 @@ def collect(root, site, cities, schools, colleges, checked, output):
             college_source=url(row.get('source'))
             institution_url=url((row.get('resources') or {}).get('website'))
             note=college_notes.get(ident)
+            review=college_reviews.get(ident)
             if existing:
                 flags['colleges_with_legacy_profiles']+=1
-                flags['legacy_colleges_with_new_sourced_note' if note else 'legacy_colleges_needing_source_review']+=1
             if not institution_url:
                 flags['colleges_without_listed_website']+=1
             if not college_source:
@@ -274,13 +314,17 @@ def collect(root, site, cities, schools, colleges, checked, output):
             years['college'][str(row.get('vintage') or 'unknown')]+=1
             if note:
                 check_note(read_page(site,path),path,note)
-            save('college',state,{
+            status=save('college',state,{
                 'id':ident,'name':row['name'],'route':'/'+path.removesuffix('index.html'),
                 'city_id':city_id,'address_locality':row.get('city') or None,'geography':geo,
                 'existing_content':'legacy_institution_profile' if existing else 'ipeds_directory_profile',
                 'source_vintage':row.get('vintage') or None,'directory_source_url':college_source,
                 'institution_website_candidate':institution_url,
-            },[citation(note,'content/college-local.json')] if note else [])
+            },[citation(note,'content/college-local.json')] if note else [],review)
+            if existing:
+                flags[{'individualized_editorial':'legacy_colleges_with_new_sourced_note',
+                       'awaiting_individualized_editorial':'legacy_colleges_needing_source_review',
+                       'reviewed_status_exception':'legacy_colleges_with_reviewed_exception'}[status]]+=1
         for path in sorted(legacy.keys()-{r['path'] for r in colleges}):
             row=legacy[path]
             flags['legacy_college_routes_outside_ipeds_scope']+=1
@@ -292,19 +336,25 @@ def collect(root, site, cities, schools, colleges, checked, output):
     def counts(values):
         covered=values['individualized_editorial']
         remaining=values['awaiting_individualized_editorial']
-        return {'total':covered+remaining,'individualized_editorial':covered,'remaining':remaining}
+        reviewed=values['reviewed_status_exception']
+        return {'total':covered+remaining+reviewed,'individualized_editorial':covered,
+                'remaining':remaining,'reviewed_status_exceptions':reviewed}
+    legacy_total=flags['colleges_with_legacy_profiles']
+    new_profiles=len(colleges)-legacy_total
+    new_authored=len(college_notes)-flags['legacy_colleges_with_new_sourced_note']
     summary={
-        'schema_version':1,'generated_utc':datetime.now(timezone.utc).isoformat(),
-        'repository':os.environ.get('GITHUB_REPOSITORY'),'commit':os.environ.get('GITHUB_SHA'),
+        'schema_version':2,'generated_utc':datetime.now(timezone.utc).isoformat(),
+        'repository':os.environ.get('GITHUB_REPOSITORY'), **build_revisions(),
         'workflow_run_id':os.environ.get('GITHUB_RUN_ID'),'workflow_run_attempt':os.environ.get('GITHUB_RUN_ATTEMPT'),
         'totals':{entity:counts(values) for entity,values in sorted(totals.items())},
         'k12_by_sector':{sector:counts(values) for sector,values in sorted(sectors.items())},
         'college_profile_reconciliation':{
-            'existing_legacy_profiles':flags['colleges_with_legacy_profiles'],
+            'existing_legacy_profiles':legacy_total,
             'legacy_with_registered_editorial':flags['legacy_colleges_with_new_sourced_note'],
             'legacy_with_prior_copy_needing_source_review':flags['legacy_colleges_needing_source_review'],
-            'new_profiles_with_registered_editorial':len(college_notes)-flags['legacy_colleges_with_new_sourced_note'],
-            'new_directory_fact_profiles_without_registered_editorial':totals['college']['awaiting_individualized_editorial']-flags['legacy_colleges_needing_source_review'],
+            'legacy_with_reviewed_status_exception':flags['legacy_colleges_with_reviewed_exception'],
+            'new_profiles_with_registered_editorial':new_authored,
+            'new_directory_fact_profiles_without_registered_editorial':new_profiles-new_authored,
             'legacy_routes_outside_ipeds_inventory':flags['legacy_college_routes_outside_ipeds_scope'],
         },
         'states':{k:{e:counts(v) for e,v in sorted(groups.items())} for k,groups in sorted(per_state.items())},
@@ -312,7 +362,8 @@ def collect(root, site, cities, schools, colleges, checked, output):
         'city_editorial_reconciliation':pilot_detail,'files':FILES,
         'definitions':{
             'individualized_editorial':'A specifically attributed local question and answer with a source, keyed to this entity. A city or state answer never gives credit to its individual schools.',
-            'remaining':'Records without entity-specific sourced editorial. A remaining college can still have an older bespoke profile; its existing_content field identifies it for review.',
+            'remaining':'Records still requiring individual research, including unresolved successor IDs. A remaining college can have an older bespoke profile identified by existing_content.',
+            'reviewed_status_exceptions':'Historical directory records with individually sourced evidence of closure, merger, discontinued degree programs or an administrative office. They stay in the directory total and the reviewed exception artifact and receive zero editorial credit.',
             'school_id':'Public CCD and private PSS IDs retain leading zeros and use public-/private- prefixes, exactly as in school-local.json. College IDs are IPEDS UNITIDs.',
             'source_candidates':'Directory URLs and reported school or institution sites are research starting points, not evidence of a particular enrollment, program, transport or admissions claim.',
             'geography':'Census places, the existing Staten Island locality, and additional addresses found on school/college records. Mailing localities are distinct from municipal boundaries and attendance zones. Unresolved school localities use the state K–12 page.',
@@ -337,9 +388,9 @@ def main():
                     read_json(args.site/'content/college_inventory_nationwide.json'),
                     read_json(args.verified_coverage),args.output)
     print('### Individual editorial coverage\n')
-    print('| Entity | Sourced editorial | Remaining | Directory total |\n|---|---:|---:|---:|')
+    print('| Entity | Sourced editorial | Remaining | Reviewed exceptions | Directory total |\n|---|---:|---:|---:|---:|')
     for entity,values in summary['totals'].items():
-        print(f"| {entity} | {values['individualized_editorial']:,} | {values['remaining']:,} | {values['total']:,} |")
+        print(f"| {entity} | {values['individualized_editorial']:,} | {values['remaining']:,} | {values['reviewed_status_exceptions']:,} | {values['total']:,} |")
 
 
 if __name__=='__main__':

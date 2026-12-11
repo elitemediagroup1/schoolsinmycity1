@@ -1,0 +1,250 @@
+{
+  "130110": {
+    "name": "Paier College",
+    "reason": "The college's transcript website gives April 15, 2025 as the closure date and provides a Parchment transcript request service.",
+    "source_urls": [
+      "https://paiercollege.org/"
+    ],
+    "status": "closed"
+  },
+  "161280": {
+    "name": "University of Maine-System Central Office",
+    "reason": "The central office governs and administers the system. Its finance office directs students with billing questions to their individual campuses.",
+    "source_urls": [
+      "https://www.maine.edu/ums-offices/",
+      "https://www.maine.edu/finance/contact-us/"
+    ],
+    "status": "system_administrative_office"
+  },
+  "165167": {
+    "name": "Cambridge College",
+    "reason": "Bay Path University acquired Cambridge College. The former Boston and Puerto Rico centers operate as Cambridge College at Bay Path University.",
+    "source_urls": [
+      "https://www.cambridgecollege.edu/about/accreditation-authorizations"
+    ],
+    "status": "merged"
+  },
+  "165644": {
+    "name": "Eastern Nazarene College",
+    "reason": "Massachusetts lists the Quincy college as closed in 2025 and directs former students to Mount Vernon Nazarene University for records.",
+    "source_urls": [
+      "https://www.mass.edu/forstufam/diplomas/closed/enc.asp"
+    ],
+    "status": "closed"
+  },
+  "183327": {
+    "name": "University System of New Hampshire System Office",
+    "reason": "The system office describes administration of the university system, with finance, information technology and human resources functions.",
+    "source_urls": [
+      "https://www.usnh.edu/system-office"
+    ],
+    "status": "system_administrative_office"
+  },
+  "231095": {
+    "name": "Sterling College",
+    "reason": "Sterling announced the end of its associate and bachelor’s degree programs after spring 2026. Its transition page directs former students to the College of the Atlantic registrar for records.",
+    "source_urls": [
+      "https://www.sterlingcollege.edu/transition-plan"
+    ],
+    "status": "degree_programs_ended"
+  },
+  "231156": {
+    "name": "Vermont State Colleges-Office of the Chancellor",
+    "reason": "The Chancellor's Office works with the colleges and operates shared professional services for the system. Its site distinguishes the office from the colleges it serves.",
+    "source_urls": [
+      "https://www.vsc.edu/chancellors-office/"
+    ],
+    "status": "system_administrative_office"
+  },
+  "100733": {
+    "name": "University of Alabama System Office",
+    "status": "system_administrative_office",
+    "reason": "The chancellor-led office supports the trustees and oversees finances, legal affairs, audit and information technology across the University of Alabama system campuses.",
+    "source_urls": [
+      "https://uasystem.edu/staff-departments/"
+    ]
+  },
+  "108056": {
+    "name": "University of Arkansas System Office",
+    "status": "system_administrative_office",
+    "reason": "The system financial report identifies this office as the administration responsible for budgets, audits, legal services and policy oversight across campuses.",
+    "source_urls": [
+      "https://uasys.edu/wp-content/uploads/sites/16/2025/12/Two-2412022-BKL-UA-U-of-A-Consolidated-financial-booklet-2025_FINALCompressedsecured.pdf#page=143"
+    ]
+  },
+  "160533": {
+    "name": "Southern University-Board and System",
+    "status": "system_administrative_office",
+    "reason": "The system overview identifies a central system with a mission to support its member institutions and separately lists the campuses and the law and agriculture centers.",
+    "source_urls": [
+      "https://www.sus.edu/page/about-southern-university"
+    ]
+  },
+  "175999": {
+    "name": "Board of Trustees-Mississippi State Institutions of Higher Learning",
+    "status": "system_administrative_office",
+    "reason": "The statewide board’s bylaws define a governing and policy-setting role for Mississippi’s public university system and distinguish its executive office from the institutions.",
+    "source_urls": [
+      "https://www.mississippi.edu/sites/default/files/ihl/files/Board%20Policies%20%26%20Bylaws%20March%202026.pdf#page=12"
+    ]
+  },
+  "206817": {
+    "name": "Bacone College",
+    "status": "closed",
+    "reason": "Oklahoma’s Board of Private Vocational Schools records that Bacone College closed in Muskogee in 2024 and entered Chapter 7 bankruptcy in May 2025. Its accreditor withdrew accreditation effective July 17, 2024.",
+    "source_urls": [
+      "https://oklahoma.gov/content/dam/ok/en/obpvs/documents/board-meetings/05FINAL%20Posted%20OBPVS%20Agenda%20050626%200505.pdf#page=3",
+      "https://www.hlcommission.org/wp-content/uploads/HLC-Action-Letter-Bacone-College-7.17.24.pdf#page=1"
+    ]
+  },
+  "247083": {
+    "name": "University of Louisiana-System Administration",
+    "status": "system_administrative_office",
+    "reason": "The University of Louisiana System describes its Board of Supervisors as responsible for oversight of the public universities in its system.",
+    "source_urls": [
+      "https://ulsystem.edu/board-members/our-board-members"
+    ]
+  },
+  "247737": {
+    "name": "Mississippi Community College Board",
+    "status": "system_administrative_office",
+    "reason": "The executive director describes a state agency that coordinates and supports the fifteen Mississippi community colleges, where students receive instruction.",
+    "source_urls": [
+      "https://www.mccb.edu/sites/default/files/About/Executive-Director/Executive-Summary/fy-25-executive-summary_0.pdf#page=1"
+    ]
+  },
+  "409379": {
+    "name": "Tennessee Board of Regents",
+    "status": "system_administrative_office",
+    "reason": "The board explains its role as governing body for Tennessee community colleges and colleges of applied technology. The colleges deliver instruction under the board.",
+    "source_urls": [
+      "https://www.tbr.edu/focus/system-office-impact-qa"
+    ]
+  },
+  "492263": {
+    "name": "The University of Tennessee System Office",
+    "status": "system_administrative_office",
+    "reason": "University of Tennessee policy distinguishes university-wide administration in Knoxville from the individual campuses and institutes. The system overview lists those member entities.",
+    "source_urls": [
+      "https://tennessee.edu/about/",
+      "https://policy.tennessee.edu/wp-content/uploads/FI0105-General-Statement-on-University-Fiscal-Policy-589_4.pdf#page=1"
+    ]
+  },
+  "130882": {
+    "name": "Delaware Technical Community College-Central Office",
+    "status": "system_administrative_office",
+    "reason": "Delaware Tech lists the Office of the President and its human resources contacts separately from its Dover, Georgetown, Stanton and Wilmington campus offices. The August 2026 organizational chart distinguishes college administration from the campus directors.",
+    "source_urls": [
+      "https://www.dtcc.edu/about/employment/contact-us/",
+      "https://www.dtcc.edu/media/dtcc-website/content-assets/documents/delawaretechorgchart.pdf#page=1"
+    ]
+  },
+  "164085": {
+    "name": "Maryland University of Integrative Health",
+    "status": "merged",
+    "reason": "Notre Dame of Maryland University reports integration of MUIH programs in August 2025. The programs continue in the successor institution’s School of Integrative Health.",
+    "source_urls": [
+      "https://ndm.edu/academics/school-of-integrative-health/muihtosoih/"
+    ]
+  },
+  "164146": {
+    "name": "University System of Maryland",
+    "status": "system_administrative_office",
+    "reason": "The chancellor’s office staffs the Board of Regents and provides planning, financial oversight and academic coordination across the member institutions.",
+    "source_urls": [
+      "https://www.usmd.edu/usm/"
+    ]
+  },
+  "231970": {
+    "name": "Eastern Virginia Medical School",
+    "status": "merged",
+    "reason": "Old Dominion University assumed successor status on July 1, 2024. Eastern Virginia Medical School now operates as a school on Old Dominion’s medical campus.",
+    "source_urls": [
+      "https://www.odu.edu/sites/default/files/2025/documents/2025-asfsr-medc-final-v1.pdf#page=5"
+    ]
+  },
+  "404480": {
+    "name": "University System of Maryland-Research Centers",
+    "status": "system_administrative_office",
+    "reason": "The federal institutional directory identifies UNITID 404480 as an administrative unit for Maryland research centers. Maryland’s fiscal 2027 system budget separately identifies its degree-granting institutions, research center and system office. This finding applies to the administrative ID.",
+    "source_urls": [
+      "https://files.eric.ed.gov/fulltext/ED404915.pdf#page=932",
+      "https://mgaleg.maryland.gov/pubs/budgetfiscal/2027fy-budget-docs-operating-R30B-University-System-of-Maryland-Overview.pdf#page=2"
+    ]
+  },
+  "199175": {
+    "name": "University of North Carolina System",
+    "status": "system_administrative_office",
+    "reason": "The UNC System Office houses the president and system administrators. It implements board policies, provides leadership across the member institutions and oversees affiliates.",
+    "source_urls": [
+      "https://www.northcarolina.edu/leadership-and-governance/president/unc-system-office/"
+    ]
+  },
+  "199698": {
+    "name": "St. Andrews University",
+    "status": "closed",
+    "reason": "The City of Laurinburg records that St. Andrews closed in spring 2025. Webber’s catalog identifies this exact St. Andrews location as its Laurinburg branch.",
+    "source_urls": [
+      "https://www.laurinburg.org/about-2/",
+      "https://webber.edu/wp-content/uploads/2024/05/2023-2024-Catalog-MASTER-New-Summer-Calendar-Dates-Updated-05-09-24.pdf#page=27"
+    ]
+  },
+  "218238": {
+    "name": "Limestone University",
+    "status": "closed",
+    "reason": "The university’s Board of Trustees voted April 29, 2025 to end its on-campus and online degree programs and close at the end of the spring semester.",
+    "source_urls": [
+      "https://www.limestone.edu/news/limestone-university-board-votes-close-school-discontinuing-both-campus-online-degree-programs"
+    ]
+  },
+  "108852": {
+    "name": "American Academy of Dramatic Arts-Los Angeles",
+    "status": "closed",
+    "reason": "The Academy’s branch closure notice sets the final Los Angeles academic year as 2024–25 and shifts operations to its New York campus beginning in 2025–26.",
+    "source_urls": [
+      "https://www.aada.edu/uploads/files/documents/33ef55ebf0.pdf#page=1",
+      "https://www.aada.edu/uploads/files/documents/3e22e1f648.pdf#page=1"
+    ]
+  },
+  "110501": {
+    "name": "California State University-Chancellors Office",
+    "status": "system_administrative_office",
+    "reason": "CSU identifies its Chancellor’s Office as the headquarters for systemwide administrative departments overseeing its universities.",
+    "source_urls": [
+      "https://www.calstate.edu/csu-system/administration"
+    ]
+  },
+  "111188": {
+    "name": "California State University Maritime Academy",
+    "status": "merged",
+    "reason": "Cal Maritime integrated administratively with Cal Poly on July 1, 2025. Maritime instruction continues at Cal Poly Solano under the integrated university.",
+    "source_urls": [
+      "https://www.asi.calpoly.edu/asi-now/press-releases/asi-board-of-directors-approves-shared-governance-model-integrating-cal-maritime-and-cal-poly-students/",
+      "https://maritime-archive.calpoly.edu/president/media/2024-ootp-campus-messages/nov-21-2024-csu-trustees-approve-integration-of-cal-maritime-and-cal-poly.pdf#page=1"
+    ]
+  },
+  "190035": {
+    "name": "CUNY System Office",
+    "status": "system_administrative_office",
+    "reason": "CUNY bylaws place staff and centrally administered activities at the central office, separately from its senior and community colleges.",
+    "source_urls": [
+      "https://policy.cuny.edu/bylaws/text/"
+    ]
+  },
+  "192004": {
+    "name": "Jamestown Business College",
+    "status": "closed",
+    "reason": "Jamestown Business College ceased instruction February 28, 2025. Its closure notice directs JBC transcript requests to Bryant & Stratton College.",
+    "source_urls": [
+      "https://www.jbc.edu/"
+    ]
+  },
+  "192864": {
+    "name": "Marymount Manhattan College",
+    "status": "merged",
+    "reason": "Northeastern reported the completion of its merger with Marymount Manhattan in July 2026. The former institution now operates as Northeastern University – New York City.",
+    "source_urls": [
+      "https://news.northeastern.edu/2026/07/10/new-york-city-campus-launch/"
+    ]
+  }
+}

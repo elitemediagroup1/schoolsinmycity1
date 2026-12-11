@@ -3,8 +3,9 @@ import argparse
 from collections import Counter, defaultdict
 from k12_directory import attach_school_notes, render_schools
 from cities_support import support_copy
-from colleges import remove_medaille_recruitment_card
+from colleges import remove_medaille_recruitment_card, remove_recruitment_card
 from school_context import build_school_context
+from school_status import attach_status_reviews, status_label, verify_status_updates
 from html import escape
 import hashlib
 import json
@@ -180,7 +181,8 @@ def school_list(rows, context):
 
 def college_list(rows):
     return section('Colleges listed at local addresses', links(
-        ('/' + row['path'].lstrip('/').removesuffix('index.html'), row['name'])
+        ('/' + row['path'].lstrip('/').removesuffix('index.html'),
+         row['name'] + (' – ' + status_label(row['status_review']) if row.get('status_review') else ''))
         for row in sorted(rows, key=lambda r: r['name'].casefold()))) if rows else ''
 
 
@@ -291,7 +293,7 @@ def nearby_options(places, listings):
     # Use Census reference points only; postal localities don't have a verified centroid.
     buckets = defaultdict(list)
     for place in places:
-        if place.get('latitude') is not None and listings.get(city_route(place)):
+        if place.get('latitude') is not None and any(not r.get('status_review') for r in listings.get(city_route(place), [])):
             pos = (math.floor(place['latitude']), math.floor(place['longitude']))
             buckets[pos].append(place)
     nearby = {}
@@ -389,13 +391,18 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
     elif city.get('postal'):
         geography = section('How to read these addresses',
                             '<p>' + escape(city['name']) + ' is the locality recorded in the school or college mailing address. Ask the district which campus serves your street.</p>')
-    school_answer = school_opening(city, schools, nearby_schools)
+    current_schools = [r for r in schools if not r.get('status_review')]
+    current_colleges = [r for r in colleges if not r.get('status_review')]
+    if schools and not current_schools:
+        school_answer = f'The K–12 directory records for {label} have operating-status updates. Read each update before making enrollment plans.'
+    else:
+        school_answer = school_opening(city, current_schools, nearby_schools)
     answers = [editorial, *editorial.get('additional_answers', [])] if editorial else []
     writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
                  [*(local_note(answer) for answer in answers), school_list(schools, school_context),
                   nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial))
-    if colleges:
-        campuses = sorted(colleges, key=lambda row: row['name'].casefold())
+    if current_colleges:
+        campuses = sorted(current_colleges, key=lambda row: row['name'].casefold())
         first = campuses[0]
         control = first.get('control')
         level = first.get('level')
@@ -407,18 +414,20 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
             college_answer += f" The city has {len(campuses)} college listings, including {campuses[1]['name']}. Check the teaching location for your intended program before planning a visit."
         elif nearby_colleges:
             college_answer += f" If you can commute beyond {city['name']}, compare the listings in {nearby_colleges[0]['name']} too."
+    elif colleges:
+        college_answer = f'The federal directory lists institutions at {label} addresses with subsequent status updates. Their profiles explain the changes and link to official sources.'
     else:
         college_answer = f'The federal college inventory has no campus address matched to {label}. Browse the {state_label} directory to find other campuses.'
     writer.write(route+'colleges/', f'Colleges in {label}', college_answer,
                  [college_list(colleges), section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])), nearby_section(nearby_colleges,'colleges',city['name']), geography, related], crumbs, bool(colleges))
     category_links = links((route + 'services/' + slug + '/', name) for slug, (name, _) in CATEGORIES.items())
-    service_example = support_copy('after-school-enrichment', city, schools, colleges, nearby_schools)
+    service_example = support_copy('after-school-enrichment', city, current_schools, current_colleges, nearby_schools)
     writer.write(route+'services/', f'Student services in {label}',
                  f'Find questions to ask about tutoring, after-school care and student support in {city["name"]}.',
                  [section('Planning around the school day', '<p>' + escape(service_example) + '</p>'),
                   section('Choose the support you need',category_links), related], crumbs, False)
     for slug,(name,guide) in CATEGORIES.items():
-        local_answer = support_copy(slug, city, schools, colleges, nearby_schools)
+        local_answer = support_copy(slug, city, current_schools, current_colleges, nearby_schools)
         writer.write(route+'services/'+slug+'/', name+' in '+label, local_answer,
                      [section('Before you call', '<p>' + escape(guide) + '</p>'),
                       section('Where to start',links([(route+'k12/','Find a school in '+city['name']),('/services/'+slug+'/',name+' guide')])),related],
@@ -451,6 +460,7 @@ def write_school_finder_data(output, places, grouped, unmatched):
                 'district': record.get('district',''), 'county': record.get('county',''),
                 'charter': bool(record.get('charter')), 'zip': record.get('zip',''),
                 'grades': ' '.join(str(record.get(field) or '') for field in ('grade_low','grade_high')).strip(),
+                **({'statusLabel':status_label(record['status_review'])} if record.get('status_review') else {}),
                 'href': route+'#school-'+school_type.lower()+'-'+record['id']
             })
     rows.sort(key=lambda row:row['name'].casefold())
@@ -461,6 +471,9 @@ def write_school_finder_data(output, places, grouped, unmatched):
 
 def extend_college_search(html, colleges):
     html = remove_medaille_recruitment_card(html)
+    for row in colleges:
+        if row.get('status_review'):
+            html = remove_recruitment_card(html, row['path'])
     grid = re.search(r'<div\b[^>]*\bid="allCollegeGrid"[^>]*>',html)
     if not grid:
         raise ValueError('Cannot locate the existing college search result grid')
@@ -472,8 +485,9 @@ def extend_college_search(html, colleges):
             continue
         name,city,state = (escape(str(row.get(k) or '')) for k in ('name','city','state'))
         control,level = (escape(str(row.get(k) or '')) for k in ('control','level'))
+        detail = escape(status_label(row['status_review'])) if row.get('status_review') else f'{control} · {level}'
         cards.append(f'<a class="all-college-card" href="{escape(path)}" data-state="{escape(row["stateSlug"])}" data-tags="{control}">'
-                     f'<div class="all-college-body"><h3>{name}</h3><p>{city}, {state}</p><p>{control} · {level}</p></div></a>')
+                     f'<div class="all-college-body"><h3>{name}</h3><p>{city}, {state}</p><p>{detail}</p></div></a>')
     depth = 1
     for match in re.finditer(r'</?div\b[^>]*>',html[grid.end():],re.I):
         depth += -1 if match[0].startswith('</') else 1
@@ -529,6 +543,8 @@ def render(args):
     writer = Directory(args.root, args.output)
     cities, schools, colleges = (read_json(path) for path in (args.cities, args.schools, args.colleges))
     attach_school_notes(schools, args.root / 'content/school-local.json')
+    attach_status_reviews(schools, args.root / 'content/school-status-review.json',
+                          lambda r: f'{r["sector"].lower()}-{r["id"]}')
     notes = read_json(args.root / 'content/state-local.json')
     states, grouped, unmatched = make_localities(cities, schools, colleges)
     city_notes = load_city_notes(args.root / 'content', states)
@@ -545,7 +561,7 @@ def render(args):
         school_urls = {(r['sector'],r['id']): page+'#school-'+r['sector'].lower()+'-'+r['id']
                        for page,records in school_pages for r in records}
         state_context, state_counts = build_school_context(
-            (r for _,records in school_pages for r in records),school_urls)
+            (r for _,records in school_pages for r in records if not r.get('status_review')),school_urls)
         comparison_counts.update(state_counts)
         crumbs = [('/states/', 'States')]
         note = local_note(notes.get(state_slug))
@@ -601,6 +617,7 @@ def render(args):
             local_page(writer, city, grouped['schools'][city_route(city)], grouped['colleges'][city_route(city)], name,
                        city_notes.get(state_slug+'/'+city['slug']), nearby_schools.get(city['slug'], []),
                        nearby_colleges.get(city['slug'], []),state_context)
+        verify_status_updates(args.output, school_pages, state_colleges)
     writer.write('/states/', 'Explore schools by state',
                  'Choose a state to find local K–12 schools, colleges and student services.',
                  [section('State education hubs',links(sorted(state_links,key=lambda item:item[1])))],

@@ -31,6 +31,7 @@
       anchor.href = school.href;
       anchor.textContent = school.name;
       item.append(anchor, document.createTextNode(' — ' + school.locality + ', ' + school.type));
+      if (school.statusLabel) item.append(document.createTextNode(' · ' + school.statusLabel));
       list.appendChild(item);
     }
     status.textContent = matches.length

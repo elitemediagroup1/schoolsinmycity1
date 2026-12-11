@@ -4,6 +4,7 @@ import argparse
 from collections import Counter
 from html.parser import HTMLParser
 import json
+import os
 from pathlib import Path, PurePosixPath
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
@@ -198,6 +199,14 @@ def verify(site, cities, schools, colleges):
     }
 
 
+def build_revisions():
+    """GitHub builds PR merge commits; researchers resume from the source branch head."""
+    built = os.environ.get("GITHUB_SHA")
+    event_path = os.environ.get("GITHUB_EVENT_PATH")
+    event = read_json(Path(event_path)) if event_path else {}
+    return {"commit": built, "source_head_sha": event.get("pull_request", {}).get("head", {}).get("sha") or built}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("site", "cities", "schools", "report"):
@@ -205,6 +214,7 @@ def main():
     args = parser.parse_args()
     colleges = read_json(args.site / "content/college_inventory_nationwide.json")
     result = verify(args.site, read_json(args.cities), read_json(args.schools), colleges)
+    result.update(build_revisions())
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print("### Verified directory coverage\n")

@@ -22,6 +22,7 @@ from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 from k12_characteristics import enrich, read_bytes
+from school_status import status_section
 
 STATES = frozenset(
     "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS "
@@ -217,7 +218,7 @@ def grade_shortlist(rows):
     groups = defaultdict(list)
     for row in rows:
         bounds = grade_span(row)
-        if bounds and normalized(row.get("status")) not in EXCLUDED_STATUS:
+        if bounds and not row.get("status_review") and normalized(row.get("status")) not in EXCLUDED_STATUS:
             groups[bounds[0]].append(row)
     if sum(map(len, groups.values())) < 2:
         return ""
@@ -247,10 +248,14 @@ def render_schools(rows, context=None):
             row["street"], row["city"], " ".join(filter(None, [row["state"], row["zip"]])),
         ]))
         description = school_facts(row)
+        review = row.get("status_review")
+        update = status_section(review, "h4") if review else ""
+        if review:
+            description = f'NCES directory record for {row["year"]} · {description}'
         contacts = []
-        if row.get("phone"):
+        if not review and row.get("phone"):
             contacts.append(escape(row["phone"]))
-        if row.get("website"):
+        if not review and row.get("website"):
             contacts.append(f'<a href="{escape(row["website"], quote=True)}" aria-label="Website listed by NCES for {escape(row["name"])}">Website listed by NCES</a>')
         contact_line = "<p>" + " · ".join(contacts) + "</p>" if contacts else ""
         editorial = ""
@@ -263,6 +268,7 @@ def render_schools(rows, context=None):
         cards.append(
             f'<li itemscope itemtype="https://schema.org/School" id="school-{escape(row["sector"].lower(), quote=True)}-{escape(row["id"], quote=True)}">'
             f'<h3><a itemprop="sameAs" href="{profile}"><span itemprop="name">{escape(row["name"])}</span></a></h3>'
+            f'{update}'
             f'<p>{escape(description)}</p><p itemprop="address">{escape(address)}</p>'
             f'{contact_line}<small>NCES, {escape(row["year"])}</small>'
             f'{(context or {}).get((row["sector"], row["id"]), "")}{editorial}</li>'

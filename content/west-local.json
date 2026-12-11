@@ -1378,5 +1378,647 @@
     "text": "Yes, by appointment. Start by emailing clear, well-lit photos of the specimen. The Bureau of Geology explains how to arrange an in-person identification in Socorro or mail a sample with return postage. It directs suspected meteorites elsewhere, so mention what you are trying to identify when making contact.",
     "source_label": "New Mexico Bureau of Geology mineral identification",
     "source_url": "https://geoinfo.nmt.edu/faq/minerals/"
+  },
+  "alaska/bethel": {
+    "heading": "Where in Bethel can a family explore Yup’ik culture and use a library on the same visit?",
+    "text": "The Yupiit Piciryarait Cultural Center houses both a museum and the Kuskokwim Consortium Library. The university describes them as resources for Bethel and the surrounding region. If you are organizing a class gathering as well, contact the center in advance to reserve a multipurpose room.",
+    "source_label": "University of Alaska Fairbanks cultural center guide",
+    "source_url": "https://www.uaf.edu/bethel/our-community/cultural-center.php"
+  },
+  "alaska/nome": {
+    "heading": "Will a university course taken in Nome automatically count toward a high school diploma?",
+    "text": "No. Northwest Campus says a high school student can enroll in a university course if they meet its prerequisites. To count it toward high school graduation, talk with the school counselor and get district approval before registering. Bring the specific course you want approved.",
+    "source_label": "UAF Northwest Campus dual credit guide",
+    "source_url": "https://www.uaf.edu/nwc/courses-and-programs/dual-credit-courses.php"
+  },
+  "alaska/valdez": {
+    "heading": "Does studying outdoor leadership in Valdez require overnight trips?",
+    "text": "Yes. Prince William Sound College’s two-year outdoor leadership degree requires multi-day trekking and camping. Courses can involve cold weather, unmarked terrain and river crossings. A prospective student comparing it with a classroom-based recreation program should plan for extended field days as well as time on campus.",
+    "source_label": "Prince William Sound College outdoor leadership degree",
+    "source_url": "https://pwsc.alaska.edu/academics/academic-programs/outdoor-leadership/index.cshtml"
+  },
+  "alaska/seward": {
+    "heading": "Where can a high school student start preparing for maritime training in Seward?",
+    "text": "AVTEC’s Alaska Maritime Training Center offers a 60-hour introduction to nautical skills for high school students. The syllabus includes chart work and plotting a vessel’s expected position. Completing the course can qualify students for help with tuition and room and board for further maritime training at AVTEC.",
+    "source_label": "AVTEC Introduction to Nautical Skills syllabus",
+    "source_url": "https://avtec.edu/maritime/courses/60hrNS.Syllabus.pdf#page=1"
+  },
+  "alaska/haines": {
+    "heading": "Can a Haines family take a hands-on science lesson home from the library?",
+    "text": "Borrow a Discovery Kit. Each pairs an activity or game with books, and the library lends one kit at a time for two weeks. Keep the contents checklist and return the kit to staff at the desk. Renewals depend on demand, and borrowers are responsible for missing pieces.",
+    "source_label": "Haines Borough Public Library Discovery Kits",
+    "source_url": "https://haineslibrary.org/discovery-kits/"
+  },
+  "alaska/petersburg": {
+    "heading": "How much time should a Petersburg family set aside for the Clausen Museum?",
+    "text": "The museum suggests 45 minutes to an hour, with extra time for the Discovery Center or photo archives. The fishery and cannery exhibit gives students a starting point for a local history project. Call before a winter visit, since hours can change and the museum closes to the public in January.",
+    "source_label": "Clausen Museum visitor guide",
+    "source_url": "https://www.clausenmuseum.com/visit"
+  },
+  "alaska/wrangell": {
+    "heading": "Where can a Wrangell student trace how local industries changed over time?",
+    "text": "Wrangell Museum’s chronological exhibits move from Lingít history through the fur trade and gold rush to fishing, mining and forest industries. A student researching one industry can first place it on that timeline, then revisit the earlier displays to see what preceded it.",
+    "source_label": "City and Borough of Wrangell museum guide",
+    "source_url": "https://www.wrangell.com/museum/museum"
+  },
+  "alaska/dillingham": {
+    "heading": "Can someone use Dillingham’s adult education program from a village without an instructor?",
+    "text": "Yes. Bristol Bay Campus begins with a placement assessment and builds a learning plan around the student’s goals, including test preparation or English language learning. Where there is no local instructor, the program can work by phone, email, Zoom or post. Ask which option fits the connection available at home.",
+    "source_label": "UAF Bristol Bay adult education",
+    "source_url": "https://www.uaf.edu/bbc/academics/adult-basic-education/"
+  },
+  "alaska/utqiagvik": {
+    "heading": "Can a student from elsewhere in Alaska attend an Iḷisaġvik College camp in Utqiaġvik?",
+    "text": "High school overnight camps accept students from across Alaska. Middle school overnight camps and day camps are limited to Utqiaġvik residents. The college says camps are free and that travel is paid in most cases for students coming from elsewhere. Confirm travel arrangements for the specific camp.",
+    "source_label": "Iḷisaġvik College summer camp guide",
+    "source_url": "https://www.ilisagvik.edu/summer-camps/"
+  },
+  "alaska/galena": {
+    "heading": "What are meals and dorm life like for a boarding student in Galena?",
+    "text": "Students at Galena Interior Learning Academy live in Ptarmigan Hall with residential staff. The Two Seasons Dining Hall serves three meals on school days and two on non-school days. Kkuskkuno, the student union, has a student kitchen and spaces for games and social events outside class.",
+    "source_label": "Galena Interior Learning Academy campus life",
+    "source_url": "https://www.gilaschool.org/campus-life"
+  },
+  "alaska/cordova": {
+    "heading": "What does the Discovery Room add to elementary science in Cordova?",
+    "text": "Prince William Sound Science Center and Cordova City School District run the Discovery Room together. It supplements elementary science with hands-on instruction during the school year. If a child mentions Discovery Room at home, the center’s program description explains where those lessons fit alongside regular classroom science.",
+    "source_label": "Prince William Sound Science Center Discovery Room",
+    "source_url": "https://pwssc.org/education-2/discovery-room-2/"
+  },
+  "hawaii/kaneohe": {
+    "heading": "How does a Kāneʻohe teacher arrange a visit to the Imaginarium and Aerospace Exploration Lab?",
+    "text": "Use Windward Community College’s school-tour contact for the two facilities. The Imaginarium’s public-show phone number plays a recorded schedule and cannot take a message. A teacher requesting a class visit can go directly to the tour contact to discuss the group and available dates.",
+    "source_label": "Windward Community College Center for Aerospace Education",
+    "source_url": "https://aerospace.windward.hawaii.edu/contact.html"
+  },
+  "hawaii/kailua-kona": {
+    "heading": "Which site should a Kona student select when applying to Pālamanui?",
+    "text": "Apply to Hawaiʻi Community College and select Pālamanui as the site. After acceptance, register for classes offered there. The campus learning center gives students a place to study and meet tutors and provides access to the University of Hawaiʻi system collection.",
+    "source_label": "Hawaiʻi Community College Pālamanui campus resources",
+    "source_url": "https://hawaii.hawaii.edu/palamanui/campus-resources"
+  },
+  "hawaii/lihue": {
+    "heading": "Can a family in Līhuʻe try lunch prepared by Kauaʻi Community College culinary students?",
+    "text": "Yes. Both the cafeteria and Culinary Arts Restaurant serve the public and are training sites for culinary students. The restaurant has shorter lunch-service seasons than the cafeteria. Check with the restaurant before visiting if you want to experience that part of the program.",
+    "source_label": "Kauaʻi Community College dining services catalog",
+    "source_url": "https://catalog.kauai.hawaii.edu/sites/default/files/pdf/academic_page/food-services-cafeteria-2458243.pdf?1559779137+.=#page=1"
+  },
+  "hawaii/kahuku": {
+    "heading": "Can a family use the Kahuku school-campus library before their child starts school?",
+    "text": "Yes. Kahuku Public and School Library serves community members as well as students. Its early-childhood storytime welcomes children ages zero to five with a caregiver, and older siblings may join. The branch also describes open play after storytime, with toys provided.",
+    "source_label": "Hawaiʻi State Public Library System Kahuku branch",
+    "source_url": "https://www.librarieshawaii.org/branch/kahuku-public-and-school-library/"
+  },
+  "hawaii/waialua": {
+    "heading": "Is there a Waialua library activity that combines reading with making something?",
+    "text": "Waialua Public Library lists a Saturday morning storytime that pairs short stories with a craft for preschoolers and their caregivers. Check the branch calendar for the next session. If someone needs an accommodation, the library encourages contacting staff at least 48 hours beforehand when possible.",
+    "source_label": "Hawaiʻi State Public Library System Waialua branch",
+    "source_url": "https://www.librarieshawaii.org/branch/waialua-public-library/"
+  },
+  "hawaii/lahaina": {
+    "heading": "Can an eighth grader continue Hawaiian immersion through graduation as a boarder in Lahaina?",
+    "text": "Lahainaluna’s 2027–28 boarding application is designed for current eighth graders who want to continue immersion through grade 12. Current high school students may also apply. The school charges no tuition. Families arrange travel to Lahainaluna, including airfare and sponsor arrangements where needed.",
+    "source_label": "Lahainaluna High School boarding admissions",
+    "source_url": "https://www.lahainalunahs.org/apps/news/article/2260314?categoryId=4316"
+  },
+  "hawaii/kapaa": {
+    "heading": "Does visiting Kapaʻa Public Library qualify a family for its advertised Imagination Library mailing?",
+    "text": "Eligibility follows the child’s home ZIP code. The Kapaʻa branch lists the participating Kauaʻi areas, including Anahola, Kīlauea and Waimea. Check your ZIP against that list before filling out its matching form. Eligible families may mail the form or drop it at the branch.",
+    "source_label": "Hawaiʻi State Public Library System Kapaʻa branch",
+    "source_url": "https://www.librarieshawaii.org/branch/kapaa-public-library/"
+  },
+  "hawaii/kaunakakai": {
+    "heading": "How far ahead should a Kaunakakai student request a proctored exam?",
+    "text": "The Molokaʻi Learning Resource Center asks for 48 hours’ notice. Send the course and instructor names, your contact information, a preferred testing time and the institution if it is outside UH Maui College. Testing hours differ from general library hours, so confirm the appointment before arriving.",
+    "source_label": "University of Hawaiʻi Maui College Molokaʻi learning resource center",
+    "source_url": "https://maui.hawaii.edu/molokai/library-services-2"
+  },
+  "hawaii/lanai-city": {
+    "heading": "Can a Lānaʻi City student sit an exam for another college without leaving the island?",
+    "text": "The Lānaʻi Education Center lists exam proctoring for other institutions alongside placement testing. It also has distance-learning classrooms and a computer lab for students taking courses locally. Contact the center before scheduling an outside exam so your college can coordinate its testing instructions.",
+    "source_label": "University of Hawaiʻi Maui College Lānaʻi Education Center",
+    "source_url": "https://catalog.maui.hawaii.edu/sites/default/files/pdf/academic_page/lanai-education-center.pdf#page=1"
+  },
+  "hawaii/kilauea": {
+    "heading": "Can a Kīlauea class learn about refuge seabirds without making the field trip?",
+    "text": "Yes. Kīlauea Point staff accept requests for either a ranger-led refuge program or a classroom visit. Send the grade level, group size, conservation topic and possible dates. If transport is the barrier to visiting, tell the education team you are interested in the available school-bus funding.",
+    "source_label": "U.S. Fish and Wildlife Service Kīlauea Point education",
+    "source_url": "https://www.fws.gov/education-programs/kilauea-point-nwr-environmental-education"
+  },
+  "hawaii/volcano": {
+    "heading": "Must a school register for a self-guided visit to Hawaiʻi Volcanoes National Park?",
+    "text": "Yes. Teachers use the park’s education form for self-guided and ranger-led visits. Have the grade levels, student and chaperone counts, vehicle types and alternate dates ready. If your route depends on a full-size school bus, check the park’s restrictions on where large buses may travel.",
+    "source_label": "National Park Service school field-trip registration",
+    "source_url": "https://www.nps.gov/havo/learn/education/edprog.htm"
+  },
+  "hawaii/waimanalo": {
+    "heading": "Who can a Waimānalo teacher contact about a farm-based science lesson?",
+    "text": "Contact the Waimānalo Learning Center’s community coordinator at the university research station. The center connects children and families with work in food crops, beekeeping and aquaponics. Describe the class’s topic when asking what can be seen at the station and whether a group visit is available.",
+    "source_label": "University of Hawaiʻi Waimānalo Learning Center",
+    "source_url": "https://cms.ctahr.hawaii.edu/soap/WLC"
+  },
+  "california/eureka": {
+    "heading": "How many College of the Redwoods units can a Eureka high school student take in one semester?",
+    "text": "The college sets an 11-unit semester limit for dual-enrolled students. Registration and student services fees are waived, though materials can still cost money. Complete the concurrent enrollment form for Admissions and Records. For courses taught at the high school, ask the school counselor what is offered there.",
+    "source_label": "College of the Redwoods special enrollment guide",
+    "source_url": "https://www.redwoods.edu/services/admissions/special-enrollment-types.php"
+  },
+  "california/grass-valley": {
+    "heading": "Can a Sierra College student get in-person tutoring in Grass Valley?",
+    "text": "Yes. Sierra lists drop-in tutoring at its Nevada County Campus as well as online sessions through Zoom. Tutors can help with course material and with tools like Canvas. Check the Nevada County location and hours before heading out, since the page also lists appointment services at Rocklin.",
+    "source_label": "Sierra College tutoring guide",
+    "source_url": "https://www.sierracollege.edu/academics/academic-support/tutoring/"
+  },
+  "california/oroville": {
+    "heading": "Can a new Butte College student in Oroville complete orientation online?",
+    "text": "Online orientation may be available if you have earned at least 24 units elsewhere or have circumstances that make travel difficult. Use the college’s request form to check eligibility. The in-person session combines a campus introduction with financial aid, counseling and registration for classes.",
+    "source_label": "Butte College new student orientation",
+    "source_url": "https://www.butte.edu/apply-and-pay/orientation/"
+  },
+  "california/merced": {
+    "heading": "Can a student at Merced College study industrial maintenance without committing to an associate degree?",
+    "text": "Yes. The college lists both a certificate and an associate degree in Industrial Maintenance Technology. Its program page links to a separate course map for each. Compare the two maps before registering, especially if you are weighing a shorter route into maintenance work against a longer program.",
+    "source_label": "Merced College industrial maintenance technology programs",
+    "source_url": "https://www.mccd.edu/schools-programs/areas-of-study/industry-manufacturing/industrial-technology/"
+  },
+  "california/porterville": {
+    "heading": "What proof does a Porterville fire academy applicant need for prerequisites taken elsewhere?",
+    "text": "Bring written proof of EMT 1 and Fire Protection Organization, or its accepted equivalent, on the first night of class. The academy says students who took the prerequisites elsewhere and fail to provide proof will be dropped. It also says National Registry EMT certification is not required.",
+    "source_label": "Porterville College Firefighter I Academy prerequisites",
+    "source_url": "https://www.portervillecollege.edu/programs-and-classes/fire-technology/accredited-firefighter-i-academy.html"
+  },
+  "california/ukiah": {
+    "heading": "Where can a Ukiah family see what the college horticulture program grows?",
+    "text": "Mendocino College holds a spring plant sale at its garden on Hensley Creek Road. The department describes vegetable starts, plants for pollinators and drought-resistant choices for local gardens. Proceeds support horticulture students and the teaching gardens. Check the college events calendar for the next sale date.",
+    "source_label": "Mendocino College Agriculture Department spring plant sale",
+    "source_url": "https://www.mendocino.edu/events/spring-plant-sale-7"
+  },
+  "california/susanville": {
+    "heading": "Can a Susanville student study both wildland fire and urban firefighting at Lassen College?",
+    "text": "Yes. The Fire Technology associate degree covers both, including how crews organize and manage wildland fire suppression as well as fire behavior, prevention and protection systems. Lassen also lists certificate options. Ask the program about internship availability if field experience is part of your plan.",
+    "source_label": "Lassen College fire technology program",
+    "source_url": "https://www.lassencollege.edu/academics/programs/fire-technology"
+  },
+  "california/quincy": {
+    "heading": "Which Quincy equine certificate includes working cattle on horseback?",
+    "text": "Feather River College describes cattle work on horseback in its Fundamentals of Ranch Skills certificate. It lists separate options in pack skills, horse training and rodeo. A student who wants to focus on ranch work can compare those course sequences before choosing an emphasis.",
+    "source_label": "Feather River College agriculture program guide",
+    "source_url": "https://www.frc.edu/agriculture-equine-studies/files/documents/Ag%20Program%20Guide%201-13-25.pdf#page=13"
+  },
+  "california/weed": {
+    "heading": "Does a new College of the Siskiyous fire academy student in Weed attend more than one orientation?",
+    "text": "The college lists mandatory academy orientation and a separate SOAR advising session for new students and those returning after two or more years away. The academy also schedules an agility test. Check the intake calendar for all three when arranging work or travel around enrollment.",
+    "source_label": "College of the Siskiyous fire academy enrollment",
+    "source_url": "https://www.siskiyous.edu/cte/fire/academy.htm"
+  },
+  "california/lemoore": {
+    "heading": "How does a Lemoore high school student drop a college course that no longer fits?",
+    "text": "Use DualEnroll.com and find the drop or withdrawal option beside the course. Check the syllabus deadline first, since a later withdrawal can leave a W on the college transcript. For help before the deadline, use the dual enrollment contact on the college’s instructions.",
+    "source_label": "Lemoore College high school dual enrollment",
+    "source_url": "https://lemoorecollege.edu/admissions/high-school-dual-enrollment/"
+  },
+  "california/coalinga": {
+    "heading": "Where does Coalinga College teach agriculture beyond the classroom?",
+    "text": "Allen Farm is the base of Coalinga College’s Farm of the Future. The college connects its agricultural science and technology courses with production and environmental systems in the San Joaquin Valley. When exploring the program, ask which farm activities fit your interest in precision agriculture or pest management.",
+    "source_label": "Coalinga College Farm of the Future",
+    "source_url": "https://coalingacollege.edu/about/farm-of-the-future/"
+  },
+  "california/barstow": {
+    "heading": "Can a Barstow student see when required trade courses will run before choosing a program?",
+    "text": "Yes. Barstow publishes two-year plans for its career and technical programs, including diesel technology, automotive technology, welding and industrial maintenance. Use the plan for the program you want to check when its core classes recur, then compare the individual course times with your work schedule.",
+    "source_label": "Barstow Community College career and technical program plans",
+    "source_url": "https://www.barstow.edu/academics/career-technical-education-cte/cte-program-information"
+  },
+  "california/oxnard": {
+    "heading": "Does taking prerequisites at Oxnard College affect the dental hygiene lottery?",
+    "text": "Yes. Qualified applicants who completed prerequisites at Oxnard receive first priority. Students who completed them elsewhere in the Ventura County Community College District form the second pool, followed by other qualified applicants. The program draws alternates as well as the entering class.",
+    "source_label": "Oxnard College dental hygiene selection process",
+    "source_url": "https://www.oxnardcollege.edu/departments/academic/dental-hygiene-program/program-selection"
+  },
+  "california/lancaster": {
+    "heading": "Where can a Lancaster student learn to build aircraft parts from composite materials?",
+    "text": "Antelope Valley College teaches composite fabrication and repair in the Enterprise Lab. Its aircraft fabrication and assembly certificate includes blueprint reading, tools and composite materials. A student interested in making parts should look at that certificate alongside the college’s separate airframe and powerplant technician program.",
+    "source_label": "Antelope Valley College aircraft fabrication and assembly",
+    "source_url": "https://www.avc.edu/program/aircraft-fabrication-and-assembly-afab"
+  },
+  "california/visalia": {
+    "heading": "Will a TEAS score from another testing site count for nursing admission in Visalia?",
+    "text": "The College of the Sequoias accepts outside ATI TEAS results, but applicants must send them to the nursing program as directed. Its published minimum is 62 percent. Check the prerequisites and mandatory orientation dates separately, since a qualifying exam score is only one part of admission.",
+    "source_label": "College of the Sequoias nursing program requirements",
+    "source_url": "https://www.cos.edu/en-us/Nursing-Allied-Health/Pages/Registered-Nursing-Program-Requirements.aspx"
+  },
+  "california/moreno-valley": {
+    "heading": "How long should a family allow for a cleaning at Moreno Valley College’s teaching clinic?",
+    "text": "The clinic advises setting aside 90 minutes to two and a half hours per appointment and expecting more than one visit for assessment and cleaning. Faculty check each stage of the student’s work. A student clinician contacts new patients to schedule after their initial inquiry.",
+    "source_label": "Moreno Valley College Dental Hygiene Clinic",
+    "source_url": "https://www.mvc.edu/community/dental-clinic.php"
+  },
+  "california/whittier": {
+    "heading": "Can a Whittier college student do biology fieldwork in a local wildlife sanctuary?",
+    "text": "Río Hondo’s BIOL 112 uses the college wildlife sanctuary to study Southern California habitats. Students collect data through their own observations and examine human impacts on those habitats. The course also includes trips to more distant sites that require driving, so plan for travel beyond campus.",
+    "source_label": "Río Hondo College BIOL 112 course guide",
+    "source_url": "https://pathways.riohondo.edu/course/biol-112/"
+  },
+  "california/el-cajon": {
+    "heading": "Where in El Cajon can families see horticulture students demonstrate what they study?",
+    "text": "Cuyamaca College’s Spring Garden Festival grew out of an arboriculture field day. It now features demonstrations around the college nursery alongside garden societies and other exhibitors. Look for the festival announcement when planning a visit specifically to see demonstrations, since routine nursery hours serve a different purpose.",
+    "source_label": "Cuyamaca College ornamental horticulture nursery",
+    "source_url": "https://www.cuyamaca.edu/get-involved/arts-and-culture/oh-nursery.php"
+  },
+  "california/simi-valley": {
+    "heading": "Does a large group need to reserve a self-guided Reagan Museum visit in Simi Valley?",
+    "text": "Yes. Groups of 25 or more must reserve even if they plan to walk through without a docent. Groups of that size can also request a guide. Arrange one payment method for the entire group and contact visitor services in advance.",
+    "source_label": "Ronald Reagan Presidential Library guided tours",
+    "source_url": "https://www.reaganlibrary.gov/guided-tours"
+  },
+  "california/concord": {
+    "heading": "Would a nursing student in Concord take a new mix of classmates each term?",
+    "text": "Cal State East Bay describes its Concord nursing major as a cohort program. The same small group moves through the course sequence together toward the Bachelor of Science in Nursing. A prospective transfer student should ask which entering cohort matches their planned start and prerequisite schedule.",
+    "source_label": "Cal State East Bay Concord nursing program",
+    "source_url": "https://www.csueastbay.edu/concord/nursing.html"
+  },
+  "california/palmdale": {
+    "heading": "How can a Palmdale student find classes they can attend without traveling to Lancaster?",
+    "text": "Choose Palmdale Center in the location filter when searching Antelope Valley College classes. The center on East Palmdale Boulevard also lists in-person and virtual student services, including counseling. Check both the section location and the service hours before arranging a trip.",
+    "source_label": "Antelope Valley College Palmdale Center",
+    "source_url": "https://www.avc.edu/palmdale-center"
+  },
+  "california/redding": {
+    "heading": "Does an online-only CPR renewal meet Shasta College’s health sciences requirements in Redding?",
+    "text": "Shasta’s guide says clinical partners require hands-on practice and testing for recertification. It also specifies a healthcare-provider card carrying the American Heart Association logo. Check those details with the course provider before paying for a renewal intended for the college program.",
+    "source_label": "Shasta College health sciences CPR certification guide",
+    "source_url": "https://www.shastacollege.edu/academics/divisions-departments/health-sciences-hsup/health-and-safety-clinical-requirements/cpr-certification-resources/"
+  },
+  "california/victorville": {
+    "heading": "Which Victorville automotive pathway includes both tire service and dealership experience?",
+    "text": "Victor Valley College lists an inspection and maintenance technician pathway. It combines introductory auto work, workplace professionalism, lubrication and tire service with a cooperative education dealership internship. Use the pathway course numbers to ask when the practical classes and internship run.",
+    "source_label": "Victor Valley College inspection and maintenance pathway",
+    "source_url": "https://www.vvc.edu/pathway-inspection-and-maintenance-technician"
+  },
+  "california/corona": {
+    "heading": "Who can use the free Learning Lab homework sessions in Corona?",
+    "text": "The city’s program pairs kindergarten through sixth-grade students with older student volunteers in small groups. Sessions follow Corona-Norco Unified’s traditional track and require registration at the first visit. Families with older students can use the separate grades 7–12 math and project resources on the same page.",
+    "source_label": "City of Corona homework help",
+    "source_url": "https://www.coronaca.gov/departments/library/homework-help"
+  },
+  "california/petaluma": {
+    "heading": "Where can an SRJC student in Petaluma study quietly while classmates work together nearby?",
+    "text": "The Herold Mahoney Library has both group study areas and the Connie Mahoney Reading Room for quiet work. The first floor also houses research and circulation desks. Choose the reading room for an individual assignment and a group space when conversation is part of the work.",
+    "source_label": "Santa Rosa Junior College Petaluma library",
+    "source_url": "https://libraries.santarosa.edu/mahoneylibrary"
+  },
+  "california/compton": {
+    "heading": "Who fills in the recommended course on a Compton dual enrollment form?",
+    "text": "The high school counselor or principal must enter the subject and course number and sign the form. Compton says it cannot approve a recommendation left blank or entered by the student. Get parent or guardian consent as well before sending the application to Admissions and Records.",
+    "source_label": "Compton College dual enrollment application",
+    "source_url": "https://www.compton.edu/admissions-aid/admissions-records/forms/StepsDualEnrollment.pdf#page=1"
+  },
+  "california/elk-grove": {
+    "heading": "Where can an Elk Grove college student borrow a graphing calculator or webcam?",
+    "text": "Check the Learning Resource Center at Cosumnes River College’s Elk Grove site. It lends calculators, webcams and headphones, and staff help with Canvas and printing. For a group assignment, the same page provides the Elk Grove study-room reservation system.",
+    "source_label": "Cosumnes River College Elk Grove Learning Resource Center",
+    "source_url": "https://crc.losrios.edu/about-us/our-facilities/elk-grove-center/learning-resource-center-at-egc"
+  },
+  "california/huntington-beach": {
+    "heading": "When does police academy preparation start at Golden West in Huntington Beach?",
+    "text": "The required CJ 054 orientation course begins seven to eight weeks before the academy itself. Golden West sends registration instructions for the basic academy after a student successfully completes orientation. Factor those extra weeks into a work schedule before choosing an intake.",
+    "source_label": "Golden West College academy enrollment",
+    "source_url": "https://www.goldenwestcollege.edu/cjtc/rbc/index.html"
+  },
+  "california/oceanside": {
+    "heading": "Can an Oceanside family visit the college nursery without being enrolled at MiraCosta?",
+    "text": "MiraCosta opens its horticulture plant sales to the public, with student staff available to help. Customer spaces in Lot 7A are marked and require no permit. Check the nursery’s latest sale announcement before traveling, especially for seasonal crops such as poinsettias.",
+    "source_label": "MiraCosta College horticulture plant sales",
+    "source_url": "https://miracosta.edu/academics/degree-and-certificate-programs/math-and-sciences/horticulture/plant-sales.html"
+  },
+  "california/orange": {
+    "heading": "Which Orange college certificate focuses on maintaining water equipment?",
+    "text": "Santiago Canyon College lists a nine-unit Water Equipment Operation and Maintenance certificate. Its curriculum includes utility construction and maintenance and backflow prevention. Compare that certificate’s course list with the college’s water treatment degree if your interest is specifically working on mechanical or electrical equipment.",
+    "source_label": "Santiago Canyon College water utility catalog",
+    "source_url": "https://sccollege.edu/uploads/campus/documents/SCC_2026_2027_Catalog.pdf#page=142"
+  },
+  "california/fairfield": {
+    "heading": "Must a Fairfield student audition for every performing arts opportunity at Solano College?",
+    "text": "Solano says some performance classes require auditions. Start with the particular theatre, music or dance class you want. For younger performers, the Fairfield Performing Arts Center also lists occasional workshops for K–12 students and teachers, a separate option from enrolling in a college performance class.",
+    "source_label": "Solano Community College performing arts auditions",
+    "source_url": "https://solano.edu/theatre/Events/auditions.php"
+  },
+  "california/santa-maria": {
+    "heading": "How much of winemaking can a Santa Maria student study on campus?",
+    "text": "Allan Hancock College has a vineyard west of its ballfields and a teaching winery on its main campus. The college describes students working through vineyard management, harvest, production and bottling. Ask about Vineyard Operations if growing grapes interests you more than working in the cellar.",
+    "source_label": "Allan Hancock College campus winery",
+    "source_url": "https://www.hancockcollege.edu/winery/about.php"
+  },
+  "california/tracy": {
+    "heading": "Can a Tracy student return every library loan in an outdoor book drop?",
+    "text": "Most library materials can go in either drop on the sides of the Tracy branch parking lot, day or night. Link+ items are the exception. Return them to a staff member inside during open hours. For a return involving both kinds of books, plan one visit while the branch is open.",
+    "source_label": "Stockton–San Joaquin County Public Library Tracy branch",
+    "source_url": "https://www.ssjcpl.org/your-library/locations/tracy"
+  },
+  "california/costa-mesa": {
+    "heading": "How can a Costa Mesa teacher choose a planetarium show that matches a science unit?",
+    "text": "Orange Coast College’s show library lists science standards for its films. A typical K–12 trip lasts about 90 minutes and combines the lobby exhibits, dome show, a look at constellations visible that night and questions for an astronomy student. Select a film before requesting the trip.",
+    "source_label": "Orange Coast College Planetarium field trips",
+    "source_url": "https://orangecoastcollege.edu/community/planetarium/plan-visit/field-trips.html"
+  },
+  "california/pomona": {
+    "heading": "Should a teacher booking the Pomona farm request a university admissions tour?",
+    "text": "For a school class, use the AGRIscapes Discovery Farm field-trip information. Kellogg Ranch offers school-group visits in fall and spring. Prospective college students interested in the Huntley College of Agriculture should use the university’s guided campus tour instead. The two visits serve different groups.",
+    "source_label": "Cal Poly Pomona AGRIscapes",
+    "source_url": "https://www.cpp.edu/agriscapes/"
+  },
+  "california/richmond": {
+    "heading": "Where should a Richmond student start a project on local World War II home-front sites?",
+    "text": "Start at the Visitor Education Center for Rosie the Riveter/World War II Home Front National Historical Park. Its exhibits and films introduce the city’s wartime history. Pick up the site map before heading out, since some locations welcome visitors inside while others can only be viewed from outside.",
+    "source_label": "National Park Service Richmond Visitor Education Center",
+    "source_url": "https://www.nps.gov/thingstodo/visitor-education-center.htm"
+  },
+  "california/temecula": {
+    "heading": "Can students get college counseling and financial aid help in Temecula?",
+    "text": "Yes. Mt. San Jacinto College lists both services at its Temecula Valley Campus, alongside a career center, veterans resource center and bookstore. A student planning classes can discuss the academic plan and ask about funding at the same campus rather than scheduling travel between sites.",
+    "source_label": "Mt. San Jacinto College Temecula Valley Campus",
+    "source_url": "https://www.msjc.edu/locations/Temecula-Valley-Campus.html/"
+  },
+  "california/san-mateo": {
+    "heading": "Do San Mateo families need tickets to The Sky Tonight?",
+    "text": "The College of San Mateo fills its 77 planetarium seats in arrival order. There are no tickets or reservations, and lining up starts half an hour before each show. The college asks visitors to bring children age five or older and closes the doors when the program starts.",
+    "source_label": "College of San Mateo planetarium",
+    "source_url": "https://collegeofsanmateo.edu/astronomy/planetarium.asp"
+  },
+  "california/chico": {
+    "heading": "Which Gateway Science Museum visit suits a second-grade class in Chico?",
+    "text": "The museum’s Discovery trip serves grades 1–8 and pairs staff-led exhibit exploration with related artifacts. The Explorer option, led by Chico State education students, serves grades 4–6. For Discovery, choose preferred dates in the request and confirm the tentative time the museum sends back.",
+    "source_label": "Chico State Gateway Science Museum field trips",
+    "source_url": "https://www.csuchico.edu/gateway/education/class-field-trips.shtml"
+  },
+  "california/vista": {
+    "heading": "Does a family need paid event tickets for every visit to Vista’s Antique Gas & Steam Engine Museum?",
+    "text": "Ordinary museum admission at the North Santa Fe Avenue site is donation-based. Special events may charge admission separately. Compare your intended date with the event listing before setting a budget, particularly if the children are coming for a particular demonstration.",
+    "source_label": "Antique Gas & Steam Engine Museum visitor guide",
+    "source_url": "https://agsem.org/about/visit-hours/"
+  },
+  "california/napa": {
+    "heading": "Can a Napa student focus on growing grapes rather than on wine sales?",
+    "text": "Yes. Napa Valley College lists separate focuses in viticulture, winery technology, and wine marketing and sales. A student interested in crop production can start with viticulture and ask about time in the 5.5-acre student vineyard. The program also has a teaching winery and wine lab.",
+    "source_label": "Napa Valley College viticulture and winery technology",
+    "source_url": "https://www.napavalley.edu/career-education/career-education-programs/viticulture-and-winery-technology.html"
+  },
+  "california/ventura": {
+    "heading": "Which Ventura College agriculture degree is designed for transfer into plant science?",
+    "text": "Look for the Associate in Science in Agriculture Plant Science for Transfer. Ventura designed it around lower-division coursework for a California State University plant science major. Use that degree title when planning with a counselor so you compare the right requirements for your intended transfer campus.",
+    "source_label": "Ventura College agriculture plant science transfer degree",
+    "source_url": "https://www.venturacollege.edu/program/agriculture-plant-science"
+  },
+  "california/antioch": {
+    "heading": "How long should an Antioch family set aside for a session of swim lessons?",
+    "text": "The city schedules group lessons in two-week sessions and private lessons in one-week sessions. Its Learn-to-Swim classes begin at six months of age. Check the full set of dates before registering, since the city does not offer a make-up class for an absence.",
+    "source_label": "City of Antioch swim lessons",
+    "source_url": "https://www.antiochca.gov/1017/Swim-Lessons"
+  },
+  "california/fullerton": {
+    "heading": "How early should a Fullerton group arrange a private arboretum tour?",
+    "text": "The arboretum asks groups to book tours two months ahead and offers private tours for five or more. Even for a self-guided visit, it recommends a reservation for a group of that size. Check the particular tour’s day and group limit before choosing a date.",
+    "source_label": "Cal State Fullerton arboretum tour guide",
+    "source_url": "https://arboretum.fullerton.edu/tours.aspx"
+  },
+  "california/redlands": {
+    "heading": "How does a teacher arrange a guided visit to the Lincoln Memorial Shrine in Redlands?",
+    "text": "Guided tours are available by reservation for groups of 12 or more. The shrine is part of A.K. Smiley Public Library’s Special Collections Division and also offers a virtual museum visit. Use that option to preview the subject matter before bringing a class.",
+    "source_label": "City of Redlands Lincoln Memorial Shrine",
+    "source_url": "https://www.lincolnshrine.org/virtual-museum-visit/"
+  },
+  "california/hanford": {
+    "heading": "Can a prospective nursing student finish prerequisites at the Hanford Educational Center?",
+    "text": "Yes. College of the Sequoias says the Hanford center offers all prerequisites for its registered nursing program. Hanford also offers general education in several formats. Ask the Hanford Hub for a counseling appointment to plan the sequence and find out where later nursing courses meet.",
+    "source_label": "College of the Sequoias Hanford programs",
+    "source_url": "https://www.cos.edu/en-us/Hanford/Pages/Courses-and-Programs-in-Hanford.aspx"
+  },
+  "california/tulare": {
+    "heading": "Where can a Tulare student compare agricultural equipment work with animal-care programs?",
+    "text": "The College of the Sequoias Tulare campus lists mechanized agriculture for equipment technicians alongside animal science, dairy science, equine science and veterinary assisting. Use the campus interest form to select more than one program and ask how its degrees and short-term certificates differ.",
+    "source_label": "College of the Sequoias Tulare career programs",
+    "source_url": "https://www.cos.edu/en-us/tulare-center/career"
+  },
+  "california/watsonville": {
+    "heading": "Can a Watsonville student get help with a chemistry assignment without leaving the center?",
+    "text": "Cabrillo’s Watsonville Center offers free tutoring in chemistry, math, writing and other subjects. Students can also borrow a calculator, use computers and print coursework there. For help choosing the next course, the center separately offers counseling by appointment or during drop-in hours.",
+    "source_label": "Cabrillo College Watsonville Center",
+    "source_url": "https://www.cabrillo.edu/watsonville-center/"
+  },
+  "california/san-rafael": {
+    "heading": "Does a San Rafael City Schools student have to give up an existing Marin library card to use Student MyCard?",
+    "text": "No. The library encourages students in its school partnership to keep both accounts, and both card numbers continue to work. Student MyCard includes live online homework help in several languages. Check the account used to borrow an item when responding to a return reminder.",
+    "source_label": "Marin County Free Library Student MyCard",
+    "source_url": "https://marinlibrary.org/mycard/"
+  },
+  "montana/butte": {
+    "heading": "Can a Butte teacher request a mineral museum tour that matches a current science unit?",
+    "text": "Yes. The Mineral Museum offers free guided tours for groups of at least ten and asks for a week’s notice. Tell staff what the class is studying. Topics can include fossils, fluorescent minerals or everyday uses of minerals, and teachers may request an earthquake overview.",
+    "source_label": "Montana Bureau of Mines and Geology mineral museum tours",
+    "source_url": "https://www.mbmg.mtech.edu/mineralmuseum/tours.asp"
+  },
+  "montana/glendive": {
+    "heading": "How can a Glendive agriculture student turn work experience into college credit?",
+    "text": "Dawson’s AGSC 298 is a sophomore internship with an approved agency and supervision from the college and employer. The college generally counts 45 hours of work, including the final seminar, toward one credit. Arrange the placement with the instructor before counting work hours toward the internship.",
+    "source_label": "Dawson Community College agriculture and animal science",
+    "source_url": "https://www.dawson.edu/future-students/agriculture-department.html"
+  },
+  "montana/dillon": {
+    "heading": "How many courses does a Dillon student take at once under Montana Western’s Experience One schedule?",
+    "text": "Students take one course at a time, typically three hours a day for 18 days, before moving to the next block. Four blocks make up a semester. That format leaves room for longer field or laboratory sessions, so compare the daily commitment with work hours when planning a semester.",
+    "source_label": "University of Montana Western block schedule",
+    "source_url": "https://www.umwestern.edu/working-at-umw/"
+  },
+  "montana/polson": {
+    "heading": "Does Polson’s fine-free library policy apply to a borrowed telescope?",
+    "text": "No. North Lake County Public Library lists telescopes, NASA backpacks, laptops and interlibrary loans among items that can still accrue late fines. Before taking equipment home for a school project, check its due date with staff and ask whether an extension is possible.",
+    "source_label": "North Lake County Public Library fine policy",
+    "source_url": "https://northlakecountylibrary.org/fine-free/"
+  },
+  "montana/whitefish": {
+    "heading": "Can families drop in at the Whitefish school sustainability center during the school day?",
+    "text": "The center serves K–12 classes during regular school hours. For a family visit, check the community events instead. Students use the facility for applied work in agriculture, energy, forestry and entrepreneurship. The district also asks neighbors to contact staff before bringing garden or compost materials.",
+    "source_label": "Whitefish School District sustainability center FAQ",
+    "source_url": "https://www.whitefishschools.org/apps/pages/index.jsp?pREC_ID=852907&termREC_ID=&type=d&uREC_ID=362705"
+  },
+  "montana/lewistown": {
+    "heading": "Where can a Lewistown student look beyond an online search for local family history?",
+    "text": "The Central Montana Genealogy Society works from the upper floor of Lewistown Public Library. Its collection includes newspaper microfilm, census films, local histories and church records. Call or email to arrange time with a volunteer, particularly if you already know a family name and approximate date.",
+    "source_label": "Lewistown Public Library genealogy research",
+    "source_url": "https://lewistownlibrary.org/genealogy-research/"
+  },
+  "montana/poplar": {
+    "heading": "Does a new Fort Peck Community College student in Poplar need a transcript for earlier dual credit?",
+    "text": "Yes. The college requires official records from every college previously attended, including courses taken for dual credit. Have the institution send the transcript directly with final grades or withdrawal activity. Fort Peck also accepts electronic transcripts from the National Student Clearinghouse and Parchment.",
+    "source_label": "Fort Peck Community College admission and registration",
+    "source_url": "https://www.fpcc.edu/students/admission-registration"
+  },
+  "montana/libby": {
+    "heading": "Where can a preschooler in Libby hear a story and make something afterward?",
+    "text": "Lincoln County Libraries lists preschool storytime at the Libby branch on Tuesdays at 11 a.m. Sessions pair a new book with a craft or activity. Check the Libby listing when planning the trip, since the neighboring branches publish their own programs and schedules.",
+    "source_label": "Lincoln County Libraries children’s programming",
+    "source_url": "https://www.lincolncountylibraries.com/childrens-programming"
+  },
+  "idaho/rexburg": {
+    "heading": "Should a Rexburg school group buy tickets at the door for a planetarium visit?",
+    "text": "For a large class, contact the BYU–Idaho planetarium about a private show. Public programs seat about 40 adults and sell tickets at the door in arrival order. Private bookings can accommodate a requested topic or schedule, and the school notes that public shows pause during breaks and in August.",
+    "source_label": "BYU–Idaho planetarium visitor information",
+    "source_url": "https://www.byui.edu/planetarium/?y_source=1_MTAxMzI5NDk3Ny01NTMtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+  },
+  "idaho/rathdrum": {
+    "heading": "Where will a Rathdrum machining student train, and when does the program move into CNC?",
+    "text": "Classes meet at North Idaho College’s Parker Technical Education Center in Rathdrum. Students begin with machining fundamentals, measurement and blueprint reading. The second year emphasizes computerized machining and design. To move on each semester, students must complete the previous one successfully or obtain instructor permission.",
+    "source_label": "North Idaho College machining and CNC technology",
+    "source_url": "https://nic.edu/programs/machining-and-cnc-technology/"
+  },
+  "idaho/burley": {
+    "heading": "Can a Burley student handle college testing and financial aid locally?",
+    "text": "Yes. The Mini-Cassia Center offers testing, tutoring, advising, registration and financial aid support for College of Southern Idaho students in Cassia and Minidoka counties. The center also supports high school dual credit, so a family can ask about an enrollment question and find local tutoring in the same place.",
+    "source_label": "College of Southern Idaho Mini-Cassia Center",
+    "source_url": "https://www.csi.edu/mini-cassia/default.aspx"
+  },
+  "idaho/salmon": {
+    "heading": "Can a Salmon family explore the Sacajawea Center outdoors in winter?",
+    "text": "Yes. The center’s two walking trails are open from dawn to dusk year-round, and the center notes that visitors use cross-country skis in winter. Indoor interpretive hours are separate. Dogs must stay leashed, and bicycles are not allowed on the trails.",
+    "source_label": "City of Salmon Sacajawea Center visitor guide",
+    "source_url": "https://www.sacajaweacenter.org/visit-us/"
+  },
+  "idaho/bonners-ferry": {
+    "heading": "How early should a Bonners Ferry student request a book that the library does not own?",
+    "text": "Allow about two weeks or longer for an interlibrary loan. Boundary County Library requires a borrower to have an account in good standing for at least three months, and books must be more than six months old. The lending library sets the return date, so plan around the assignment deadline.",
+    "source_label": "Boundary County Library services",
+    "source_url": "https://www.boundarycountylibrary.com/services"
+  },
+  "idaho/jerome": {
+    "heading": "Where in Jerome can an adult ask about GED preparation in Spanish?",
+    "text": "The College of Southern Idaho Jerome Center has English- and Spanish-speaking enrollment staff downtown. It lists both GED preparation and English language classes. Tell staff which goal comes first so they can direct you toward the appropriate course while discussing other college options.",
+    "source_label": "College of Southern Idaho Jerome Center",
+    "source_url": "https://www.csi.edu/jerome/default.aspx"
+  },
+  "idaho/eagle": {
+    "heading": "How long can an Eagle student keep a book for a reading project?",
+    "text": "Eagle Public Library lists a 28-day loan for most books and a 21-day loan for new titles. Its guidelines also allow fewer renewals for new books. Check which category your chosen title falls into if the project runs for more than three weeks.",
+    "source_label": "Eagle Public Library borrowing guidelines",
+    "source_url": "https://eaglepubliclibrary.org/borrowing_guidelines/"
+  },
+  "idaho/kuna": {
+    "heading": "How do I find a take-home education kit in the Kuna library catalog?",
+    "text": "Search for education kits, then filter the location to Kuna Library District and apply the filter. The library lends one kit per family for one week. Use the location filter before choosing a project so the results correspond to the collection you can pick up in Kuna.",
+    "source_label": "Kuna Library District education kits",
+    "source_url": "https://kunalibrary.org/books-more/education-kits/"
+  },
+  "colorado/lamar": {
+    "heading": "Can a rider start Lamar’s Horse Training and Management degree in the spring?",
+    "text": "Lamar admits students to this sequence in the fall and expects advanced western riding experience. The two-year plan includes training young horses, showing a colt and an internship with a professional trainer. A rider comparing programs should account for both the starting term and the final placement.",
+    "source_label": "Lamar Community College equine programs",
+    "source_url": "https://lamarcc.edu/wp-content/uploads/2025/02/Equine-Programs.pdf#page=2"
+  },
+  "colorado/trinidad": {
+    "heading": "Does Trinidad State teach its line technician program in the city of Trinidad?",
+    "text": "The college places line technician training exclusively at Pinello Ranch in Colorado Springs. Its page distinguishes the entry-level electrical fundamentals certificate from longer line technician training. If you live in Trinidad, consider that campus location before arranging a commute or choosing a start date.",
+    "source_label": "Trinidad State College Rocky Mountain Line Technician program",
+    "source_url": "https://trinidadstate.edu/line-tech/"
+  },
+  "colorado/craig": {
+    "heading": "Can a teenager attend the college’s summer fossil program in Craig without a guardian?",
+    "text": "For its 2026 summer program, Colorado Northwestern required participants under 18 to be accompanied by a parent or guardian. The college offered field and lab experiences, with optional college credit at additional cost. Check the next session’s age rules and credit arrangements before making travel plans.",
+    "source_label": "Colorado Northwestern Community College summer paleontology",
+    "source_url": "https://cncc.edu/community/paleo/"
+  },
+  "colorado/fort-morgan": {
+    "heading": "Can a Fort Morgan student study agricultural drones as part of a farm technology pathway?",
+    "text": "Morgan Community College lists an Unmanned Aircraft Systems certificate alongside its Precision Agriculture Technology associate degree. The broader degree focuses on using technology for farm management decisions. Compare the certificate and degree requirements with an advisor if you want drone training to count toward a longer program.",
+    "source_label": "Morgan Community College precision agriculture catalog",
+    "source_url": "https://catalog.morgancc.edu/precision-agriculture-program/associate-of-applied-science/precision-agriculture-technology"
+  },
+  "colorado/cortez": {
+    "heading": "Where should a Cortez student look for in-person classes at PCC Southwest?",
+    "text": "Pueblo Community College serves Montezuma County through its Southwest division and identifies Mancos as the main campus. It offers daytime and evening classes as well as virtual and online sections. Check the meeting location and format for the particular class before planning the drive from Cortez.",
+    "source_label": "Pueblo Community College Southwest campus guide",
+    "source_url": "https://pueblocc.edu/campuses/southwest"
+  },
+  "colorado/edwards": {
+    "heading": "Can a community member in Edwards use college computers for studying?",
+    "text": "Colorado Mountain College says the Learning Commons at 150 Miller Ranch Road serves local community members as well as students and employees. The Edwards site has computer stations, a quiet study area and two meeting rooms. Check the Edwards hours before visiting, since the library directory covers several campuses.",
+    "source_label": "Colorado Mountain College Edwards Learning Commons",
+    "source_url": "https://library.coloradomtn.edu/"
+  },
+  "colorado/delta": {
+    "heading": "How can a Delta student check eligibility for technical college classes while still in high school?",
+    "text": "Ask your counselor whether the district has an agreement with Technical College of the Rockies and whether the program fits your schedule. Most offerings require junior or senior standing, while some are spring-only for seniors. The college also requires counselor approval and written parent or guardian permission.",
+    "source_label": "Technical College of the Rockies high school enrollment",
+    "source_url": "https://tcr.edu/high-school/"
+  },
+  "colorado/fountain": {
+    "heading": "When does a Fountain sophomore apply to take college courses as a junior?",
+    "text": "Fountain-Fort Carson High says sophomores and juniors apply the year before the year they plan to participate. For fall 2027, the posted general application window runs January 15 through February 28. Ask which courses meet on the high school campus and which require travel to Pikes Peak State College.",
+    "source_label": "Fountain-Fort Carson High School concurrent enrollment",
+    "source_url": "https://ffchs.ffc8.org/departments/counseling/concurrent-enrollment"
+  },
+  "colorado/lafayette": {
+    "heading": "Can a fifth grader go to Lafayette’s Studio 775 without an adult?",
+    "text": "A child in fifth grade or below needs direct supervision by someone at least 18. The makerspace is free to Lafayette library cardholders in good standing and offers both facilitated sessions and drop-in use. Choose the session before visiting if a child needs someone to introduce the equipment.",
+    "source_label": "Lafayette Public Library makerspace policy",
+    "source_url": "https://www.lafayetteco.gov/4033/Makerspace-Policy"
+  },
+  "washington/centralia": {
+    "heading": "What can a Centralia Running Start family do about books and class fees before the quarter begins?",
+    "text": "Apply to Centralia College for a book loan or fee waiver before the quarter starts. The college sets income guidelines and distinguishes full from reduced support. Some books can be borrowed, and the college addresses required access codes separately from one-use supplies.",
+    "source_label": "Centralia College Running Start book loans and fee waivers",
+    "source_url": "https://www.centralia.edu/admissions/running-start/loans-waivers.aspx"
+  },
+  "washington/aberdeen": {
+    "heading": "Where do Aberdeen forestry students practice the work they study in class?",
+    "text": "Grays Harbor College uses its school forest and a model watershed for hands-on field labs. A prospective forest technology student should ask how the field component fits the weekly schedule. The college pairs these labs with courses in natural resources and the technology used in forestry.",
+    "source_label": "Grays Harbor College forest technology program",
+    "source_url": "https://www.ghc.edu/academics/degrees-and-certificates/professional/natural-resources-forestry"
+  },
+  "washington/shelton": {
+    "heading": "Can a Shelton student study aluminum welding without choosing the entire two-year welding degree?",
+    "text": "Olympic College lists an Aluminum Welding Certificate of Recognition alongside its two-year welding degree and other certificates. Shelton is home to the John Bremer Welding Center. Ask the program which upcoming Shelton sections count toward that specific certificate before registering for the broader sequence.",
+    "source_label": "Olympic College welding programs",
+    "source_url": "https://www.olympic.edu/academics/academic-pathways/manufacturing-trades/welding"
+  },
+  "washington/kent": {
+    "heading": "Which Kent choice school lets a student continue project-based learning from elementary grades through high school?",
+    "text": "Kent Laboratory Academy serves grades 3–12 and uses project-based work in a small-school setting. The district reports that applications have exceeded available seats, so check the current choice-school process before counting on a place. A family considering the full program can look at both the entry grade and later grades.",
+    "source_label": "Kent School District guide to Kent Laboratory Academy",
+    "source_url": "https://www.kent.k12.wa.us/article/2601869"
+  },
+  "washington/edmonds": {
+    "heading": "Who decides how a student shows progress at Edmonds Heights?",
+    "text": "Families and students work with their advisor on the evaluation method and timeline for each course. That might mean a project, completed work or a test. The written plan also names activities and resources, including purchases made with a student budget, alongside the teacher’s learning goals.",
+    "source_label": "Edmonds Heights written student learning plans",
+    "source_url": "https://eheights.edmonds.wednet.edu/current-student/wslp"
+  },
+  "washington/tumwater": {
+    "heading": "How much does a Tumwater student’s second choice matter on a New Market application?",
+    "text": "For priority applications, New Market first considers students’ first choices using randomized placement numbers and district slots. It then uses second choices for spaces still open. Incoming juniors and seniors at participating high schools need counselor approval, so discuss both programs before submitting the form.",
+    "source_label": "New Market Skills Center eligibility and placement",
+    "source_url": "https://nmsc.tumwater.k12.wa.us/enrollment/eligibility-enrollment"
+  },
+  "washington/colville": {
+    "heading": "Can a Colville college student get tutoring locally for a business class?",
+    "text": "Yes. Spokane Community College’s Colville Center lists business, math and science among its tutoring subjects, with free support and college navigation help. Check its local tutoring calendar before traveling. The same student resource guide also lists a clothing closet for students preparing for an interview.",
+    "source_label": "Spokane Community College Colville student resources",
+    "source_url": "https://scc.spokane.edu/About-Us/Locations/Colville/For-Our-Colville-Students"
+  },
+  "oregon/hermiston": {
+    "heading": "Where in Hermiston can a student see how soil-moisture monitors and irrigation controls work together?",
+    "text": "Blue Mountain Community College’s Precision Irrigated Agriculture facility is on Oregon State University’s Hermiston Agricultural Research and Extension Campus. The facility supports hands-on work with irrigation equipment, variable-rate sprinklers, moisture monitors and field-survey drones. Ask for the agriculture facility location when arranging a visit.",
+    "source_label": "Blue Mountain Community College Hermiston facilities",
+    "source_url": "https://bluecc.edu/about/locations/bmcc-hermiston/"
+  },
+  "oregon/ontario": {
+    "heading": "Can an Ontario student use summer fieldwork toward the wildland fire certificate?",
+    "text": "Treasure Valley Community College says students may combine summer field employment with NATR 280, the required cooperative work experience. Work with the program advisor to arrange it. The certificate also includes classroom courses such as forestry, GPS and communication, so verify the full sequence before leaving for a summer job.",
+    "source_label": "Treasure Valley Community College wildland fire certificate",
+    "source_url": "https://catalog.tvcc.cc/current/degrees/3440-crt-wildland-fire.cfm"
+  },
+  "oregon/silverton": {
+    "heading": "Which grades can book The Oregon Garden’s natural resources field trip in Silverton?",
+    "text": "The program serves Oregon students in grades 4–6 and can accommodate up to three classrooms a day. Groups spend about four hours, including lunch, exploring two or three science topics in the wetlands and Rediscovery Forest. Spring is busiest, so many teachers arrange a date several months ahead.",
+    "source_label": "The Oregon Garden natural resources education program",
+    "source_url": "https://oregongarden.org/nrep/"
   }
 }

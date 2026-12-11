@@ -610,5 +610,53 @@
     "text": "The district’s posted request form describes assigned stops and a 15-mile distance limit. Before enrolling, get the form for the coming year and confirm how the district measures the trip. Ask where the stop would be and whether the return bus fits the school’s dismissal time.",
     "source_label": "Long Beach nonpublic transportation request form",
     "source_url": "https://www.lbeach.org/newsassets/150857/042622_non_public_transportation_form_4.pdf#page=1"
+  },
+  "rhode-island/east-greenwich": {
+    "heading": "Does an 02818 mailing address tell me where to register for elementary school?",
+    "text": "Check the street first. East Greenwich posts both an elementary school lookup by address and a separate list of Warwick streets that share ZIP code 02818. Families on those Warwick streets register with Warwick Public Schools. The two lists sit together on the East Greenwich registration page.",
+    "source_label": "East Greenwich School District registration and address lists",
+    "source_url": "https://www.egsd.net/families/student-enrollment"
+  },
+  "rhode-island/barrington": {
+    "heading": "Can a Barrington High student earn internship credit over summer break?",
+    "text": "Yes. Barrington High allows internship hours to take place over the summer, after school, during a break or during the school day. Its pathway packet lists a half credit for 50 hours and one credit for 100. A student considering a summer position can use the internship application linked in the packet to arrange credit.",
+    "source_label": "Barrington High School internship credit guide",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/995/Barrington_Schools/09514ce5-ff3b-4439-9ded-8bb345228c56/CTE_Pathway_Information_Packet_3.pdf?disposition=inline#page=30"
+  },
+  "rhode-island/coventry": {
+    "heading": "What happens to cosmetology hours if a Coventry student leaves the program before finishing?",
+    "text": "Coventry’s Regional Career Center says students who leave before completing the program may transfer up to 1,000 hours to a postsecondary cosmetology school. Ask the center for your completed-hour record and the receiving school how many it will accept before deciding where to finish training.",
+    "source_label": "Coventry Regional Career Center cosmetology program",
+    "source_url": "https://rctc.coventryschools.net/cosmetology"
+  },
+  "rhode-island/harrisville": {
+    "heading": "When would a Harrisville student study renewable energy at Burrillville High?",
+    "text": "The environmental science pathway puts conservation and renewable energy in Environmental Science II, suggested for eleventh grade. Students first study ecosystems and energy flow in Environmental Science I. The suggested senior course, AP Environmental Science, returns to alternative energy and the challenges of using it.",
+    "source_label": "Burrillville High School environmental science course sequence",
+    "source_url": "https://bhs.bsd-ri.net/academics/cte-pathways/environmental-science"
+  },
+  "rhode-island/narragansett": {
+    "heading": "Can a Narragansett student grow something that people in town actually buy?",
+    "text": "Yes. Narragansett High agriscience students grow plants for the annual Mariner Marketplace. The school also describes students making maple syrup in its Sugar Shack and taking classes in the greenhouse. For a student comparing an agriculture class with a general science elective, the market gives those projects a local customer.",
+    "source_label": "Narragansett High School agriscience program",
+    "source_url": "https://www.nhs.nssk12.org/departments/agriscience"
+  },
+  "rhode-island/bristol": {
+    "heading": "Which Mt. Hope pathway should a Bristol student look at for filmmaking or graphic design?",
+    "text": "Start with Audio & Video Production for an interest in film or sound. For an interest in visual design, Mt. Hope offers a separate Graphic Communication Design pathway. Bristol Warren lists both among its state-approved career programs and links the admissions standards, so a student can compare the choices before applying.",
+    "source_label": "Bristol Warren Regional School District career pathways",
+    "source_url": "https://www.bwrsd.org/teaching-and-learning1/curriculum-instruction-assessments/k-12-career-pathway"
+  },
+  "rhode-island/cumberland": {
+    "heading": "Is a place in a Cumberland High career academy final as soon as a student gets an acceptance?",
+    "text": "Cumberland describes the initial offer as conditional. Students have to remain in good academic and behavioral standing through the start of their placement. If your child receives an offer and then has difficulty in a class, contact the pathway team before the program begins to understand how that affects their place.",
+    "source_label": "Cumberland High School academy eligibility requirements",
+    "source_url": "https://cte.cumberlandschools.org/requirements/"
+  },
+  "rhode-island/johnston": {
+    "heading": "What would a Johnston student who likes building robots study in pre-engineering?",
+    "text": "At Johnston Senior High, robotics is part of a broader Project Lead The Way program. Students also work on engineering design, computer-aided design and manufacturing in team projects. If you enjoy assembling a robot and want to learn how its parts are designed, ask the instructor which upcoming project includes that work.",
+    "source_label": "Johnston Senior High pre-engineering program",
+    "source_url": "https://jhs.johnstonschools.org/preengineering"
   }
 }
