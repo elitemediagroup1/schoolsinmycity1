@@ -211,6 +211,31 @@ def attach_school_notes(schools, path):
         raise ValueError(f"Unknown school editorial IDs: {sorted(notes)}")
 
 
+def grade_shortlist(rows):
+    """Index reported entry grades without implying feeder patterns or admission."""
+    from school_context import grade_span, grade, normalized, EXCLUDED_STATUS
+    groups = defaultdict(list)
+    for row in rows:
+        bounds = grade_span(row)
+        if bounds and normalized(row.get("status")) not in EXCLUDED_STATUS:
+            groups[bounds[0]].append(row)
+    if sum(map(len, groups.values())) < 2:
+        return ""
+    panels = []
+    for start, campuses in sorted(groups.items()):
+        links = []
+        for campus in sorted(campuses, key=lambda c: c["name"].casefold()):
+            anchor = escape(f'school-{campus["sector"].lower()}-{campus["id"]}')
+            end = grade_span(campus)[1]
+            span = "only" if end == start else f"through {grade(end)}"
+            links.append(f'<li><a href="#{anchor}">{escape(campus["name"])}</a> · {grade(start)} {span}</li>')
+        panels.append(f'<details><summary>Starts with {grade(start)} ({len(links)})</summary><ul>{"".join(links)}</ul></details>')
+    return ('<div class="school-entry-grades"><h3>Where does each campus start?</h3>'
+            '<p>Choose the first grade a campus reports to NCES to compare how long students can stay. '
+            'Schools that start earlier may also accept students in later grades. Confirm openings and eligibility with the school.</p>'
+            + "".join(panels) + "</div>")
+
+
 def render_schools(rows, context=None):
     """Render supplied NCES records in a crawlable list; caller groups by location."""
     if not rows:
@@ -226,7 +251,7 @@ def render_schools(rows, context=None):
         if row.get("phone"):
             contacts.append(escape(row["phone"]))
         if row.get("website"):
-            contacts.append(f'<a href="{escape(row["website"], quote=True)}">Website listed by NCES</a>')
+            contacts.append(f'<a href="{escape(row["website"], quote=True)}" aria-label="Website listed by NCES for {escape(row["name"])}">Website listed by NCES</a>')
         contact_line = "<p>" + " · ".join(contacts) + "</p>" if contacts else ""
         editorial = ""
         if note := row.get("editorial"):
@@ -236,9 +261,9 @@ def render_schools(rows, context=None):
                 f'{escape(note["source_label"])}</a></p>'
             )
         cards.append(
-            f'<li id="school-{escape(row["sector"].lower(), quote=True)}-{escape(row["id"], quote=True)}">'
-            f'<h3><a href="{profile}">{escape(row["name"])}</a></h3>'
-            f'<p>{escape(description)}</p><p>{escape(address)}</p>'
+            f'<li itemscope itemtype="https://schema.org/School" id="school-{escape(row["sector"].lower(), quote=True)}-{escape(row["id"], quote=True)}">'
+            f'<h3><a itemprop="sameAs" href="{profile}"><span itemprop="name">{escape(row["name"])}</span></a></h3>'
+            f'<p>{escape(description)}</p><p itemprop="address">{escape(address)}</p>'
             f'{contact_line}<small>NCES, {escape(row["year"])}</small>'
             f'{(context or {}).get((row["sector"], row["id"]), "")}{editorial}</li>'
         )
@@ -246,7 +271,7 @@ def render_schools(rows, context=None):
         '<section aria-label="School directory"><h2>Schools listed at local addresses</h2>'
         '<p>These addresses come from the National Center for Education Statistics. '
         'Check public school assignment with the district for your home address.</p>'
-        '<ul class="school-results">' + "".join(cards) + '</ul></section>'
+        + grade_shortlist(rows) + '<ul class="school-results">' + "".join(cards) + '</ul></section>'
     )
 
 
