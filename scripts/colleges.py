@@ -173,14 +173,22 @@ def college_schema(r):
         schema["sameAs"] = r["resources"]["website"]
     return metadata(schema)
 
-def render_profile(r):
+def render_profile(r, distinguish=False):
     name, city, state, code = (r[k] for k in ("name","city","state","stateCode"))
     address = ", ".join(x for x in (r["street"], city, (code+" "+r["zip"]).strip()) if x)
     state_url = "/colleges/"+r["stateSlug"]+"/"
     intro = f'{name} is in {city}, {state}.'
     if r["control"]:
         intro = f'{name} is a {r["control"]} institution in {city}, {state}.'
-    description = intro + " Find its reported address and official planning resources."
+    if r["size"] and r["street"]:
+        intro += f' The 2024–25 IPEDS directory lists {" ".join(r["street"].split())} and reports enrollment of {r["size"]} students.'
+    description = intro
+    title = f"{name} in {city}, {code}"
+    if distinguish:
+        location = " ".join((r["street"] or "").split()) or "IPEDS " + r["unitid"]
+        title = f"{name} | {location}, {city}, {code}"
+        description = f"The 2024–25 IPEDS record for {name} lists {address}. Confirm the teaching location before visiting."
+        intro = f"{name} has a separate federal directory record at {address} (IPEDS {r['unitid']})."
     body = f'<nav class="breadcrumb" aria-label="Breadcrumb">{link("/college.html","College")} / {link(state_url,state)} / {esc(name)}</nav><h1>{esc(name)}</h1><p class="advisor-lede">{esc(intro)}</p>'
     body += f'<section><h2>Where is {esc(name)}?</h2><p>The address listed in the 2024–25 federal directory is <strong>{esc(address)}</strong>.'
     if r["county"]:
@@ -195,7 +203,7 @@ def render_profile(r):
         body += f'<li>{link(url,LABELS[k])}</li>'
     body += f'<li>{link(r["source"],"NCES College Navigator profile")}</li></ul></section>'
     body += f'<p>Source: <a href="{DIRECTORY}">NCES IPEDS 2024–25 institutional directory</a>, institution {esc(r["unitid"])}. Confirm current programs and deadlines directly with the institution.</p>'
-    return page(name+" in "+city+", "+code,description,r["canonical"],body,college_schema(r))
+    return page(title,description,r["canonical"],body,college_schema(r))
 
 def legacy_profile(original, record):
     pattern = r"""<script\b[^>]*type=["']application/ld\+json["'][^>]*>(.*?)</script>"""
@@ -209,6 +217,26 @@ def legacy_profile(original, record):
         return match[0]
     return re.sub(pattern, verified, original, flags=re.I | re.S)
 
+def visit_questions(record):
+    items = []
+    resources = record["resources"]
+    if record["street"]:
+        street = esc(" ".join(record["street"].split()))
+        items.append(f"Will my first required classes meet at {street}? Ask for a sample weekly schedule with building names before testing the commute.")
+    if resources.get("calculator"):
+        calc = link(resources["calculator"], "net price calculator for "+record["name"])
+        items.append(f"Which costs will I pay outside the tuition bill? Use the {calc} and mark any housing, travel or supply estimates that differ from your plans.")
+    if resources.get("access"):
+        office = link(resources["access"], "accessibility services at "+record["name"])
+        items.append(f"How do I arrange a visit that follows my actual class route? Contact {office} with your planned buildings and the time between classes.")
+    if record["level"] == LEVEL["2"]:
+        items.append("If I plan to transfer, which classes count toward my intended major? Ask the receiving department to review course numbers before registration.")
+    if not items:
+        return ""
+    return ('<section class="wrap"><h2>What should I check before visiting '+esc(record["name"])+'?</h2><ul>'
+            + ''.join('<li>'+item+'</li>' for item in items)+'</ul></section>')
+
+
 def nearby_section(record, neighbors):
     peers = [r for r in neighbors if r["unitid"] != record["unitid"]]
     if not peers:
@@ -216,7 +244,7 @@ def nearby_section(record, neighbors):
     peers.sort(key=lambda r: (r["level"] != record["level"], r["control"] != record["control"], r["name"].casefold()))
     rows = []
     for peer in peers[:4]:
-        facts = ", ".join(x for x in (peer["control"],peer["level"]) if x)
+        facts = ", ".join(x for x in (peer["street"],peer["control"],peer["level"],("reported enrollment: "+peer["size"]) if peer["size"] else "") if x)
         rows.append("<li>"+link("/"+peer["path"].removesuffix("index.html"),peer["name"])+" · "+esc(facts)+"</li>")
     return '<section class="wrap"><h2>Other colleges listed in '+esc(record["city"])+'</h2><ul>'+''.join(rows)+'</ul></section>'
 
@@ -224,10 +252,20 @@ def directory_section(state, records):
     by_city = defaultdict(list)
     for r in records:
         by_city[r["city"]].append(r)
-    body = f'<section class="wrap" id="ipeds-institutions"><h2>Degree-granting institutions in {esc(state)} by city</h2><p>The 2024–25 NCES directory lists {len(records):,} degree-granting institutions open to the public in {esc(state)}.</p>'
+    top = sorted(by_city, key=lambda city: (-len(by_city[city]), city.casefold()))[:2]
+    highlights = " and ".join(f"{esc(city)} ({len(by_city[city])})" for city in top)
+    body = (f'<section class="wrap" id="ipeds-institutions"><h2>Degree-granting institutions in {esc(state)} by city</h2>'
+            f'<p>Start with {highlights} for the largest groups of college listings by mailing city in {esc(state)}. '
+            f'The 2024–25 NCES directory includes {len(records):,} degree-granting institutions open to the public across {len(by_city):,} mailing cities here. '
+            'Check the address for your program before comparing commute times.</p>')
     for city,group in by_city.items():
         body += '<h3>'+esc(city)+'</h3><ul>'
-        body += ''.join('<li>'+link("/"+r["path"].removesuffix("index.html"),r["name"])+'</li>' for r in group)
+        names = [r["name"].casefold() for r in group]
+        for r in group:
+            label = r["name"]
+            if names.count(label.casefold()) > 1:
+                label += " — " + (" ".join((r["street"] or "").split()) or "IPEDS "+r["unitid"])
+            body += '<li>'+link("/"+r["path"].removesuffix("index.html"),label)+'</li>'
         body += '</ul>'
     return body+'</section>'
 
@@ -237,6 +275,13 @@ def remove_medaille_recruitment_card(content):
         rf'<a\b(?=[^>]*\bclass="[^"]*\ball-college-card\b)(?=[^>]*\bhref="(?:\.\./|/)*{path}")[^>]*>.*?</a>',
         "", content, flags=re.S,
     )
+
+def restore_landmarks(markup):
+    if not re.search(r"<main\b", markup, re.I) and "</header>" in markup and "<footer" in markup:
+        markup = markup.replace("</header>", "</header><main>", 1).replace("<footer", "</main><footer", 1)
+    # Legacy hero cards sometimes skip straight from the page heading to h3.
+    return re.sub(r"(</h1>(?:(?!<h[1-6]\b).)*?)<h3>(.*?)</h3>", r"\1<h2>\2</h2>", markup, count=1, flags=re.S)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -267,7 +312,8 @@ def main():
             note = '<section class="wrap"><h2>Federal directory record</h2><p>The 2024–25 NCES institutional directory lists '+esc(r["name"])+' at '+esc(address)+'. '+link(r["source"],"View the College Navigator record")+'.</p></section>'
             output = re.sub(r"<footer\b",lambda m: note + m[0],output,count=1,flags=re.I)
         else:
-            output = render_profile(r)
+            peers = cities[(r["stateCode"],r["city"].casefold())]
+            output = render_profile(r, any(peer["unitid"] != r["unitid"] and peer["name"].casefold() == r["name"].casefold() for peer in peers))
         if r["unitid"] in editorial:
             note = editorial[r["unitid"]]
             if not all(isinstance(note.get(k),str) and note[k].strip()
@@ -281,10 +327,13 @@ def main():
             output, inserted = re.subn(r"<footer\b", lambda match: section + match[0], output, count=1, flags=re.I)
             if not inserted:
                 raise ValueError(f"No editorial placement found for {r['path']}")
+        if r["unitid"] not in editorial:
+            questions = visit_questions(r)
+            output = re.sub(r"</main>|<footer\b", lambda m: questions + m[0], output, count=1, flags=re.I)
         peers = nearby_section(r, cities[(r["stateCode"],r["city"].casefold())])
         if peers:
             output = re.sub(r"<footer\b", lambda m: peers + m[0], output, count=1, flags=re.I)
-        p.write_text(output,encoding="utf-8")
+        p.write_text(restore_landmarks(output),encoding="utf-8")
         groups[r["state"]].append(r)
     for state,group in groups.items():
         path = Path("colleges")/slug(state)/"index.html"
@@ -308,7 +357,13 @@ def main():
             nav = '<nav class="breadcrumb">'+link("/college.html","College")+' / '+esc(state)+'</nav>'
             output = page(title, f"Find degree-granting institutions in {state} by city, with verified institutional directory details.",
                           ORIGIN+"/colleges/"+slug(state)+"/",nav+"<h1>"+esc(title)+"</h1>"+section)
-        (args.out/path).write_text(output,encoding="utf-8")
+        directory = {"@context":"https://schema.org","@type":"CollectionPage","name":"Colleges in "+state,
+                     "url":ORIGIN+"/colleges/"+slug(state)+"/","about":{"@type":"State","name":state},
+                     "mainEntity":{"@type":"ItemList","numberOfItems":len(group),
+                     "itemListElement":[{"@type":"CollegeOrUniversity","name":r["name"],"url":r["canonical"]} for r in group]}}
+        markup = json.dumps(directory,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c")
+        output = output.replace("</head>",'<script type="application/ld+json">'+markup+'</script></head>',1)
+        (args.out/path).write_text(restore_landmarks(output),encoding="utf-8")
     # This legacy route predates the closure and still receives directory links.
     archived = MEDAILLE_ARCHIVE
     if (args.root/archived).exists():
@@ -316,7 +371,11 @@ def main():
         description = "Medaille University in Buffalo closed on August 31, 2023. Find state guidance for former students."
         article = "<h1>"+title+"</h1><p>"+description+"</p><p>"+link(MEDAILLE_CLOSURE_SOURCE,"New York State guidance on transcripts and financial aid")+"</p><p>"+link("/colleges/new-york/","Explore other New York colleges")+"</p>"
         (args.out/archived).parent.mkdir(parents=True,exist_ok=True)
-        (args.out/archived).write_text(page(title,description,ORIGIN+"/"+str(archived.parent)+"/",article),encoding="utf-8")
+        canonical = ORIGIN+"/"+str(archived.parent)+"/"
+        info = {"@context":"https://schema.org","@type":"WebPage","name":title,"description":description,
+                "url":canonical,"citation":MEDAILLE_CLOSURE_SOURCE}
+        markup = '<script type="application/ld+json">'+json.dumps(info)+'</script>'
+        (args.out/archived).write_text(page(title,description,canonical,article,markup),encoding="utf-8")
     dest = args.out/"content/college_inventory_nationwide.json"
     dest.parent.mkdir(parents=True,exist_ok=True)
     dest.write_text(json.dumps(records,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
