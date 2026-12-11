@@ -18,7 +18,7 @@ import re
 import tempfile
 import time
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
 from k12_characteristics import enrich, read_bytes
@@ -190,6 +190,27 @@ def school_facts(row):
     return " · ".join(details)
 
 
+def attach_school_notes(schools, path):
+    """Match sourced editorial to the same federal IDs used for the page anchors."""
+    if not path.is_file():
+        return
+    notes = json.loads(path.read_text(encoding="utf-8"))
+    for school in schools:
+        key = f'{school["sector"].lower()}-{school["id"]}'
+        if key not in notes:
+            continue
+        note = notes.pop(key)
+        for field in ("heading", "text", "source_url", "source_label"):
+            if not isinstance(note.get(field), str) or not note[field].strip():
+                raise ValueError(f"Missing {field} for {key}")
+        source = urlsplit(note["source_url"])
+        if source.scheme != "https" or not source.hostname or source.username or source.password:
+            raise ValueError(f"Invalid editorial source for {key}")
+        school["editorial"] = note
+    if notes:
+        raise ValueError(f"Unknown school editorial IDs: {sorted(notes)}")
+
+
 def render_schools(rows):
     """Render supplied NCES records in a crawlable list; caller groups by location."""
     if not rows:
@@ -207,11 +228,18 @@ def render_schools(rows):
         if row.get("website"):
             contacts.append(f'<a href="{escape(row["website"], quote=True)}">Website listed by NCES</a>')
         contact_line = "<p>" + " · ".join(contacts) + "</p>" if contacts else ""
+        editorial = ""
+        if note := row.get("editorial"):
+            editorial = (
+                f'<h4>{escape(note["heading"])}</h4><p>{escape(note["text"])}</p>'
+                f'<p><a href="{escape(note["source_url"], quote=True)}">'
+                f'{escape(note["source_label"])}</a></p>'
+            )
         cards.append(
             f'<li id="school-{escape(row["sector"].lower(), quote=True)}-{escape(row["id"], quote=True)}">'
             f'<h3><a href="{profile}">{escape(row["name"])}</a></h3>'
             f'<p>{escape(description)}</p><p>{escape(address)}</p>'
-            f'{contact_line}<small>NCES, {escape(row["year"])}</small></li>'
+            f'{contact_line}<small>NCES, {escape(row["year"])}</small>{editorial}</li>'
         )
     return (
         '<section aria-label="School directory"><h2>Schools listed at local addresses</h2>'

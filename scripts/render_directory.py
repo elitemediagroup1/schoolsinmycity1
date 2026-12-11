@@ -1,7 +1,7 @@
 """Render the nationwide directory against the existing static site's templates."""
 import argparse
 from collections import Counter, defaultdict
-from k12_directory import render_schools
+from k12_directory import attach_school_notes, render_schools
 from cities_support import support_copy
 from html import escape
 import hashlib
@@ -25,10 +25,48 @@ CATEGORIES = {
 SECTIONS = {"k12": "K–12 schools", "colleges": "Colleges", "services": "Student services"}
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+CITY_EDITORIAL_BATCHES = ('capital', 'west', 'midwest', 'south', 'northeast')
 
 
 def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def load_city_notes(content_dir, states):
+    """Key approved city copy to existing routes, checking all batches before rendering."""
+    routes = {f"{city['state_slug']}/{city['slug']}" for places in states.values() for city in places}
+    notes, origins = {}, {}
+    for batch in CITY_EDITORIAL_BATCHES:
+        path = content_dir / f'{batch}-local.json'
+        if not path.exists():
+            continue
+
+        def unique_keys(pairs):
+            fields = {}
+            for field, value in pairs:
+                if field in fields:
+                    raise ValueError(f"{path.name}: duplicate JSON key {field!r}")
+                fields[field] = value
+            return fields
+
+        entries = json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique_keys)
+        if not isinstance(entries, dict):
+            raise ValueError(f"{path.name}: expected an object keyed by state/city")
+        for route, entry in entries.items():
+            if route not in routes:
+                raise ValueError(f"{path.name}: unknown city route {route!r}")
+            if route in notes:
+                raise ValueError(f"{path.name}: city {route!r} also appears in {origins[route]}")
+            if not isinstance(entry, dict):
+                raise ValueError(f"{path.name}: expected a city note for {route!r}")
+            for field in ('heading', 'text', 'source_label', 'source_url'):
+                if not isinstance(entry.get(field), str) or not entry[field].strip():
+                    raise ValueError(f"{path.name}: missing {field} for {route!r}")
+            url = urlsplit(entry['source_url'])
+            if url.scheme not in ('http', 'https') or not url.hostname or url.username or url.password:
+                raise ValueError(f"{path.name}: invalid source_url for {route!r}")
+            notes[route], origins[route] = entry, path.name
+    return notes
 
 
 def ascii_words(value):
@@ -433,10 +471,10 @@ def extend_college_search(html, colleges):
 def render(args):
     writer = Directory(args.root, args.output)
     cities, schools, colleges = (read_json(path) for path in (args.cities, args.schools, args.colleges))
+    attach_school_notes(schools, args.root / 'content/school-local.json')
     notes = read_json(args.root / 'content/state-local.json')
-    capital_file = args.root / 'content/capital-local.json'
-    capitals = read_json(capital_file) if capital_file.is_file() else {}
     states, grouped, unmatched = make_localities(cities, schools, colleges)
+    city_notes = load_city_notes(args.root / 'content', states)
     state_links = []
     for code, places in sorted(states.items()):
         state_slug = places[0]['state_slug']
@@ -473,7 +511,7 @@ def render(args):
         nearby_colleges = nearby_options(places, grouped['colleges'])
         for city in places:
             local_page(writer, city, grouped['schools'][city_route(city)], grouped['colleges'][city_route(city)], name,
-                       capitals.get(state_slug+'/'+city['slug']), nearby_schools.get(city['slug'], []),
+                       city_notes.get(state_slug+'/'+city['slug']), nearby_schools.get(city['slug'], []),
                        nearby_colleges.get(city['slug'], []))
     writer.write('/states/', 'Explore schools by state',
                  'Choose a state to find local K–12 schools, colleges and student services.',
