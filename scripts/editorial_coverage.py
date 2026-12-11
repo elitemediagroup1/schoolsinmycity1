@@ -15,6 +15,7 @@ import re
 from urllib.parse import urlsplit
 
 from cities import SOURCE as CENSUS_DOWNLOAD
+from colleges import MEDAILLE_ARCHIVE, MEDAILLE_CLOSURE_DATE, MEDAILLE_CLOSURE_SOURCE
 from k12_directory import attach_school_notes
 from render_directory import CITY_EDITORIAL_BATCHES, city_route, load_city_notes, make_localities, read_json
 from verify_directory import check_note, read_page
@@ -275,8 +276,11 @@ def collect(root, site, cities, schools, colleges, checked, output):
         for path in sorted(legacy.keys()-{r['path'] for r in colleges}):
             row=legacy[path]
             flags['legacy_college_routes_outside_ipeds_scope']+=1
+            status = {'status': 'outside_current_ipeds_import'}
+            if path == MEDAILLE_ARCHIVE.as_posix():
+                status = {'status': 'closed', 'closure_date': MEDAILLE_CLOSURE_DATE, 'source_url': MEDAILLE_CLOSURE_SOURCE}
             write_line(files['legacy'],{'name':row['name'],'state':row['state'],'route':'/'+path.removesuffix('index.html'),
-                       'status':'outside_current_ipeds_import','present_in_site':(site/path).is_file()})
+                       'present_in_site':(site/path).is_file(), **status})
     def counts(values):
         covered=values['individualized_editorial']
         remaining=values['awaiting_individualized_editorial']

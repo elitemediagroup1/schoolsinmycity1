@@ -3,6 +3,7 @@ import argparse
 from collections import Counter, defaultdict
 from k12_directory import attach_school_notes, render_schools
 from cities_support import support_copy
+from colleges import remove_medaille_recruitment_card
 from school_context import build_school_context
 from html import escape
 import hashlib
@@ -458,6 +459,7 @@ def write_school_finder_data(output, places, grouped, unmatched):
 
 
 def extend_college_search(html, colleges):
+    html = remove_medaille_recruitment_card(html)
     grid = re.search(r'<div\b[^>]*\bid="allCollegeGrid"[^>]*>',html)
     if not grid:
         raise ValueError('Cannot locate the existing college search result grid')

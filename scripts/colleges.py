@@ -17,6 +17,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ORIGIN = "https://schoolsinmycity.com"
+MEDAILLE_ARCHIVE = Path("colleges/new-york/medaille-university/index.html")
+MEDAILLE_CLOSURE_DATE = "2023-08-31"
+MEDAILLE_CLOSURE_SOURCE = "https://www.nysed.gov/college-university-evaluation/medaille-university-closure-information"
 DIRECTORY = "https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?gotoReportId=7&amp;year=2024"
 STATES = dict(line.split(":", 1) for line in (
     "AL:Alabama|AK:Alaska|AZ:Arizona|AR:Arkansas|CA:California|CO:Colorado|CT:Connecticut|DE:Delaware|FL:Florida|GA:Georgia|HI:Hawaii|ID:Idaho|IL:Illinois|IN:Indiana|IA:Iowa|KS:Kansas|KY:Kentucky|LA:Louisiana|ME:Maine|MD:Maryland|MA:Massachusetts|MI:Michigan|MN:Minnesota|MS:Mississippi|MO:Missouri|MT:Montana|NE:Nebraska|NV:Nevada|NH:New Hampshire|NJ:New Jersey|NM:New Mexico|NY:New York|NC:North Carolina|ND:North Dakota|OH:Ohio|OK:Oklahoma|OR:Oregon|PA:Pennsylvania|RI:Rhode Island|SC:South Carolina|SD:South Dakota|TN:Tennessee|TX:Texas|UT:Utah|VT:Vermont|VA:Virginia|WA:Washington|WV:West Virginia|WI:Wisconsin|WY:Wyoming"
@@ -228,6 +231,13 @@ def directory_section(state, records):
         body += '</ul>'
     return body+'</section>'
 
+def remove_medaille_recruitment_card(content):
+    path = re.escape(MEDAILLE_ARCHIVE.as_posix())
+    return re.sub(
+        rf'<a\b(?=[^>]*\bclass="[^"]*\ball-college-card\b)(?=[^>]*\bhref="(?:\.\./|/)*{path}")[^>]*>.*?</a>',
+        "", content, flags=re.S,
+    )
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive",type=Path,required=True)
@@ -282,6 +292,11 @@ def main():
         section = directory_section(state,group)
         if source.exists():
             original = source.read_text(encoding="utf-8")
+            if state == "New York" and (args.root/MEDAILLE_ARCHIVE).is_file():
+                original = remove_medaille_recruitment_card(original)
+                archive_url = "/" + MEDAILLE_ARCHIVE.as_posix().removesuffix("index.html")
+                section += ('<section class="wrap"><h2>Closed college records</h2><p>'
+                            + link(archive_url,"Medaille University closure and transcript information") + '</p></section>')
             if 'id="ipeds-institutions"' in original:
                 raise ValueError("Use clean source site for directory rebuild")
             end = re.search(r"<footer\b|</body>",original,re.I)
@@ -295,12 +310,11 @@ def main():
                           ORIGIN+"/colleges/"+slug(state)+"/",nav+"<h1>"+esc(title)+"</h1>"+section)
         (args.out/path).write_text(output,encoding="utf-8")
     # This legacy route predates the closure and still receives directory links.
-    archived = Path("colleges/new-york/medaille-university/index.html")
+    archived = MEDAILLE_ARCHIVE
     if (args.root/archived).exists():
         title = "Medaille University closure information"
         description = "Medaille University in Buffalo closed on August 31, 2023. Find state guidance for former students."
-        closure = "https://www.nysed.gov/college-university-evaluation/medaille-university-closure-information"
-        article = "<h1>"+title+"</h1><p>"+description+"</p><p>"+link(closure,"New York State guidance on records, transfers and financial aid")+"</p><p>"+link("/colleges/new-york/","Explore other New York colleges")+"</p>"
+        article = "<h1>"+title+"</h1><p>"+description+"</p><p>"+link(MEDAILLE_CLOSURE_SOURCE,"New York State guidance on transcripts and financial aid")+"</p><p>"+link("/colleges/new-york/","Explore other New York colleges")+"</p>"
         (args.out/archived).parent.mkdir(parents=True,exist_ok=True)
         (args.out/archived).write_text(page(title,description,ORIGIN+"/"+str(archived.parent)+"/",article),encoding="utf-8")
     dest = args.out/"content/college_inventory_nationwide.json"
