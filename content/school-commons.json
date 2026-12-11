@@ -89,7 +89,7 @@
       "status": "approved",
       "attribution": "Eric Gibbons, Art Ed Guru. Gibbons credits artist Michael Paulus as his inspiration.",
       "related": [
-        "acrylic-portrait-from-a-reference"
+        "cartoon-still-life-shading"
       ],
       "related_routes": [
         "/states/new-york/cities/new-york-city/services/after-school-enrichment/"
@@ -184,57 +184,13 @@
       "status": "approved",
       "attribution": "Eric Gibbons, Art Ed Guru.",
       "related": [
-        "first-painting-artist-growth"
+        "cube-tessellation-art"
       ],
       "related_routes": [
         "/states/new-york/services/"
       ],
       "topic": "Paper art",
       "illustration": "folded-pages"
-    },
-    {
-      "slug": "acrylic-portrait-from-a-reference",
-      "kind": "observation",
-      "title": "Paint an expressive acrylic portrait",
-      "topic": "Portraits",
-      "creator": "Hope Holcer",
-      "status": "approved",
-      "source_url": "https://www.tiktok.com/@madewith_hope/video/6930009821794159877",
-      "answer": "Hope works from a photograph of someone mid-laugh. The closed eyes and open mouth give you two shapes to look for before you worry about getting a whole face right.",
-      "materials": [
-        "Acrylic paint",
-        "Photo reference"
-      ],
-      "takeaways": [
-        "Cover the lower half of the reference photo. Can you still tell the person is laughing? Try the same question with just the mouth visible."
-      ],
-      "related": [
-        "cartoon-skeleton-drawing"
-      ],
-      "related_routes": [],
-      "media": [
-        {
-          "type": "embed",
-          "provider": "tiktok",
-          "asset_id": "6930009821794159877",
-          "url": "https://www.tiktok.com/@madewith_hope/video/6930009821794159877",
-          "title": "Paint one of my favorite tiktok creators with me",
-          "credit": "Hope Holcer · @madewith_hope",
-          "rights": {
-            "use": "website-embed",
-            "status": "approved",
-            "asset_id": "6930009821794159877",
-            "provider": "tiktok",
-            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
-          }
-        }
-      ],
-      "rights": {
-        "use": "activity-text",
-        "status": "approved",
-        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
-      },
-      "illustration": "grid-study"
     },
     {
       "slug": "cube-tessellation-art",
@@ -285,47 +241,6 @@
       ],
       "topic": "Pattern",
       "illustration": "cube-field"
-    },
-    {
-      "slug": "first-painting-artist-growth",
-      "kind": "observation",
-      "title": "What can your first painting teach you?",
-      "topic": "Sketchbook",
-      "creator": "Hope Holcer",
-      "status": "approved",
-      "source_url": "https://www.tiktok.com/@madewith_hope/video/6949178195224612101",
-      "answer": "Hope puts an early painting of flowers in a vase next to later work. Comparing two pieces gives you something specific to talk about, even when “I got better” is all that comes to mind.",
-      "materials": [],
-      "takeaways": [
-        "Set an older drawing of yours beside a recent one. Point out a color, shape or subject you still love, then find one choice you would make differently today."
-      ],
-      "related": [
-        "fold-a-nine-panel-story"
-      ],
-      "related_routes": [],
-      "media": [
-        {
-          "type": "embed",
-          "provider": "tiktok",
-          "asset_id": "6949178195224612101",
-          "url": "https://www.tiktok.com/@madewith_hope/video/6949178195224612101",
-          "title": "Now vs then",
-          "credit": "Hope Holcer · @madewith_hope",
-          "rights": {
-            "use": "website-embed",
-            "status": "approved",
-            "asset_id": "6949178195224612101",
-            "provider": "tiktok",
-            "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
-          }
-        }
-      ],
-      "rights": {
-        "use": "activity-text",
-        "status": "approved",
-        "reference": "EMG approval for selected public posts and original editorial notes, 2026-12-11"
-      },
-      "illustration": "botanical-study"
     },
     {
       "slug": "cartoon-still-life-shading",

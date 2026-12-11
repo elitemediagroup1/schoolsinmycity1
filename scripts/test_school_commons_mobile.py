@@ -337,8 +337,6 @@ def run(private_preview, chrome, source):
 PILOT_SOURCES = {
     "watercolor-resist-summer-camp": ("tiktok", "7112590859752770858", ""),
     "fourth-grade-clay-pots": ("tiktok", "7085864978716085546", ""),
-    "acrylic-portrait-from-a-reference": ("tiktok", "6930009821794159877", ""),
-    "first-painting-artist-growth": ("tiktok", "6949178195224612101", ""),
     "cartoon-skeleton-drawing": ("youtube", "TtbAC6B6QD0", "cartoon-skeletons"),
     "fold-a-nine-panel-story": ("youtube", "RTpMIhW7ZUE", "a-story-unfolds"),
     "cube-tessellation-art": ("youtube", "0UamHlcQ0bI", "3d-tessellations"),
