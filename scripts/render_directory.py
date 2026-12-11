@@ -11,6 +11,7 @@ import json
 import math
 from pathlib import Path
 import re
+from textwrap import shorten
 import unicodedata
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
@@ -245,7 +246,7 @@ class Directory:
                 {'@type':'BreadcrumbList','itemListElement':elements}]}
             schema_json = json.dumps(schema, ensure_ascii=False).replace('<', r'\u003c')
             e_title, e_answer = escape(page_title), escape(answer)
-            description = escape(re.split(r'(?<=[.!?])\s+(?=[A-Z])', answer, maxsplit=1)[0]) if len(answer) > 200 else e_answer
+            description = escape(shorten(answer, width=200, placeholder="…"))
             content = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e_title}</title><meta name="description" content="{description}"><link rel="canonical" href="{canonical}">
