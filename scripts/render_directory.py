@@ -60,12 +60,24 @@ def load_city_notes(content_dir, states):
                 raise ValueError(f"{path.name}: city {route!r} also appears in {origins[route]}")
             if not isinstance(entry, dict):
                 raise ValueError(f"{path.name}: expected a city note for {route!r}")
-            for field in ('heading', 'text', 'source_label', 'source_url'):
-                if not isinstance(entry.get(field), str) or not entry[field].strip():
-                    raise ValueError(f"{path.name}: missing {field} for {route!r}")
-            url = urlsplit(entry['source_url'])
-            if url.scheme not in ('http', 'https') or not url.hostname or url.username or url.password:
-                raise ValueError(f"{path.name}: invalid source_url for {route!r}")
+            additional = entry.get('additional_answers', [])
+            if not isinstance(additional, list):
+                raise ValueError(f"{path.name}: expected a list of additional answers for {route!r}")
+            headings = set()
+            for answer in [entry, *additional]:
+                fields = ('heading', 'text', 'source_label', 'source_url')
+                if not isinstance(answer, dict) or any(
+                    not isinstance(answer.get(field), str) or not answer[field].strip()
+                    for field in fields
+                ):
+                    raise ValueError(f"{path.name}: incomplete city answer for {route!r}")
+                url = urlsplit(answer['source_url'])
+                if url.scheme not in ('http', 'https') or not url.hostname or url.username or url.password:
+                    raise ValueError(f"{path.name}: invalid source_url for {route!r}")
+                heading = ' '.join(answer['heading'].split()).casefold()
+                if heading in headings:
+                    raise ValueError(f"{path.name}: repeated city question for {route!r}")
+                headings.add(heading)
             notes[route], origins[route] = entry, path.name
     return notes
 
@@ -376,8 +388,10 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
         geography = section('How to read these addresses',
                             '<p>' + escape(city['name']) + ' is the locality recorded in the school or college mailing address. Ask the district which campus serves your street.</p>')
     school_answer = school_opening(city, schools, nearby_schools)
+    answers = [editorial, *editorial.get('additional_answers', [])] if editorial else []
     writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
-                 [local_note(editorial), school_list(schools, school_context), nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial))
+                 [*(local_note(answer) for answer in answers), school_list(schools, school_context),
+                  nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial))
     if colleges:
         campuses = sorted(colleges, key=lambda row: row['name'].casefold())
         first = campuses[0]

@@ -27,7 +27,15 @@
     "heading": "What if a Sacramento specialty program is at a different high school?",
     "text": "For a Sacramento City Unified address, use School Finder to identify the attendance school first. The district lists a separate high school specialty program process along with open enrollment and permit requests. Ask the program which route applies before submitting paperwork to the neighborhood school.",
     "source_label": "Sacramento City Unified School Finder",
-    "source_url": "https://www.scusd.edu/enroll/find-your-school"
+    "source_url": "https://www.scusd.edu/enroll/find-your-school",
+    "additional_answers": [
+      {
+        "heading": "Does Sacramento City Unified open applications for high school specialty programs at the same time as K–8 open enrollment?",
+        "text": "They had different windows for the 2027–28 school year. The high school specialty application opened in October 2026, while K–8 open enrollment and the transitional kindergarten lottery open in January 2027. Use the district’s enrollment calendar for your application year so you can plan around the right deadline.",
+        "source_label": "Sacramento City Unified enrollment calendar",
+        "source_url": "https://www.scusd.edu/enroll"
+      }
+    ]
   },
   "colorado/denver": {
     "heading": "Why does Denver’s School Finder return several schools for my address?",
@@ -165,7 +173,15 @@
     "heading": "Can I check my Carson City school zone before gathering documents?",
     "text": "Yes. Carson City School District includes its School Zone Locator and new-student document information on the same registration page. Run your address first, then use the district’s checklist to prepare the copies the school will need.",
     "source_label": "Carson City School District registration",
-    "source_url": "https://www.carsoncityschools.com/families-and-students/student-registration"
+    "source_url": "https://www.carsoncityschools.com/families-and-students/student-registration",
+    "additional_answers": [
+      {
+        "heading": "Do I start Carson City district pre-K enrollment in Infinite Campus?",
+        "text": "Start with the district’s pre-K application and document checklist. For 2026–27, Carson City School District asked families to submit documents for an eligibility review before registering in Infinite Campus. The pre-K office on West Musser Street is the point of contact for application questions.",
+        "source_label": "Carson City School District pre-K registration",
+        "source_url": "https://www.carsoncityschools.com/programs-services/pre-k"
+      }
+    ]
   },
   "new-hampshire/concord": {
     "heading": "How do I check whether my Concord address is in SAU 8?",

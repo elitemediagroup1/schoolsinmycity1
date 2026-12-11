@@ -108,6 +108,7 @@ def city_coverage(root, site, states):
             batches[group] = len(rows)
             for key, row in rows.items():
                 notes[key].append(citation(row, filename))
+                notes[key].extend(citation(answer, filename) for answer in row.get('additional_answers', []))
     pilot, unverified = pilot_notes(root)
     for key, entry in pilot.items():
         notes[key].append(entry)

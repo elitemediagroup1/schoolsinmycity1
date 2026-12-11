@@ -174,6 +174,8 @@ def verify(site, cities, schools, colleges):
             note = city_notes.get(f"{parts[1]}/{parts[3]}")
             if note:
                 check_note(page, route, note)
+                for answer in note.get("additional_answers", []):
+                    check_note(page, route, answer)
         for school_id in page.school_ids & school_notes.keys():
             check_note(page, route, school_notes[school_id])
             checked_school_notes.add(school_id)
