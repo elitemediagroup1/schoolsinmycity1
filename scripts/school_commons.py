@@ -189,6 +189,16 @@ def art(row, depth, preview):
             '<span class="art-caption">School Commons illustration</span>')
 
 
+DISCUSSION = {
+    "watercolor-resist-summer-camp": "Ask students to predict what will happen to a pastel line under a wash. Paint across two small squares, one with pastel and one without. Which marks are easiest to see after the paper dries?",
+    "cartoon-skeleton-drawing": "Have partners point to one joint in each drawing. Ask them to sketch the same character waving. Which bones moved together and which stayed still?",
+    "fourth-grade-clay-pots": "Invite one student to describe a pot without naming its color or pointing. Can a partner find it from the description of the rim, sides and base alone?",
+    "fold-a-nine-panel-story": "Pause after the third reveal and ask readers what they expect next. Let the artist move one clue to a different panel. How did that change the prediction?",
+    "cube-tessellation-art": "Give partners a flat cube net. Ask them to mark two edges they think will meet, then fold to test. Where would they move a shape to carry the pattern around the corner?",
+    "cartoon-still-life-shading": "Keep the paper model still and move the light. Ask students to mark the edge of the shadow twice. Which lines belong to the drawing on the paper, and which changed with the light?",
+}
+
+
 def article(row, records, preview):
     href = (lambda slug: "../" + slug + "/index.html") if preview else (lambda slug: "/" + ROOT + slug + "/")
     provider = urlsplit(row["source_url"]).hostname or ""
@@ -211,6 +221,8 @@ def article(row, records, preview):
     else:
         parts.append('<div class="activity-hero"><div>'+answer+'</div><figure>'+art(row,"../",preview)+'</figure></div>')
     directions = []
+    if prompt := DISCUSSION.get(row["slug"]):
+        directions.append('<section><h2>Classroom discussion</h2><p>'+escape(prompt)+'</p></section>')
     if row.get("materials"):
         directions.append('<section class="materials"><h2>Materials</h2>'+items("ul",map(escape,row["materials"]))+'</section>')
     if row.get("steps"):
@@ -230,7 +242,7 @@ def article(row, records, preview):
     return ''.join(parts)
 
 
-def layout(title, description, body, slug, preview):
+def layout(title, description, body, slug, preview, records):
     depth = "../" if slug else ""
     home = depth + "index.html" if preview else "/" + ROOT
     canon = BASE + "/" + ROOT + (slug + "/" if slug else "")
@@ -247,6 +259,19 @@ def layout(title, description, body, slug, preview):
                '<nav id="site-nav" aria-label="Main navigation">' + ''.join(anchor(link, name) for link, name in
                [("/k12.html","K–12"),("/college.html","College"),("/services.html","Services"),("/states/","States"),("/guides.html","Guides"),(home,"School Commons"),("/blueprint.html","My Student Blueprint")]) + '</nav></div></header>')
         footer = '<footer><div class="wrap">' + anchor("/editorial-standards.html","Editorial standards") + ' · ' + anchor("/contact.html","Contact") + '</div></footer>'
+    if not preview:
+        hub = BASE + "/" + ROOT
+        schema = {"@context":"https://schema.org", "@type":"LearningResource" if slug else "CollectionPage",
+                  "name":title, "description":description, "url":canon, "inLanguage":"en-US"}
+        if slug:
+            source = records[slug]
+            schema.update({"isPartOf":{"@type":"CollectionPage","url":hub,"name":"The School Commons"},
+                           "isBasedOn":{"@type":"CreativeWork","url":source["source_url"],
+                                        "creator":{"@type":"Person","name":source["creator"]}}})
+        else:
+            schema["hasPart"] = [{"@type":"LearningResource","name":item["title"],"url":hub+key+"/"}
+                                 for key,item in records.items()]
+        discovery += '<script type="application/ld+json">'+json.dumps(schema).replace("<",r"\u003c")+'</script>'
     breadcrumb = '<nav aria-label="Breadcrumb">' + anchor(home, "The School Commons") + '</nav>' if slug else ''
     sheet = '<link rel="stylesheet" href="'+(depth+'commons.css' if preview else '/assets/commons/commons.css')+'">'
     heading = ('<div class="activity-head"><h1>'+escape(title)+'</h1></div>' if slug else
@@ -291,9 +316,9 @@ def render_pages(folder, records, preview):
                          escape(row["creator"])+'</span></a></li>')
         target = folder / slug / "index.html"
         target.parent.mkdir(exist_ok=True)
-        target.write_text(layout(row["title"], row["answer"], article(row, records, preview), slug, preview), encoding="utf-8")
+        target.write_text(layout(row["title"], row["answer"], article(row, records, preview), slug, preview, records), encoding="utf-8")
     body = featured + ('<ul class="gallery">'+''.join(links)+'</ul>' if links else '')
-    (folder / "index.html").write_text(layout("The School Commons", INTRO, body, "", preview), encoding="utf-8")
+    (folder / "index.html").write_text(layout("The School Commons", INTRO, body, "", preview, records), encoding="utf-8")
 
 
 def path_for(route):
