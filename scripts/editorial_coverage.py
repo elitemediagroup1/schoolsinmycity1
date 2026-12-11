@@ -301,7 +301,11 @@ def collect(root, site, cities, schools, colleges, checked, output):
             city_id,geo=placements['colleges'][ident]
             existing=path in legacy
             college_source=url(row.get('source'))
-            institution_url=url((row.get('resources') or {}).get('website'))
+            resources = row.get('resources') or {}
+            institution_url = url(resources.get('website'))
+            # These are IPEDS-reported research leads. Coverage still requires an authored, cited answer.
+            research_links = {topic: candidate for topic in ('admissions', 'aid', 'calculator', 'access')
+                              if (candidate := url(resources.get(topic))) and candidate != institution_url}
             note=college_notes.get(ident)
             review=college_reviews.get(ident)
             if existing:
@@ -319,7 +323,7 @@ def collect(root, site, cities, schools, colleges, checked, output):
                 'city_id':city_id,'address_locality':row.get('city') or None,'geography':geo,
                 'existing_content':'legacy_institution_profile' if existing else 'ipeds_directory_profile',
                 'source_vintage':row.get('vintage') or None,'directory_source_url':college_source,
-                'institution_website_candidate':institution_url,
+                'institution_website_candidate':institution_url, 'reported_topic_links':research_links,
             },[citation(note,'content/college-local.json')] if note else [],review)
             if existing:
                 flags[{'individualized_editorial':'legacy_colleges_with_new_sourced_note',

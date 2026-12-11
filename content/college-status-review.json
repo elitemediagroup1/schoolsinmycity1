@@ -74,6 +74,14 @@
       "https://www.dtcc.edu/media/dtcc-website/content-assets/documents/delawaretechorgchart.pdf#page=1"
     ]
   },
+  "139621": {
+    "name": "East Georgia State College",
+    "status": "merged",
+    "reason": "Georgia Southern University confirms the two institutions consolidated into one university effective January 1, 2026. The Swainsboro campus continues under Georgia Southern.",
+    "source_urls": [
+      "https://www.georgiasouthern.edu/consolidation"
+    ]
+  },
   "160533": {
     "name": "Southern University-Board and System",
     "status": "system_administrative_office",

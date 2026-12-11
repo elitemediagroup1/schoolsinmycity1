@@ -205,6 +205,21 @@ def state_name(slug):
     return ' '.join(part.capitalize() for part in slug.split('-'))
 
 
+def append_to_main(markup, addition):
+    """Place directory content and the existing page heading inside one main landmark."""
+    # Older templates label one grid column as main, leaving the h1 and sources outside.
+    markup = re.sub(r'(<div class="(?:wrap advocate-layout|k12-search-layout)">)<main>(.*?)</main>',
+                    r'\1<div class="directory-copy">\2</div>', markup, flags=re.S)
+    if '</main>' in markup:
+        return markup.replace('</main>', addition + '</main>', 1)
+    start = markup.index('</header>') + len('</header>')
+    end = markup.find('<button aria-label="Ask Rori"', start)
+    if end < 0:
+        end = markup.index('<footer', start)
+    return (markup[:start] + '<main class="directory-page-main">' + markup[start:end]
+            + addition + '</main>' + markup[end:])
+
+
 class Directory:
     def __init__(self, root, output):
         self.root, self.output = root, output
@@ -232,11 +247,7 @@ class Directory:
             # Replace the import-ready dummy school search when real records exist.
             if 'class="school-results"' in body:
                 content = re.sub(r'<aside class="k12-search-card" data-school-directory=""[^>]*>.*?</aside>', '', content, flags=re.S)
-            needle = '<button aria-label="Ask Rori"'
-            at = content.find(needle)
-            if at < 0:
-                at = content.index('<footer')
-            content = content[:at] + body + content[at:]
+            content = append_to_main(content, body)
             indexed = not re.search(r'<meta\b[^>]*noindex[^>]*>', content, re.I)
         else:
             meta = 'index,follow' if indexed else 'noindex,follow'
@@ -401,25 +412,36 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
     writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
                  [*(local_note(answer) for answer in answers), school_list(schools, school_context),
                   nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial))
+    ipeds_url = 'https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?gotoReportId=7&year=2024'
+    ipeds_source = link(ipeds_url, 'NCES IPEDS 2024–25 directory information (HD2024)')
     if current_colleges:
         campuses = sorted(current_colleges, key=lambda row: row['name'].casefold())
         first = campuses[0]
         control = first.get('control')
         level = first.get('level')
         street = first.get('street')
-        college_answer = f"{first['name']} lists {fact_name(street)} as its address in {label}." if street else f"{first['name']} lists a campus address in {label}."
+        college_answer = f"IPEDS lists {first['name']} at {fact_name(street)} in {label} for 2024–25." if street else f"IPEDS lists {first['name']} under {label} in its 2024–25 directory."
         if control and level:
             college_answer += f" IPEDS describes it as {control}, with an institutional level of {level}."
         if len(campuses) > 1:
             college_answer += f" The city has {len(campuses)} college listings, including {campuses[1]['name']}. Check the teaching location for your intended program before planning a visit."
         elif nearby_colleges:
             college_answer += f" If you can commute beyond {city['name']}, compare the listings in {nearby_colleges[0]['name']} too."
+        evidence = f'These addresses come from the {ipeds_source}. Confirm where your intended program meets before planning a visit.'
+        unitid = str(first.get('unitid') or '')
+        if len(colleges) == 1 and re.fullmatch(r'[0-9]+', unitid):
+            navigator = link('https://nces.ed.gov/collegenavigator/?id=' + unitid, first['name'] + ' in NCES College Navigator')
+            evidence = f'For the institution record, see {navigator}. The address here comes from the {ipeds_source}. Confirm where your intended program meets before planning a visit.'
     elif colleges:
         college_answer = f'The federal directory lists institutions at {label} addresses with subsequent status updates. Their profiles explain the changes and link to official sources.'
+        evidence = f'The historical addresses come from the {ipeds_source}. Follow the college profile links for verified operating-status updates.'
     else:
-        college_answer = f'The federal college inventory has no campus address matched to {label}. Browse the {state_label} directory to find other campuses.'
+        college_answer = f'The federal college inventory has no address matched to {label}. Browse the {state_label} directory to find other locations.'
+        evidence = f'The site matches institutions by their reported address in the {ipeds_source}. A college can teach classes at locations beyond its listed address.'
+    college_source = section('Where do the college addresses come from?', '<p>' + evidence + '</p>')
     writer.write(route+'colleges/', f'Colleges in {label}', college_answer,
-                 [college_list(colleges), section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])), nearby_section(nearby_colleges,'colleges',city['name']), geography, related], crumbs, bool(colleges))
+                 [college_list(colleges), college_source, section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])),
+                  nearby_section(nearby_colleges,'colleges',city['name']), geography, related], crumbs, bool(colleges))
     category_links = links((route + 'services/' + slug + '/', name) for slug, (name, _) in CATEGORIES.items())
     service_example = support_copy('after-school-enrichment', city, current_schools, current_colleges, nearby_schools)
     writer.write(route+'services/', f'Student services in {label}',
@@ -641,15 +663,8 @@ def render(args):
         html = re.sub(r'<!-- nationwide-directory -->.*?<!-- /nationwide-directory -->', '', html, flags=re.S)
         block = section(title + ' by state', links((url+topic+'/', state)
                         for url,state in sorted(state_links, key=lambda item:item[1])))
-        at = html.find('<button aria-label="Ask Rori"')
-        if at < 0:
-            at = html.index('<footer')
-        if not re.search(r'<main\b', html, re.I) and '</header>' in html:
-            html = html[:at] + '</main>' + html[at:]
-            html = html.replace('</header>', '</header><main>', 1)
-            at = html.index('</main>')
-        (args.output / filename).write_text(html[:at] + '<!-- nationwide-directory -->' + block
-                                            + '<!-- /nationwide-directory -->' + html[at:], encoding='utf-8')
+        addition = '<!-- nationwide-directory -->' + block + '<!-- /nationwide-directory -->'
+        (args.output / filename).write_text(append_to_main(html, addition), encoding='utf-8')
     guide_resources(args.output)
     writer.finish_sitemap(colleges)
     print(f"NCES record comparisons: {sum(comparison_counts.values()):,} schools ({dict(comparison_counts)}).")
