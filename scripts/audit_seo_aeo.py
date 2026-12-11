@@ -397,7 +397,7 @@ def inspect_page(site,route,files,pages,sitemap,rules,known,reachable,rep,db,fra
 
     visible=clean(" ".join(doc.main_words if doc.has_main else doc.body_words))
     blocks=[(tag,clean("".join(raw))) for tag,raw,inmain in doc.blocks if (inmain or not doc.has_main) and clean("".join(raw))]
-    heading_count=sum(tag=="h1" for tag,_ in blocks)
+    heading_count=sum(tag=="h1" and bool(clean("".join(raw))) for tag,raw,_ in doc.blocks)
     if heading_count!=1:rep.add("warning","visible_h1_count",route,str(heading_count))
     previous=0
     for tag,value in blocks:

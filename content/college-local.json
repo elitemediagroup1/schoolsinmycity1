@@ -83,11 +83,23 @@
     "source_label": "Yavapai College viticulture and enology",
     "source_url": "https://www.yc.edu/v6/schools/cate/wine.html?locale=en"
   },
+  "106342": {
+    "heading": "Who can use Lyon College’s Scottish travel award?",
+    "text": "Lyon’s Rosenthal-Campbell Scottish Travel Award helps members of the college pipe band cover travel expenses for study in Scotland. Eligible subjects extend beyond piping and drumming to Highland dance and Scottish textile manufacture. A band member planning a textile course can take that proposal to the Scottish Heritage program.",
+    "source_label": "Lyon College Scottish Travel Award announcement",
+    "source_url": "https://www.lyon.edu/news/posts/lyon-college-receives-gift-to-establish-scottish-travel-award-for-students"
+  },
   "106397": {
     "heading": "When does a new engineering student in Fayetteville choose a specialty?",
     "source_label": "University of Arkansas first-year engineering curriculum",
     "source_url": "https://engineering.uark.edu/student-experience/first-year-engineering/",
     "text": "At the University of Arkansas, incoming engineering freshmen start with a shared first-year curriculum. The introduction to engineering course lets them explore fields before selecting a major in spring. A student torn between two departments can use that first semester to compare the courses each expects in year two."
+  },
+  "106449": {
+    "heading": "Which ASU-Beebe program trains students to diagnose John Deere equipment?",
+    "text": "The Beebe campus offers an Associate of Applied Science in Agriculture Equipment Technology focused on John Deere machinery. Students practice with diagnostic and repair tools, and the program includes an internship setting. Use its degree plan to map out the technical coursework alongside time in the field.",
+    "source_label": "ASU-Beebe Agriculture Equipment Technology",
+    "source_url": "https://www.asub.edu/degrees-and-certificates/agriculture-equipment-technology-john-deere/"
   },
   "106467": {
     "heading": "Where can an Arkansas Tech student borrow interview clothes in Russellville?",
@@ -95,11 +107,23 @@
     "source_label": "Arkansas Tech University Career Closet",
     "source_url": "https://www.atu.edu/career/careercloset.php"
   },
+  "106485": {
+    "heading": "Where can Monticello forestry students check whether their degree meets another state’s requirements?",
+    "text": "UAM’s professional licensure page has separate state tables for its Forest Technology associate degree and its Natural Resources Management bachelor’s degree with the Forestry Option. Find the table for your exact credential, then look up the state where you want to work. Each listing identifies the relevant board where there is one.",
+    "source_label": "UAM professional licensure disclosures",
+    "source_url": "https://www.uamont.edu/academics/licensure-disclosures.html"
+  },
   "106704": {
     "heading": "What should a UCA student bring to the Bear Essentials Food Pantry?",
     "text": "Bring your UCA ID. The pantry says current students and employees can visit for household needs. Check the pantry site for the current schedule before walking over from class, especially around finals or winter break when the hours can change. The site also lists other food resources for times when campus is closed.",
     "source_label": "University of Central Arkansas Bear Essentials Food Pantry",
     "source_url": "https://uca.edu/foodpantry/"
+  },
+  "106980": {
+    "heading": "What boat systems can I work on at National Park College?",
+    "text": "In the on-campus marine repair program, students practice servicing boat engines, diagnosing electrical and electronic fuel-injection systems, and preparing boats for the off-season. If you hope to service a particular brand on the area’s lakes, check the manufacturer training options. The college offers Yamaha modules and limits the Suzuki factory course to selected students.",
+    "source_label": "National Park College Marine Repair Technology",
+    "source_url": "https://np.edu/degrees-programs/trade-technology/marine-repair-technology/"
   },
   "107044": {
     "heading": "Is Harding’s Florence study-abroad program available in summer?",
@@ -107,11 +131,41 @@
     "source_label": "Harding University in Florence",
     "source_url": "https://www.harding.edu/academics/study-abroad/programs/huf/"
   },
+  "107071": {
+    "heading": "Can a pilot take a multi-engine add-on course without enrolling in a Henderson degree?",
+    "text": "Yes. Henderson’s Arkansas Aviation Academy offers a commercial multi-engine add-on for pilots outside its degree programs. The course combines ground and simulator work with roughly six to eight hours of flying. Allow some flexibility after the training days because the checkride depends on weather and examiner availability.",
+    "source_label": "Henderson State University Arkansas Aviation Academy",
+    "source_url": "https://www.hsu.edu/academics/aviation-science-and-nursing/aviation/commercial-multi-engine-add-on/"
+  },
+  "107080": {
+    "heading": "How can a Hendrix student earn Odyssey credit for an idea of their own?",
+    "text": "Students can propose an Odyssey experience and set individual learning goals. Hendrix requires at least three experiences spanning three categories for graduation, so check how your idea fits alongside activities you have already completed. Approved courses, modules and co-curricular activities also count.",
+    "source_label": "Hendrix College Odyssey Program",
+    "source_url": "https://www.hendrix.edu/odyssey/odyssey.aspx"
+  },
+  "107549": {
+    "heading": "How should I read Ozarka College’s commercial pilot cost estimate?",
+    "text": "Ozarka breaks flight fees into four semester practicums, from private pilot training through multi-engine work. Its associate-degree estimate includes those flight costs and the other courses required for the degree. Use the current cost sheet to distinguish the full estimate from the separate hourly rates for solo aircraft, instructor time and the training device.",
+    "source_label": "Ozarka College Aviation costs",
+    "source_url": "https://otc.ozarka.edu/fly/index.cfm?event=costs"
+  },
+  "107664": {
+    "heading": "Can I study both breadmaking and pastry at UA Pulaski Tech?",
+    "text": "Yes. The Culinary Arts and Hospitality Management Institute includes artisan breads in its Baking and Pastry program alongside chocolates, plated desserts and cake decorating. A student deciding between a bakery and a restaurant pastry kitchen can practice techniques used in both through the same degree program.",
+    "source_label": "UA Pulaski Technical College Baking and Pastry",
+    "source_url": "https://uaptc.edu/baking"
+  },
   "107983": {
     "heading": "Does Southern Arkansas University’s pre-vet path let me finish an agriculture degree first?",
     "text": "Yes. Southern Arkansas offers pre-veterinary preparation as an agricultural science bachelor’s degree in Magnolia. The university says the pre-vet requirements can take about two years, while many students finish the broader degree before applying to veterinary school. Bring the prerequisites for the schools you’re considering to your agriculture advisor.",
     "source_label": "Southern Arkansas University Agriculture Pre-Veterinary option",
     "source_url": "https://www.saumag.edu/academics/program/agricultural-science-pre-veterinary-option/"
+  },
+  "107992": {
+    "heading": "What college credential can a high school welder earn at SAU Tech’s Career Academy?",
+    "text": "The academy’s welding sequence leads to a Certificate of Proficiency in Welding Technology. It progresses from basic through intermediate and advanced welding, and those course credits can also count toward the industrial maintenance emphasis in the technology associate degree. That gives students a way to carry their high school shop work into a longer college program.",
+    "source_label": "SAU Tech Career Academy",
+    "source_url": "https://www.sautech.edu/rocket-high-career-academy"
   },
   "115755": {
     "heading": "Is Cal Poly Humboldt’s marine lab on the main campus in Arcata?",
@@ -179,11 +233,35 @@
     "source_label": "Eastern Connecticut State summer fellowship",
     "source_url": "https://www.easternct.edu/undergraduate-research/resources-to-support-your-research/otherresearchopportunities.html"
   },
+  "129242": {
+    "heading": "Does a family need tickets for Fairfield University's art museum?",
+    "text": "A family can visit the Bellarmine Hall Galleries and the Walsh Gallery for free without a reservation. Thursday is the museum's late-opening day, which makes an after-school visit possible. Check the hours for the galleries before driving over. The museum observes university holidays and closes during bad weather.",
+    "source_label": "Fairfield University Art Museum visitor information",
+    "source_url": "https://www.fairfield.edu/museum/about/plan-your-visit/"
+  },
   "129525": {
     "heading": "Can I get feedback before my Hartford Art School portfolio is finished?",
     "text": "Yes. Hartford Art School offers virtual portfolio reviews by appointment and invites students to show work in progress. For the finished portfolio, it asks for 10 to 20 original examples from the past two years, in any medium. If you book a review early, bring a few pieces you’re still deciding whether to include.",
     "source_label": "Hartford Art School portfolio reviews",
     "source_url": "https://www.hartford.edu/academics/schools-colleges/art/admission/portfolio-review.aspx"
+  },
+  "129774": {
+    "heading": "Which academic support services at Mitchell College carry an extra fee?",
+    "text": "The Bentsen Learning Center charges for its comprehensive support for students with diagnosed learning differences or ADHD. For help with a particular class, Mitchell also offers free subject tutoring with some limits. A family comparing costs can contact the Bentsen center about its application and the Tutoring Center separately about help in a specific course.",
+    "source_label": "Mitchell College student resource guide",
+    "source_url": "https://www.mitchell.edu/directory-listing/resources.html"
+  },
+  "130226": {
+    "heading": "Where can a student start a research project on the Irish Famine at Quinnipiac?",
+    "text": "Ireland's Great Hunger Institute makes its Great Hunger Collection available to students and scholars. The collection brings together primary sources, later scholarship and cultural material. A student could use it to compare how people experienced the famine with how it was remembered, then consult the institute's lectures and publications for historical context.",
+    "source_label": "Quinnipiac University's Ireland's Great Hunger Institute",
+    "source_url": "https://www.qu.edu/academics/centers-and-institutes/irelands-great-hunger-institute"
+  },
+  "130590": {
+    "heading": "Can a visitor research a source in Trinity College's Watkinson Library?",
+    "text": "Yes. Call 860-297-2268 or email the Watkinson to arrange a weekday research appointment. The library is on the main level of the Raether Library and Information Technology Center in Hartford. Teachers who cannot bring a class to Hartford can ask the staff about a Zoom introduction to special collections and digital primary sources.",
+    "source_label": "Trinity College Libraries visitor guide to the Watkinson",
+    "source_url": "https://www.trincoll.edu/library/watkinson/visit/"
   },
   "130624": {
     "heading": "Do new Coast Guard Academy cadets spend any of Swab Summer aboard a ship?",
@@ -377,11 +455,65 @@
     "source_url": "https://herrett.csi.edu/observatory/",
     "text": "The Centennial Observatory at the Herrett Center hosts free monthly star parties when the weather allows. Elevators serve the observing deck, and its 24-inch Norman Herrett Telescope is wheelchair accessible. Check the observing schedule before choosing a date, especially if the telescope is the reason for the trip."
   },
+  "143048": {
+    "heading": "Can a family member visit a student inside School of the Art Institute of Chicago buildings?",
+    "text": "A student with a valid ARTICard can meet a guest at the security desk, sign them in and accompany them throughout the visit. Arrange a meeting spot with the student before arriving. For a large group, the school asks for a guest list at least 24 hours ahead, and security may limit how many people enter together.",
+    "source_label": "School of the Art Institute of Chicago visitor policy",
+    "source_url": "https://www.saic.edu/campus-safety/visitor-policy"
+  },
+  "143084": {
+    "heading": "Can Augie Choice help cover living costs during an internship?",
+    "text": "Yes. Augustana's Augie Choice can provide up to $2,000 for a qualifying internship, including costs such as summer housing, meals or travel. Students with a qualifying plan can apply in their sophomore, junior or senior year. For a transfer student the timing works differently. The college allows an application after one year at Augustana.",
+    "source_label": "Augustana College Augie Choice",
+    "source_url": "https://augustana.edu/academics/core/augie-choice"
+  },
+  "143118": {
+    "heading": "What sensory features can families ask to see in Aurora University's residence halls?",
+    "text": "Aurora's Pathways program describes a residence hall space with quiet study areas outside the bedrooms, flexible seating in shared rooms and lighting that residents can adjust. The semi-private showers have adjustable water pressure. Families comparing housing options can ask the Pathways team to show them those features and the sensory room during a visit.",
+    "source_label": "Aurora University sensory-supportive spaces",
+    "source_url": "https://www.aurora.edu/pathways/pathways-collegiate-program/sensory-supportive-spaces.html"
+  },
+  "143215": {
+    "heading": "Where is the aviation maintenance hangar at Southwestern Illinois College's Granite City campus?",
+    "text": "Look for room 110 on the Granite City campus map. It is the aviation maintenance lab hangar. A student with a classroom or computer session on their schedule should check the room number separately. The campus guide places aviation maintenance classrooms in rooms 516, 517 and 526, and the program's computer lab in 527.",
+    "source_label": "Southwestern Illinois College Granite City campus guide",
+    "source_url": "https://www.swic.edu/wp-content/uploads/2024/09/Granite-City_2024-Campus-Guide-compressed.pdf#page=81"
+  },
   "143288": {
     "heading": "Can Blackburn commuters take part in the Work Program?",
     "text": "Yes. Commuters can opt in by filing a Work Program Participation Form. Under Blackburn’s 2026–27 policy, commuters who join must enroll full time, commit for the semester, and meet the same work requirements as students who live on campus. Ask the Work Office how shifts fit around your class schedule before committing.",
     "source_label": "Blackburn College Work Program policy",
     "source_url": "https://blackburn.edu/wp-content/uploads/2026/10/2026-2027-Work-Program-Policy.pdf#page=13"
+  },
+  "143358": {
+    "heading": "How do I arrange for a Bradley internship to count for academic credit?",
+    "text": "Ask your career advisor to approve the internship through Bradley's Springer Center for Internships. Paid and unpaid experiences can both qualify. The center describes the length as something you, your employer and your advisor agree on, so bring your proposed dates and job duties even if the work will run for a different period than a full semester.",
+    "source_label": "Bradley University Springer Center for Internships",
+    "source_url": "https://www.bradley.edu/campus/smith-career-center/springer-center/"
+  },
+  "143613": {
+    "heading": "Can someone without dental insurance get a cleaning at Sandburg in Galesburg?",
+    "text": "Yes. Sandburg offers low-cost dental hygiene appointments to community members during the spring semester and accepts patients without insurance. For the visit, follow the dental hygiene signs to parking lot A or C. The patient entrance is in the Science & Technology Center by the roundabout.",
+    "source_label": "Sandburg dental hygiene clinic",
+    "source_url": "https://www.sandburg.edu/about/campus-resources/dental-clinic.html"
+  },
+  "144157": {
+    "heading": "Where do Kennedy-King culinary students practice running a dining room?",
+    "text": "At Sikia, the Washburne Culinary & Hospitality Institute's teaching restaurant in Englewood. Students and instructors run the restaurant in the U Building at 740 West 63rd Street. Students near the end of training can work on both sides of the kitchen door, planning menus and cooking as well as serving guests and learning how the dining room operates.",
+    "source_label": "City Colleges of Chicago on Sikia at Kennedy-King",
+    "source_url": "https://colleges.ccc.edu/2025/01/31/sikia-at-kennedy-king-college-englewoods-premier-white-tablecloth-restaurant-now-open-to-the-public-for-lunch-by-reservation/"
+  },
+  "144166": {
+    "heading": "What does Malcolm X College's Virtual Hospital look like before clinical rotations?",
+    "text": "It is a physical training space on the eighth floor with nine hospital rooms, an ambulance and an operating room. Health sciences and nursing students practice together on simulated cases, including patient simulators that respond to what the team does. That gives students a place to rehearse clinical decisions and communication before working with patients during rotations.",
+    "source_label": "Malcolm X College Virtual Hospital",
+    "source_url": "https://www.ccc.edu/malcolm-x/departments/interprofessional-simulation/"
+  },
+  "144175": {
+    "heading": "Which Olive-Harvey credentials fit someone interested in warehouse work?",
+    "text": "For a role operating equipment, Olive-Harvey lists a basic forklift operator certificate. For work coordinating inventory and shipments, compare the basic certificate, advanced certificate and associate degree in supply chain management and logistics. The department organizes these as pathways with multiple entry points, so someone already working in a warehouse can ask where their next course would fit.",
+    "source_label": "Olive-Harvey College career programs",
+    "source_url": "https://www.ccc.edu/olive-harvey/departments/College-to-Careers-Program/"
   },
   "144564": {
     "heading": "What safety training can Danville Area Community College wind and solar students work toward?",
@@ -509,11 +641,23 @@
     "source_label": "Block Plan Rhythm | Cornell College | Mount Vernon, Iowa",
     "source_url": "https://www.cornellcollege.edu/one-course-at-a-time/block-plan-rhythm/index.shtml"
   },
+  "153214": {
+    "heading": "How do I reserve a table at the Iowa Culinary Institute's Bistro in Ankeny?",
+    "text": "Submit the reservation request on the Bistro page during its posted booking window. The dining room is in Building 7 on DMACC's Ankeny campus, and the institute takes groups of up to eight. Check the weekly menu before choosing a date. The student and staff team offers a buffet with changing themes and an à la carte option.",
+    "source_label": "DMACC Iowa Culinary Institute Bistro",
+    "source_url": "https://dmacc.edu/ici/bistro.html"
+  },
   "153269": {
     "heading": "When do Drake’s 3+3 students receive their bachelor’s degree?",
     "text": "Drake’s 3+3 route uses first-year law courses to finish the undergraduate credit requirements, with the bachelor’s degree awarded after that first year of law school. If you’re exploring the six-year route in Des Moines, start with the 3+3 page to find the pathway that matches your undergraduate program.",
     "source_label": "Drake Law School 3+3 Programs",
     "source_url": "https://www.drake.edu/law/programs/3plus3"
+  },
+  "153296": {
+    "heading": "Where do Ellsworth students work with horses in Iowa Falls?",
+    "text": "Equine students train at the Ellsworth Equestrian Center on the Robert and Arlene Hamilton Campus. The 40-acre site has indoor and outdoor arenas and heated stalls. If you're interested in seeing the facilities in use, look for a clinic or competition at the equestrian center when planning your visit to Iowa Falls.",
+    "source_label": "Ellsworth Community College campus facilities",
+    "source_url": "https://ecc.iavalley.edu/ecc/campus-facilities/index.html"
   },
   "153384": {
     "heading": "Does Grinnell’s open curriculum still include a first-year course everyone takes?",
@@ -653,11 +797,59 @@
     "source_label": "Western Kentucky University geology field experiences",
     "source_url": "https://www.wku.edu/geology/get_involved/field/field_experiences.php"
   },
+  "158477": {
+    "heading": "Does Centenary charge separately for its first-year Paris trip?",
+    "text": "Centenary includes August immersive-term coursework and program travel in its overall cost of attendance for participants. New first-year students entering in the fall may choose a Paris course. Bring a passport and leave room in your own budget for personal purchases in France.",
+    "source_label": "Centenary College of Louisiana, Centenary in Paris",
+    "source_url": "https://www.centenary.edu/academics/study-abroad/centenary-in-paris-2/"
+  },
+  "158662": {
+    "heading": "Where should I go for Delgado’s maritime fire school in New Orleans?",
+    "text": "Head to the maritime training facility at 13200 Old Gentilly Road in New Orleans East. The college directs drivers to the green Delgado sign just before NASA. Once inside the main entrance, follow the road to the back and turn left for the Fire School. The directions page also has a downloadable site map.",
+    "source_label": "Delgado Community College maritime facility directions",
+    "source_url": "https://www.dcc.edu/about/locations/maritime/directions.aspx"
+  },
+  "158802": {
+    "heading": "Can I make films while studying film as a liberal arts subject at Dillard?",
+    "text": "Yes. Dillard’s Film BA in the School of Humanities combines practical production with film studies. Writing, speaking and critical analysis are part of the training alongside making films. Students pursuing a different major can also look at the film minor listed on the same program page.",
+    "source_label": "Dillard University Film program",
+    "source_url": "https://www.dillard.edu/programs/film-studies/"
+  },
+  "158884": {
+    "heading": "What will I learn before working on an aerospace assembly line at Nunez?",
+    "text": "The aerospace manufacturing technical diploma covers reading prints, working with fluid systems and electrical assemblies, and using hoist and crane equipment. Safety and quality control also appear in the course sequence. Compare these courses with the duties in a technician job description to see which skills the diploma addresses.",
+    "source_label": "Nunez Community College aerospace manufacturing technical diploma",
+    "source_url": "https://catalog.nunez.edu/programs/aerospace-manufacturing-technology/aerospace-manufacturing-technology-technical-diploma/"
+  },
+  "159009": {
+    "heading": "Where can I explore radio and television production at Grambling State?",
+    "text": "Grambling’s mass communication department lists two campus outlets to ask about if you want to work in broadcast media. KGRM at 91.5 FM is the student radio station, and the GSU Television Center is the television facility. Ask the department which current classes or student roles match the type of production you want to try.",
+    "source_label": "Grambling State University Department of Mass Communication",
+    "source_url": "https://www.gram.edu/academics/majors/pro-grad-studies/mass-comm/Mass%20Communication%20Academic%20One-Pager-%2010.24.23.pdf#page=1"
+  },
+  "159382": {
+    "heading": "Where do LSU Alexandria’s professional aviation students go for flight lessons?",
+    "text": "LSUA’s flight school partner, Gulf Coast Aviation, provides instruction at England Airpark, 1037 Billy Mitchell Boulevard in Alexandria. Plan for travel to the airpark when arranging classes. The aviation handbook also breaks down the flight hours covered by each course fee and explains how students can buy additional hours if needed.",
+    "source_label": "LSU Alexandria Professional Aviation Student Handbook",
+    "source_url": "https://www.lsua.edu/content/documents/2026-2027%20Professional%20Aviation%20Student%20Handbook--rev%20August%2021%202026_Original_9d8c2f1a-c7bc-434d-a3ab-0b9e6dfd8dbc.pdf#page=3"
+  },
   "159391": {
     "heading": "Which LSU residence halls should a first-year agriculture or business student tour?",
     "source_label": "LSU Residential Life housing options",
     "source_url": "https://www.lsu.edu/housing/options/",
     "text": "LSU lists its agriculture residential college in Camellia Hall near the Student Recreation Center, and its business residential college in Pelican Hall. These communities group first-year students with related majors. On a housing tour, compare the residence tied to your academic interest with a traditional hall and check each room and bathroom layout."
+  },
+  "159407": {
+    "heading": "Can I choose the sonography clinical site closest to my home at LSU Eunice?",
+    "text": "LSU Eunice assigns clinical sites according to space and the types of exams students need to encounter. Sonography students handle their travel and must attend orientation at the assigned site. Factor a variable commute into your plans even if there is an imaging facility close to home.",
+    "source_label": "LSU Eunice Diagnostic Medical Sonography application and clinical terms",
+    "source_url": "https://www.lsue.edu/academics/dms/docs/DMS%20Application%20-%202026-2027.pdf#page=6"
+  },
+  "159416": {
+    "heading": "Can I study animation and drawing in the same LSUS degree?",
+    "text": "Yes. LSU Shreveport’s Digital Arts BFA includes 2D and 3D animation as well as drawing, painting and photography. The program also lists digital illustration and game design courses, giving a student interested in character art a way to explore both hand-drawn work and digital production.",
+    "source_label": "LSU Shreveport Digital Arts BFA",
+    "source_url": "https://www.lsus.edu/academics/undergraduate-programs/digital-arts"
   },
   "159647": {
     "heading": "Can prospective Louisiana Tech students see engineering projects from first-year students?",
@@ -665,11 +857,29 @@
     "source_label": "Louisiana Tech University Design and Research Conference",
     "source_url": "https://web2025.latech.edu/engineering-science/current-students/undergraduate-students/design-and-research-conference/index.php"
   },
+  "159717": {
+    "heading": "Where can McNeese agriculture students get experience with livestock and crops?",
+    "text": "McNeese maintains three working farms for practical study. Together they raise livestock including cattle, horses and sheep, and grow crops such as corn, soybeans and sorghum. The university identifies the farms as learning sites for both agricultural sciences and natural resource conservation management students.",
+    "source_label": "McNeese State University farms",
+    "source_url": "https://www.mcneese.edu/about-us/leadership-team/academic-affairs/division-of-academic-affairs/engineering-and-sciences/agriculture/mcneese-farms/"
+  },
   "159966": {
     "heading": "Can I see Nicholls culinary students run a restaurant in Thibodaux?",
     "text": "Yes. Advanced students at the Chef John Folse Culinary Institute develop menus and serve guests at Bistro Ruth. It operates in the Lanny D. Ledet Building at Highway 1 and Bowie Road. Check the dinner reservations page for dates and menu details before planning a campus visit around it.",
     "source_label": "Nicholls State University Bistro Ruth",
     "source_url": "https://www.nicholls.edu/academics/degrees/colleges-schools/culinary3/bistro-ruth/"
+  },
+  "159993": {
+    "heading": "Where can a student find local weather measurements for a Louisiana science project?",
+    "text": "UL Monroe’s Louisiana Mesonet makes readings from its weather stations available online. The towers track wind and rainfall as well as soil conditions. When comparing conditions during a storm, keep in mind that the system samples sensors every few seconds to a minute and reports five-minute averages.",
+    "source_label": "Louisiana Mesonet instruments and data, University of Louisiana Monroe",
+    "source_url": "https://mesonet.ulm.edu/instruments-and-data"
+  },
+  "160658": {
+    "heading": "How can I find a Cajun or Creole field recording at UL Lafayette?",
+    "text": "Search the Center for Louisiana Studies catalog by performer, recording location or date. A song title may appear in the description field. The archive provides compressed listening copies and can supply copies by request for a processing fee, so start with the catalog before arranging a visit.",
+    "source_label": "UL Lafayette Center for Louisiana Studies archive access",
+    "source_url": "https://louisianastudies.louisiana.edu/node/24"
   },
   "160755": {
     "heading": "How should an incoming Tulane student plan for the public-service requirement?",
@@ -695,6 +905,12 @@
     "source_url": "https://www.bowdoin.edu/outing/about/index.html",
     "text": "Bowdoin Outing Club members can borrow equipment for personal camping trips as well as club outings. Before hauling a tent to Brunswick on move-in day, email bocGearRoom@bowdoin.edu to ask what the club has and whether it will be available for the weekend you have in mind."
   },
+  "161077": {
+    "heading": "Can I use Central Maine Community College's esports arena without joining a team?",
+    "text": "The college's student services guide makes the esports arena available to currently enrolled students at certain times. It gives no fixed open-play schedule, so check availability before heading over. If you are planning to compete for the college, the catalog separately sets academic and athletic eligibility requirements for intercollegiate sports.",
+    "source_label": "Central Maine Community College 2026–27 catalog, student services",
+    "source_url": "https://www.cmcc.edu/wp-content/uploads/2026/11/2026-2027-Academic-Catalog_082826-1.pdf#page=18"
+  },
   "161086": {
     "heading": "Can a Colby student stay on Mayflower Hill for an off-campus Jan Plan internship?",
     "text": "Colby lists a local, in-person internship approved by DavisConnects as one way to qualify for January housing. The Registrar verifies participation. Before planning a January commute from the dorm, have DavisConnects confirm that your particular placement meets the housing rule.",
@@ -706,6 +922,12 @@
     "text": "Yes. The Fine Woodworking and Cabinet Making concentration lists one- and two-year options. Students learn to work from shop drawings and apply course material by building different types of cabinets. If you already have some shop experience, compare the options and ask which sequence would add the skills you need.",
     "source_label": "Eastern Maine Community College Fine Woodworking and Cabinet Making",
     "source_url": "https://www.emcc.edu/academics/programs/programs-of-study/fine-woodworking-cabinet-making/"
+  },
+  "161192": {
+    "heading": "Which buildings house culinary and electrical lineworker training at KVCC's Alfond Campus?",
+    "text": "For culinary arts, head to Averill Hall. Kennebec Valley Community College's Alfond Campus map places the demonstration kitchen there along with student services and the food cupboard. For electrical lineworker training, look for Nutter Field House. The field house holds the program's lab and classroom, while the nearby Sugar Shack is the maple syrup production center.",
+    "source_label": "Kennebec Valley Community College Alfond Campus map",
+    "source_url": "https://www.kvcc.me.edu/wp-content/uploads/2026/02/KVCC-2025-2026-CourseCatalog-v6.pdf#page=208"
   },
   "161208": {
     "heading": "What would I build in the Landing School’s Wooden Boatbuilding program?",
@@ -731,6 +953,12 @@
     "source_label": "Associate's Degree - University of Maine at Fort Kent",
     "source_url": "https://www.umfk.edu/program_type/associates/"
   },
+  "161253": {
+    "heading": "How far ahead should a teacher arrange a Hudson Museum class visit at UMaine?",
+    "text": "Contact the Hudson Museum at least two weeks before your preferred date and submit its tour request. Plan on one adult for every ten students. A single tour accommodates up to 20, but the museum can work with school groups of up to 60 students at a time. Give the full class size when requesting a visit.",
+    "source_label": "University of Maine Hudson Museum school tours",
+    "source_url": "https://umaine.edu/hudsonmuseum/teacher-resources/program-and-tours/"
+  },
   "161299": {
     "heading": "Does everyone at Maine Maritime Academy join the regiment?",
     "text": "No. In Castine, the Regiment of Midshipmen is required for students whose major leads to an unlimited U.S. Coast Guard license. Other Maine Maritime students can opt in. If you’re comparing maritime majors, check the academy’s list of required programs before you decide.",
@@ -742,6 +970,12 @@
     "text": "The course culminates in a final assessment of its competencies. Along the way, milestone assignments can include case studies, quizzes or written work. When planning how a course fits around a job, allow time for those checkpoints as well as the final assessment.",
     "source_label": "YourPace FAQs | Flexible Online Degrees at UMPI",
     "source_url": "https://www.umpi.edu/yourpace/faqs/"
+  },
+  "161457": {
+    "heading": "How do Biddeford marine science students work with seawater indoors?",
+    "text": "UNE's Girard Marine Science Center pumps seawater into a 550,000-gallon storage tank and supplies it to labs and classrooms. The building sits where the Saco River meets the sea, close to the research vessel dock. Its indoor pools and wet labs let students see how experiments on organisms such as phytoplankton connect to the water outside.",
+    "source_label": "University of New England Girard Marine Science Center",
+    "source_url": "https://www.une.edu/cas/schools/marine-environment/facilities/arthur-p-girard-marine-science-center"
   },
   "161484": {
     "heading": "Does Northern Maine Community College’s logging training include the trucking side?",
@@ -760,6 +994,12 @@
     "text": "Yes. The culinary arts building hosts public luncheons overlooking Casco Bay. The dining room doubles as a working lab for culinary and hospitality students. Check the college’s luncheon page for the next announced service before making the trip.",
     "source_label": "Luncheons - Southern Maine Community College",
     "source_url": "https://www.smccme.edu/business-community/culinary-arts-luncheons/"
+  },
+  "161554": {
+    "heading": "Where should a family go for a Southworth Planetarium show in Portland?",
+    "text": "Go to the Science Building at 70 Falmouth Street on the University of Southern Maine's Portland campus. The planetarium is in the basement. Look at the planetarium's posted showtimes to choose between a full-dome program and a star tour. Teachers can also follow its group-show link to arrange a visit for a class.",
+    "source_label": "University of Southern Maine Southworth Planetarium",
+    "source_url": "https://usm.maine.edu/southworth-planetarium/about-us/"
   },
   "161563": {
     "heading": "When should a Thomas College student sign up for the Guaranteed Job Program?",
@@ -1013,11 +1253,29 @@
     "source_label": "TMCC Diesel General Service Technician certificate catalog",
     "source_url": "https://catalog.tmcc.edu/degrees-certificates/diesel-general-service-technician-ca/"
   },
+  "182634": {
+    "heading": "Who helps arrange a required internship at Colby-Sawyer College?",
+    "text": "Start with the Harrington Center for Experiential Learning. Internships are required across majors, and a faculty sponsor approves and evaluates each one in collaboration with the people supervising the work. Nursing students should also consult their own program section because it spells out the certification and accreditation requirements for their field.",
+    "source_label": "Colby-Sawyer College internship catalog",
+    "source_url": "https://catalog.colby-sawyer.edu/internships-across-the-curriculum"
+  },
   "182670": {
     "heading": "Can I join Dartmouth’s First-Year Trips if I’ve never camped?",
     "source_label": "Dartmouth new student orientation",
     "source_url": "https://orientation.dartmouth.edu/",
     "text": "Yes. Dartmouth’s Outdoor Programs Office says incoming students can participate without prior experience or gear. When you register, describe the kinds of experiences that appeal to you and what would help you participate comfortably. That gives the organizers more to work with than your camping history alone."
+  },
+  "182829": {
+    "heading": "How do Daniel Webster Scholars at UNH demonstrate their legal skills?",
+    "text": "During the second and third years of law school, scholars compile a portfolio from simulations, clinical work and legal residencies. They also demonstrate professional judgment before audiences that include judges, attorneys and New Hampshire bar examiners. A prospective student interested in advocacy can review the curriculum for examples that involve negotiating and counseling clients.",
+    "source_label": "UNH Franklin Pierce School of Law Daniel Webster Scholar Honors Program",
+    "source_url": "https://law.unh.edu/academics/daniel-webster-scholar-honors-program"
+  },
+  "183026": {
+    "heading": "How can I tell how much of a previous degree will count toward an SNHU online bachelor's?",
+    "text": "Apply for SNHU's official transfer credit evaluation. The university starts obtaining your transcripts when you apply and provides the evaluation without charge. An online bachelor's program can accept up to 90 credits. Use the resulting course-by-course fit for your chosen program when estimating how many classes and terms you still need.",
+    "source_label": "Southern New Hampshire University online tuition and transfer information",
+    "source_url": "https://www.snhu.edu/tuition-and-financial-aid/online"
   },
   "183044": {
     "heading": "What do I show the driver when boarding Wildcat Transit at UNH?",
@@ -1037,6 +1295,12 @@
     "source_label": "Meteorology (B.S.) | School of Science and Technology",
     "source_url": "https://www.plymouth.edu/school-science-technology/program/bs/meteorology"
   },
+  "183099": {
+    "heading": "How many visits should I plan for at NHTI's dental hygiene clinic in Concord?",
+    "text": "Plan for at least four appointments, each roughly 90 minutes to three hours. The first visit is a free screening. Ask your dental office to forward current X-rays if you have them, since that may change what happens at the second visit. Contact the clinic first, then a student hygienist will call to schedule.",
+    "source_label": "NHTI dental hygiene clinic patient information",
+    "source_url": "https://www.nhti.edu/about-nhti/community-resources/dental-hygiene-clinic/"
+  },
   "183105": {
     "heading": "What student services are available at White Mountains Community College’s Littleton location?",
     "text": "The Littleton Academic Center lists advising, tutoring and counseling, plus a small library and computer and science labs. If you’re planning a North Country commute around classes, contact Littleton to check which support appointments you can handle on the same day.",
@@ -1054,6 +1318,30 @@
     "text": "The noncredit program prepares students for entry-level microelectronics assembly work, including bonding and die attachment. Nashua says successful completion guarantees an interview with founding partner BAE Systems. Check the cohort schedule before applying because the college lists a full-time training week.",
     "source_label": "Microelectronics Boot Camp – Nashua Community College",
     "source_url": "https://nashuacc.edu/career-training/microelectronics-boot-camp/"
+  },
+  "183150": {
+    "heading": "Do Great Bay veterinary technology students need transportation to clinical sites?",
+    "text": "Yes. Students arrange their own travel to off-campus placements, which can include local animal hospitals and spay or neuter clinics. Clinical hours may fall during the day, in the evening or on a weekend. Check the first summer term in Great Bay's sample sequence when planning transportation and work shifts.",
+    "source_label": "Great Bay Community College veterinary technology program",
+    "source_url": "https://www.greatbay.edu/program/veterinary-technology/"
+  },
+  "183211": {
+    "heading": "Can a school group visit Rivier University's art gallery outside normal hours?",
+    "text": "Yes, groups can request an appointment outside the posted gallery schedule. Rivier's exhibitions, receptions and related events are free and open to the public. Before arranging transportation to Nashua, check the current exhibition on the gallery page and ask about a time that fits your group's school day.",
+    "source_label": "Rivier University Art Gallery",
+    "source_url": "https://www.rivier.edu/academics/undergraduate/art-gallery/"
+  },
+  "183239": {
+    "heading": "Can a Saint Anselm student outside the politics major work on public events?",
+    "text": "Yes. The Kevin B. Harrington Student Ambassador Program at the New Hampshire Institute of Politics is open to every major. Ambassadors help host speakers and welcome the public. Students may also moderate audience questions or coordinate a book signing, giving someone interested in event production or communications a role in nonpartisan civic programming.",
+    "source_label": "Saint Anselm College Harrington Student Ambassador Program",
+    "source_url": "https://www.anselm.edu/about/offices-centers-institutes/centers-institutes/new-hampshire-institute-politics/programs/kevin-b-harrington-student-ambassador-program"
+  },
+  "183275": {
+    "heading": "When do Thomas More College of Liberal Arts students study in Rome?",
+    "text": "Full-time students participate as sophomores, with Rome semesters offered in fall and spring. Art, architecture and theology take students out into the city with the program director. Course excursions also reach places such as Orvieto and Assisi. Families planning the second year can use the college's Rome semester description to understand why students spend a term away from New Hampshire.",
+    "source_label": "Thomas More College of Liberal Arts Rome semester catalog",
+    "source_url": "https://thomasmorecollege.edu/wp-content/uploads/Thomas-More-College-Catalogue-2025-26-30-January-2026.pdf#page=42"
   },
   "184348": {
     "heading": "How much time do Drew students spend in New York during the Wall Street semester?",
@@ -1391,11 +1679,29 @@
     "source_label": "Academic Competitions | Bryant University",
     "source_url": "https://www.bryant.edu/undergraduate/academics/experiential-learning/academic-competitions"
   },
+  "217235": {
+    "heading": "Can an independent researcher use the Johnson & Wales culinary collection in Providence?",
+    "text": "Yes. Outside researchers can make an appointment with the Culinary Arts Museum on the Harborside Campus. Search the online catalog first to locate an object, book or journal and see which images are already digitized. Email museum@jwu.edu with the items you hope to examine before traveling to 315 Harborside Boulevard.",
+    "source_label": "Johnson & Wales University Culinary Arts Museum",
+    "source_url": "https://inquire.jwu.edu/culinarymuseum/index.html"
+  },
   "217420": {
     "heading": "Where do Rhode Island College nursing students do simulation labs?",
     "text": "Junior and senior nursing students use the Rhode Island Nursing Education Center in downtown Providence for simulation. RIC shares the facility with the University of Rhode Island. When planning your schedule, check which sessions meet downtown so you can allow time to get there.",
     "source_label": "Rhode Island College Nursing Simulation Program",
     "source_url": "https://www.ric.edu/academics/our-schools/discover-zvart-onanian-school-nursing/nursing-simulation-program"
+  },
+  "217475": {
+    "heading": "How long should I set aside for a cleaning at CCRI's teaching clinic?",
+    "text": "Allow two hours for an appointment, with the possibility of a return visit to finish the cleaning. The public clinic runs during the academic year, September through May. Students provide cleanings under professional supervision. The cleaning is free, including a follow-up if your course of treatment takes more than one visit.",
+    "source_label": "Community College of Rhode Island dental hygiene clinic",
+    "source_url": "https://www.ccri.edu/dental/clinic"
+  },
+  "217484": {
+    "heading": "How should I prepare a garden soil sample for URI's Master Gardener Program?",
+    "text": "Collect about half a cup from the root zone, four to six inches down. Spread it out to air-dry before bagging it because the program cannot test wet soil. Label the bag to match the entry on URI's soil report form, then bring or mail both to 3 East Alumni Avenue in Kingston.",
+    "source_label": "University of Rhode Island Master Gardener soil test form",
+    "source_url": "https://web.uri.edu/coopext/wp-content/uploads/sites/2042/Soil-Test-Report-Form_02.14.24_FINAL-one-page.pdf#page=1"
   },
   "217493": {
     "heading": "Where can a RISD student study natural forms up close for a design project?",
@@ -1408,6 +1714,12 @@
     "text": "Yes. The Community Partnerships Center uses proposals to connect community projects with student work. Its application lists disciplines including architecture and graphic design. Describe the project, the community it serves and the kind of design help you need when contacting the center.",
     "source_label": "WHAT IS THE RWU COMMUNITY PARTNERSHIPS CENTER?",
     "source_url": "https://www.rwu.edu/sites/default/files/downloads/cpc/CPC%20application%20revised%20fall%202021%20%281%29.pdf#page=1"
+  },
+  "217536": {
+    "heading": "How can we tour Salve Regina on a weekend without a reserved spot?",
+    "text": "Use Salve's self-guided walking tour on its Newport campus beside the Cliff Walk. The tour includes short videos of students describing each stop, so your family can choose its own pace. If you'd prefer to ask a student questions, reserve a guided tour on an available date. Those tours start at Ochre Court, 16 Ochre Point Avenue.",
+    "source_label": "Salve Regina University campus visits",
+    "source_url": "https://salve.edu/admissions/visit-campus"
   },
   "217819": {
     "heading": "Who helps first-year Honors students find their footing at the College of Charleston?",
@@ -1535,6 +1847,18 @@
     "source_label": "Gearing Up | Saint Michael's College",
     "source_url": "https://www.smcvt.edu/student-life/student-activities/adventure-sports-center/gearing-up/"
   },
+  "231147": {
+    "heading": "Do students represent clients at Vermont Law and Graduate School's Environmental Advocacy Clinic?",
+    "text": "Yes. Experienced attorneys supervise students representing public-interest clients, including local and national nonprofit organizations. Past projects have involved clean water, public lands and communities' participation in environmental decisions. Someone choosing among clinics can look at the Environmental Advocacy Clinic's cases to see how litigation connects a client's priorities with a specific natural resource dispute.",
+    "source_label": "Vermont Law and Graduate School Environmental Advocacy Clinic",
+    "source_url": "https://www.vermontlaw.edu/academics/clinics-and-externships/environmental-advocacy-clinic"
+  },
+  "231174": {
+    "heading": "Can a class visit UVM's Proctor Maple Research Center during sugaring season?",
+    "text": "Plan for a different time of year. The center in Underhill suspends scheduled visits during sugaring season, typically late February through mid-April. Teachers arranging educational activities should submit the UVM FieldLabs use-approval form and describe the planned work. The center's contact page also gives directions to its Marvin Taylor Road location.",
+    "source_label": "University of Vermont Proctor Maple Research Center visitor information",
+    "source_url": "https://www.uvm.edu/cals/proctor/contact-us"
+  },
   "233116": {
     "heading": "Does PVCC’s Network2Work help job seekers outside Charlottesville?",
     "text": "Yes. Piedmont Virginia Community College says Network2Work also serves Albemarle, Buckingham, Fluvanna, Greene, Louisa and Nelson counties. It connects job seekers with training and other resources geared toward local employment. Contact the program with your county and the type of work you want to learn about.",
@@ -1625,11 +1949,29 @@
     "source_label": "West Virginia Northern Community College construction and manufacturing career pathways",
     "source_url": "https://www.wvncc.edu/career-pathways-and-programs/construction-manufacturing-energy-transportation/8936"
   },
+  "238193": {
+    "heading": "What will a graduate school see on an Alverno undergraduate transcript?",
+    "text": "The official transcript shows when you completed each course and records the abilities you demonstrated as an undergraduate. Use Parchment to send the official copy to the school requesting it. If you want to review your own record first, current Alverno students can print an unofficial copy in Self-Service. Former students can send the registrar a Letter Request Form.",
+    "source_label": "Alverno College catalog on transcripts",
+    "source_url": "https://catalog.alverno.edu/acadpol/transcripts/"
+  },
+  "238263": {
+    "heading": "Can Madison College students find child care at Truax?",
+    "text": "The Early Learning Campus at Truax serves the children of Madison College students and employees, from six weeks through age five. The facility is licensed by Wisconsin and accredited by the City of Madison. A parent planning classes at Truax can use the campus services page to find the center and ask about space for their child's age group.",
+    "source_label": "Madison College Truax campus services",
+    "source_url": "https://madisoncollege.edu/student-experience/campuses/madison-truax/campus-services"
+  },
   "238333": {
     "heading": "Can Beloit College students curate an anthropology exhibition?",
     "text": "Yes. The Logan Museum of Anthropology has presented student-curated exhibitions. Its exhibits page shows how work with collections becomes a public display. If museum practice interests you, ask which courses or museum projects will be working toward an exhibition during your term.",
     "source_label": "Exhibits • Logan Museum of Anthropology • Beloit College",
     "source_url": "https://www.beloit.edu/logan/exhibits/"
+  },
+  "238458": {
+    "heading": "Can Carroll students complete a cross-cultural course without going abroad?",
+    "text": "Yes. Carroll offers Global Education courses that explore a culture on campus or through time spent in a local community. Students from any major can participate. If travel costs or time away from Waukesha affect your choice, look specifically for the local and on-campus options when you review the offerings.",
+    "source_label": "Carroll University cross-cultural courses",
+    "source_url": "https://carrollu.edu/academics/pioneer-core/cross-cultural-experience/travel-course/"
   },
   "238476": {
     "heading": "Can a first-year Carthage student go on a January Term study tour?",
@@ -1637,17 +1979,47 @@
     "source_label": "Carthage College first-year January Term options",
     "source_url": "https://www.carthage.edu/academics/experiential-learning/january-term/first-year-experiences/"
   },
+  "238616": {
+    "heading": "Can a school group study Lake Michigan at Concordia Wisconsin?",
+    "text": "The Concordia Center for Environmental Stewardship offers programs for elementary, secondary and college classes on the Wisconsin shore of Lake Michigan. The center has access to beaches and wetlands as well as indoor aquatic and wildlife displays. Teachers planning a freshwater or coastal ecology lesson can contact the center at swcces@cuw.edu to discuss a program for their class.",
+    "source_label": "Concordia Center for Environmental Stewardship",
+    "source_url": "https://www.cuw.edu/academics/schools/arts-and-sciences/institutes-centers/concordia-center-environmental-stewardship.html"
+  },
   "238722": {
     "heading": "Where is Fox Valley Technical College’s Aeronautics–Pilot Training program based?",
     "source_label": "Fox Valley Technical College Aeronautics–Pilot Training",
     "source_url": "https://fvtc.edu/program/aviation/10-402-1/aeronautics-pilot-training",
     "text": "Fox Valley Technical College lists Oshkosh for its pilot training associate degree. The program page describes part-time and full-time options and lists training for private pilot, instrument and commercial multi-engine qualifications. Use the Oshkosh location when working out your travel and availability for flight training."
   },
+  "238759": {
+    "heading": "Can people outside Gateway use its Fab Lab for a project?",
+    "text": "Yes. Gateway welcomes community members, including artists and inventors working on prototypes. The introductory workshop demonstrates tools such as the laser engraver, CNC router and vinyl cutter. If you already have a project in mind, use the Fab Lab request form to ask about staffed open-lab time and the equipment you need.",
+    "source_label": "Gateway Technical College community Fab Lab",
+    "source_url": "https://www.gtc.edu/business-community/business-workforce-training/fab-lab/community-members-and-employers-fab-lab"
+  },
+  "238980": {
+    "heading": "Can a part-time job outside my major earn co-op credit at Lakeland?",
+    "text": "It can. Lakeland's main-campus co-op option in Sheboygan County allows up to 30 graduation credits for work experience, including part-time positions and work outside a student's major. Bring the job duties to an admissions counselor when planning your schedule so you can find out how much of that work could fit into your own degree.",
+    "source_label": "Lakeland University cooperative education",
+    "source_url": "https://lakeland.edu/coop"
+  },
   "239017": {
     "heading": "Can Lawrence students earn a B.A. and a Bachelor of Music together?",
     "text": "Yes. Lawrence offers a five-year path to earn the Bachelor of Arts and Bachelor of Music together. If both degrees are on your list, use the degree options page to discuss which liberal arts major and conservatory program you’d want to combine before planning your first year in Appleton.",
     "source_label": "Lawrence University degree options",
     "source_url": "https://www.lawrence.edu/academics/degrees/"
+  },
+  "239220": {
+    "heading": "Where can I see Mid-State's machining and automation labs before I apply?",
+    "text": "Mid-State offers tours of its AMETA Center at 5000 Coye Drive in Stevens Point. Prospective students can see precision machining equipment, robotics and process controls, then compare paths that use them. The center houses both a precision machining technician program and machinist apprenticeship training. Its tour calendar is open to community members as well as students.",
+    "source_label": "Mid-State Technical College AMETA Center",
+    "source_url": "https://www.mstc.edu/experience-mid-state/locations/ameta-center"
+  },
+  "239248": {
+    "heading": "Can I walk in for lunch at Milwaukee Area Technical College's Cuisine restaurant?",
+    "text": "Reserve before you go. Cuisine operates as a training restaurant for MATC culinary arts students, and the number of students in each class affects how many diners it can seat. Use the posted semester schedule to choose a service date. If the calendar is full, the page gives the culinary instructor's contact information for questions about future service.",
+    "source_label": "Milwaukee Area Technical College Cuisine restaurant",
+    "source_url": "https://www.matc.edu/who-we-are/marketplace/cuisine.html"
   },
   "239309": {
     "heading": "When do major-specific studio courses start at MIAD?",
@@ -1660,6 +2032,12 @@
     "text": "Yes. Milwaukee School of Engineering describes traditional nursing as direct entry and includes placement in the clinical sequence for admitted nursing students. If you’re comparing offers, ask what progression requirements apply before the first clinical placement.",
     "source_label": "Milwaukee School of Engineering nursing admissions FAQs",
     "source_url": "https://www.msoe.edu/academics/undergraduate-degrees/nursing/bs-in-nursing-traditional-track/common-questions-and-transfer-information/"
+  },
+  "239390": {
+    "heading": "Where can a prospective Mount Mary fashion student see finished garments?",
+    "text": "Mount Mary's Student Fashion Show puts original student designs on the runway. The Fashion Design program page links to the show and to a sample course plan. Together they let you see a finished garment and trace the studio skills behind it, from drafting a pattern and draping fabric to constructing the final piece.",
+    "source_label": "Mount Mary University Fashion Design program",
+    "source_url": "https://mtmary.edu/academics/undergraduate/fashion-design"
   },
   "240417": {
     "heading": "If I change majors at UW–Stout, does my eStout laptop change too?",
