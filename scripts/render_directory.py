@@ -3,6 +3,7 @@ import argparse
 from collections import Counter, defaultdict
 from k12_directory import attach_school_notes, render_schools
 from cities_support import support_copy
+from school_context import build_school_context
 from html import escape
 import hashlib
 import json
@@ -33,7 +34,7 @@ def read_json(path):
 
 
 def load_city_notes(content_dir, states):
-    """Key approved city copy to existing routes, checking all batches before rendering."""
+    """Key sourced city copy to existing routes, checking all batches before rendering."""
     routes = {f"{city['state_slug']}/{city['slug']}" for places in states.values() for city in places}
     notes, origins = {}, {}
     for batch in CITY_EDITORIAL_BATCHES:
@@ -153,10 +154,14 @@ def local_note(note):
                    + link(note['source_url'], note['source_label']) + '</p>')
 
 
-def school_list(rows):
+def school_list(rows, context):
     if not rows:
         return ''
-    return '<div class="wrap">' + render_schools(rows) + '</div>'
+    guidance = ''
+    if any((row['sector'],row['id']) in context for row in rows):
+        guidance = ('<p>Campus comparisons use grade spans and addresses reported to NCES for the same school year. '
+                    'Ask the district which public school serves your address, or ask a private school about its admissions process.</p>')
+    return '<div class="wrap">' + render_schools(rows, context) + guidance + '</div>'
 
 
 def college_list(rows):
@@ -353,7 +358,7 @@ def school_opening(city, schools, nearby):
     return f'{first} {second} The directory lists {quantity} school {"record" if len(schools)==1 else "records"} at {name} addresses.'
 
 
-def local_page(writer, city, schools, colleges, state_label, editorial, nearby_schools, nearby_colleges):
+def local_page(writer, city, schools, colleges, state_label, editorial, nearby_schools, nearby_colleges, school_context):
     route = city_route(city)
     state_route = '/states/' + city['state_slug'] + '/'
     label = city_name(city)
@@ -372,7 +377,7 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
                             '<p>' + escape(city['name']) + ' is the locality recorded in the school or college mailing address. Ask the district which campus serves your street.</p>')
     school_answer = school_opening(city, schools, nearby_schools)
     writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
-                 [local_note(editorial), school_list(schools), nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial))
+                 [local_note(editorial), school_list(schools, school_context), nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial))
     if colleges:
         campuses = sorted(colleges, key=lambda row: row['name'].casefold())
         first = campuses[0]
@@ -476,12 +481,20 @@ def render(args):
     states, grouped, unmatched = make_localities(cities, schools, colleges)
     city_notes = load_city_notes(args.root / 'content', states)
     state_links = []
+    comparison_counts = Counter()
     for code, places in sorted(states.items()):
         state_slug = places[0]['state_slug']
         name = state_name(state_slug)
         route = '/states/' + state_slug + '/'
         state_links.append((route, name))
         places.sort(key=lambda p: (p['name'].casefold(), p['slug']))
+        school_pages = [(city_route(city)+'k12/', grouped['schools'].get(city_route(city),[])) for city in places]
+        school_pages.append((route+'k12/', unmatched['schools'][code]))
+        school_urls = {(r['sector'],r['id']): page+'#school-'+r['sector'].lower()+'-'+r['id']
+                       for page,records in school_pages for r in records}
+        state_context, state_counts = build_school_context(
+            (r for _,records in school_pages for r in records),school_urls)
+        comparison_counts.update(state_counts)
         crumbs = [('/states/', 'States')]
         note = local_note(notes.get(state_slug))
         state_colleges = [row for row in colleges if row['stateCode'] == code]
@@ -499,7 +512,7 @@ def render(args):
             if topic == 'college':
                 extra = section('State college directory',links([('/colleges/'+state_slug+'/',name+' college profiles')])) + college_list(state_colleges)
             elif topic == 'k12':
-                extra = school_list(unmatched['schools'][code])
+                extra = school_list(unmatched['schools'][code],state_context)
             writer.write(route + topic + '/', title + ' in ' + name,
                          f'Browse {title.lower()} by local address in {name}.',
                          [note if topic == 'k12' else '', extra, city_sections[city_topic]], [*crumbs, (route, name)])
@@ -512,7 +525,7 @@ def render(args):
         for city in places:
             local_page(writer, city, grouped['schools'][city_route(city)], grouped['colleges'][city_route(city)], name,
                        city_notes.get(state_slug+'/'+city['slug']), nearby_schools.get(city['slug'], []),
-                       nearby_colleges.get(city['slug'], []))
+                       nearby_colleges.get(city['slug'], []),state_context)
     writer.write('/states/', 'Explore schools by state',
                  'Choose a state to find local K–12 schools, colleges and student services.',
                  [section('State education hubs',links(sorted(state_links,key=lambda item:item[1])))],
@@ -542,6 +555,7 @@ def render(args):
         (args.output / filename).write_text(html[:at] + '<!-- nationwide-directory -->' + block
                                             + '<!-- /nationwide-directory -->' + html[at:], encoding='utf-8')
     writer.finish_sitemap(colleges)
+    print(f"NCES record comparisons: {sum(comparison_counts.values()):,} schools ({dict(comparison_counts)}).")
     print(f'Rendered {writer.count:,} directory pages for {len(states)} states.')
 
 

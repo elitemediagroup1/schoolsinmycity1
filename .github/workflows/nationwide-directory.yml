@@ -11,7 +11,7 @@ on:
       - 'scripts/render*'
       - 'scripts/verify_directory.py'
       - 'scripts/editorial_coverage.py'
-      - 'scripts/school_commons.py'
+      - 'scripts/school_*.py'
       - 'content/school-commons.json'
       - 'assets/commons/**'
       - 'content/*-local.json'

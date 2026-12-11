@@ -211,7 +211,7 @@ def attach_school_notes(schools, path):
         raise ValueError(f"Unknown school editorial IDs: {sorted(notes)}")
 
 
-def render_schools(rows):
+def render_schools(rows, context=None):
     """Render supplied NCES records in a crawlable list; caller groups by location."""
     if not rows:
         return ""
@@ -239,7 +239,8 @@ def render_schools(rows):
             f'<li id="school-{escape(row["sector"].lower(), quote=True)}-{escape(row["id"], quote=True)}">'
             f'<h3><a href="{profile}">{escape(row["name"])}</a></h3>'
             f'<p>{escape(description)}</p><p>{escape(address)}</p>'
-            f'{contact_line}<small>NCES, {escape(row["year"])}</small>{editorial}</li>'
+            f'{contact_line}<small>NCES, {escape(row["year"])}</small>'
+            f'{(context or {}).get((row["sector"], row["id"]), "")}{editorial}</li>'
         )
     return (
         '<section aria-label="School directory"><h2>Schools listed at local addresses</h2>'
