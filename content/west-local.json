@@ -382,5 +382,95 @@
     "text": "Look for the route number on the placard beside the bus door. Sequim School District uses numbers in place of route names and can move the placard display to the correct number when a substitute bus runs the route. Check the route finder on the transportation page for your student’s stop, especially during the first week when pickup times can shift.",
     "source_label": "Sequim School District transportation",
     "source_url": "https://www.sequimschools.org/page/transportation/"
+  },
+  "alaska/wasilla": {
+    "heading": "Can my child apply to a different Mat-Su school if we live in Wasilla?",
+    "text": "Yes. Mat-Su Borough School District considers boundary exemptions based on staffing and available space. Start with the borough’s school boundary maps to identify the school tied to your address. Then ask the school you’re interested in how to request an exemption for your child’s grade.",
+    "source_label": "Mat-Su Borough School District boundary information",
+    "source_url": "https://www.matsuk12.us/business-departments/transportation/boundary-changes"
+  },
+  "arizona/gilbert": {
+    "heading": "Will Gilbert Public Schools bus my child to a school we choose through open enrollment?",
+    "text": "Gilbert Public Schools limits free transportation to students who live within the boundary of the school they attend. Open enrollment lets you apply outside that boundary, so pull up your address in the district’s School Finder before you apply and make a pickup and drop-off plan for any out-of-boundary school.",
+    "source_label": "Gilbert Public Schools boundary maps and transportation",
+    "source_url": "https://www.gilbertschools.net/our-schools/boundary-maps"
+  },
+  "arizona/tempe": {
+    "heading": "Where can I look up my Tempe Elementary school and bus route by address?",
+    "text": "Start with “Find Your Bus Route” on the Tempe Elementary transportation page. Enter your home address in Versatrans to look up your assigned school and route. The same page links to alternate transportation forms if you’re arranging pickup or drop-off somewhere other than home.",
+    "source_label": "Tempe Elementary Schools transportation",
+    "source_url": "https://www.tempeschools.org/resources/transportation"
+  },
+  "california/sacramento": {
+    "heading": "Does Sacramento City Unified open applications for high school specialty programs at the same time as K–8 open enrollment?",
+    "text": "They had different windows for the 2027–28 school year. The high school specialty application opened in October 2026, while K–8 open enrollment and the transitional kindergarten lottery open in January 2027. Use the district’s enrollment calendar for your application year so you can plan around the right deadline.",
+    "source_label": "Sacramento City Unified enrollment calendar",
+    "source_url": "https://www.scusd.edu/enroll"
+  },
+  "california/santa-rosa": {
+    "heading": "Who handles transportation if my child changes schools within Santa Rosa City Schools?",
+    "text": "Families arrange transportation when they receive an intradistrict transfer. Check the commute before submitting the open enrollment request. Santa Rosa City Schools reviews requests based on available space and the reason for the transfer.",
+    "source_label": "Santa Rosa City Schools transfer information",
+    "source_url": "https://www.srcschools.org/departments/wellness-engagement/registration-information/transfers"
+  },
+  "colorado/centennial": {
+    "heading": "What does a half-day of Cherry Creek preschool look like for a Centennial family?",
+    "text": "For 2026–27, Cherry Creek School District lists half-day pre-K sessions Monday through Thursday. The morning class runs from 8 to 11 a.m. and the afternoon class from 11:45 a.m. to 2:45 p.m., with staggered drop-off or pickup. If your Centennial address is inside Cherry Creek’s boundaries, check the district preschool page for the placement process.",
+    "source_label": "Cherry Creek Schools universal preschool enrollment",
+    "source_url": "https://earlychildhood.cherrycreekschools.org/enroll/2026-2027-early-childhood-education-enrollment/4-year-old-preschool-enrollment-information"
+  },
+  "colorado/pueblo": {
+    "heading": "When does the IB Diploma Programme start at Pueblo East High?",
+    "text": "Pueblo East lists the IB Diploma Programme for 11th and 12th graders. Its IB Middle Years Programme serves grades 9 and 10. If you’re making a four-year course plan, start with East’s program page and ask the school what to take before junior year.",
+    "source_label": "Pueblo East High School International Baccalaureate",
+    "source_url": "https://east.pueblod60.org/academic-programs/international-baccalaureate/"
+  },
+  "idaho/nampa": {
+    "heading": "I’m moving within Nampa. Where should I check school boundaries before registering?",
+    "text": "Open Nampa School District’s enrollment page and start with “Find your school.” Use the boundary tools before completing the district registration forms. If your address or enrollment situation is unclear, the page directs families to contact the school for help.",
+    "source_label": "Nampa School District enrollment and boundaries",
+    "source_url": "https://www.nsd131.org/enroll"
+  },
+  "montana/kalispell": {
+    "heading": "How can I check whether a Kalispell address is zoned for Flathead or Glacier High?",
+    "text": "Use the high school boundary map linked on Kalispell Public Schools’ enrollment page. Orange marks Flathead High’s area and blue marks Glacier High’s. Zoom in to your street before choosing a school on the registration form. The district provides a separate map for elementary boundaries.",
+    "source_label": "Kalispell Public Schools enrollment and boundary maps",
+    "source_url": "https://www.sd5.k12.mt.us/enrollment-sd5"
+  },
+  "nevada/carson-city": {
+    "heading": "Do I start Carson City district pre-K enrollment in Infinite Campus?",
+    "text": "Start with the district’s pre-K application and document checklist. For 2026–27, Carson City School District asked families to submit documents for an eligibility review before registering in Infinite Campus. The pre-K office on West Musser Street is the point of contact for application questions.",
+    "source_label": "Carson City School District pre-K registration",
+    "source_url": "https://www.carsoncityschools.com/programs-services/pre-k"
+  },
+  "new-mexico/roswell": {
+    "heading": "Who do I call if I need my Roswell student’s bus number or pickup time?",
+    "text": "Roswell Independent School District sends route and eligibility questions to its bus contractors. The district lists Pollard for service inside city limits and Hamill for routes generally outside the city. Start with the district’s contractor page to find the right phone number for your address.",
+    "source_label": "Roswell Independent School District bus contractor information",
+    "source_url": "https://www.risd.k12.nm.us/finance_and_operations/support_services_and_transportation/bus_contractor_information"
+  },
+  "oregon/hillsboro": {
+    "heading": "Can my child apply for Hillsboro’s dual-language program if we speak English at home?",
+    "text": "Yes. Hillsboro School District accepts applications from district families regardless of which language they speak at home. New students enter through a lottery when applications exceed available places. During the enrollment window, you can submit the application online or at your neighborhood school.",
+    "source_label": "Hillsboro School District dual-language enrollment",
+    "source_url": "https://www.hsd.k12.or.us/programs/dual-language/enrollment-in-dual-language-programs"
+  },
+  "utah/sandy": {
+    "heading": "When should a Sandy family apply for a Canyons school permit for next fall?",
+    "text": "Use Early Enrollment if your student wants a Canyons District school outside their neighborhood boundary next fall. The district lists November 15 through the first Friday in February as its early window. Applications go through the online portal, and the district considers them in submission order where space is available.",
+    "source_label": "Canyons School District school choice and open enrollment",
+    "source_url": "https://www.canyonsdistrict.org/depts/admissions/open-enrollment-school-choice/"
+  },
+  "washington/yakima": {
+    "heading": "Where can a Nob Hill or Roosevelt family ask about dual-language classes for 2026–27?",
+    "text": "Yakima School District paused the planned rollout at Nob Hill and Roosevelt for 2026–27. The district points interested Nob Hill families to McClure Elementary and Roosevelt families to Robertson Elementary. Check the district’s dual-language update for the relevant school’s enrollment guidance.",
+    "source_label": "Yakima School District dual-language update",
+    "source_url": "https://www.ysd7.org/learning/dual-language"
+  },
+  "wyoming/sheridan": {
+    "heading": "Where can I check both school boundaries and bus routes for a Sheridan address?",
+    "text": "Start with Sheridan County School District 2’s transportation page. Its attendance map and county GIS school-boundary overlay help you check the address. Then open School Bus Routes for route information, or contact the district transportation office if you need to confirm eligibility.",
+    "source_label": "Sheridan County School District 2 transportation and boundary resources",
+    "source_url": "https://scsd2.com/parents/transportation"
   }
 }

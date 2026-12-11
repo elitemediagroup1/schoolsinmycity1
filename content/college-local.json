@@ -125,6 +125,12 @@
     "source_url": "https://herrett.csi.edu/observatory/",
     "text": "The Centennial Observatory at the Herrett Center hosts free monthly star parties when the weather allows. Elevators serve the observing deck, and its 24-inch Norman Herrett Telescope is wheelchair accessible. Check the observing schedule before choosing a date, especially if the telescope is the reason for the trip."
   },
+  "143288": {
+    "heading": "Can Blackburn commuters take part in the Work Program?",
+    "text": "Yes. Commuters can opt in by filing a Work Program Participation Form. Under Blackburn’s 2026–27 policy, commuters who join must enroll full time, commit for the semester, and meet the same work requirements as students who live on campus. Ask the Work Office how shifts fit around your class schedule before committing.",
+    "source_label": "Blackburn College Work Program policy",
+    "source_url": "https://blackburn.edu/wp-content/uploads/2026/10/2026-2027-Work-Program-Policy.pdf#page=13"
+  },
   "144865": {
     "heading": "Can I finish a College of DuPage 3+1 degree without moving for the fourth year?",
     "source_label": "College of DuPage 3+1 programs",
@@ -143,11 +149,23 @@
     "source_url": "https://jjc.edu/choose-your-path/health-public-safety-human-services/fire-scienceems",
     "text": "Start with the EMS AAS and meet with a faculty advisor. Joliet Junior College tells entry-level applicants to choose that degree when enrolling. An advisor can then move you into the combined Fire Science and EMS degree if appropriate. The Fire and Emergency Services Professional degree is for working firefighters."
   },
+  "146427": {
+    "heading": "What classes do you take during Knox College’s Green Oaks Term?",
+    "text": "Knox lists three full-credit courses and a half-credit course during Green Oaks Term. Check the coursework page for the fieldwork and research tied to the term. If you’re planning a major sequence in Galesburg, bring that course list to your adviser to see what fits before you apply.",
+    "source_label": "Knox College Green Oaks coursework and research",
+    "source_url": "https://www.knox.edu/academics/immersion-experiences/green-oaks-term/coursework-and-research"
+  },
   "147703": {
     "heading": "Will Northern Illinois use the weighted GPA on my high school transcript?",
     "source_label": "Northern Illinois University first-year GPA policy",
     "source_url": "https://apply.niu.edu/admissions/path/first-year/test-free.shtml",
     "text": "Yes. NIU considers a weighted GPA when your high school includes it on the transcript. Its first-year policy guarantees general admission at 3.0 or above. Some programs have additional requirements, so check your intended major as well as the university admission decision."
+  },
+  "150163": {
+    "heading": "When should a Butler first-year student declare pre-pharmacy for the Direct Pathway?",
+    "text": "Declare pre-pharmacy before the deadline to add a class for credit in your first fall semester, according to Butler’s published handbook. The pathway also has academic and application requirements after the third consecutive semester. Confirm your cohort’s requirements with Pharmacy and Health Sciences before planning your first-year classes.",
+    "source_label": "Butler University College of Pharmacy and Health Sciences handbook",
+    "source_url": "https://cdn.butler.edu/www/sites/13/2025/11/06092956/COPHS-STUDENT-HANDBOOK-25-26.pdf#page=93"
   },
   "150987": {
     "heading": "Could I keep a regular daytime job during Ivy Tech’s accelerated associate degree?",
@@ -160,6 +178,36 @@
     "source_label": "Purdue Fort Wayne Mastodon Card instructions",
     "source_url": "https://www.pfw.edu/credentials/mastodon-card-and-security-badges",
     "text": "Bring your Purdue Fort Wayne ID number and an original document from the university’s list. A driver’s license or passport is accepted. A student using a high school photo ID also needs one of the supporting documents listed. A photo of a document on your phone will not work for pickup."
+  },
+  "152318": {
+    "heading": "Where can an incoming Rose-Hulman student find the required laptop model?",
+    "text": "Use Rose-Hulman’s Laptop Requirements page for your entering class. For 2026–27 it identifies the Dell Pro Max 16. If you already have a laptop, read the current class instructions before spending money on a replacement or accessories.",
+    "source_label": "Rose-Hulman Institute of Technology laptop requirements",
+    "source_url": "https://www.rose-hulman.edu/admissions-and-aid/for-incoming-first-year-students/laptop-requirements.html"
+  },
+  "152600": {
+    "heading": "When can Valpo engineering students start a paid co-op?",
+    "text": "Valparaiso University’s engineering co-op can begin the summer after sophomore year. The college lists a 2.4 minimum GPA and allows students to alternate classes with up to five terms at the same employer. Ask the co-op adviser how the work terms fit the required classes in your engineering major.",
+    "source_label": "Valparaiso University College of Engineering co-op",
+    "source_url": "https://www.valpo.edu/college-of-engineering/experiential-learning/co-op-education/"
+  },
+  "153144": {
+    "heading": "Can I apply to work in Coe’s Writing Center before starting college?",
+    "text": "Yes. Prospective Coe students interested in becoming writing consultants can ask their admissions counselor about a Writing Center Fellowship Invitational. Coe lists invitationals in November, January, and February before the year you start. Bring up the fellowship during your admissions conversations so you can ask about the next invitation.",
+    "source_label": "Coe College Writing Center consultant application",
+    "source_url": "https://www.coe.edu/academics/coe-difference-centers-and-programs/learning-commons/writing-center/writing-center-consultant"
+  },
+  "153269": {
+    "heading": "When do Drake’s 3+3 students receive their bachelor’s degree?",
+    "text": "Drake’s 3+3 route uses first-year law courses to finish the undergraduate credit requirements, with the bachelor’s degree awarded after that first year of law school. If you’re exploring the six-year route in Des Moines, start with the 3+3 page to find the pathway that matches your undergraduate program.",
+    "source_label": "Drake Law School 3+3 Programs",
+    "source_url": "https://www.drake.edu/law/programs/3plus3"
+  },
+  "153384": {
+    "heading": "Does Grinnell’s open curriculum still include a first-year course everyone takes?",
+    "text": "Yes. New Grinnell students take a First-Year Tutorial in the fall. The college publishes tutorial topics, so you can look for a subject you’d like to read, discuss, and write about while you get used to college coursework.",
+    "source_label": "Grinnell College First-Year Tutorial",
+    "source_url": "https://www.grinnell.edu/admission/why-grinnell/academics/first-year-tutorial"
   },
   "153603": {
     "heading": "Can an Iowa State commuter join a learning community?",
@@ -293,17 +341,35 @@
     "source_url": "https://www.wpi.edu/project-based-learning/interactive-qualifying-project/outcomes",
     "text": "The Interactive Qualifying Project is a general education requirement. At WPI, the team investigates a real-world problem and considers the people affected by the decisions it makes. Expect to do research, write about the work and resolve problems with teammates and the project advisor."
   },
+  "169983": {
+    "heading": "How long are the work and class blocks in Kettering’s co-op schedule?",
+    "text": "Kettering’s catalog lays out 11-week academic terms alternating with 12-week work terms at an approved employer. Use those blocks when planning a lease or commute in Flint, especially if your employer is based away from campus.",
+    "source_label": "Kettering University co-op catalog",
+    "source_url": "https://catalog.kettering.edu/undergrad/cooperative-experiential-education/cooperative-experiential-education.pdf#page=1"
+  },
   "170082": {
     "heading": "Do I need to buy a ticket between Grand Valley State’s Allendale and Grand Rapids campuses?",
     "source_label": "Grand Valley State University rider FAQ",
     "source_url": "https://www.gvsu.edu/bus/frequently-asked-questions-tips-for-riders-4.htm",
     "text": "Current GVSU students can ride the Laker Line with a valid GVSU ID. Keep the card handy even after boarding because a fare inspector may ask to see it. When putting two classes on the same day, check the stop closest to each classroom and allow time to walk at both ends."
   },
+  "170532": {
+    "heading": "Can a Kalamazoo College senior project be outside the student’s major?",
+    "text": "Yes. Kalamazoo College allows Senior Integrated Projects outside a student’s major. Every project still needs a faculty supervisor. If you want to work with another department, read its project guidelines and approach a possible supervisor early to ask whether they can take on your proposal.",
+    "source_label": "Kalamazoo College registrar project planning",
+    "source_url": "https://registrar.kzoo.edu/academic-planning/academic-planning-2/sip-planning/"
+  },
   "171128": {
     "heading": "How soon can a Michigan Tech student join an Enterprise project team?",
     "source_label": "Michigan Tech Enterprise team enrollment",
     "source_url": "https://www.mtu.edu/enterprise/involved/how-to-join/",
     "text": "Michigan Tech says students can join as early as their second semester. Contact the faculty adviser or team lead and ask to attend a meeting. After a team accepts you, register for Enterprise course credit and check with your academic adviser about how it fits your plan."
+  },
+  "172699": {
+    "heading": "Can a first-year Western Michigan applicant start Aviation Flight Science in spring?",
+    "text": "Plan for fall entry. Western Michigan lists Aviation Flight Science as a competitive program and publishes an early-action deadline for first-year applicants. Check the competitive admissions page for your cycle and make sure all required materials arrive by the flight science deadline.",
+    "source_label": "Western Michigan University competitive admission programs",
+    "source_url": "https://wmich.edu/apply/competitive"
   },
   "173920": {
     "heading": "Can one Mankato student collect a Memorial Library study-room key for the whole group?",
@@ -635,11 +701,35 @@
     "source_url": "https://spmc.wwu.edu/prospective-students",
     "text": "Shannon Point Marine Center is in Anacortes. Western says students taking a course or doing research there often carpool for the roughly hour-long drive. Some Marine and Coastal Science opportunities include a week living on site. Ask which format applies to the particular course before planning a class schedule."
   },
+  "238476": {
+    "heading": "Can a first-year Carthage student go on a January Term study tour?",
+    "text": "Yes, if a spot is available. Carthage says most students spend their first January Term on campus, but first-years can join a study tour with space. If a tour interests you, ask about openings before building your January schedule around the trip.",
+    "source_label": "Carthage College first-year January Term options",
+    "source_url": "https://www.carthage.edu/academics/experiential-learning/january-term/first-year-experiences/"
+  },
   "238722": {
     "heading": "Where is Fox Valley Technical College’s Aeronautics–Pilot Training program based?",
     "source_label": "Fox Valley Technical College Aeronautics–Pilot Training",
     "source_url": "https://fvtc.edu/program/aviation/10-402-1/aeronautics-pilot-training",
     "text": "Fox Valley Technical College lists Oshkosh for its pilot training associate degree. The program page describes part-time and full-time options and lists training for private pilot, instrument and commercial multi-engine qualifications. Use the Oshkosh location when working out your travel and availability for flight training."
+  },
+  "239017": {
+    "heading": "Can Lawrence students earn a B.A. and a Bachelor of Music together?",
+    "text": "Yes. Lawrence offers a five-year path to earn the Bachelor of Arts and Bachelor of Music together. If both degrees are on your list, use the degree options page to discuss which liberal arts major and conservatory program you’d want to combine before planning your first year in Appleton.",
+    "source_label": "Lawrence University degree options",
+    "source_url": "https://www.lawrence.edu/academics/degrees/"
+  },
+  "239309": {
+    "heading": "When do major-specific studio courses start at MIAD?",
+    "text": "Major-specific studios begin in sophomore year. At the Milwaukee Institute of Art & Design, first year is Foundations, and liberal studies continues throughout all four years. Use the first-year work to explore tools and materials before narrowing the studio direction you want to pursue.",
+    "source_label": "Milwaukee Institute of Art & Design curriculum and majors",
+    "source_url": "https://www.miad.edu/academic-programs/degree-programs/degree-programs-majors-v15-127"
+  },
+  "239318": {
+    "heading": "Does MSOE offer direct entry to traditional undergraduate nursing?",
+    "text": "Yes. Milwaukee School of Engineering describes traditional nursing as direct entry and includes placement in the clinical sequence for admitted nursing students. If you’re comparing offers, ask what progression requirements apply before the first clinical placement.",
+    "source_label": "Milwaukee School of Engineering nursing admissions FAQs",
+    "source_url": "https://www.msoe.edu/academics/undergraduate-degrees/nursing/bs-in-nursing-traditional-track/common-questions-and-transfer-information/"
   },
   "240417": {
     "heading": "If I change majors at UW–Stout, does my eStout laptop change too?",
