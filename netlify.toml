@@ -1,0 +1,6 @@
+[build]
+  command = "bash scripts/build_netlify.sh"
+  publish = "dist"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
