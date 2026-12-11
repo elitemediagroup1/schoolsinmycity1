@@ -520,8 +520,12 @@ def render(args):
             city_sections[topic] = city_directory(places, topic)
         topic_links = section('Find your directory', links((route + topic + '/', title)
                               for topic,title in [('k12','K–12 schools'),('college','Colleges'),('services','Student services')]))
+        largest = sorted((p for p in places if grouped['schools'].get(city_route(p))),
+                         key=lambda p: (-len(grouped['schools'][city_route(p)]), p['name']))[:2]
+        examples = ' and '.join(p['name'] for p in largest)
+        school_total = sum(len(records) for _,records in school_pages)
         writer.write(route, name+' schools, colleges and student services',
-                     f'Browse school addresses, college campuses and family support guides across {len(places):,} communities in {name}.',
+                     f'{examples} have the largest groups of K–12 listings by mailing locality in {name}. Browse {len(places):,} communities or choose a statewide directory below.',
                      [note, topic_links, city_sections['k12']], crumbs)
         for topic,title in [('k12','K–12 schools'),('college','Colleges'),('services','Student services')]:
             city_topic = 'colleges' if topic == 'college' else topic
@@ -533,8 +537,24 @@ def render(args):
             elif (args.root / 'services' / state_slug / 'index.html').is_file():
                 legacy_services = '/services/' + state_slug + '/'
                 extra = section('State service resources', links([(legacy_services, name + ' student service resources')]))
-            writer.write(route + topic + '/', title + ' in ' + name,
-                         f'Browse {title.lower()} by local address in {name}.',
+            heading = title + ' in ' + name
+            if topic == 'college':
+                heading = name + ' college search by city'
+                locations = Counter(r['city'] for r in state_colleges if r.get('city'))
+                common = ' and '.join(city for city, _ in locations.most_common(2))
+                summary = (f'{common} are among the most frequent mailing cities in the {name} college directory. '
+                           f'Browse {len(state_colleges):,} institutions by campus name or select a city to compare local options.')
+                extra += section('About the college listings', '<p>Check institution details in ' +
+                                 link('https://nces.ed.gov/collegenavigator/', 'NCES College Navigator') + ' before visiting.</p>')
+            elif topic == 'k12':
+                summary = (f'The {name} directory includes {school_total:,} public and private school records. '
+                           f'Compare listings in {examples} or choose another mailing locality. Confirm attendance boundaries with the district.')
+            else:
+                summary = (f'In {name}, choose the student’s locality first. The directory covers {examples} and other communities. '
+                           'Compare tutoring, disability support and after-school options against the student’s schedule.')
+                if not extra:
+                    extra = section('Service directory', links([('/services/'+state_slug+'/',name+' student service directory')]))
+            writer.write(route + topic + '/', heading, summary,
                          [note if topic == 'k12' else '', extra, city_sections[city_topic]], [*crumbs, (route, name)])
         writer.write('/services/'+state_slug+'/', name+' student service directory',
                      f'Choose a {name} community to find resources for your student.',
@@ -572,6 +592,10 @@ def render(args):
         at = html.find('<button aria-label="Ask Rori"')
         if at < 0:
             at = html.index('<footer')
+        if not re.search(r'<main\b', html, re.I) and '</header>' in html:
+            html = html[:at] + '</main>' + html[at:]
+            html = html.replace('</header>', '</header><main>', 1)
+            at = html.index('</main>')
         (args.output / filename).write_text(html[:at] + '<!-- nationwide-directory -->' + block
                                             + '<!-- /nationwide-directory -->' + html[at:], encoding='utf-8')
     writer.finish_sitemap(colleges)
