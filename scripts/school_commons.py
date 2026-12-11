@@ -119,7 +119,7 @@ def media_item(item):
         if item.get("silent") is not True:
             captions = escape(https(required(item, "captions_url")), quote=True)
             track = '<track kind="captions" srclang="en" label="English" src="' + captions + '" default>'
-        body = '<video controls playsinline preload="metadata" src="' + src + '">' + track + '</video>'
+        body = '<video controls playsinline crossorigin="anonymous" preload="metadata" src="' + src + '">' + track + '</video>'
         body += '<details><summary>Video transcript</summary><p>' + escape(required(item, "transcript")) + '</p></details>'
     return '<figure>' + body + '<figcaption>' + credit + '</figcaption></figure>'
 

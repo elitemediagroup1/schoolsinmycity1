@@ -5,6 +5,7 @@ All fixtures and rendered HTML are ephemeral. To check an additional private
 local preview, pass --preview-dir; never point that option at a public server.
 """
 import argparse
+import base64
 import functools
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -29,6 +30,19 @@ BLOCKED = "uncleared-asset.invalid"
 ASSET_HOST = "https://assets.example.invalid"
 PIXEL = bytes.fromhex("47494638396101000100800000000000ffffff21f90401000000002c00000000010001000002024401003b")
 
+# A 32×32 green frame encoded into a one-second synthetic VP8/WebM clip.
+CLIP = base64.b64decode(
+    "GkXfo59ChoEBQveBAULygQRC84EIQoKEd2VibUKHgQJChYECGFOAZwEAAAAAAAJAEU2bdLpNu4tTq4QVSalmU6yBoU27"
+    "i1OrhBZUrmtTrIHWTbuMU6uEElTDZ1OsggEcTbuMU6uEHFO7a1OsggIq7AEAAAAAAABZAAAAAAAAAAAAAAAAAAAAAAAA"
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    "AAAVSalmsCrXsYMPQkBNgIxMYXZmNjAuNy4xMDBXQYxMYXZmNjAuNy4xMDBEiYhAj0AAAAAAABZUrmvBrgEAAAAAAAA4"
+    "14EBc8WIixDvsyCJd2ucgQAitZyDdW5kiIEAhoVWX1ZQOIOBASPjg4QO5rKA4ImwgSC6gSCagQISVMNn/HNzn2PAgGfI"
+    "mUWjh0VOQ09ERVJEh4xMYXZmNjAuNy4xMDBzc9djwItjxYiLEO+zIIl3a2fIoUWjh0VOQ09ERVJEh5RMYXZjNjAuMjAu"
+    "MTAwIGxpYnZweGfIokWjiERVUkFUSU9ORIeUMDA6MDA6MDEuMDAwMDAwMDAwAAAfQ7Z1QIfngQCjvYEAAIAQAwCdASog"
+    "ACAAAEcIhYWIhYSIAgICdaoD+AP6AghZDL0A/v1u8//itYdZxf+K3//TZPFXjP/piwCjlYEA+gCxAQAFEKwAGAAYWC/0"
+    "AAhwAKOVgQH0ALEBAAUQrAAYABhYL/QACHAAo5WBAu4AsQEABRCsABgAGFgv9AAIcAAcU7trkbuPs4EAt4r3gQHxggGd"
+    "8IED"
+)
 
 def record(slug):
     return {"slug": slug, "title": slug.replace("-", " ").capitalize(), "creator": "Fixture teacher",
@@ -139,7 +153,18 @@ def check_public(page, origin, site, width):
     image.scroll_into_view_if_needed()
     expect(image).to_be_visible()
     page.wait_for_function("document.querySelector('main img').naturalWidth > 0")
-    expect(page.locator("main figcaption")).to_contain_text("Fixture credit")
+    expect(page.locator("main figure").filter(has=image).locator("figcaption")).to_contain_text("Fixture credit")
+    video = page.locator("main video")
+    expect(video).to_have_count(1)
+    assert video.evaluate("v => v.controls && v.playsInline && !v.autoplay")
+    video.scroll_into_view_if_needed()
+    video.evaluate("v => { v.textTracks[0].mode='showing'; }")
+    expect(video.locator('track[kind="captions"]')).to_have_attribute("srclang","en")
+    page.wait_for_function("document.querySelector('main video').textTracks[0].cues?.length > 0")
+    video.evaluate("async v => { v.muted=true; await v.play(); }")
+    page.wait_for_function("document.querySelector('main video').currentTime > 0")
+    page.get_by_text("Video transcript",exact=True).click()
+    expect(page.get_by_text("A green square fills the frame.",exact=True)).to_be_visible()
     assert BLOCKED not in page.content() and DRAFT not in page.content()
     for url in page.locator("a[href]").evaluate_all("(links) => links.map(a => a.href)"):
         parts = urlsplit(url)
@@ -170,6 +195,15 @@ def run(private_preview, chrome):
         approved["media"].append({"type":"image","url":ASSET_HOST+"/fold.gif","credit":"Fixture credit",
                                   "alt":"Synthetic folded paper",
                                   "rights":{"use":"website-image","status":"approved","reference":"synthetic-image-check"}})
+        def grant(use, **scope):
+            return {"use":use,"status":"approved","reference":"synthetic-media-check",**scope}
+        approved["media"].append({"type":"video","scope":"clip","url":ASSET_HOST+"/clip.webm","credit":"Fixture video credit",
+                                  "transcript":"A green square fills the frame.","captions_url":ASSET_HOST+"/clip.vtt",
+                                  "rights":grant("website-video",scope="clip",presentation="inline-playback"),
+                                  "transcript_rights":grant("website-transcript",scope="clip"),
+                                  "captions_rights":grant("website-captions",scope="clip")})
+        mismatched = {**approved["media"][-1], "scope":"full", "url":f"https://{BLOCKED}/full.webm"}
+        approved["media"].append(mismatched)
         draft = record(DRAFT)
         generate(site, stored(registry,[draft]),valid=False)
         nav_gate(site, False)
@@ -200,6 +234,11 @@ def run(private_preview, chrome):
                         url = route.request.url
                         if url == ASSET_HOST+"/fold.gif":
                             route.fulfill(content_type="image/gif",body=PIXEL)
+                        elif url in (ASSET_HOST+"/clip.webm",ASSET_HOST+"/clip.vtt"):
+                            is_video = url.endswith(".webm")
+                            route.fulfill(content_type="video/webm" if is_video else "text/vtt",
+                                          headers={"Access-Control-Allow-Origin":"*"},
+                                          body=CLIP if is_video else "WEBVTT\n\n00:00:00.000 --> 00:00:01.000\nA green square.\n")
                         elif urlsplit(url).hostname == "127.0.0.1":
                             route.continue_()
                         else:

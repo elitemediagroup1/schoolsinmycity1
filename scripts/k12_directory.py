@@ -7,6 +7,7 @@ location surveys do not define attendance zones or offer admission guidance.
 
 import argparse
 import csv
+from collections import Counter, defaultdict
 from html import escape
 from io import StringIO
 import json
@@ -138,6 +139,39 @@ def fetch_schools(sector):
     return rows
 
 
+def restore_name_casing(schools):
+    """Use casing observed elsewhere in NCES; leave ambiguous words and acronyms alone."""
+    words = re.compile(r"[^\W\d_]+(?:[’'][^\W\d_]+)*", re.UNICODE)
+    observed = defaultdict(Counter)
+    for school in schools:
+        if not school["name"].isupper():
+            for word in words.findall(school["name"]):
+                observed[word.casefold()][word] += 1
+    # Restore only unambiguous spellings used at least twice in mixed-case names.
+    spellings = {}
+    for key, counts in observed.items():
+        if len(counts) == 1:
+            spelling, frequency = counts.most_common(1)[0]
+            if frequency >= 2:
+                spellings[key] = spelling
+    common = ("school schools elementary middle high academy public charter primary secondary "
+              "district center centre county community regional preparatory leadership "
+              "magnet learning education educational technical technology career early childhood "
+              "kindergarten arts sciences science virtual online university north south east west")
+    spellings.update({word: word.capitalize() for word in common.split()})
+    spellings.update({word: word for word in ("and", "for", "the", "of", "at", "in")})
+    for school in schools:
+        name = school["name"]
+        if name.isupper():
+            def replace(match):
+                token = match.group()
+                if len(token) < 3 and token.casefold() not in {"of", "at", "in"}:
+                    return token
+                return spellings.get(token.casefold(), token)
+            formatted = words.sub(replace, name)
+            school["name"] = formatted[:1].upper() + formatted[1:]
+
+
 def school_facts(row):
     kind = "Public charter" if row.get("charter") else row["sector"]
     details = [f"{kind} school"]
@@ -146,7 +180,7 @@ def school_facts(row):
     low, high = row.get("grade_low"), row.get("grade_high")
     if low and high:
         if low == high:
-            details.append(f"Grade {low}" if low.isdigit() else low.capitalize())
+            details.append(f"Grade {low}" if low.isdigit() else low[:1].upper() + low[1:])
         else:
             details.append(f"Grades {low}–{high}")
     if row.get("enrollment") is not None:
@@ -171,7 +205,7 @@ def render_schools(rows):
         if row.get("phone"):
             contacts.append(escape(row["phone"]))
         if row.get("website"):
-            contacts.append(f'<a href="{escape(row["website"], quote=True)}">School website</a>')
+            contacts.append(f'<a href="{escape(row["website"], quote=True)}">Website listed by NCES</a>')
         contact_line = "<p>" + " · ".join(contacts) + "</p>" if contacts else ""
         cards.append(
             f'<li id="school-{escape(row["sector"].lower(), quote=True)}-{escape(row["id"], quote=True)}">'
@@ -196,6 +230,7 @@ def main():
         schools.extend(fetch_schools(sector))
     logging.basicConfig(level=logging.INFO, format="%(message)s")
     enrich(schools)
+    restore_name_casing(schools)
     schools.sort(key=lambda r: (r["state"], r["city"], r["name"], r["sector"], r["id"]))
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = None
