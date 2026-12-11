@@ -107,3 +107,24 @@ jobs:
           if-no-files-found: error
           compression-level: 0
           retention-days: 7
+
+      - name: Crawl the exact packaged directory and show search and accessibility findings
+        run: |
+          python scripts/audit_seo_aeo.py --site "$RUNNER_TEMP/site" \
+            --output "$RUNNER_TEMP/audit" --phase baseline --artifact "$GITHUB_SHA"
+          cat "$RUNNER_TEMP/audit/summary.md" | tee -a "$GITHUB_STEP_SUMMARY"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          for key, check in json.loads((Path(os.environ['RUNNER_TEMP'])/'audit/summary.json').read_text())['checks'].items():
+              print(key, str(check['examples'][:3])[:1000])
+          PY
+
+      - name: Save integrated crawl report
+        uses: actions/upload-artifact@v4
+        with:
+          name: nationwide-search-audit
+          path: ${{ runner.temp }}/audit/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
