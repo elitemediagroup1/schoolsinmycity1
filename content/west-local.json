@@ -292,5 +292,77 @@
     "text": "Santa Cruz City Schools lets an existing family add a new student at the end of a returning child’s registration in Infinite Campus. Start from the existing family account. If the returning student option is missing, the district says an interdistrict transfer approval may be needed.",
     "source_label": "Santa Cruz City Schools enrollment and transfers",
     "source_url": "https://www.sccs.net/enroll"
+  },
+  "alaska/ketchikan": {
+    "heading": "How does Ketchikan’s Tongass charter school tell families whether they got a seat?",
+    "text": "Tongass School of Arts and Sciences uses a lottery for new students. For the 2026–27 intake, the school told families to expect word the week after the drawing, whether they got a seat or went on the waitlist. For your child’s entry year, check New Student Registration on the school homepage for the current drawing and notification dates.",
+    "source_label": "Tongass School of Arts and Sciences new-student registration",
+    "source_url": "https://www.tsas.kgbsd.org/en-US"
+  },
+  "arizona/scottsdale": {
+    "heading": "Where does Pueblo’s Spanish immersion pathway go after elementary school?",
+    "text": "In Scottsdale Unified, the published Spanish pathway runs from Pueblo Elementary to Mohave Middle and then Saguaro High. Mohave uses Spanish in two class periods, with the subjects changing by grade. If your child already studies in Spanish and is transferring in, ask about the district’s placement test for direct entry.",
+    "source_label": "Scottsdale Unified Spanish immersion pathway",
+    "source_url": "https://www.susd.org/academics/academic-programs/dual-language-immersion"
+  },
+  "california/san-francisco": {
+    "heading": "Where does SFUSD’s Argonne early education TK feed for kindergarten?",
+    "text": "SFUSD lists the Argonne Early Education School transitional kindergarten feeder pathway under Jefferson Elementary for general-education kindergarten. The attendance-area tiebreaker listed for that pathway is Jefferson’s. Before you submit a TK application, check the district table for the feeder name as well as the building where your child would attend TK.",
+    "source_label": "SFUSD early education transitional kindergarten feeder table",
+    "source_url": "https://www.sfusd.edu/TKFeeder"
+  },
+  "colorado/aurora": {
+    "heading": "Who decides whether my child can attend a different Aurora Public Schools campus?",
+    "text": "The principal of the school you request tells you whether there’s room and whether your open-enrollment application was accepted. If you’re still choosing between campuses, use the APS Address Lookup Tool to identify your neighborhood school first. The district’s open-enrollment page links to separate policies for addresses inside and outside APS boundaries.",
+    "source_label": "Aurora Public Schools Centralized Admissions open enrollment",
+    "source_url": "https://www.aurorak12.org/divisions/school_leadership_support/school_performance/centralized_admissions/open_enrollment"
+  },
+  "hawaii/kahului": {
+    "heading": "Which grades does the elementary campus on South Hina Avenue serve?",
+    "text": "Kahului Elementary on South Hina Avenue serves kindergarten through fifth grade. Hawaiʻi’s education department lists the campus in the Baldwin-Kekaulike-Kūlanihākoʻi-Maui complex area. If you’re looking for an older sibling’s next school, call the Kahului Elementary office at 808-727-4700 to ask which campus serves your address.",
+    "source_label": "Hawaiʻi Department of Education’s Kahului Elementary profile",
+    "source_url": "https://hawaiipublicschools.org/schools/kahului-elementary/"
+  },
+  "idaho/meridian": {
+    "heading": "Where can I check a West Ada school boundary before moving within Meridian?",
+    "text": "Start with the West Ada attendance-area page and use the zone tool for the school year you’ll need. The district also posts separate elementary, middle and high school maps. Check each child’s grade band, then confirm transportation separately. West Ada flags that bus eligibility shown for the year may change.",
+    "source_label": "West Ada School District attendance maps",
+    "source_url": "https://www.westada.org/page/attendance-areas/"
+  },
+  "nevada/sparks": {
+    "heading": "Do Sparks High students still apply to a Signature Academy to take a career class?",
+    "text": "Sparks High directs students to regular spring course registration for its career and technical education classes. Across Washoe County, incoming ninth graders still apply separately to the Academy of Arts, Careers & Technology and the Debbie Smith Career & Technical Academy. If you plan to stay at Sparks High, ask your counselor which pathway courses to put on your schedule in spring.",
+    "source_label": "Sparks High School career and technical education FAQ",
+    "source_url": "https://sparkshs.washoeschools.net/programs/cte"
+  },
+  "new-mexico/rio-rancho": {
+    "heading": "Where can Rio Rancho families find the Shining Stars preschool application?",
+    "text": "The Shining Stars Preschool homepage on the Rio Rancho Public Schools site links to its application. This is the campus on Lionel Street NE, and the same page posts transportation information and regular school hours. Before making a drop-off plan, check the current information for your child’s age group and classroom.",
+    "source_label": "Rio Rancho Public Schools’ Shining Stars Preschool",
+    "source_url": "https://shiningstars.rrps.net/"
+  },
+  "oregon/medford": {
+    "heading": "How much of kindergarten at Jackson Elementary is taught in Spanish?",
+    "text": "In Jackson Elementary’s Spanish dual-language program, the Medford district lists kindergarten instruction as 90 percent Spanish and 10 percent English. The language mix shifts as students move through the grades until it is evenly split in fifth grade. The district says parents and guardians can choose the program even if they speak only one language.",
+    "source_label": "Medford School District’s Spanish Dual Language program",
+    "source_url": "https://www.medford.k12.or.us/departments1/teaching-and-learning/two-way-immersion-dual-language-program"
+  },
+  "utah/st-george": {
+    "heading": "Can my ninth grader split the day between St. George’s Career Tech High and their boundary school?",
+    "text": "Career Tech High runs a full-day schedule with core classes and career-pathway electives. It enrolls ninth graders, a year earlier than the other Washington County district high schools around St. George. If the commute is part of the decision, check the school’s bus schedule for connections from area high schools.",
+    "source_label": "St. George Career Tech High School enrollment FAQ",
+    "source_url": "https://cths.washk12.org/frequently-asked-questions/"
+  },
+  "washington/vancouver": {
+    "heading": "Can children from across Vancouver Public Schools apply to Ginsburg Elementary’s dual-language kindergarten?",
+    "text": "Yes. Ruth Bader Ginsburg Elementary invites incoming kindergarteners from across Vancouver Public Schools to apply for its Spanish-English dual-language program. It uses a lottery and says it provides transportation for students who live in the district. The school’s application page posts the current deadline and tells families when to watch for a decision.",
+    "source_label": "Ruth Bader Ginsburg Elementary’s kindergarten application",
+    "source_url": "https://ginsburg.vansd.org/apply/"
+  },
+  "wyoming/gillette": {
+    "heading": "How do Gillette families start registration for Campbell County Virtual Academy?",
+    "text": "Call the academy office to start registration for its kindergarten through sixth-grade virtual program. The Campbell County district page lists separate phone contacts and links to the academy handbook. If you’re weighing a switch from your Gillette classroom, review the handbook before you call so you can ask how a regular school day works online.",
+    "source_label": "Campbell County School District’s Virtual Academy registration",
+    "source_url": "https://www.ccsd.k12.wy.us/our-schools/campbell-county-virtual-school"
   }
 }

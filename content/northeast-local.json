@@ -274,5 +274,23 @@
     "text": "Start with “Identify your Assigned School” on the district registration page. Scranton then directs families to collect supporting documents and use its Infinite Campus registration portal. A walkthrough video on the same page shows the online process if this is your first student in the district.",
     "source_label": "Scranton School District registration",
     "source_url": "https://www.scrsd.org/departments/registration"
+  },
+  "new-york/beacon": {
+    "heading": "Can my Beacon kindergartner take the bus to after-school care?",
+    "text": "Beacon City School District accepts written requests for K–8 transportation between school and a childcare address inside the district. File a fresh request each school year. The district lists April 1 as its deadline for the upcoming year and asks families to allow up to two weeks for processing. Start with the DayCare form on the transportation page.",
+    "source_label": "Beacon City School District alternate-site transportation",
+    "source_url": "https://www.beaconk12.org/departments/transportation/alternate-sitedaycare-transportation"
+  },
+  "new-york/schenectady": {
+    "heading": "Can I rank more than one Schenectady pre-K site?",
+    "text": "Yes. Schenectady City School District lets families rank their preferred locations when applying for full-day pre-K. For the 2026–27 program, the district used a random lottery for limited seats. Choose the sites that fit your drop-off and pickup plans, then check the district’s pre-K page for the current application cycle and available locations.",
+    "source_label": "Schenectady City School District pre-K registration",
+    "source_url": "https://www.schenectadyschools.org/page/prekindergarten"
+  },
+  "new-york/middletown": {
+    "heading": "Which Middletown campus is the Maple Hill Annex?",
+    "text": "The Maple Hill Annex is at Truman Moon Elementary on Bedford Avenue. The district lists it for pre-K through second grade. Maple Hill Elementary, which covers kindergarten through fifth grade, is on County Route 78. Check the full campus name before setting a pickup location or heading to a school appointment.",
+    "source_label": "Enlarged City School District of Middletown campus directory",
+    "source_url": "https://www.middletowncityschools.org/families"
   }
 }

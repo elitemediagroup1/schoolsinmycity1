@@ -53,6 +53,18 @@
     "source_url": "https://www.conncoll.edu/connections/all-college-symposium/",
     "text": "Look at the All-College Symposium program. Students from the Integrative Pathways and interdisciplinary centers share their work through talks, panels and posters. The mobile guide lets you search by pathway or topic, so you can follow an interest across several presentations instead of picking a session by department alone."
   },
+  "129215": {
+    "heading": "Can an Eastern Connecticut State student apply for summer research funding in any major?",
+    "text": "Yes. Eastern’s summer fellowship supports undergraduate research and creative work across majors. You’ll need a faculty mentor to apply with you and a cumulative GPA of at least 3.0. If you’re already working on a project in Willimantic, ask your mentor what you could realistically finish or prepare to present over the summer.",
+    "source_label": "Eastern Connecticut State summer fellowship",
+    "source_url": "https://www.easternct.edu/undergraduate-research/resources-to-support-your-research/otherresearchopportunities.html"
+  },
+  "129525": {
+    "heading": "Can I get feedback before my Hartford Art School portfolio is finished?",
+    "text": "Yes. Hartford Art School offers virtual portfolio reviews by appointment and invites students to show work in progress. For the finished portfolio, it asks for 10 to 20 original examples from the past two years, in any medium. If you book a review early, bring a few pieces you’re still deciding whether to include.",
+    "source_label": "Hartford Art School portfolio reviews",
+    "source_url": "https://www.hartford.edu/academics/schools-colleges/art/admission/portfolio-review.aspx"
+  },
   "130697": {
     "heading": "How does a first-year student choose courses under Wesleyan’s open curriculum?",
     "source_label": "Wesleyan University open curriculum",
@@ -197,6 +209,30 @@
     "source_url": "https://www.bowdoin.edu/outing/about/index.html",
     "text": "Bowdoin Outing Club members can borrow equipment for personal camping trips as well as club outings. Before hauling a tent to Brunswick on move-in day, email bocGearRoom@bowdoin.edu to ask what the club has and whether it will be available for the weekend you have in mind."
   },
+  "161226": {
+    "heading": "Can UMaine Farmington students borrow outdoor gear for free?",
+    "text": "Yes. Mainely Outdoors offers free gear rentals and outings for UMaine Farmington students. The program also offers lessons and training, so it’s a starting point if you’re new to the trails or water around Farmington. Check what gear is available before planning your outing.",
+    "source_label": "UMaine Farmington outdoor recreation",
+    "source_url": "https://farmington.edu/student-life/athletics-recreation/outdoor-recreation/"
+  },
+  "161299": {
+    "heading": "Does everyone at Maine Maritime Academy join the regiment?",
+    "text": "No. In Castine, the Regiment of Midshipmen is required for students whose major leads to an unlimited U.S. Coast Guard license. Other Maine Maritime students can opt in. If you’re comparing maritime majors, check the academy’s list of required programs before you decide.",
+    "source_label": "Maine Maritime Academy regimental program",
+    "source_url": "https://mainemaritime.edu/student-life/regimental-program/"
+  },
+  "161563": {
+    "heading": "When should a Thomas College student sign up for the Guaranteed Job Program?",
+    "text": "Before earning 45 credits, excluding transfer and dual-enrollment credits. The Waterville college asks students to meet with Professional & Career Development and formally enroll by that point. If you’re arriving with credits, bring your transcript to the intake appointment and ask which credits count toward the cutoff.",
+    "source_label": "Thomas College Guaranteed Job Program",
+    "source_url": "https://www.thomas.edu/academics/professional-career-development/career-services/guaranteed-job-program/"
+  },
+  "165015": {
+    "heading": "Can I apply to be a Community Engaged Scholar at Brandeis if I haven’t picked a major?",
+    "text": "Yes. Brandeis opens the Community Engaged Scholars Program to students in any major. On the undergraduate application, indicate that you’d like to be considered for a Scholars Program and select Community Engaged Scholars. The program brings students together around community service, civic engagement and research connected to community needs.",
+    "source_label": "Brandeis Community Engaged Scholars",
+    "source_url": "https://www.brandeis.edu/admissions/academics/scholars/community-engaged.html"
+  },
   "167835": {
     "heading": "Can a Smith student eat in the Paradise Neighborhood if they live in another house?",
     "source_label": "Smith College Paradise Neighborhood",
@@ -208,6 +244,12 @@
     "source_label": "Wellesley College shuttle schedules",
     "source_url": "https://www.wellesley.edu/about-us/offices-departments/transportation/shuttle-bus-schedule",
     "text": "Bring a current Wellesley College ID. It covers the fare on the Exchange Bus. Check the schedule for the named service before leaving, since the Senate Bus has its own fare. Wellesley recommends reaching your stop five to ten minutes before the posted time."
+  },
+  "168263": {
+    "heading": "Which parking permit should a Westfield State commuter buy?",
+    "text": "Choose a Commuter Lots permit. Westfield State limits commuting students to that permit, so check the university’s parking map before your first class and plan your walk from the lot to your building.",
+    "source_label": "Westfield State University parking information",
+    "source_url": "https://www.com.westfield.ma.edu/offices/department-university-police/university-parking-information"
   },
   "168421": {
     "heading": "Will my WPI Interactive Qualifying Project have to be in my major?",
@@ -287,6 +329,12 @@
     "source_url": "https://www.unh.edu/transportation/buses-shuttles/fares-information",
     "text": "Show your valid UNH ID as you board. The student transportation fee covers the fare, and the university lists a cash fare if you ride without the card. Keep the ID handy on your return trip to Durham as well as when you leave campus."
   },
+  "183062": {
+    "heading": "Can I major in Holocaust and Genocide Studies at Keene State?",
+    "text": "Yes. Keene State offers a four-year B.A. that covers the Holocaust and examines other genocides as well. While you’re comparing programs, ask about undergraduate opportunities with the college’s Cohen Center and the option to spend a semester studying in Poland.",
+    "source_label": "Keene State Holocaust and Genocide Studies",
+    "source_url": "https://www.keene.edu/academics/holocaust-genocide-studies"
+  },
   "184348": {
     "heading": "How much time do Drew students spend in New York during the Wall Street semester?",
     "source_label": "Drew University economics department Wall Street Program",
@@ -322,6 +370,12 @@
     "source_label": "Undergraduate research at Geneseo",
     "source_url": "https://www.geneseo.edu/undergraduate_research/undergraduate-research-overview/",
     "text": "GREAT Day gives Geneseo undergraduates a campus audience. A research poster fits, and so do a performance or an exhibit. If you’re visiting with a student who likes making things, ask a department what a first-year student could contribute and how students find a faculty mentor."
+  },
+  "196246": {
+    "heading": "Can study abroad count toward SUNY Plattsburgh’s Canadian Studies minor?",
+    "text": "Yes. SUNY Plattsburgh says students can take some of the minor’s courses while studying at a Canadian university, including in Quebec. Before choosing a host campus, ask your adviser which courses will count toward the minor.",
+    "source_label": "SUNY Plattsburgh Canadian Studies minor",
+    "source_url": "https://www.plattsburgh.edu/programs/canadian-studies-minor.html"
   },
   "197133": {
     "heading": "Could an internship in radio count for English credit at Vassar?",
@@ -401,17 +455,35 @@
     "source_url": "https://www.dickinson.edu/info/20058/college_farm/2017/jobs_and_volunteering",
     "text": "Sign up for a volunteer session through EngageD or email farm@dickinson.edu by noon on Thursday. Volunteering gives you a way to spend a morning or afternoon at the farm before deciding whether to pursue a student job. The farm’s work includes growing food and managing campus compost."
   },
+  "213826": {
+    "heading": "Where do Marywood aviation students do flight training?",
+    "text": "The pilot and flight operations track uses FlyGATEWAY, based at Wilkes-Barre/Scranton International Airport. If you’re arranging housing or transportation around the Scranton campus, ask Marywood how flight lessons fit around your on-campus classes.",
+    "source_label": "Marywood aviation pilot and flight operations",
+    "source_url": "https://www.marywood.edu/academics/business/programs/aviation-pilot"
+  },
   "216287": {
     "heading": "Can my family walk through Swarthmore’s Scott Arboretum on a weekend visit?",
     "source_label": "Scott Arboretum and Gardens visitor information",
     "source_url": "https://www.scottarboretum.org/visit-info/",
     "text": "Yes. The gardens are free to visit and open every day from dawn to dusk. You can bring a picnic if you carry out your trash, and a dog can join you on a leash. Plan around daylight hours even when the arboretum office is closed."
   },
+  "217013": {
+    "heading": "Do Wilson College Equine Studies students work directly with horses?",
+    "text": "Yes. At Wilson’s campus equestrian center in Chambersburg, students apply what they learn in the stables and arenas. The program includes riding classes in English or western disciplines, and Equine Studies offers concentrations in Equine Management and Teaching & Training.",
+    "source_label": "Wilson College Equine Studies",
+    "source_url": "https://www.wilson.edu/equine-studies"
+  },
   "217156": {
     "heading": "What does “shopping period” mean on Brown’s course calendar?",
     "source_label": "Brown University course registration",
     "source_url": "https://education.sph.brown.edu/students/academics/registration",
     "text": "It’s the first two weeks of the semester, when students explore courses and settle on a schedule. Browse the offerings and register through Courses@Brown. If two classes sound equally promising on paper, use the shopping period to see how each fits your plans."
+  },
+  "217420": {
+    "heading": "Where do Rhode Island College nursing students do simulation labs?",
+    "text": "Junior and senior nursing students use the Rhode Island Nursing Education Center in downtown Providence for simulation. RIC shares the facility with the University of Rhode Island. When planning your schedule, check which sessions meet downtown so you can allow time to get there.",
+    "source_label": "Rhode Island College Nursing Simulation Program",
+    "source_url": "https://www.ric.edu/academics/our-schools/discover-zvart-onanian-school-nursing/nursing-simulation-program"
   },
   "217493": {
     "heading": "Where can a RISD student study natural forms up close for a design project?",
