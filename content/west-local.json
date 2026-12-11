@@ -460,5 +460,53 @@
     "text": "Start with Sheridan County School District 2’s transportation page. Its attendance map and county GIS school-boundary overlay help you check the address. Then open School Bus Routes for route information, or contact the district transportation office if you need to confirm eligibility.",
     "source_label": "Sheridan County School District 2 transportation and boundary resources",
     "source_url": "https://scsd2.com/parents/transportation"
+  },
+  "washington/walla-walla": {
+    "heading": "Where do I apply for dual-language kindergarten in Walla Walla?",
+    "text": "Use the district’s Dual Immersion application. The program brings together children who mainly speak Spanish and children who mainly speak English for instruction in both languages. If your child is starting kindergarten, check the application for the school year you need and follow the district’s separate kindergarten enrollment instructions as well.",
+    "source_label": "Walla Walla Public Schools dual immersion application",
+    "source_url": "https://www.wwps.org/departments/equity-and-dual-programs/dual-immersion-program/dual-immersion-program-application-and-acknowledgement"
+  },
+  "washington/ellensburg": {
+    "heading": "Who can verify my school assignment if I’ve just moved to Ellensburg?",
+    "text": "Call the Ellensburg School District Transportation Office at 509-925-8100 and give them your street address. Enrollment staff point families there to confirm district boundaries and the school serving a particular address. Once you know where to enroll, have proof of address and age ready to upload with the new-student form.",
+    "source_label": "Ellensburg School District enrollment and registration",
+    "source_url": "https://www.esd401.org/249790_2"
+  },
+  "oregon/hood-river": {
+    "heading": "Where does Hood River County’s dual-language program continue after elementary school?",
+    "text": "The district’s dual-language immersion program starts at Mid Valley Elementary and continues at Wy’east Middle School. Hood River Valley High School is where the district describes the pathway leading to a Seal of Biliteracy. If you’re weighing a move during the middle-school years, ask the district about entry at your student’s grade.",
+    "source_label": "Hood River County School District dual-language program",
+    "source_url": "https://www.hoodriver.k12.or.us/departments/teaching-and-learning/academic-programs/departments/curriculum-and-instruction/academic-programs/dual-language"
+  },
+  "oregon/ashland": {
+    "heading": "What is John Muir Outdoor School called now in Ashland?",
+    "text": "Look for TRAILS Outdoor School. Ashland School District renamed its K–8 outdoor school, so the current program site and school notices use TRAILS. Follow the school’s current directions before heading out for a visit. The campus page now lists Walker Avenue.",
+    "source_label": "Ashland School District outdoor school rename",
+    "source_url": "https://www.ashland.k12.or.us/o/trails/article/766080"
+  },
+  "idaho/sandpoint": {
+    "heading": "Where does a Sandpoint home-school family start with the Homeschool Academy?",
+    "text": "Start with the New Family Interest Form for the Sandpoint campus. Lake Pend Oreille School District describes the academy as a chance for children to do hands-on work with peers while continuing their education at home. Use the Sandpoint instructions on the district page to ask about the schedule for your child’s grade.",
+    "source_label": "Lake Pend Oreille School District Homeschool Academy",
+    "source_url": "https://www.lposd.org/enrollment-registration/the-homeschool-academy"
+  },
+  "idaho/lewiston": {
+    "heading": "Can Lewiston high school students explore welding or machining through the district?",
+    "text": "Yes. The Lewiston district lists Precision Machining and Welding & Fabrication among its career and technical education programs. Bring the specific program name to a counseling appointment and ask which introductory class fits your schedule and when to take it.",
+    "source_label": "Lewiston Independent School District career and technical education offerings",
+    "source_url": "https://www.lewistonschools.net/o/lisd/page/cte-non-discrimination-notice"
+  },
+  "washington/moses-lake": {
+    "heading": "How early can I check for a Moses Lake school closure?",
+    "text": "Moses Lake School District says its automated alerts go out by 5:30 a.m. for closures. Text messages require an opt-in. If you’re up before the bus, check the district homepage for closure or delay notices by 6 a.m., or call its recorded line at 509-793-7200. Road conditions can vary across the district.",
+    "source_label": "Moses Lake School District weather and school closures",
+    "source_url": "https://mlsd161.org/47468_3"
+  },
+  "oregon/mcminnville": {
+    "heading": "How can a McMinnville High student plan classes for a welding pathway?",
+    "text": "Welding 1 is available in grades 9–12. McMinnville High’s pathway lists Advanced Welding 1 for grades 10–12 and flags it for college credit. If your student wants the pathway endorsement, bring the school’s course sequence to registration so you can plan the later classes, including the fabrication internship.",
+    "source_label": "McMinnville High School Fabrication and Welding course sequence",
+    "source_url": "https://mhs.msd.k12.or.us/pathway/fabrication-welding/"
   }
 }

@@ -527,6 +527,9 @@ def render(args):
                 extra = section('State college directory',links([('/colleges/'+state_slug+'/',name+' college profiles')])) + college_list(state_colleges)
             elif topic == 'k12':
                 extra = school_list(unmatched['schools'][code],state_context)
+            elif (args.root / 'services' / state_slug / 'index.html').is_file():
+                legacy_services = '/services/' + state_slug + '/'
+                extra = section('State service resources', links([(legacy_services, name + ' student service resources')]))
             writer.write(route + topic + '/', title + ' in ' + name,
                          f'Browse {title.lower()} by local address in {name}.',
                          [note if topic == 'k12' else '', extra, city_sections[city_topic]], [*crumbs, (route, name)])
