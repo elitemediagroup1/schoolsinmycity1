@@ -292,5 +292,107 @@
     "text": "The Maple Hill Annex is at Truman Moon Elementary on Bedford Avenue. The district lists it for pre-K through second grade. Maple Hill Elementary, which covers kindergarten through fifth grade, is on County Route 78. Check the full campus name before setting a pickup location or heading to a school appointment.",
     "source_label": "Enlarged City School District of Middletown campus directory",
     "source_url": "https://www.middletowncityschools.org/families"
+  },
+  "maine/auburn": {
+    "heading": "How does an Edward Little student sign up for school sports?",
+    "text": "Register online through the FamilyID link on Edward Little High School’s athletics page. The school uses FamilyID registration for every team, so start there if your student is trying a new sport at the Harris Street campus. The same page links to the school’s Bona Fide Team Rule.",
+    "source_label": "Edward Little High School athletic registration",
+    "source_url": "https://elhs.auburnschl.edu/athletics/athletic_registration"
+  },
+  "maine/biddeford": {
+    "heading": "Can I finish a high school diploma through Biddeford Adult Education?",
+    "text": "Yes. Biddeford Adult Education offers a high school diploma route for adults who left school before graduating. The program combines academic classes with individualized planning. If you already earned some high school credits, ask the program to review what you’ve completed and explain which classes you’d still need.",
+    "source_label": "Biddeford Adult Education program overview",
+    "source_url": "https://www.biddefordschools.me/o/bae/page/about"
+  },
+  "new-hampshire/portsmouth": {
+    "heading": "Where do I park for a visit to Portsmouth’s career and technical center?",
+    "text": "Use the entrance and parking behind Portsmouth High School at 50 Andrew Jarvis Drive. When you face the high school, go left to follow the clockwise one-way drive around the building. The career and technical education office lists its main number on the contact page if you need to confirm where to meet.",
+    "source_label": "Portsmouth Career Technical Education directions",
+    "source_url": "https://www.portsmouthnh.gov/school/career-technical-educations/contact-us"
+  },
+  "new-hampshire/rochester": {
+    "heading": "Who can help me enroll siblings in different Rochester schools?",
+    "text": "Start one Infinite Campus registration for your family. Rochester School District lets you submit enrollment for more than one child through the portal. If you hit a snag, the registration page lists separate contacts for preschool through fifth grade, grades six through eight, and high school. The district recommends using a device other than a phone.",
+    "source_label": "Rochester School District new student registration",
+    "source_url": "https://www.rochesterschools.com/o/rsd/page/online-enrollment"
+  },
+  "vermont/barre": {
+    "heading": "Can a Barre City family choose pre-K outside the public school?",
+    "text": "Yes. Barre Unified Union School District works with approved local and regional pre-K providers, so families can look beyond the public-school classroom. Public pre-K at Barre City and Barre Town schools is offered on a first-come, first-served basis. Check the district’s Early Education page for both options before choosing a setting.",
+    "source_label": "Barre Unified Union School District early education",
+    "source_url": "https://www.buusd.org/departments/early-education"
+  },
+  "vermont/st-albans": {
+    "heading": "How do I report a last-minute bus change at St. Albans City School?",
+    "text": "Use PickUp Patrol or email the school’s bus contact. St. Albans City School lists both on its homepage. Use the bus contact for a ride change, the attendance contact for an absence, and the registrar for a new address. Those are three separate contacts for the Bellows Street school.",
+    "source_label": "Maple Run Unified School District St. Albans City School contacts",
+    "source_url": "https://www.maplerun.org/o/sacs"
+  },
+  "connecticut/bristol": {
+    "heading": "What happens after I submit Bristol’s Pre-K Scholars application?",
+    "text": "Wait for Edgewood Pre-K Academy to contact you or send the registration link. Bristol Public Schools uses two steps: an application, then a separate registration form. When the link comes, sign in or create an enrollment account and have the required documents ready to upload.",
+    "source_label": "Bristol Public Schools pre-K registration",
+    "source_url": "https://www.bristol.k12.ct.us/pre-k-registration"
+  },
+  "connecticut/danbury": {
+    "heading": "Where can Danbury families find the ninth-grade academy presentation in Portuguese?",
+    "text": "Open the Academies of Danbury High School’s ninth-grade presentation page and select Portuguese. The school also shares English and Spanish versions. If you’re visiting in person after reviewing the materials, confirm the location first. The same page lists the main campus on Clapboard Ridge Road and the West Campus on Apple Ridge Road.",
+    "source_label": "Danbury High School ninth-grade academy presentation",
+    "source_url": "https://dhs.danbury.k12.ct.us/o/dhs/article/2628801"
+  },
+  "connecticut/meriden": {
+    "heading": "Where should we look before choosing courses at Maloney or Platt?",
+    "text": "Use Meriden Public Schools’ High School Program of Studies page and select the guide for your school and year. Meriden posts course planning material there for both Maloney and Platt. Review it together before course selection and bring questions about next year’s classes to your student’s counselor.",
+    "source_label": "Meriden Public Schools program of studies",
+    "source_url": "https://www.meridenk12.org/parents/program-of-studies/"
+  },
+  "rhode-island/east-providence": {
+    "heading": "Do Martin and Riverside middle schools use the same bus distance rule?",
+    "text": "They use different cutoffs. East Providence lists regular bus eligibility at more than one mile for Martin Middle School and more than one and a half miles for Riverside Middle School. If your family is denied transportation and needs to request an exception, use the appeal instructions on the district transportation page.",
+    "source_label": "East Providence School Department transportation",
+    "source_url": "https://www.epschoolsri.org/transportation"
+  },
+  "rhode-island/newport": {
+    "heading": "Where can Newport families ask about care before or after the Pell school day?",
+    "text": "Start with the Newport Family & Child Opportunity Zone at Pell Elementary. The center lists licensed before- and after-school care on site, along with vacation camps and family support. Use its current programs link to check enrollment, the ages served by each program, and what’s available this school year.",
+    "source_label": "Newport Public Schools Family & Child Opportunity Zone",
+    "source_url": "https://www.npsri.net/page/newport-family-child-opportunity-zone-home"
+  },
+  "massachusetts/brockton": {
+    "heading": "Where can an adult in Brockton prepare for the GED or HiSET?",
+    "text": "Brockton Public Schools’ Adult Learning Center on Union Street offers high school equivalency preparation. The center lists morning, afternoon and evening sessions across its programs. Use the dedicated GED/HiSET registration form on its page and ask which sessions are available for your class.",
+    "source_label": "Brockton Public Schools Adult Learning Center",
+    "source_url": "https://www.bpsma.org/apps/pages/index.jsp?pREC_ID=2637012&type=d&uREC_ID=4408298"
+  },
+  "massachusetts/fall-river": {
+    "heading": "Where can Fall River families read the district’s Child Find notice in Portuguese?",
+    "text": "Choose the Portuguese notice on Fall River Public Schools’ Child Find page. The district provides both the notice and a fact sheet in Portuguese, with English and Spanish versions on the same page. For questions about the documents or help accessing them, contact the Office of Special Education using the number listed there.",
+    "source_label": "Fall River Public Schools Child Find information",
+    "source_url": "https://www.fallriverschools.org/departments/sped/child-find"
+  },
+  "massachusetts/taunton": {
+    "heading": "Which public buses stop at Taunton High School?",
+    "text": "GATRA Routes 5 and 7 stop at the high school. If your student is classified as a walker, ask Taunton High School whether the district can provide a GATRA pass. The school transportation page explains the pass option and the separate eligibility rules for district school buses.",
+    "source_label": "Taunton Public Schools transportation guide",
+    "source_url": "https://www.tauntonschools.org/school-transportation"
+  },
+  "new-jersey/vineland": {
+    "heading": "Which Vineland district preschool site should I look up before planning a visit?",
+    "text": "Use the provider directory from the Casimer Dallago Early Childhood Center. It links to Vineland preschool locations, including separate pages for Gateway Head Start’s Chestnut and Elmer sites. If your paperwork names Tiny Tots, its listing is on East Elmer Road. Match the provider name before heading out.",
+    "source_label": "Vineland Public Schools preschool directory",
+    "source_url": "https://www.vineland.org/o/cdecc"
+  },
+  "pennsylvania/wilkes-barre": {
+    "heading": "Can I upload enrollment documents for Wilkes-Barre Area schools online?",
+    "text": "Yes. Wilkes-Barre Area School District says families can attach documents directly to the K–12 registration application. The district’s registration page has both the portal and the new registration checklist. Open the checklist before starting so you can gather the documents in one pass.",
+    "source_label": "Wilkes-Barre Area School District registration",
+    "source_url": "https://www.wbasd.k12.pa.us/Registration.aspx"
+  },
+  "pennsylvania/york": {
+    "heading": "Where can York City families find the school year calendar in Haitian Creole?",
+    "text": "Open the School District of the City of York’s Our District document page. It posts the 2026–27 School Year at a Glance in Haitian Creole, English and Spanish. Choose the Haitian Creole PDF and check the school year on the filename before sharing it with someone who helps with school pickup.",
+    "source_label": "School District of the City of York calendar downloads",
+    "source_url": "https://www.ycs.k12.pa.us/documents/our-district/24047428"
   }
 }
