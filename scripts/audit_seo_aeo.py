@@ -71,6 +71,8 @@ class Document(HTMLParser):
         self.titles = []
         self.metas = defaultdict(list)
         self.canonicals, self.links, self.blocks, self.schemas = [], [], [], []
+        self.assets = set()
+        self.image_alt_missing = 0
         self.ids = set()
         self.anchors_repeated = set()
         self.body_words, self.main_words = [], []
@@ -93,6 +95,12 @@ class Document(HTMLParser):
             self.metas[a["name"].lower()].append(a.get("content") or "")
         if tag == "link" and "canonical" in (a.get("rel") or "").lower().split():
             self.canonicals.append(a.get("href") or "")
+        if tag == "img" and not hidden and "alt" not in a:
+            self.image_alt_missing += 1
+        if tag in ("img","source","script","video","audio","track") and a.get("src"):
+            self.assets.add(a["src"])
+        if tag == "link" and "stylesheet" in (a.get("rel") or "").lower().split() and a.get("href"):
+            self.assets.add(a["href"])
         target_id = a.get("id") or (a.get("name") if tag == "a" else None)
         if target_id:
             if target_id in self.ids:
@@ -423,7 +431,20 @@ def inspect_page(site,route,files,pages,sitemap,rules,known,reachable,rep,db,fra
 
     outgoing=set()
     seen_links=set()
+    for src in doc.assets:
+        try:
+            target = urljoin(base,src)
+            if urlsplit(target).scheme not in {"http","https"}:
+                continue
+            asset = absolute_target(target)
+            if asset is not None and asset not in files:
+                rep.add("error","missing_internal_page_asset",route,src)
+        except ValueError:
+            rep.add("warning","malformed_asset_url",route,src)
+    if doc.image_alt_missing:
+        rep.add("warning","visible_images_missing_alt_attribute",route,str(doc.image_alt_missing))
     cited=False
+    main_cited=False
     externals=set()
     for raw,incontent,inmain in doc.links:
         if (raw,incontent,inmain) in seen_links:continue
@@ -434,9 +455,12 @@ def inspect_page(site,route,files,pages,sitemap,rules,known,reachable,rep,db,fra
             if parts.scheme not in ("https","http"):continue
             dest=absolute_target(target)
             if dest is None:
-                if incontent and (inmain or not doc.has_main):
+                if incontent:
                     externals.add(parts.hostname)
-                    if has_known_source(target,known):cited=True
+                    if has_known_source(target,known):
+                        cited=True
+                        if inmain or not doc.has_main:
+                            main_cited=True
                 continue
         except ValueError:
             rep.add("warning","malformed_link",route,raw)
@@ -461,6 +485,7 @@ def inspect_page(site,route,files,pages,sitemap,rules,known,reachable,rep,db,fra
     if indexable:
         if externals:indicators["indexable_with_external_content_link"]+=1
         if cited:indicators["indexable_with_recognized_source_link"]+=1
+        if main_cited:indicators["indexable_with_recognized_source_in_main"]+=1
         elif family in {"city k12","city colleges","college profile","guide","School Commons project","state hub"}:
             rep.add("review","no_recognized_source_in_main_content",route,family)
     db.execute("insert into page values(?,?,?,?,?,?,?,?,?,?,?)",(

@@ -1,4 +1,10 @@
 {
+  "public-010027001711": {
+    "heading": "Which entrance should a visitor use at Fairhope West Elementary?",
+    "source_label": "Fairhope West Elementary visitor directions",
+    "source_url": "https://www.fairhopewestelementary.com/contact-us",
+    "text": "Normally the main office is reached from Section Street. During school arrival and dismissal, Fairhope West directs visitors to approach from Fairwood Boulevard instead. If you are coming for a pre-K appointment, check in at the main office before heading to the separate pre-K building. Bring photo ID."
+  },
   "public-020018000077": {
     "heading": "How does Girdwood K–8 use the valley as a classroom?",
     "source_label": "Girdwood School overview",
@@ -16,6 +22,12 @@
     "source_label": "Manzo Elementary school programs",
     "source_url": "https://manzoes.tusd1.org/aboutourschool",
     "text": "Manzo uses a school garden, greenhouse and animal habitats to connect math and science with environmental work. When you visit, ask a student or teacher what the class measures there. That question can turn a walk through the garden into a look at the actual school day."
+  },
+  "public-050306000165": {
+    "heading": "Can a grandparent join a student for lunch at Elm Tree Elementary?",
+    "source_label": "Elm Tree Elementary lunch visits",
+    "source_url": "https://etes.bentonvillek12.org/parents/visitor-check-in-procedures",
+    "text": "Yes. Elm Tree welcomes grandparents, parents and guardians for special-occasion lunches and reserves cafeteria seating for those visits. Bring valid state identification for office check-in. If you bring food, pack it for your own child or grandchild. The school asks visitors to leave classmates’ lunches to their families."
   },
   "public-060151511386": {
     "heading": "What do High Tech High Media Arts students create after an internship?",
@@ -40,6 +52,18 @@
     "source_label": "Sound School admissions",
     "source_url": "https://sound.nhps.net/o/sound/page/admissions-department",
     "text": "Yes. Sound School names marine trades and technology alongside aquaculture, agriculture and marine science as reasons to apply. Students use math, science and English in hands-on coursework. The program also includes supervised agricultural experiences and opportunities to practice leadership through FFA."
+  },
+  "public-120003000034": {
+    "heading": "What if an Irby student misses the morning shuttle at Alachua Elementary?",
+    "source_label": "Irby Elementary family FAQ",
+    "source_url": "https://www.alachuaschools.net/o/irby/page/faqs",
+    "text": "Irby’s family FAQ tells shuttle riders to be at Alachua Elementary at 7:30 a.m. If your child misses that connection, the family is responsible for getting them to Irby. Check the shuttle time when arranging drop-off with a relative who ordinarily goes straight to the Irby campus."
+  },
+  "public-130057002389": {
+    "heading": "Can I use the same car line for Richmond Hill Elementary and Carver Elementary?",
+    "source_label": "Richmond Hill Elementary transportation guidelines",
+    "source_url": "https://www.bryancountyschools.org/o/rhes/page/transportation-guidelines",
+    "text": "Yes. Richmond Hill Elementary and Carver share a car line and traffic pattern. Each child has an assigned transportation number. If you collect siblings, display a tag for each student on the dashboard so both children can be called. The school directs drivers without their tags to check out through the front office with picture ID."
   },
   "public-150003000281": {
     "heading": "Can my family apply to the Volcano School of Arts and Sciences after the spring lottery?",
@@ -89,6 +113,18 @@
     "source_url": "https://northeast.usd259.org/academics/magnet-certificate-requirements",
     "text": "Northeast Magnet awards special graduation recognition to students who complete its magnet certificate. The school publishes distinct requirements for art, science, and law and public service. Start with the area that interests you and look at its project expectations alongside the course sequence when planning your high school years."
   },
+  "public-210048000077": {
+    "heading": "Who can help a Berea Community Elementary family find after-school or summer programs?",
+    "source_label": "Berea Independent family resource center",
+    "source_url": "https://www.berea.kyschools.us/o/bisd/page/frysc",
+    "text": "Berea’s Family Resource and Youth Services Center helps families connect with programs and community agencies at no charge. It serves families with children in Berea Community Schools. For an in-person visit, the district directs families to park by the football stadium and sign in at a school office."
+  },
+  "public-220003902347": {
+    "heading": "How late can I check out a student early at Rollins Place Elementary?",
+    "source_label": "Rollins Place Elementary hours and checkout",
+    "source_url": "https://rollinsplaceelementary.org/",
+    "text": "Rollins Place, Zachary’s first- and second-grade campus, lists 3 p.m. as the last checkout on a regular school day and 3:50 p.m. as dismissal. If a child has a late-afternoon appointment, plan around the checkout cutoff. The school lists a different dismissal time on early-release days."
+  },
   "public-230993000273": {
     "heading": "Who handles a family concern at Portland’s teacher-led Reiche school?",
     "source_label": "Reiche Elementary School leadership team",
@@ -130,6 +166,18 @@
     "source_label": "Open World Learning Community Crew",
     "source_url": "https://open.spps.org/our-program/crew",
     "text": "Crew is a small advisory group that meets every day. Students have a regular place to talk through their learning and build relationships with adults and classmates. On a visit to OWL, ask a student what their crew did the last time someone needed help getting a project back on track."
+  },
+  "public-280353001067": {
+    "heading": "What is the difference between Kindergarten Readiness and Roundup at Petal Primary?",
+    "source_label": "Petal Primary School family FAQ",
+    "source_url": "https://pps.petalschools.com/students-family/faq",
+    "text": "Readiness introduces incoming children and their families to the coming school year. Petal Primary describes Roundup as the registration and teacher-screening event for children who do not already attend a Petal-area daycare or Head Start program. If your child has been home with family, Roundup is the event to ask about."
+  },
+  "public-280357000690": {
+    "heading": "Where can a Runnelstown Elementary family ask about meals or apply for meal benefits?",
+    "source_label": "Perry County school nutrition and Runnelstown cafeteria",
+    "source_url": "https://www.pcsdms.com/departments/child-nutrition",
+    "text": "Perry County’s Child Nutrition page lists Runnelstown’s own cafeteria contact and the district lunch application. Call the Runnelstown cafeteria at 601-964-3226 for a campus meal question. For benefits, use the district’s application link. The district asks families to submit a new form each school year."
   },
   "public-291640000844": {
     "heading": "Why does Lincoln College Preparatory Academy trace its history to 1865?",
@@ -185,6 +233,12 @@
     "source_url": "https://bhsec.bard.edu/queens/academics/",
     "text": "The full-time college sequence takes the place of grades 11 and 12 and carries no tuition charge. After the first two years of high school, students can work toward 60 college credits and a Bard College associate in arts degree while completing their New York high school diploma."
   },
+  "public-370483001940": {
+    "heading": "Where do Parkway families check a limited bus route on a snowy morning?",
+    "source_label": "Parkway School limited bus routes",
+    "source_url": "https://pk.wataugaschools.org/parents/inclement-weather-limited-bus-route-information",
+    "text": "Parkway School in Boone keeps a separate page for limited routes A and B. When Watauga County Schools announces a limited route, match the letter in that announcement to the current route information on Parkway’s page. Save the link alongside the regular schedule so the two are easy to tell apart."
+  },
   "public-380678000193": {
     "heading": "Which cross-country program is for a sixth grader at Fargo’s Ben Franklin Middle School?",
     "source_label": "Ben Franklin Middle School athletics",
@@ -202,6 +256,12 @@
     "source_label": "Cleveland School of the Arts admissions and audition guides",
     "source_url": "https://csa.clevelandmetroschools.org/admissions/admissions/admissions-homepage",
     "text": "Start with the intended arts discipline. Cleveland School of the Arts publishes separate requirements for creative writing, dance, theatre and visual arts, and separates instrumental music from vocal music. A singer and an instrumentalist should each use their own preparation page before the audition."
+  },
+  "public-401356002879": {
+    "heading": "What can I use to practice early reading at home with my Charter Oak student?",
+    "source_label": "Charter Oak Elementary reading workshops",
+    "source_url": "https://charteroak.guthrieps.net/parent-resources",
+    "text": "Charter Oak Elementary in Guthrie posts four parent workshop guides. Reading Together is a starting point for shared reading. The phonemic awareness guide focuses on sounds in spoken words, while phonics connects sounds to print. Ask your child’s teacher which skill they are practicing so your short sessions at home match."
   },
   "public-410531000370": {
     "heading": "Has Frenchglen Elementary taken students beyond eastern Oregon for field study?",
@@ -233,6 +293,24 @@
     "source_url": "https://www.compassschool.org/",
     "text": "Their K–8 campus occupies a historic 20-acre farm about a mile from the University of Rhode Island. The school keeps farm animals and has nearly 5,000 square feet of garden beds. Families visiting Compass can ask what their child’s grade is growing there."
   },
+  "public-450111000819": {
+    "heading": "What happens if I reach Okatie Elementary after the morning car line closes?",
+    "source_label": "Okatie Elementary car-rider procedures",
+    "source_url": "https://oes.beaufortschools.net/families/car-riders",
+    "text": "After 7:40 a.m., Okatie asks a parent to accompany the student to the office and sign them in. The afternoon handoff has its own cutoff. After 3:05 p.m., families collect students from the front office. Give an occasional driver both instructions so they know what to do if traffic runs late."
+  },
+  "public-470030001916": {
+    "heading": "Does a new Montvale kindergartner start on the same day as an older sibling?",
+    "source_label": "Montvale Elementary staggered start notice",
+    "source_url": "https://mves.blountk12.org/o/mves/live_feeds/12692965",
+    "text": "For its 2026 opening, Montvale Elementary in Maryville gave pre-K and kindergarten families separate staggered schedules through their teachers. The school also asked households with first- through fifth-grade children who have different surnames to contact their teachers about starting together. Check the child’s own schedule before lining up a shared ride."
+  },
+  "public-481984001942": {
+    "heading": "How does Fredericksburg Primary keep pre-K families in the loop between conferences?",
+    "source_label": "Fredericksburg Primary pre-K family engagement plan",
+    "source_url": "https://fps.fisd.org/our-campus/prekindergarten-family-engagement-plan-26-27",
+    "text": "The campus’s 2026–27 pre-K plan includes weekly classroom newsletters, family literacy and math nights, two on-campus conferences and a home visit. If your child mentions an activity you would like to repeat at home, start with that week’s newsletter. Families can also request another conversation with the teacher."
+  },
   "public-490003501085": {
     "heading": "Is there a Moab Charter School tradition that brings families into school?",
     "source_label": "Moab Charter School traditions",
@@ -251,6 +329,12 @@
     "source_url": "https://www.thetfordeschool.org/programs",
     "text": "Yes. Thetford lists gardening and composting as a kindergarten-through-sixth-grade program. If you have a kindergartener and an older child at the school, both grades are included. Ask their teachers what each class is doing in the garden this season."
   },
+  "public-510234000966": {
+    "heading": "Is there care at Sandusky Elementary before school and after dismissal?",
+    "source_label": "Sandusky Elementary family handbook",
+    "source_url": "https://www.lcsedu.net/sites/default/files/schools/ses/pdfs/ses-parent-student-handbook-2026-27.pdf",
+    "text": "Yes. Sandusky’s 2026–27 handbook lists a YMCA before- and after-school program on its Lynchburg campus. Morning care begins at 6:30 a.m. and the program closes at 6 p.m. The handbook directs families to call 434-847-8750 about registration and fees before relying on a place."
+  },
   "public-530354002974": {
     "heading": "Who can ask for an aviation mentor at Raisbeck Aviation High School?",
     "source_label": "Raisbeck Aviation High School mentoring",
@@ -262,6 +346,12 @@
     "source_label": "Orcas Island Elementary school information",
     "source_url": "https://orcasoes.ss13.sharpschool.com/cms/One.aspx?pageId=1073109&portalId=362852",
     "text": "Orcas Island Elementary lists Farm-to-Classroom alongside its music program, which includes choir, band, strings and music theory. If a child wants to try an instrument or spend time in the garden, ask the office which activities meet during their grade’s school day."
+  },
+  "public-540147001472": {
+    "heading": "Where should a Buckhannon Academy family turn in an absence excuse online?",
+    "source_label": "Buckhannon Academy Elementary family links",
+    "source_url": "https://baes.upshurschools.com/o/bae/",
+    "text": "Use the Student Absence Excuse link on Buckhannon Academy Elementary’s own homepage. The school places it among the quick links, separate from the WVEIS gradebook and the technology help desk. That gives a caregiver handling a sick day a direct route to the school’s form."
   },
   "public-550960001161": {
     "heading": "When do children start English literacy lessons at Milwaukee Spanish Immersion School?",

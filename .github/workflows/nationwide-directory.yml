@@ -10,8 +10,10 @@ on:
       - 'scripts/k12*.py'
       - 'scripts/render*'
       - 'scripts/verify_directory.py'
+      - 'scripts/editorial_coverage.py'
       - 'scripts/school_commons.py'
       - 'content/school-commons.json'
+      - 'assets/commons/**'
       - 'content/*-local.json'
 
 permissions:
@@ -69,6 +71,29 @@ jobs:
           python scripts/verify_directory.py --site "$RUNNER_TEMP/site" \
             --cities "$RUNNER_TEMP/inventory/cities.json" --schools "$RUNNER_TEMP/inventory/k12.json" \
             --report "$RUNNER_TEMP/delivery/coverage.json" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Reconcile individual editorial and remaining research
+        run: |
+          python scripts/editorial_coverage.py --root . --site "$RUNNER_TEMP/site" \
+            --cities "$RUNNER_TEMP/inventory/cities.json" --schools "$RUNNER_TEMP/inventory/k12.json" \
+            --verified-coverage "$RUNNER_TEMP/delivery/coverage.json" \
+            --output "$RUNNER_TEMP/editorial-coverage" | tee -a "$GITHUB_STEP_SUMMARY"
+          cp "$RUNNER_TEMP/delivery/coverage.json" "$RUNNER_TEMP/editorial-coverage/"
+
+      - name: Upload editorial inventory and research queues
+        id: editorial_queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: nationwide-editorial-coverage
+          path: ${{ runner.temp }}/editorial-coverage/
+          if-no-files-found: error
+          retention-days: 90
+          overwrite: true
+
+      - name: Link the editorial inventory for the next research batch
+        env:
+          EDITORIAL_ARTIFACT_URL: ${{ steps.editorial_queue.outputs.artifact-url }}
+        run: echo "[Download editorial coverage and remaining research queues]($EDITORIAL_ARTIFACT_URL)" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Package verified site
         run: tar -C "$RUNNER_TEMP/site" -czf "$RUNNER_TEMP/delivery/site.tar.gz" .
