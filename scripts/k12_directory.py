@@ -8,6 +8,7 @@ location surveys do not define attendance zones or offer admission guidance.
 import argparse
 from html import escape
 import json
+import logging
 import os
 from pathlib import Path
 import re
@@ -16,6 +17,8 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+
+from k12_characteristics import enrich
 
 STATES = frozenset(
     "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS "
@@ -101,6 +104,22 @@ def fetch_schools(sector):
     return rows
 
 
+def school_facts(row):
+    kind = "Public charter" if row.get("charter") else row["sector"]
+    details = [f"{kind} school"]
+    if row.get("district"):
+        details.append(row["district"])
+    low, high = row.get("grade_low"), row.get("grade_high")
+    if low and high:
+        if low == high:
+            details.append(f"Grade {low}" if low.isdigit() else low.capitalize())
+        else:
+            details.append(f"Grades {low}–{high}")
+    if row.get("enrollment") is not None:
+        details.append(f'{row["enrollment"]:,} students in K–12 and ungraded classes')
+    return " · ".join(details)
+
+
 def render_schools(rows):
     """Render supplied NCES records in a crawlable list; caller groups by location."""
     if not rows:
@@ -111,10 +130,11 @@ def render_schools(rows):
         address = ", ".join(filter(None, [
             row["street"], row["city"], " ".join(filter(None, [row["state"], row["zip"]])),
         ]))
+        description = school_facts(row)
         cards.append(
             f'<li><h3><a href="{profile}">{escape(row["name"])}</a></h3>'
-            f'<p>{escape(address)}</p><p>{escape(row["sector"])} school'
-            f' · NCES {escape(row["year"])}</p></li>'
+            f'<p>{escape(description)}</p><p>{escape(address)}</p>'
+            f'<small>NCES, {escape(row["year"])}</small></li>'
         )
     return (
         '<section aria-label="School directory"><h2>Schools listed at local addresses</h2>'
@@ -131,6 +151,8 @@ def main():
     schools = []
     for sector in LAYERS:
         schools.extend(fetch_schools(sector))
+    logging.basicConfig(level=logging.INFO, format="%(message)s")
+    enrich(schools)
     schools.sort(key=lambda r: (r["state"], r["city"], r["name"], r["sector"], r["id"]))
     output.parent.mkdir(parents=True, exist_ok=True)
     temporary = None
