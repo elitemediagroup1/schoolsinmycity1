@@ -215,7 +215,7 @@ def check_public(page, origin, site, width, player_requests):
         source = synthetic_embed(provider,asset)["url"]
         frame = check_native_player(page, provider, asset, source)
         frame.scroll_into_view_if_needed()
-        expect(page.frame_locator(f'iframe[src*="{asset}"]').locator("title")).to_have_text("Synthetic player")
+        expect(page.frame_locator(f'iframe[src*="{asset}"]').locator("p")).to_have_text("Synthetic player")
         assert any(asset in url for url in player_requests), "Expected a provider request for the visible frame"
     assert_viewport(page,width)
     for url in page.locator("a[href]").evaluate_all("(links) => links.map(a => a.href)"):
@@ -307,7 +307,7 @@ def run(private_preview, chrome, source):
                                           body=CLIP if is_video else "WEBVTT\n\n00:00:00.000 --> 00:00:01.000\nA green square.\n")
                         elif urlsplit(url).hostname in PROVIDER_HOSTS:
                             player_requests.append(url)
-                            route.fulfill(content_type="text/html",body="<title>Synthetic player</title>")
+                            route.fulfill(content_type="text/html",body="<title>Fixture</title><p>Synthetic player</p>")
                         elif urlsplit(url).hostname == "127.0.0.1":
                             route.continue_()
                         else:
