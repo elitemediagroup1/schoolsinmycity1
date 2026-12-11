@@ -13,8 +13,15 @@ NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 DOMAIN = "schoolsinmycity.com"
 
 
-class Page(HTMLParser):
+class SchoolCard:
     def __init__(self):
+        self.headings = set()
+        self.paragraphs = set()
+        self.links = set()
+
+
+class Page(HTMLParser):
+    def __init__(self, authored_ids=()):
         super().__init__(convert_charrefs=True)
         self.canonicals = []
         self.noindex = False
@@ -22,33 +29,67 @@ class Page(HTMLParser):
         self.headings = set()
         self.heading = None
         self.school_ids = set()
+        self.authored_ids = authored_ids
+        self.school_cards = []
+        self.card = None
+        self.card_depth = 0
+        self.paragraph = None
 
     def handle_starttag(self, tag, attrs):
         fields = dict(attrs)
         if tag in ("h2", "h4"):
             self.heading = []
-        if tag == "li" and (fields.get("id") or "").startswith("school-"):
-            self.school_ids.add(fields["id"][7:])
+        if tag == "li":
+            anchor = fields.get("id") or ""
+            if anchor.startswith("school-"):
+                school_id = anchor[7:]
+                self.school_ids.add(school_id)
+                if self.card is not None:
+                    raise ValueError(f"Nested school card: {anchor}")
+                if school_id in self.authored_ids:
+                    self.card = SchoolCard()
+                    self.school_cards.append((school_id, self.card))
+            if self.card is not None:
+                self.card_depth += 1
+        if tag == "p" and self.card is not None:
+            self.paragraph = []
+        if tag == "br" and self.paragraph is not None:
+            self.paragraph.append(" ")
         if tag == "link" and "canonical" in (fields.get("rel") or "").lower().split():
             self.canonicals.append(fields.get("href"))
         if tag == "meta" and (fields.get("name") or "").lower() == "robots":
             self.noindex |= "noindex" in (fields.get("content") or "").lower()
         if tag == "a" and fields.get("href"):
             self.links.add(fields["href"])
-
+            if self.card is not None:
+                self.card.links.add(fields["href"])
 
     def handle_data(self, data):
         if self.heading is not None:
             self.heading.append(data)
+        if self.paragraph is not None:
+            self.paragraph.append(data)
 
     def handle_endtag(self, tag):
         if tag in ("h2", "h4") and self.heading is not None:
-            self.headings.add(" ".join("".join(self.heading).split()))
+            heading = " ".join("".join(self.heading).split())
+            self.headings.add(heading)
+            if tag == "h4" and self.card is not None:
+                self.card.headings.add(heading)
             self.heading = None
+        if self.card is not None:
+            if tag == "p" and self.paragraph is not None:
+                self.card.paragraphs.add(" ".join("".join(self.paragraph).split()))
+                self.paragraph = None
+            if tag == "li":
+                self.card_depth -= 1
+                if self.card_depth == 0:
+                    self.card = None
+                    self.paragraph = None
 
 
-def read_page(site, route):
-    page = Page()
+def read_page(site, route, authored_ids=()):
+    page = Page(authored_ids)
     page.feed((site / route).read_text(encoding="utf-8"))
     page.close()
     return page
@@ -63,6 +104,18 @@ def check_note(page, route, note):
     heading = " ".join(note["heading"].split())
     if heading not in page.headings or note["source_url"] not in page.links:
         raise ValueError(f"Local guidance heading or official source link missing: {route}")
+
+
+def check_school_cards(page, route, school_notes, checked):
+    for school_id, card in page.school_cards:
+        location = f"{route}#school-{school_id}"
+        if school_id in checked:
+            raise ValueError(f"Duplicate authored school ID: {location} (first seen on {checked[school_id]})")
+        note = school_notes[school_id]
+        check_note(card, location, note)
+        if " ".join(note["text"].split()) not in card.paragraphs:
+            raise ValueError(f"School guidance answer missing or changed: {location}")
+        checked[school_id] = route
 
 
 def local_path(url):
@@ -119,7 +172,7 @@ def verify(site, cities, schools, colleges):
             city_notes.update(read_json(batch))
     school_file = site / "content/school-local.json"
     school_notes = read_json(school_file) if school_file.exists() else {}
-    checked_school_notes = set()
+    checked_school_notes = {}
     if set(state_notes) != states:
         raise ValueError("State notes must cover all 50 states")
     capital_states = [key.split("/")[0] for key in capital_notes]
@@ -168,7 +221,7 @@ def verify(site, cities, schools, colleges):
     k12_paths.extend(state_root.glob("*/cities/*/k12/index.html"))
     for file in k12_paths:
         route = file.relative_to(site).as_posix()
-        page = read_page(site, route)
+        page = read_page(site, route, school_notes)
         check_canonical(page, route)
         parts = PurePosixPath(route).parts
         if len(parts) == 6 and parts[2] == "cities":
@@ -177,9 +230,7 @@ def verify(site, cities, schools, colleges):
                 check_note(page, route, note)
                 for answer in note.get("additional_answers", []):
                     check_note(page, route, answer)
-        for school_id in page.school_ids & school_notes.keys():
-            check_note(page, route, school_notes[school_id])
-            checked_school_notes.add(school_id)
+        check_school_cards(page, route, school_notes, checked_school_notes)
         if page.noindex == (route in sitemap):
             raise ValueError(f"Sitemap and robots metadata disagree: {route}")
         discovered.update(page.links & school_links)
@@ -187,7 +238,7 @@ def verify(site, cities, schools, colleges):
     uncovered = sorted(school_links - discovered)
     if uncovered:
         raise ValueError(f"{len(uncovered)} school links missing; first: {uncovered[:8]}")
-    if checked_school_notes != school_notes.keys():
+    if checked_school_notes.keys() != school_notes.keys():
         raise ValueError(f"Unrendered school notes: {sorted(school_notes.keys() - checked_school_notes)}")
     return {
         "states": len(states), "census_and_existing_localities": len(cities),

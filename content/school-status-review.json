@@ -114,5 +114,25 @@
       "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5207/Rcas/1673bb57-8794-4014-bb77-b3754f6fae3a/2025-04-01_Board_of_Education_Minutes.pdf?disposition=inline#page=22",
       "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5207/Rcas/1673bb57-8794-4014-bb77-b3754f6fae3a/2025-04-01_Board_of_Education_Minutes.pdf?disposition=inline#page=10"
     ]
+  },
+  "public-120156001612": {
+    "name": "Cross Bayou Elementary School",
+    "status": "closed",
+    "effective_school_year": "2026–27",
+    "reason": "Cross Bayou Elementary confirms it closed after 2025–26. The district approved moving its Deaf/Hard of Hearing program to Walsingham Oaks K-8.",
+    "source_urls": [
+      "https://crossbayou-es.pcsb.org/",
+      "https://www.pcsb.org/about-us/planning-for-progress/planning-for-progress-january-2026"
+    ]
+  },
+  "public-120156002788": {
+    "name": "DISSTON Academy",
+    "status": "closed",
+    "effective_school_year": "2026–27",
+    "reason": "Disston Academy confirms it closed at the end of 2025–26. Pinellas County approved relocating the alternative programs and students to other sites.",
+    "source_urls": [
+      "https://disston.pcsb.org/",
+      "https://www.pcsb.org/about-us/planning-for-progress/planning-for-progress-january-2026"
+    ]
   }
 }

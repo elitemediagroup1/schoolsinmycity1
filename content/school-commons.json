@@ -286,7 +286,9 @@
       "related": [
         "fourth-grade-clay-pots"
       ],
-      "related_routes": [],
+      "related_routes": [
+        "/colleges/new-york/pratt-institute/"
+      ],
       "topic": "Shading",
       "illustration": "shape-study"
     }
