@@ -1,3 +1,25 @@
+# Full college guides in all 50 states · December 12, 2026
+
+[Review draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Profile registry](content/college-profiles-local.json) · [Last successful baseline crawl](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48970782478/artifacts/16616271174)
+
+Every state now has at least one complete college profile. The [latest group](https://github.com/elitemediagroup1/schoolsinmycity1/commit/911e91ebffe1ea562f463fe2cac3e8481d629a8c) added six new guides and 20 upgrades across the 13 states that previously had none. Those 26 bring this run to **126 full profiles** across 39 states, 91 with first-time guidance and 35 expanded from short answers. Six separately contributed SUNY guides were preserved, including the [three added after the 197-profile checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/e29970d257149b9ca393c8fcd0beba65f5382e17). The run also added four Maryland city guides and nine K–12 answers. No short note alone earned full-profile credit.
+
+| Local coverage | Complete | Outstanding | Held separately |
+| --- | ---: | ---: | ---: |
+| Full college guides | 226 | 3,649 | 72 |
+| College records with any guidance, including full profiles | 1,484 | 2,391 | 72 |
+| State answers | 50 | 0 | 0 |
+| City guides | 1,729 | 33,507 | 0 |
+| K–12 school answers | 1,610 | 121,767 | 19 |
+
+The 3,649 remaining college profiles include 1,258 short answers. Eighty records need additional identity review. No additional closure decisions were made. The most recent queue test assigned 3,569 unflagged candidates across six disjoint groups. Next candidates by UNITID include 142054, 208512, 209409, 230807, 237817 and 445948. Reconcile against current HEAD and the latest successful nationwide export before writing.
+
+## Checks and open items
+
+- All 226 profiles matched their federal IDs. Focused checks found no errors in the rendered guides. The final 26 passed directory navigation, Blueprint, Rori, headings, canonicals and layout at 320, 375 and 1,280 pixels. All campus menus kept a single School Commons link before Blueprint after two passes.
+- This run checked 1,000 college source references. Of these, 985 returned HTTP 200 including one successful retry. Allen and Luna account for the other 15, which were readable through web retrieval but refused automated requests. The latest group corrected a moved UAH project link, omitted a conflicting Bates calendar duration, removed an unsupported Connecticut College search feature and revised repetitive follow-up questions.
+- The prior 197-profile workflow was superseded by the new SUNY entries. Treat these totals as local until the corresponding nationwide export is verified. No merge or production release. Site-wide original writing, final accessibility and SEO/AEO review, live search data and actual third-party playback remain outstanding.
+
 # College-first checkpoint · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Registry, routes and sources](content/college-profiles-local.json) · [Pre-batch nationwide export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48965406933/artifacts/16613053752) · [Intermediate coverage at 122 guides](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48970782478/artifacts/16615376159)
