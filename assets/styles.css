@@ -1135,3 +1135,26 @@ footer .footer-logo{
 }
 .school-entry-grades summary {cursor:pointer;padding:.75rem 0;font-weight:700}
 .school-entry-grades summary:focus-visible {outline:3px solid var(--purple);outline-offset:2px}
+
+/* Keep college profile and planning actions together without squeezing the copy. */
+.college-row .row-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 22rem);
+  min-width: 0;
+  gap: 8px;
+}
+.college-row .row-actions .btn {
+  white-space: normal;
+  text-align: center;
+  min-height: 44px;
+}
+.college-row .row-actions .btn:first-child { grid-column: 1 / -1; }
+.college-row h3 a:is(:hover, :focus-visible) { text-decoration: underline; }
+@media (max-width: 960px) {
+  .college-row { grid-template-columns: minmax(0, 1fr); }
+  .college-row .row-actions { width: 100%; }
+}
+@media (max-width: 540px) {
+  .college-row .row-actions { grid-template-columns: minmax(0, 1fr); }
+}
