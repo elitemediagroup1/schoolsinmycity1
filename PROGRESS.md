@@ -1,3 +1,15 @@
+# 581 guides · December 12, 2026
+
+[576 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/1d4be434a2f866135841c5536aa69948a613a27b) · [Coverage snapshot](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48995186637/artifacts/16625259569)
+
+This group added five full guides with 45 verified primary citations. Three first guides cover the American Academy of Dramatic Arts in New York, the Academy for Jewish Religion in Yonkers and Arizona College of Nursing’s Sarasota campus in University Park. Albany Law and Bank Street gained full guides alongside their existing answers. All five passed four browser widths. Across 121 additions, 3,117 internal links passed destination and fragment checks. The 576 checkpoint preview now shows all eight sampled guides with the correct IDs, including [Middlebury](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/vermont/middlebury-college/) and [Warner](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/florida/warner-university/).
+
+### Status decisions
+
+- Resolved the earlier Piscataway conflict with [New Jersey’s closed college table](https://www.nj.gov/highereducation/colleges/closed_renamed.shtml) and [Strayer’s catalog revision](https://coursecatalog.strayer.edu/2026-2027-addendum). September 22 was the catalog update. The last teaching day remains unknown. This decision applies only to the New Jersey campus.
+- The [Florida Commission for Independent Education report, pages 55–56](https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55) names all six in-scope Florida Career College locations in Florida as closed. Each campus name also appears in the [records portal](https://transcript.floridacareercollege.com/). Retain the Houston record for separate Texas review.
+- With 91 status records separate, 3,275 college profiles remained at this checkpoint. Of those, 1,161 had a short answer and 2,114 lacked either kind of editorial coverage. The closure notices are excluded from all full-guide counts.
+
 # 576 full college guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Previous 564 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/417e9a8865b08cc7206a2bacc5a65ae11029d5c6) · [Full registry by UNITID](content/college-profiles-local.json)

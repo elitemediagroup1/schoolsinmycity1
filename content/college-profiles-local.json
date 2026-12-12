@@ -56180,5 +56180,530 @@
         ]
       ]
     }
+  },
+  "188678": {
+    "name": "American Academy of Dramatic Arts-New York",
+    "route": "/colleges/new-york/american-academy-of-dramatic-arts-new-york/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Associate degree acting tracks",
+        "https://www.aada.edu/programs/aos/"
+      ],
+      [
+        "BFA pathways announced for 2027",
+        "https://www.aada.edu/bfa/"
+      ],
+      [
+        "New York and virtual auditions",
+        "https://www.aada.edu/auditions"
+      ],
+      [
+        "Application and audition deadlines",
+        "https://www.aada.edu/application-enrollment-deadlines"
+      ],
+      [
+        "Monologue and song requirements",
+        "https://www.aada.edu/audition-requirements"
+      ],
+      [
+        "New York tuition and expenses",
+        "https://www.aada.edu/admissions/tuition-costs-new-york"
+      ],
+      [
+        "Financial aid application",
+        "https://www.aada.edu/admissions/financial-aid/"
+      ],
+      [
+        "Academy House terms and amenities",
+        "https://www.aada.edu/campuses/new-york-student-housing"
+      ],
+      [
+        "Madison Avenue rehearsal spaces and theatres",
+        "https://www.aada.edu/campuses/new-york-campus-overview"
+      ],
+      [
+        "Campus tours and open houses",
+        "https://www.aada.edu/admissions/schedule-campus-visit"
+      ]
+    ],
+    "description": "Compare the American Academy of Dramatic Arts’ New York acting degrees, audition pieces, musical theatre fees and housing beside the Madison Avenue studios.",
+    "question": "Can I audition with two film monologues for the American Academy of Dramatic Arts in New York?",
+    "answer": "No. At least one piece must come from a published play. A film monologue can be your second selection. Memorize two contrasting pieces of 60 to 90 seconds each. Musical theatre applicants also upload videos of two songs through the applicant portal.",
+    "sections": {
+      "path": [
+        "Which degree leaves summers open?",
+        "The Academy’s acting BFA, announced for 2027, has two paths through the same 120 credits. The four-year plan leaves summers free. The accelerated plan takes 18 credits each fall and spring plus two summers of coursework. For a shorter conservatory commitment, compare the two-year Associate of Occupational Studies, especially if you want a dedicated musical theatre track.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When do I need to perform?",
+        "Submit the application first to unlock audition scheduling in the portal. For fall 2027 regular decision, the Academy lists March 1, 2027 as the deadline for both steps. Choose a live virtual slot if getting to Manhattan would push your audition too close to that date. Practice a cold reading alongside your prepared pieces.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "cost": [
+        "What should I add to tuition?",
+        "New York’s 2026–27 estimate lists $42,350 in tuition and $750 in general fees. Musical theatre carries another $1,000 studio fee. Request the budget for your entering year before comparing offers. The Academy requires U.S. citizens and permanent residents to file the FAFSA for aid consideration. Its school code is 007465.",
+        [
+          5,
+          6
+        ]
+      ],
+      "daily": [
+        "How much time would I save living next door?",
+        "Academy House at 118 Madison Avenue sits beside the school at 120 Madison. Compare the shared bedroom and kitchen setup with a trip home after evening rehearsal. Ask for exact move-in and move-out dates in writing. The housing page describes different contract lengths, which matters if you plan to stay in Manhattan over summer.",
+        [
+          7,
+          9
+        ]
+      ],
+      "support": [
+        "Where can scene partners meet between classes?",
+        "Try the Jason Robards Student Lounge on the fifth floor, which includes rehearsal space. For quieter script work, explore the two-story library. When you’re upstairs, stop by the sixth-floor reception area for Academic Services and ask who can help if a rehearsal schedule conflicts with a required course.",
+        [
+          8
+        ]
+      ],
+      "career": [
+        "What will I have ready for a casting call?",
+        "The associate tracks build different audition materials. Film, television and theatre students develop a demo reel, while musical theatre students assemble a songbook and audition repertoire. Both work on headshots and casting profiles. Ask who helps select footage or song cuts and what you can keep using after graduation.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What can a theatre tour tell me about the training?",
+        "Request a look at the Lester Martin arena and the Mannie Greenfield proscenium theatre on the Madison Avenue tour. Ask how a student would stage the same scene with spectators on several sides and then with everyone in front. When do first-year actors get to try each arrangement in class?",
+        [
+          8,
+          9
+        ]
+      ]
+    }
+  },
+  "188535": {
+    "name": "Albany Law School",
+    "route": "/colleges/new-york/albany-law-school/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Justice Center field placements",
+        "https://www.albanylaw.edu/justicecenter/field-placements"
+      ],
+      [
+        "Albany Law Semester in Practice",
+        "https://www.albanylaw.edu/justicecenter/semester-practice"
+      ],
+      [
+        "Placement approval, credits and time commitment",
+        "https://www.albanylaw.edu/justicecenter/semester-practice-frequently-asked-questions"
+      ],
+      [
+        "Three-year JD application requirements",
+        "https://www.albanylaw.edu/applications-admissions/juris-doctor-jd-three-year-program-applicants"
+      ],
+      [
+        "Residential JD cost of attendance for 2026–27",
+        "https://www.albanylaw.edu/applications-admissions/cost-attendance-residential-juris-doctor-jd-students"
+      ],
+      [
+        "Albany Law financial aid and awards",
+        "https://www.albanylaw.edu/applications-admissions/financial-aid"
+      ],
+      [
+        "Albany Law transportation and parking",
+        "https://www.albanylaw.edu/student-experience-support/transportation-and-security"
+      ],
+      [
+        "Academic support and alumni mentoring",
+        "https://www.albanylaw.edu/student-experience-support/student-support"
+      ],
+      [
+        "Career counseling for law students",
+        "https://www.albanylaw.edu/about/student-career-services"
+      ]
+    ],
+    "description": "Compare a Capital Region field placement with a full semester in practice at Albany Law School, including JD admissions, tuition and commuting.",
+    "question": "Can I work in a New York state government office for credit at Albany Law School?",
+    "answer": "Yes. Second- and third-year law students can pursue supervised field placements with state agencies or the legislature through the Justice Center. A typical placement takes about 12 hours a week on site plus a seminar. Albany Law also offers a more intensive Semester in Practice.",
+    "sections": {
+      "path": [
+        "How much of my semester should I spend in an office?",
+        "Choose a regular field placement if you want to explore government work alongside several classes. For a longer stretch with one office, Semester in Practice typically combines 33 hours of work each week with a class and written assignments for 12 credits. Map out any required courses you would have to take another term.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "What should I send for the three-year JD?",
+        "For fall 2027, Albany Law suggests applying by March 15, 2027 for priority consideration. Line up two recommendations, transcripts for the Credential Assembly Service report and a personal statement. The school accepts the GRE in place of the LSAT for applicants without a reportable LSAT score. Have ETS send GRE results directly.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "How much should I budget beyond tuition?",
+        "The 2026–27 three-year JD budget lists $66,554 in tuition and $620 in combined student activity, registration and bar success fees. The separate nine-month housing estimate of $14,240 is a planning figure. Compare it with the full length of your lease and ask Financial Aid to separate scholarship dollars from loans in your award.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "How would I get from class to a downtown placement?",
+        "Albany Law students can request a Navigator card from the business office for access to the CDTA bus network at no charge. Try the trip from campus to the specific office entrance between classes. If you plan to drive, check the office’s parking arrangements separately from your campus permit.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Can I get feedback before applying for a placement?",
+        "First-year support includes individual tutoring, writing assistance and workshops. Bring a marked-up memorandum to a writing appointment and work through one revision. Then ask an alumni mentor how a lawyer would adapt the same analysis for a legislator who needs a short explanation before a committee meeting.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Would an agency or a judge’s chambers teach me more?",
+        "Start with the skill you want to practice. Judicial placements can involve reviewing records and drafting proposed decisions. If you would rather explore how a state agency handles environmental or employment questions, ask a career counselor to help you identify offices in that field and compare the writing interns actually do.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask the Justice Center when I visit?",
+        "Ask who would supervise you day to day, how often that person reviews drafts and what happens if an office cannot host you during your chosen term. For Semester in Practice, you need both a willing supervisor and the coordinator’s approval. Ask when to approach the office in relation to course registration.",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "189015": {
+    "name": "Bank Street College of Education",
+    "route": "/colleges/new-york/bank-street-college-of-education/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Students With Disabilities, Birth–Grade 2 program",
+        "https://graduate.bankstreet.edu/academics/academic-programs/students-with-disabilities-early-childhood-education/"
+      ],
+      [
+        "Graduate application requirements",
+        "https://graduate.bankstreet.edu/admissions-financial-aid/how-to-apply-2/"
+      ],
+      [
+        "Tuition and semester cost examples",
+        "https://graduate.bankstreet.edu/admissions-financial-aid/tuition-fees/"
+      ],
+      [
+        "Campus addresses and transit directions",
+        "https://graduate.bankstreet.edu/about/contact-us/"
+      ],
+      [
+        "Graduate fieldwork course descriptions",
+        "https://graduate.bankstreet.edu/academics/graduate-course-schedule/"
+      ],
+      [
+        "Faculty guide to fieldwork and advisement",
+        "https://graduate.bankstreet.edu/faculty-handbook/supervised-fieldwork-and-advisement/"
+      ],
+      [
+        "Graduate Career Services",
+        "https://graduate.bankstreet.edu/student-services-support/career-services/"
+      ]
+    ],
+    "description": "Find out when a teaching job can count toward Bank Street’s early childhood special education fieldwork and how online and campus supervision differ.",
+    "question": "Can I keep teaching in my own classroom during Bank Street’s early childhood special education master’s program?",
+    "answer": "Possibly. The program director must approve your workplace for the yearlong placement, and your classroom must serve children with disabilities in the birth through second grade range. Working teachers still need extra hours with another age group or in another setting. Ask which hours you can arrange over a school break.",
+    "sections": {
+      "path": [
+        "How does an online student get classroom feedback?",
+        "The 38-credit Students With Disabilities Early Childhood Education program offers two ways to work toward New York certification for birth through grade two. Online students share recorded lessons and interactions with an advisor. Campus students receive visits at the placement. Check whether your school can authorize recording before choosing a format.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I apply without an initial teaching certificate?",
+        "Yes. This program accepts applicants without initial certification. For fall 2027, Bank Street lists January 2 as the first application deadline and January 7 for supporting materials in that round. Ask recommenders early, gather transcripts and leave time to respond to the reflective autobiography prompt in the application.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What would six graduate credits cost?",
+        "At the 2026–27 rate of $1,982 per credit, six credits come to $11,892 in tuition. Bank Street’s example adds $200 in fees, plus a separate $200 assessment for new students in their first semester. Request updated figures for fall 2027 and file the FAFSA alongside your application for aid consideration.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "How do I get from school dismissal to class?",
+        "Time a weekday trip from your placement to 610 West 112th Street. Take the 1 train to Cathedral Parkway at 110th Street for the Graduate School. The Riverside Drive address serves the North Campus. If travel is tight, online classes typically meet live from 7 to 9 p.m. Eastern once a week per course.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Where do I take a classroom question?",
+        "Bring an observation to the weekly conference group with your advisor and peers. Perhaps one child joins a play activity only after another child leaves. What else changed in the room? Use the discussion to decide what to watch for next time. Individual conferences offer another chance to follow up.",
+        [
+          4,
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "What can I show a hiring team?",
+        "Prepare a brief example of a lesson you adapted with a cooperating teacher. Explain what you observed, what you changed and how participation shifted, leaving out identifying details. Career Services offers résumé help and links to CareerConnect, hiring events and the New York City public school teacher application.",
+        [
+          6,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I bring to a program visit?",
+        "Bring a weekly timetable with your school hours, a proposed conference time and the ages you already teach. Ask the program director which experience is missing. Who helps arrange an additional placement, and when would you need release time from your employer to complete it?",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "497718": {
+    "name": "Academy for Jewish Religion",
+    "route": "/colleges/new-york/academy-for-jewish-religion/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Distance learning and intersession options",
+        "https://ajr.edu/programs-of-study/distance-learning/"
+      ],
+      [
+        "Fall and spring gathering requirements",
+        "https://ajr.edu/programs-of-study/annual-fall-and-spring-gatherings/"
+      ],
+      [
+        "Admissions and ordination tracks",
+        "https://ajr.edu/join-us/admissions/"
+      ],
+      [
+        "Jewish Studies MA requirements",
+        "https://ajr.edu/programs-of-study/masters/"
+      ],
+      [
+        "Application process and open house",
+        "https://ajr.edu/join-us/admissions/application-process/"
+      ],
+      [
+        "Gesher interview and credit policy",
+        "https://ajr.edu/join-us/gesher/"
+      ],
+      [
+        "Tuition and fees for 2026–27",
+        "https://ajr.edu/join-us/admissions/tuition-and-fees/"
+      ],
+      [
+        "Institutional aid eligibility",
+        "https://ajr.edu/join-us/admissions/financial-aid/"
+      ],
+      [
+        "Yonkers address and class days",
+        "https://ajr.edu/about/contact-us/"
+      ],
+      [
+        "Trimester schedules and Student Association",
+        "https://ajr.edu/current-students/"
+      ],
+      [
+        "Placement and supervised fieldwork",
+        "https://ajr.edu/placement/"
+      ]
+    ],
+    "description": "Explore the Academy for Jewish Religion in Yonkers. Compare online study, travel for ordination, supervised fieldwork and the Jewish Studies MA.",
+    "question": "Do I have to move to Yonkers to study for ordination at the Academy for Jewish Religion?",
+    "answer": "No. AJR offers all required classes on Zoom. Ordination students still travel twice a year for multiday gatherings at an offsite location in fall and spring. Ask where you could complete supervised fieldwork near home before committing to the program.",
+    "sections": {
+      "path": [
+        "Teaching Jewish studies or leading a congregation?",
+        "For an educator who wants to build a curriculum around Jewish texts, the Master of Arts in Jewish Studies offers a practical project alongside 36 credits of coursework. Applicants need a bachelor’s degree. If your goal is to serve as clergy, compare the rabbinical and cantorial programs. The Kol-Bo option leads to both ordinations.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "admission": [
+        "Can you try a class before applying for ordination?",
+        "Start with the dean of admissions. Through Gesher, you can take regular classes for up to two trimesters after an interview and Hebrew placement testing. Credits can count toward requirements if you later matriculate. Gesher gives you time to test the workload without giving you preference in the admissions decision.",
+        [
+          4,
+          5
+        ]
+      ],
+      "cost": [
+        "What a four-credit trimester costs",
+        "AJR’s 2026–27 schedule lists $6,272 in tuition for four credits and a separate $270 registration fee. Four credits is also the usual minimum for matriculated students to apply for institutional aid. Budget separately for travel and gatherings, each listed at $895. Ask how the bill changes if you start through Gesher.",
+        [
+          6,
+          7
+        ]
+      ],
+      "daily": [
+        "When would you actually go to Wells Avenue?",
+        "The academy is at 28 Wells Avenue in Yonkers, and most courses meet Monday through Wednesday. For a chance to study there in person, check the intersession options between trimesters. Before booking travel for the required clergy gatherings, get the venue from AJR. Those events take place away from campus.",
+        [
+          0,
+          1,
+          8
+        ]
+      ],
+      "support": [
+        "Finding classmates beyond the Zoom window",
+        "Matriculated students from all three programs meet through the Student Association, which holds monthly lunch meetings on rotating weekdays. Ask a representative how to connect with peers in your time zone. Gesher and standalone master’s students can also join the fall and spring gatherings, where participation is optional for them.",
+        [
+          1,
+          5,
+          9
+        ]
+      ],
+      "career": [
+        "Can your community become your training site?",
+        "AJR describes four trimesters of supervised fieldwork for ordination, including two in the pulpit. Before accepting a part-time role at a nearby synagogue, send the responsibilities and proposed supervision arrangement to the director of fieldwork. Ask the Placement Office what other opportunities would fill gaps in that experience.",
+        [
+          10
+        ]
+      ],
+      "visit": [
+        "What to watch for at an open house",
+        "After an initial admissions conversation, applicants can sit in on classes at an open house. Listen for how students with different perspectives interpret the same passage. Then ask which Hebrew course you would start in, whether preparatory work would extend your timeline and how much reading to plan for between meetings.",
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  "499370": {
+    "name": "Arizona College of Nursing-Sarasota",
+    "route": "/colleges/florida/arizona-college-of-nursing-sarasota/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Sarasota nursing campus and scholarships",
+        "https://arizonacollege.edu/sarasota-nursing-school/"
+      ],
+      [
+        "Transfer credit evaluation",
+        "https://arizonacollege.edu/admissions/credit-transfer-info/"
+      ],
+      [
+        "BSN financial aid",
+        "https://arizonacollege.edu/admissions/financial-aid/"
+      ],
+      [
+        "Student Success Program and campus activities",
+        "https://arizonacollege.edu/student-services/"
+      ],
+      [
+        "Career services for nursing students",
+        "https://arizonacollege.edu/student-services/career-services/"
+      ],
+      [
+        "BSN curriculum",
+        "https://arizonacollege.edu/accredited-bsn-program/curriculum/"
+      ],
+      [
+        "HESI A2 entrance assessment",
+        "https://arizonacollege.edu/admissions/hesi-admission-assessment/"
+      ],
+      [
+        "College directory and campus addresses",
+        "https://arizonacollege.edu/campus-locations/"
+      ]
+    ],
+    "description": "Find Arizona College of Nursing’s Sarasota campus in University Park. Check how science credits transfer, where clinicals take place and what to ask on tour.",
+    "question": "Where is Arizona College of Nursing’s Sarasota campus, and can I complete the BSN from home?",
+    "answer": "The Sarasota campus is at 8043 Cooper Creek Boulevard, Suite 107, in University Park, just north of I-75 and University Parkway. Clinical courses require in-person attendance. Plan for travel to both campus and clinical sites.",
+    "sections": {
+      "path": [
+        "Do the three years include general education?",
+        "Yes. Arizona College of Nursing lays out nine semesters covering general education and core nursing, with clinical practicums in the nursing portion. If you work regular shifts, ask Sarasota for two sample schedules. A week of introductory classes can look very different from one split among lectures, simulation and a clinical site.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "How old can a transferred science class be?",
+        "The college’s general education science and math rule calls for a B or better within five years of acceptance. Request an initial review with unofficial transcripts, especially if a class is near that cutoff. Ask when official records are due for your entry point and schedule the required HESI A2 assessment separately.",
+        [
+          1,
+          6
+        ]
+      ],
+      "cost": [
+        "How much of the bill could Bright Futures cover?",
+        "The Sarasota campus participates in Florida Bright Futures. The state determines eligibility and the award amount. Bring your award information to Financial Aid and ask for a term bill showing how much would remain after the award. Price uniforms and books separately and check whether a campus scholarship could reduce that balance.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Which commute should you test first?",
+        "Use the University Park address in the college directory to time the drive to Cooper Creek Boulevard from home. Then ask about recent clinical locations for Sarasota students. The school describes rotations across Florida, so the drive to Suite 107 alone gives you only part of the weekly transportation budget.",
+        [
+          0,
+          7
+        ]
+      ],
+      "support": [
+        "Where can you get extra practice between classes?",
+        "Sarasota’s Student Achievement Coach works with students in both general education and nursing. Ask the coach how tutoring and open lab hours line up with your schedule. If you want to meet classmates outside the lab, ask which Student Nursing Association meetings or community service projects are coming up locally.",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "Turn a simulation into interview practice",
+        "Career Services offers mock interviews and résumé reviews that continue after graduation. Bring a description of an entry-level nursing opening and an example of a group decision from simulation. Ask the interviewer which part of your answer demonstrates teamwork and where you could explain your own contribution more clearly.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "What should you watch for on a lab tour?",
+        "At Sarasota’s simulation center, ask an instructor to describe the feedback a student receives after working through a scenario with a mannequin. Can students return to the skills lab for individual practice before their next clinical day? Find out how to reserve time and who will be there to help.",
+        [
+          0,
+          3
+        ]
+      ]
+    }
   }
 }

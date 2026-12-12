@@ -732,5 +732,75 @@
       "https://bulletins.psu.edu/undergraduate/campuses/",
       "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
     ]
+  },
+  "133997": {
+    "name": "Florida Career College-Miami",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "Florida lists the Miami campus as closed in its 2024–25 report. The transcript form offers separate Miami and Kendall choices. Check the campus on an old enrollment agreement before selecting one, even if your mailing address was in Miami for both.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487393": {
+    "name": "Florida Career College-West Palm Beach",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "West Palm Beach appears on the continuation of Florida’s closed school list in the 2024–25 report. For a job application, find out whether the employer needs education verification or a transcript before ordering. The records portal handles these as separate requests.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=56",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487409": {
+    "name": "Florida Career College-Hialeah",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "Hialeah is among the Florida Career College closures documented by the state for 2024–25. If you are transferring, confirm how your next college wants to receive an official transcript. The unofficial copy offered on the form lacks the seal and signature.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487418": {
+    "name": "Florida Career College-Lauderdale Lakes",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "The state reported the Lauderdale Lakes campus closed in its 2024–25 review. A third party seeking your student record must submit signed authorization with the request. Ask who will send that form before a background check starts.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487445": {
+    "name": "Florida Career College-Boynton Beach",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "Florida’s 2024–25 report lists the Boynton Beach location as closed. For a replacement diploma, the records portal requires that you received one at graduation. If you left the program early, ask whether a transcript will document the coursework you completed.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487454": {
+    "name": "Florida Career College-Margate",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "The Margate location is on Florida’s list of closures for 2024–25. For your own files, the records portal offers an unofficial copy. Select Florida Career College and Margate before ordering, then check whether a future employer will also need a sealed record.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "453215": {
+    "name": "Strayer University-New Jersey",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "New Jersey lists Strayer’s local operation as closed in 2026. The university removed Piscataway from its campus information in a September catalog update. If a directory still points you to Old New Brunswick Road, check directly with Strayer before traveling. The state lists Strayer University in Washington, DC for transcript requests.",
+    "source_urls": [
+      "https://www.nj.gov/highereducation/colleges/closed_renamed.shtml",
+      "https://coursecatalog.strayer.edu/2026-2027-addendum"
+    ]
   }
 }
