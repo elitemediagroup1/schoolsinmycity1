@@ -24411,5 +24411,856 @@
         "https://www.nsu.edu/Academics/Research/NSU-Clean-Room/About/Undergraduate-Training"
       ]
     ]
+  },
+  "186469": {
+    "name": "Salem Community College",
+    "route": "/colleges/new-jersey/salem-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Glass degrees",
+        "https://salemcc.edu/glass"
+      ],
+      [
+        "Scientific Glass Technology AAS",
+        "https://salemcc.edu/programs/scientific-glass-technology"
+      ],
+      [
+        "How to apply",
+        "https://www.salemcc.edu/admissions/how-to-apply"
+      ],
+      [
+        "Academic advising",
+        "https://www.salemcc.edu/admissions/academic-advising"
+      ],
+      [
+        "Tuition and fees",
+        "https://salemcc.edu/admissions/tuition-and-fees"
+      ],
+      [
+        "Parking and directions",
+        "https://salemcc.edu/admissions/contact"
+      ],
+      [
+        "Academic Support Lab",
+        "https://salemcc.edu/current-students/academic-support-lab"
+      ],
+      [
+        "Open houses",
+        "https://salemcc.edu/glass/experience"
+      ]
+    ],
+    "description": "Compare Salem Community College’s Glass Art and Scientific Glass Technology degrees, studio fees and ways to try glassmaking in Carneys Point.",
+    "question": "Which Salem Community College glass degree prepares me to make laboratory equipment?",
+    "answer": "Choose the Scientific Glass Technology AAS if you want to turn a technical drawing into a working piece of laboratory glassware. If you’d rather develop a design of your own and decide how to present it, look at the Glass Art AFA. You can see both sides of the craft at the Glass Education Center in Carneys Point.",
+    "sections": {
+      "path": [
+        "Who decides what the finished piece should look like?",
+        "An idea for a sculpture and a specification for a laboratory instrument can both take you into a glass studio. The difference comes when you judge the result. Glass Art pairs hands-on techniques with art history, digital imaging and presentation. In Scientific Glass Technology, you practice reading drawings and fabricating apparatus to meet someone else’s requirements.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Take a course sequence to advising",
+        "Start with Salem’s free application and request the transcripts that apply to your education so far. New students meet an academic advisor before registration. If you’ve taken drawing at another college, bring the syllabus. Find out whether it meets a requirement in your chosen degree and which lab you can actually start this term.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "How much should I set aside beyond tuition?",
+        "For fall 2026 through summer 2027, Salem lists glass course fees of $121 to $662 and a separate studio or lab fee range of $155 to $360. Have Student Accounts mark the charges that apply to each FNA or SGT course on your schedule. Ask Financial Aid how much of that bill your grants cover and when the balance comes due.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the drive around studio time",
+        "Use 460 Hollywood Avenue in Carneys Point for the Glass Education Center. Lot A is beside the building. Check permit arrangements before classes begin. If you share a car, ask when you can practice outside scheduled labs and whether you’ll need a second trip to campus to finish a piece.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I work on a paper between labs?",
+        "The Academic Support Lab in the Learning Commons, DON 111, offers writing and research help. Bring an art history draft to a session or arrange help over Zoom from home. For a small group study session, ask classmates to bring one image each and practice describing how the artist achieved its effect.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What would I show a research lab?",
+        "Scientific glassblowers make apparatus for university, industry and research settings. Ask an instructor whether you can keep a drawing alongside photos of the finished work. For an interview, be ready to explain how you checked a dimension and what you changed when a piece didn’t meet the specification.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Watch the same technique through two different lenses",
+        "At a free open house, watch a demonstration and visit the collections. Ask an instructor to point out a shape that an artist could vary but a scientific glassblower would need to reproduce precisely. If you want to try the work yourself, book a hands-on workshop separately. General visitors can attend without registering.",
+        [
+          7,
+          0
+        ]
+      ]
+    }
+  },
+  "190169": {
+    "name": "Columbia-Greene Community College",
+    "route": "/colleges/new-york/columbia-greene-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Can you study preservation carpentry part time at Columbia-Greene? Check the Hudson certificate schedule, tools, bridge commute and internship before enrolling.",
+    "question": "Can I take just one carpentry class at Columbia-Greene before committing to the certificate?",
+    "answer": "Ask about CC 103, Construction Drawing and Blueprint Reading. It’s the one exception to Columbia-Greene’s rule reserving carpentry courses for enrolled certificate students. The 30-credit certificate itself requires full-time study with the same group of classmates. Beginners can apply without construction experience.",
+    "sections": {
+      "path": [
+        "What would you learn to repair?",
+        "A window that no longer fits its frame makes a useful test of your interests. CC 101 introduces work on windows, doors and trim alongside residential framing. Later, the suggested sequence pairs interior finish work with historic preservation. If restoring old houses is your main interest, ask how much shop time goes to repair compared with new construction.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Leave time for orientation",
+        "Complete the college application and arrange for Admissions to receive your transcripts. Then check when the next carpentry group starts and how you’ll know you have a place in it. The program requires orientation before classes begin. Get that date before arranging time off from a job.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Price the tools before buying them",
+        "Columbia-Greene requires hand tools and safety gear. Ask for the current list and mark what you already own. As of December 2026, the catalog lists full-time New York resident tuition at $2,780 a semester before fees. Request your term’s rates and ask Financial Aid how to budget for gear while your FAFSA is under review.",
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Try the drive from Catskill",
+        "Coming from the west on Route 23, you’ll cross the Rip Van Winkle Bridge and reach campus roughly a mile later. Include the toll in your commuting budget. For a realistic timing check, start at the hour you’d leave for the first lab and finish at the classroom door.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Where can you practice estimating?",
+        "Across from the library, the Student Success Center offers peer tutoring, coaching and space to work together. Take a materials estimate and the drawing it came from. Ask a classmate to calculate the same quantities independently and compare where each of you allowed for waste.",
+        [
+          0,
+          7
+        ]
+      ],
+      "career": [
+        "What could an employer see?",
+        "The certificate includes a three-credit construction internship. Ask who finds the worksite and whether a supervisor can assess your measurements, project planning and finish work. Before photographing a restoration for a future employer, get permission and agree on which stages you can document.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see a drawing beside the finished piece",
+        "Contact Admissions to arrange a program visit at 4400 Route 23 in Hudson. Could an instructor point out a detail on a blueprint that students had to adjust once they saw the existing structure? Ask how students explain the change and revise their labor estimate.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Preservation carpentry requirements and sequence",
+        "https://catalog.columbiagreene.edu/construction-technology/certificate/construction-technology-preservation-carpentry"
+      ],
+      [
+        "Introductory carpentry coursework",
+        "https://catalog.columbiagreene.edu/construction-technology/cc-101"
+      ],
+      [
+        "Application requirements",
+        "https://catalog.columbiagreene.edu/application-procedures-and-requirements"
+      ],
+      [
+        "Hudson visits and transcript instructions",
+        "https://www.columbiagreene.edu/admissions/visit/"
+      ],
+      [
+        "Columbia-Greene tuition and fees",
+        "https://catalog.columbiagreene.edu/schedule-of-tuition-and-fees"
+      ],
+      [
+        "Applying for financial aid",
+        "https://www.columbiagreene.edu/tuition-financial-aid/financial-aid/"
+      ],
+      [
+        "Route 23 campus directions",
+        "https://www.columbiagreene.edu/about/campus/directions/"
+      ],
+      [
+        "Student Success Center services",
+        "https://www.columbiagreene.edu/academics/success-center/"
+      ]
+    ]
+  },
+  "191083": {
+    "name": "Erie Community College",
+    "route": "/colleges/new-york/erie-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare SUNY Erie culinary training at City and North. See where you can serve guests, run a cart, manage a commute and check Buffalo-area tuition eligibility.",
+    "question": "Which SUNY Erie campus lets culinary students serve paying guests?",
+    "answer": "Both City in downtown Buffalo and North in Williamsville have student-run Statler Dining Rooms. The smaller businesses differ by location. City has the Culinary Cart and North has Statler Sweets. Ask which operation you would work in before choosing a campus or arranging your shifts at another job.",
+    "sections": {
+      "path": [
+        "How much of the degree involves running a kitchen?",
+        "The Culinary Arts Associate in Occupational Studies combines cooking with management. Baking and international cuisines share space with banquet service and management simulations. Compare a day preparing a single dish in a lab with one coordinating a buffet. Which kind of work do you want to keep doing when the dining room fills up?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Plan for the job after the first one",
+        "Apply online or get help in a campus Admissions office. High school graduates should arrange for an official transcript showing graduation. If your eventual goal is a hospitality management bachelor’s, take the occupational degree requirements to that university now. Ask which kitchen courses count toward its major and how many terms would remain.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Can county paperwork change the bill?",
+        "Yes. As checked in December 2026, SUNY Erie lists annual full-time tuition of $5,200 for residents of its sponsorship area. New Yorkers outside that area pay $5,200 with a Certificate of Residence or $10,400 without it, before fees. Check your county’s filing window separately from the 2026–27 FAFSA and request a culinary supply list.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What if you have classes at both sites?",
+        "The weekday Black Line schedule effective September 4, 2026 lists departures from North at 6:30 a.m. and City at 7:05 a.m. The route continues to South and the vehicle training center before returning to North. Check the current tracker and allow time to change into kitchen clothes before service.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Make room for life outside the lab",
+        "Parents can start with Child Care and Academic Advising through Student Support. Bring the earliest prep time and latest cleanup time to the conversation. If a shift change at work puts care out of reach, the college lists separate City and North deans who can direct students to local help.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Follow an ingredient from Canalside",
+        "Students grow produce at the Canalside garden and bring the harvest into the Statler Dining Room. At the cart or sweets operation, they also practice marketing and handling money. Ask how students decide what to charge when a seasonal ingredient runs short and a substitute changes the cost per serving.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Can you sit down for a meal?",
+        "Look up the Statler Dining Room’s current service dates before booking a campus visit. If the two calendars line up, try lunch and ask which parts of the service students planned. Where do they review customer feedback, and what did the last class change as a result?",
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Culinary Arts degree and student businesses",
+        "https://www.ecc.edu/academics/programs/culinary-arts.html"
+      ],
+      [
+        "How to apply to SUNY Erie",
+        "https://www.ecc.edu/admissions-and-aid/how-to-apply.html"
+      ],
+      [
+        "Residency and tuition rates",
+        "https://www.ecc.edu/admissions-and-aid/tuition-fees.html"
+      ],
+      [
+        "SUNY Erie financial aid",
+        "https://www.ecc.edu/admissions-and-aid/financial-aid.html"
+      ],
+      [
+        "Shuttle schedules and tracker",
+        "https://www.ecc.edu/student-support/parking-transportation.html"
+      ],
+      [
+        "Campus deans and student support",
+        "https://www.ecc.edu/student-support/"
+      ],
+      [
+        "SUNY Erie dining options",
+        "https://www.ecc.edu/student-life/dining.html"
+      ],
+      [
+        "Campus visits and locations",
+        "https://www.ecc.edu/admissions-and-aid/visit.html"
+      ]
+    ]
+  },
+  "173124": {
+    "name": "Bemidji State University",
+    "route": "/colleges/minnesota/bemidji-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Study fish through a Minnesota winter at Bemidji State University. Compare aquatic biology options, field labs, student chapters, housing and the cost of a year.",
+    "question": "Can Bemidji State students study fish after Lake Bemidji freezes?",
+    "answer": "Yes. The university’s portable Hard Water Lab gives students a place to conduct research on the ice. Researchers have used it to study burbot in Lake Bemidji and Bad Medicine Lake. Ask which classes expect to use the lab next winter before planning a schedule around it.",
+    "sections": {
+      "path": [
+        "Would you rather study fish or the water around them?",
+        "The 2026–27 catalog gives aquatic biology majors three choices. Compare Fisheries Biology with Aquatic Systems and Wetlands Ecology. Even on the fisheries track you’ll study algae, invertebrates and moving water. Mapping interests matter too. The major requires an introduction to geographic information systems and a senior project.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring your science credits to the conversation",
+        "Applying as a first-year student is free. Send your final high school transcript and official transcripts from colleges you attended. If you took biology through a college in high school, ask your admissions representative how to check whether it will satisfy Cellular Principles or Diversity of Life before signing up again.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What does a year by the lake cost?",
+        "Bemidji State estimates $27,962 for undergraduate attendance in 2026–27. Request a breakdown of the charges you’ll owe the school and the expenses you’ll cover yourself. Use 002336 on the FAFSA. The financial aid office needs your admission to a degree program before it can process your application.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Can you commute from a nearby town?",
+        "If you’re a first-year student within a year of high school graduation, plan on campus housing for the first academic year. The university also requires it for unmarried international undergraduates in their first year. Read the residence policy before budgeting for a commute. The fall 2027 application opened October 1, 2026.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Try two approaches to the same shoreline",
+        "The student chapter of the American Fisheries Society offers practice identifying fish and pulling nets. The Wetland Science Club works on water quality and data analysis. Find both through the biology department and ask which trips welcome beginners and how students without cars get to the sampling sites.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Count your communication courses early",
+        "Bemidji State recommends nine credits in communication and writing for students interested in American Fisheries Society certification. Bring that recommendation to general education advising. Then look at the department’s aquatics job board with a professor. Which seasonal position would let you practice reporting results as well as collecting samples?",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Follow a sample from boat to computer",
+        "Ask to visit the H.T. Peters Aquatics Laboratory on Lake Bemidji. The facility has a water lab and a computer room, and classes can go out on pontoon boats. Where do students record a catch, check the species identification and plot a location? Ask how that routine changes inside the portable winter lab.",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Bemidji State 2026–27 fisheries biology requirements",
+        "https://www.bemidjistate.edu/academics/catalog/20275/programs/bs__aqbifibi"
+      ],
+      [
+        "Lake Bemidji laboratory and winter field research",
+        "https://www.bemidjistate.edu/academics/biology/student-resources/facilities/"
+      ],
+      [
+        "First-year application and admissions contacts",
+        "https://www.bemidjistate.edu/admissions/first-year/"
+      ],
+      [
+        "Financial aid, transcripts and cost of attendance",
+        "https://www.bemidjistate.edu/mybsu/finances/aid/"
+      ],
+      [
+        "First-year housing rules and application dates",
+        "https://www.bemidjistate.edu/services/reslife/new-students/apply-for-housing/"
+      ],
+      [
+        "Student fisheries and wetland organizations",
+        "https://www.bemidjistate.edu/academics/biology/student-resources/clubs-organizations/"
+      ],
+      [
+        "Biology jobs and internship leads",
+        "https://www.bemidjistate.edu/academics/biology/student-resources/internships/"
+      ]
+    ]
+  },
+  "222178": {
+    "name": "Abilene Christian University",
+    "route": "/colleges/texas/abilene-christian-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare engineering projects at Abilene Christian University, check the local housing exception and see how dual credit fits ACU’s annual tuition block.",
+    "question": "Can I commute to Abilene Christian University if I earned two years of college credit in high school?",
+    "answer": "Dual credit alone won’t get you out of the residence halls. ACU bases the first two years of housing on time since high school. If you plan to live with a parent or guardian in Abilene, ask Residence Life about the local exception before counting on those savings.",
+    "sections": {
+      "path": [
+        "What would you want to build in Abilene?",
+        "Compare Electrical Engineering with General Engineering by looking at the work you’d do in your last year. The electrical program points to electronics and energy systems. General Engineering describes a yearlong senior research assignment. Bring a problem that interests you, such as improving a solar panel’s output, and ask which courses would help you test a solution.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Where will your early credits land?",
+        "First-year applicants can self-report grades and must supply a final transcript. ACU doesn’t require an essay for this application. Bring the course descriptions from your dual-credit college to engineering advising. If calculus transfers, which lab could you take sooner, and which courses still run in sequence?",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Run the numbers over a full year",
+        "ACU lists $49,250 for tuition and the student activity fee in 2027–28. The annual block covers up to 36 credit hours. Sketch out fall, spring and summer before deciding whether the extra capacity is useful. ACU considers admitted students for merit scholarships. Check which additional awards require a FAFSA.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Whose address qualifies?",
+        "The family home must be your Abilene parent’s or guardian’s primary residence. Owning a second house here or staying with another relative won’t qualify. ACU requires six months of established residency and asks for a utility bill and the parent’s or guardian’s driver’s license. Check when those documents are due.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Try a robotics meeting alongside your math schedule",
+        "ACU lists a student VEXU robotics team. Find out when beginners can help with a build and whether you can get home after a late session. Free academic coaching can help you plan the week. Check which introductory courses have drop-in tutoring before a tough exam.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "What happens when a client changes the brief?",
+        "Junior and senior engineering clinics draw problems from businesses, public agencies and nonprofits. Ask a project team to describe a client request that forced a redesign. Find out how each team member documents their own calculations, tests and design choices for a future interview.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "See a project through two sets of eyes",
+        "Ask an engineering student to show you where a prototype failed and a faculty member to explain how they evaluated the response. If you’ll commute, walk from the lab to your planned pickup point. Can you still join the team when testing runs past dinner?",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Electrical engineering projects and clubs",
+        "https://acu.edu/academics/undergraduate/electrical-engineering/"
+      ],
+      [
+        "General Engineering BS",
+        "https://acu.edu/academics/undergraduate/bachelor-of-science-in-engineering/"
+      ],
+      [
+        "ACU first-year application",
+        "https://acu.edu/admissions-aid/"
+      ],
+      [
+        "Annual tuition block and 2027–28 costs",
+        "https://acu.edu/admissions-aid/undergraduate/tuition-and-fees/"
+      ],
+      [
+        "First-year scholarships",
+        "https://acu.edu/admissions-aid/scholarships/first-year/"
+      ],
+      [
+        "Residence Life rules and local exception",
+        "https://acu.edu/student-life/life-on-campus/policies/"
+      ],
+      [
+        "Academic coaching and tutoring",
+        "https://acu.edu/about/uap/academic-support-services/"
+      ]
+    ]
+  },
+  "199476": {
+    "name": "Robeson Community College",
+    "route": "/colleges/north-carolina/robeson-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find out when Robeson respiratory therapy applicants shadow clinicians, where to go in Lumberton and how to plan for travel, tutoring and aid.",
+    "question": "Do I need to arrange job shadowing before applying to respiratory therapy at Robeson Community College?",
+    "answer": "No. Robeson schedules guided visits to two clinical affiliates after provisional acceptance. You can submit your respiratory therapy application first. If you’re still deciding whether the work suits you, start with a program information session in Lumberton or ask about remote attendance.",
+    "sections": {
+      "path": [
+        "How much of the degree is respiratory care?",
+        "Robeson divides its 74-credit applied associate degree into 47 core credits and 27 in general education. Expect to study how to assess and monitor people with heart and lung conditions across age groups. If testing interests you more than extended patient contact, ask how much time students spend explaining procedures and following up with patients.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Two applications to keep straight",
+        "Get a Residency Certification Number before submitting the college application, then arrange for official transcripts. Use the separate respiratory therapy page for the program application and reference form. The page lists a 2027 health science reference form. Confirm who can complete it and how the college will match it to your file.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Budget for the weeks away from campus",
+        "File the FAFSA each year and follow up through Self-Service and your student email. Robeson lists respiratory therapy among programs eligible for NC Boost. Ask financial aid to check your individual eligibility and price out the trips to both shadow sites. Find out which expenses you’ll face before aid arrives.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Which address goes in your directions?",
+        "Use 5160 Fayetteville Road for the main Lumberton campus. Robeson also lists emergency training grounds on South Roberts Avenue. The respiratory therapy team lists offices in Building 17. Confirm the meeting point for each clinical visit before arranging a ride, especially if you usually travel with a classmate.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Keep your study group going between trips",
+        "Meet classmates in the library on a campus day and bring a question about a general education assignment to a free tutoring session. If schedules split up, Robeson offers online help through QuickAssist and around-the-clock support through Upswing. Check subject availability before relying on a particular tutor.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What changes between hospital and home care?",
+        "Robeson identifies both as possible settings for graduates. During the guided visits, ask how therapists teach a family to use equipment and how they share observations with the next person responsible for care. Compare the answers with what you’d like to spend most of a shift doing.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose one information session",
+        "The department lists January 13 and March 3, 2027, and says each session covers all options. Confirm the meeting format and time with Building 17 staff. Bring a work calendar and ask how far ahead you’ll receive clinical assignments and what happens if a shift conflicts with one.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Respiratory therapy degree, shadow visits and sessions",
+        "https://www.robeson.edu/healthsci/resp/"
+      ],
+      [
+        "Credit application and residency steps",
+        "https://www.robeson.edu/admissions/apply-now/"
+      ],
+      [
+        "Respiratory therapy application and reference form",
+        "https://www.robeson.edu/healthsci/resp/respiratory-therapy-application-and-reference-form/"
+      ],
+      [
+        "Robeson financial aid and student portal",
+        "https://www.robeson.edu/fa/"
+      ],
+      [
+        "Lumberton campus and training sites",
+        "https://www.robeson.edu/map-dir/"
+      ],
+      [
+        "Library and online tutoring options",
+        "https://www.robeson.edu/tutoring/"
+      ]
+    ]
+  },
+  "133872": {
+    "name": "AdventHealth University",
+    "route": "/colleges/florida/adventhealth-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for sonography at AdventHealth University in Orlando. Compare tracks, daytime courses, clinical travel, admission steps and three-term costs.",
+    "question": "Can I keep a weekday job and take sonography classes at night at AdventHealth University in Orlando?",
+    "answer": "You’ll need daytime availability. Some general education courses have evening or online options, but the core sonography classes meet during the day, including live online sessions. Most clinical hours fall on weekdays. Before committing to a fixed work schedule, check whether your employer can move shifts as your clinical hours increase.",
+    "sections": {
+      "path": [
+        "Which images do you want to learn to capture?",
+        "Orlando offers both associate degree tracks. Cardiovascular students concentrate on echocardiography and specialized vascular imaging. General-Vascular covers areas including abdominal and obstetric imaging. Each requires six full-time trimesters. If both appeal to you, compare a typical lab assignment from each before choosing the track for your application essay.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When can I apply if I’m finishing anatomy?",
+        "Apply first to General Studies, even if you are transferring. Once admitted, use my.ahu.edu to apply separately for sonography. AHU lists January 3 for a summer start. You can apply with prerequisites underway, but finishing them by the deadline helps in a competitive review. All must be finished before the program begins. Confirm your lab credits early.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Include summer in your aid conversation",
+        "AHU’s 2026–27 undergraduate estimate covers fall, spring and summer. It allows $22,140 for tuition and fees and another $3,600 for books and supplies. Those are general estimates. Have an aid counselor recalculate with your accepted transfer courses, then ask how much grant money is available when the first program trimester starts in summer.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Can SunRail cover the commute?",
+        "AdventHealth Orlando station on East Rollins Street serves the campus near Lake Winyah. Time the walk to class from the train and compare it with the trip from North King Street Garage. A route that works for class may leave you stranded on a clinical day. Ask how far assignments can take you from the station.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I get help between labs?",
+        "The University Tutoring Center in Suite 116 of Orlando’s Campus Center offers free online and in-person sessions. Check the current course list before scheduling. For a physics problem that made sense in lecture but fell apart at home, bring your work and identify the first step you couldn’t explain to a classmate.",
+        [
+          4,
+          1
+        ]
+      ],
+      "career": [
+        "Compare the exams for each specialty",
+        "The associate program prepares students for national certification exams. Ask the track director which exams graduates typically take first and when they register. If you want to keep studying while working, ask how the associate credits apply to AHU’s online bachelor’s program in Imaging Sciences.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What changes after the first trimester?",
+        "Request a look at the Orlando lab, where students practice with models that simulate anatomy. How does an instructor decide when a student is ready to scan in a clinical setting? Ask to compare early and late clinical schedules. Drivers visiting campus can collect a visitor parking permit at the Campus Center welcome desk.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Orlando sonography tracks, hours and certification",
+        "https://www.ahu.edu/programs/as-diagnostic-medical-sonography"
+      ],
+      [
+        "AHU sonography application and prerequisites",
+        "https://www.ahu.edu/programs/as-diagnostic-medical-sonography/admissions"
+      ],
+      [
+        "Undergraduate attendance budget for 2026–27",
+        "https://www.ahu.edu/tuition-and-aid/cost-of-attendance"
+      ],
+      [
+        "Orlando parking and SunRail access",
+        "https://www.ahu.edu/transportation-and-parking"
+      ],
+      [
+        "University Tutoring Center appointments",
+        "https://my.ahu.edu/university-services/student-academic-support-services/university-tutoring-center"
+      ]
+    ]
+  },
+  "134343": {
+    "name": "Gulf Coast State College",
+    "route": "/colleges/florida/gulf-coast-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare culinary certificates and associate degrees at Gulf Coast State College in Panama City, including restaurant training, lab costs and local aid.",
+    "question": "Can I start with a kitchen certificate at Gulf Coast State College and use it toward a degree?",
+    "answer": "Yes. The Chef’s Apprentice and Culinary Arts certificates both count in full toward the college’s associate degrees in Culinary Management and Hospitality & Tourism Management. If you want to work between credentials, ask which kitchen courses you could complete before the busy season at Panama City Beach.",
+    "sections": {
+      "path": [
+        "Cooking for a crowd or running the room?",
+        "Both degrees draw on kitchen practice. For a closer look at the difference, ask for the second year of each course plan. Someone aiming to run a restaurant should look for purchasing, menu pricing and staff supervision alongside cooking. If guest services appeals more, ask how the hospitality degree broadens the work beyond a restaurant.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which application gets you college credit?",
+        "Select a credit program when the goal is an associate degree. Gulf Coast also offers noncredit continuing education, so check the program name before submitting. Degree applicants should arrange for high school or GED records and any college transcripts to go directly to Gulf Coast. Bringing sealed copies to campus yourself won’t satisfy that rule.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What happens if a kitchen shift cuts into your course load?",
+        "Gulf Coast lists Florida resident AS courses at $98.75 per credit before applicable lab charges. For 2027–28 the Gulf Coast Guarantee lists $700 per semester for eligible graduates of high schools in Bay, Gulf or Franklin County. It requires starting the fall immediately after graduation and enrolling in at least 12 credits. Review renewal rules before dropping a class.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Allow time for cleanup and the drive to work",
+        "Ask for the actual release time after a dining service before agreeing to a shift across the bridge. At the Panama City campus, collect your first free parking decal at the first-floor information desk in Student Union East. Bring photo identification and a schedule showing your A00 number for your student ID.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Get help with the business side of a menu",
+        "A profitable dinner takes more than a good recipe. If an accounting assignment is giving you trouble, the ACE Tutoring Lab in Charles Hilton Center 225 offers free help with accounting, computers and economics. Bring your attempt at the calculation and mark the point where the figures stopped making sense.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Learn what happens on both sides of the kitchen door",
+        "The John Holley Dining Room gives students practice preparing food and serving guests. Ask an instructor how students rotate between roles. For a job interview, try describing how a late order affected the dining room, what the kitchen needed to hear and what you would change for the next service.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Can my family see a class in action?",
+        "The dining room offers fall lunches and spring dinners. Joining the invitation list gives you an earlier chance to buy seats, with no table guaranteed. Look at the sample menu together before visiting. Which decisions belong to students, and how do instructors evaluate the meal once guests leave?",
+        [
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Gulf Coast culinary degrees and certificates",
+        "https://gulfcoast.edu/academics/academic-division/business-technology-culinary/culinary-programs/index.html"
+      ],
+      [
+        "Credit applications and official transcripts",
+        "https://www.gulfcoast.edu/admissions/"
+      ],
+      [
+        "Associate tuition and course charges",
+        "https://www.gulfcoast.edu/tuition-aid/index.html"
+      ],
+      [
+        "Gulf Coast Guarantee eligibility and renewal",
+        "https://www.gulfcoast.edu/tuition-aid/financial-aid/grants-and-scholarships/guarantee/index.html"
+      ],
+      [
+        "Student Union East ID and parking desk",
+        "https://gulfcoast.edu/admissions/new-student-orientation/student-ids-parking/index.html"
+      ],
+      [
+        "John Holley Dining Room service and reservations",
+        "https://www.gulfcoast.edu/community-friends/campus-facilities/john-holley-dining/index.html"
+      ],
+      [
+        "Panama City tutoring labs",
+        "https://www.gulfcoast.edu/academics/academic-support-tutoring/tutoring-labs/"
+      ]
+    ]
+  },
+  "230171": {
+    "name": "Utah Tech University",
+    "route": "/colleges/utah/utah-tech-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Choose between mechanical engineering and mechatronics at Utah Tech in St. George. Compare project work, math support, resident costs and transit.",
+    "question": "Should I study mechanical engineering or mechatronics at Utah Tech if I want to build machines?",
+    "answer": "Choose mechanical engineering if you want to design parts and understand how heat and forces affect them. Look closely at mechatronics if you want to connect motors, electronics and software to automate a production line. Utah Tech teaches embedded systems in both, so liking programming alone won’t settle the choice.",
+    "sections": {
+      "path": [
+        "Where would you start if a conveyor belt stalled?",
+        "A mechanical engineering student might check how the rollers handle the load. A mechatronics student might investigate the controls that start and stop the motor. Put Utah Tech’s two 2026–27 course charts side by side and circle the classes you would want to take to solve each problem.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Match the first term to your math background",
+        "Utah Tech accepts its own first-year application or the Common App and asks for high school transcripts or GED scores. Test scores are optional for admission but can matter for registration and some scholarships. Bring any college math credit to advising and ask where you would enter each course sequence.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What would a semester in St. George cost?",
+        "Utah Tech’s 2026–27 full-time Utah resident example totals $7,206.56 for one semester with tuition, student fees, shared housing and Meal Plan C. Books and transportation can add to that amount. Use the net price calculator to estimate aid and ask the department which project supplies you buy yourself.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Could you get to a shift without a car?",
+        "Students can show their student card to ride St. George’s SunTran for free. Try plotting the trip from your last lab to work and then home after closing. Drivers living on campus need a permit and should check which lots allow their car to stay overnight.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find a place to work through calculus",
+        "The Math Tutoring Center in the basement of the Snow Math and Science Building has drop-in help through Calculus II and a quiet study area. Try working out a problem with classmates first. For a sticking point that needs closer attention, book an individual session through Navigate.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What could you show a manufacturer?",
+        "In October 2025, Utah Tech reported funding for industry projects and internships in mechatronics. Ask what projects students can join this year and whether a company allows students to share their work. A diagram showing how you isolated a fault could make an interview much more concrete.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Bring a sketch to Atwood Innovation Plaza",
+        "Pick a part small enough to prototype on one of the Makerspace’s 3D printers. Ask which file format to bring, what the material costs and how long a second print might take. Then ask an engineering instructor how students test whether the finished part stands up to repeated use.",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Utah Tech engineering degrees",
+        "https://mech.utahtech.edu/"
+      ],
+      [
+        "Engineering course charts by year",
+        "https://mech.utahtech.edu/course-flow-charts/"
+      ],
+      [
+        "First-year application and testing",
+        "https://admissions.utahtech.edu/first-year-admissions/"
+      ],
+      [
+        "2026–27 semester costs and aid",
+        "https://admissions.utahtech.edu/tuition-costs/"
+      ],
+      [
+        "SunTran and overnight parking",
+        "https://housing.utahtech.edu/transportation-and-parking/"
+      ],
+      [
+        "Math Tutoring Center",
+        "https://math.utahtech.edu/mathtutoringcenter/"
+      ],
+      [
+        "Utah Tech engineering update, October 2025",
+        "https://news.utahtech.edu/2025/10/30/engineering/"
+      ],
+      [
+        "Atwood Makerspace equipment and training",
+        "https://innovation.utahtech.edu/makerspace/"
+      ]
+    ]
   }
 }
