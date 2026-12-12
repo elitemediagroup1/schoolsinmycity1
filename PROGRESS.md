@@ -1,3 +1,18 @@
+# Editorial checkpoint · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [50 college additions](https://github.com/elitemediagroup1/schoolsinmycity1/commit/f11543fce8f677356db56313d2cacbf19ccad8c6) · [25 more and batch validation](https://github.com/elitemediagroup1/schoolsinmycity1/commit/2dcc68224a430c2644b851d780d97dc33b8e8a99) · [Full registry](content/college-profiles-local.json)
+
+Since the 385-profile inventory the draft gained **75 full college guides, five city answers and eight K–12 answers**. The 75 include 38 first guides and 37 upgrades. The latest seven local answers cover Long Island City, the Bronx, Jamaica, Gramercy Arts, Wadleigh, Special Music School and Hillcrest. All thirteen NYC answers matched the remaining queues. Local rendering preserved the questions, copy, [NYC Public Schools audition source](https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/high-school/high-school-auditions) and school anchors. Recheck program codes each admissions cycle.
+
+| Current scope | Authored | Still needed | Held separately |
+| --- | ---: | ---: | ---: |
+| College full profiles | 460 | 3,412 | 75 |
+| States | 50 | 0 | 0 |
+| Cities | 1,742 | 33,494 | 0 |
+| K–12 | 1,634 | 121,743 | 19 |
+
+Cities include 1,730 registry entries and 12 additional sourced pilot pages. The college backlog includes 1,195 short answers and 2,217 campuses without individual guidance. These are local counts against the previous nationwide inventory. See the checkpoints below for test evidence, outstanding issues and next UNITIDs. The final audit and publication decision remain open.
+
 # 460 verified full college profiles · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Full profiles and citations](content/college-profiles-local.json) · [435-profile checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/f11543fce8f677356db56313d2cacbf19ccad8c6) · [Last inventory used](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48985446695/artifacts/16621613038)
