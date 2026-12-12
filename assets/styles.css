@@ -1183,3 +1183,18 @@ footer .footer-logo{
   .state-college-hero .rori-decision-card img { width: 60px; height: 60px; border-radius: 18px; }
   .state-college-hero .rori-decision-card :is(h2, p) { grid-column: 1 / -1; }
 }
+
+/* Leave room for the full directory menu and the floating advisor. */
+@media (min-width: 851px) and (max-width: 1100px) {
+  header .nav { flex-wrap: wrap; justify-content: center; gap: 4px 12px; }
+  header .nav nav { flex-wrap: wrap; justify-content: center; }
+}
+@media (max-width: 850px) {
+  body.nav-open header .nav nav {
+    max-height: calc(100vh - 158px);
+    max-height: calc(100dvh - 158px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  body.nav-open header .nav nav > a { flex-shrink: 0; }
+}

@@ -22,7 +22,7 @@ from playwright.sync_api import expect, sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 RENDERER = ROOT / "scripts/school_commons.py"
 HOST = "https://schoolsinmycity.com"
-NAV_PAGES = ("index.html", "guides.html", "k12.html", "college.html", "services.html", "states/index.html")
+NAV_PAGES = ("blueprint.html", "contact.html", "index.html", "guides.html", "k12.html", "college.html", "services.html", "states/index.html")
 WIDTHS = (320, 375, 430)
 APPROVED = "paper-fold-test"
 DRAFT = "draft-practice-test"
@@ -84,7 +84,7 @@ def generate(site, registry, *options, valid=True):
 
 def seed_site(site, source=ROOT, extra=()):
     site.mkdir()
-    for path in (*NAV_PAGES, "editorial-standards.html", "contact.html", "blueprint.html",
+    for path in (*NAV_PAGES, "editorial-standards.html",
                  "assets/styles.css", "assets/schools-logo-transparent.png", "sitemap.xml", *extra):
         target = site / path
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -317,6 +317,13 @@ def run(private_preview, chrome, source):
                     context.route("**/*", intercept)
                     page = context.new_page()
                     check_preview(page,draft_origin,"/index.html",width,True)
+                    page.goto(public_origin + "/blueprint.html")
+                    page.locator("header .menu-btn").click()
+                    hub = page.locator('header nav a[href="/school-commons/"]')
+                    expect(hub).to_have_count(1)
+                    expect(hub).to_be_visible()
+                    hub.click()
+                    expect(page.locator("h1")).to_have_text("The School Commons")
                     check_public(page,public_origin,site,width,player_requests)
                     if private_preview:
                         check_preview(page,other_origin,"/index.html",width,False)
