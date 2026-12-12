@@ -178,7 +178,7 @@ def college_schema(r):
         schema["sameAs"] = r["resources"]["website"]
     return metadata(schema)
 
-def render_profile(r, distinguish=False, *, guide=False):
+def render_profile(r, distinguish=False, *, guide=False, question=None):
     name, city, state, code = (r[k] for k in ("name","city","state","stateCode"))
     address = ", ".join(x for x in (r["street"], city, (code+" "+r["zip"]).strip()) if x)
     state_url = "/colleges/"+r["stateSlug"]+"/"
@@ -215,6 +215,15 @@ def render_profile(r, distinguish=False, *, guide=False):
     if distinguish:
         tags.append("IPEDS " + r["unitid"])
     jump = '<a class="profile-jump" href="#school-story">Read the college guide ↓</a>' if guide else ""
+    # Surface the campus editor's question ahead of the generic visit tip.
+    if question:
+        target = "#school-story" if guide else "#campus-answer"
+        teaser = (f'<span class="pill">Campus question</span><p>{esc(question)}</p>'
+                  f'<a href="{target}">Read the answer ↓</a>')
+    else:
+        teaser = ('<span class="pill">Rori’s visit tip</span>'
+                  f'<p>Ask for a first-term schedule in your major. Could you get to the earliest class in {esc(city)} '
+                  'and still make it home after the last one?</p>')
     chips = "".join(f"<span>{esc(tag)}</span>" for tag in tags if tag)
     body = f'''<section class="school-hub-hero premium-profile-hero">
       <div class="wrap profile-grid">
@@ -233,8 +242,7 @@ def render_profile(r, distinguish=False, *, guide=False):
         </div>
         <aside class="visit-card">
           <img src="/assets/college-campus-advising.webp" width="1400" height="788" alt="">
-          <div><span class="pill">Rori’s visit tip</span>
-          <p>Ask for a first-term schedule in your major. Could you get to the earliest class in {esc(city)} and still make it home after the last one?</p>
+          <div>{teaser}
           <a href="#campus-facts">See campus details ↓</a></div>
         </aside>
       </div>
@@ -391,7 +399,9 @@ def main():
             namesake = any(peer["unitid"] != r["unitid"] and peer["name"].casefold() == r["name"].casefold()
                            for peer in peers)
             guide = profiles.get(r["unitid"], {})
-            output = render_profile(r, namesake, guide=isinstance(guide.get("sections"), dict))
+            has_guide = isinstance(guide.get("sections"), dict)
+            question = guide["question"] if has_guide else editorial.get(r["unitid"], {}).get("heading")
+            output = render_profile(r, namesake, guide=has_guide, question=question)
         profile = profiles.get(r["unitid"])
         original_guide = profile and isinstance(profile["sections"], list)
         if original_guide and r["unitid"] not in editorial:
@@ -409,6 +419,8 @@ def main():
                 raise ValueError(f"Invalid college editorial source for {r['unitid']}")
             section = (f'<section class="wrap"><h2>{esc(note["heading"])}</h2>'
                        f'<p>{esc(note["text"])}</p><p>{link(note["source_url"],note["source_label"])}</p></section>')
+            if not original.exists() and (not profile or original_guide):
+                section = section.replace('<section class="wrap">', '<section class="wrap" id="campus-answer">', 1)
             if original_guide:
                 for item in profile["sections"]:
                     ref = urlsplit(item["source_url"])

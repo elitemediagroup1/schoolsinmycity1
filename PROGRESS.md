@@ -1,3 +1,15 @@
+# College opening audit and editorial coverage · December 12, 2026
+
+[Review draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Coverage checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/32efdad30330cc7fd296b7d1a16026d1173f79db) · [Earlier crawl artifact](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48985446695/artifacts/16622755322)
+
+**460 full profiles** are in the draft. The latest content changes added 75 full profiles, five city and eight school answers since the 385-profile inventory. This layout correction adds zero profiles. Counts, source checks, outstanding records and next UNITIDs follow below. Nothing was merged or published.
+
+## Findings and follow-up
+
+- **Review priority, repeated openings.** The 385-profile crawl found 249 college pages sharing normalized openings, covering 214 short-answer pages and 35 full profiles. The hero placed the same scheduling suggestion ahead of local answers. Generated profiles now lead with their own sourced question and link directly to the answer. Campus details, Blueprint, Ask Rori and existing authored guides are preserved. The audit rules did not change.
+- **Verified locally.** Checked all 249 flagged routes and reran the page and duplicate checks on 3,947 college pages. No repeated opening groups or other findings were returned. All 1,552 new answer links resolved. All 1,818 indexable college pages in the local inventory had structured data, an early paragraph and a recognized source. Of these, 1,743 had a visible question and answer. The other 75 are status records. Across 75 recent guides all 1,888 internal links resolved. Answer and campus-detail jumps passed on short and full guides at 320, 375, 390 and 1,280 pixels.
+- **Open verification.** The previous crawl reached all 321,448 HTML files and counted 4,206 indexable pages and 4,206 sitemap destinations. Its search and inventory artifacts completed before GitHub marked the workflow cancelled. The 227 indexable pages without a recognized source need review. The latest local checks cover college pages only. Confirm the next full-build crawl, production responses and redirects, deployed indexing controls, external access, playback, mobile performance, accessibility and human editorial review before sign-off.
+
 # Editorial checkpoint · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [50 college additions](https://github.com/elitemediagroup1/schoolsinmycity1/commit/f11543fce8f677356db56313d2cacbf19ccad8c6) · [25 more and batch validation](https://github.com/elitemediagroup1/schoolsinmycity1/commit/2dcc68224a430c2644b851d780d97dc33b8e8a99) · [Full registry](content/college-profiles-local.json)

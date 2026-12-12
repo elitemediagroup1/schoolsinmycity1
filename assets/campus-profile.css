@@ -59,3 +59,4 @@
 .campus-profile .school-identity-panel :is(.breadcrumb,h1,.school-meta-row,.school-actions) { margin:0; }
 .campus-profile .profile-jump { color:white; text-decoration:underline; text-underline-offset:.25rem; font-weight:700; }
 .campus-profile #school-story { scroll-margin-top:6rem; }
+.campus-profile .visit-card a + a { display:block; margin-top:.75rem; }

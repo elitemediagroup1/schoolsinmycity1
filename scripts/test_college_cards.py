@@ -22,6 +22,11 @@ def check_destination(tab, site, uid, profile):
     assert tab.locator('a[href$="blueprint.html"]:visible').count(), uid
     assert tab.locator('#ask-rori:visible,a[href="/rori.html"]:visible').count(), uid
     verify_guide((site/href[1:]/'index.html').read_text(), uid, profile)
+    if tab.locator('main.campus-profile .visit-card').count():
+        lead = tab.locator('.visit-card p')
+        assert lead.is_visible() and lead.inner_text() == tab.locator('#school-story h2, #campus-answer h2').first.inner_text(), uid
+        assert tab.evaluate("""()=>[...document.querySelectorAll('.visit-card a')].every(
+            a=>a.hash && document.getElementById(a.hash.slice(1)))"""), uid
     if isinstance(profile['sections'], dict):
         assert tab.locator('.campus-guide article:visible').count() == 7, uid
         assert tab.evaluate("""()=>[...document.querySelectorAll('.campus-guide nav a')].every(
