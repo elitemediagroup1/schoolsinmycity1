@@ -19409,5 +19409,2640 @@
         ]
       ]
     }
+  },
+  "366711": {
+    "name": "California State University-San Marcos",
+    "route": "/colleges/california/california-state-university-san-marcos/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a CSUSM business degree around work. Check transfer status, Senior Experience hours, campus fees and the SPRINTER connection to Craven Circle.",
+    "question": "Can I keep my job during the business Senior Experience at Cal State San Marcos?",
+    "answer": "It depends on when your team and its sponsor can meet. The business college asks students to plan for about 15 hours of project work each week outside faculty meetings. Some of that work may happen during the sponsor’s business day. Talk with your manager before you pick a project.",
+    "sections": {
+      "path": [
+        "Which part of a client’s problem would you take on?",
+        "Suppose a local business keeps losing customers because a popular item sells out. A marketing student might interview the customers who left. A global supply chain student might trace a delay back to a supplier. CSUSM offers both options, and the Senior Experience welcomes teams that bring different areas of study together.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check the inbox you used to apply",
+        "Business administration students begin in pre-business. Completing the core and moving into Business Status opens registration for upper-division business courses. If you’re transferring, look for instructions at the personal email address you used on your university application. The college asks you to wait for that message before submitting the status application.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What does a full year cost before living expenses?",
+        "The 2026–27 resident undergraduate budget lists $6,838 in full-time tuition and $2,496 in mandatory fees for fall and spring combined. Compare that $9,334 with the grant portion of your aid offer. In your project semester, budget for trips to the sponsor and the possibility of giving up a regular shift.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the connection at the CSUSM station",
+        "The SPRINTER runs between Oceanside and Escondido. From the university station, a BREEZE bus serves Craven Circle. Try making the connection at the hour you expect to finish class. If you buy the SPRINTER and BREEZE pass, check whether the same pass will cover the trip to your sponsor’s office.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Rehearse a meeting before the client hears it",
+        "The Business Professional Development program brings students together with Executives in Residence. Use an informational interview to ask how a manager would respond to a proposed change in ordering. In a mock interview, practice explaining the recommendation to someone who hasn’t seen your spreadsheet.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Decide what you can show an employer",
+        "Your team prepares a written report and presents its work formally. Before saving anything for a job interview, ask what the sponsor will let you share. Write down which decision was yours, what evidence you had and how another team member challenged it.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask about working with your own employer",
+        "What would make a project at my workplace suitable for Senior Experience? How would I recruit four other students? If the sponsor can meet only in the morning, when can I find that out and still choose another project?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Business options and transfer instructions",
+        "https://www.csusm.edu/coba/degrees/bsba/index.html"
+      ],
+      [
+        "Senior Experience scheduling FAQ",
+        "https://www.csusm.edu/coba/signature-programs/senior-experience/students/studentfaq.html"
+      ],
+      [
+        "CSUSM annual cost estimates",
+        "https://www.csusm.edu/finaid/costofattendance/index.html"
+      ],
+      [
+        "Financial Aid and Scholarships",
+        "https://www.csusm.edu/finaid/"
+      ],
+      [
+        "Transportation to San Marcos",
+        "https://www.csusm.edu/admissions/where-is-san-marcos/transportation/index.html"
+      ],
+      [
+        "PRONTO pass choices",
+        "https://www.csusm.edu/parking/commuter/transitpass.html"
+      ],
+      [
+        "Business Professional Development",
+        "https://www.csusm.edu/coba/signature-programs/bpd/students/index.html"
+      ],
+      [
+        "What a sponsor receives",
+        "https://www.csusm.edu/coba/signature-programs/senior-experience/sponsors/index.html"
+      ]
+    ]
+  },
+  "409698": {
+    "name": "California State University-Monterey Bay",
+    "route": "/colleges/california/california-state-university-monterey-bay/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Cal State Monterey Bay connects plant and soil science to the Salinas Valley. Check transfer plans, farm service, transit and capstone research.",
+    "question": "Can I work on a real farm project while studying plant science at Cal State Monterey Bay?",
+    "answer": "Yes. The Agricultural Plant and Soil Sciences degree includes at least 25 hours of service with community partners. CSUMB describes work at the Food Bank for Monterey County’s five-acre farm, from planning crops to harvesting produce. Ask your instructor which partner your class will work with before making travel plans.",
+    "sections": {
+      "path": [
+        "What would you plant for a food bank?",
+        "A productive crop is only part of the answer. When will it be ready, and can a volunteer crew harvest it in time? Monterey Bay pairs lab work and undergraduate research in classes with service in the community. Think about whether you’d enjoy following a question from a soil sample through to the food that leaves the farm.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match your associate degree to the right plan",
+        "The transfer advising page lists an Agriculture-Plant Sciences AS-T pathway under the bachelor’s degree. Compare that two-year plan with your transcript. If you started under an older catalog, use the archive. Ask an advisor to mark which science labs you still need and whether their order would change your first semester.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check what happens when you add a lab",
+        "In 2026–27 the undergraduate table lists $1,981 per semester for up to six units and $3,419 above six. That’s a $1,438 difference before campus-specific charges. If one extra class takes you over the line, ask Financial Aid how your grants would change and whether waiting could delay your next required course.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Separate the campus trip from the field trip",
+        "Line 25 connects Salinas with campus. During fall and spring, students can swipe an Otter ID to ride Monterey-Salinas Transit for free. Check the actual meeting point for farm work. If the group starts at a field site, the bus that gets you to a morning lecture may miss the start of the shift.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Meet other students before choosing a placement",
+        "The Agricultural Outreach Club organizes around volunteering and community involvement. Ask members which projects welcome beginners and how they arrange transportation. If you’re more interested in meeting potential employers, look at the Agribusiness Club’s industry connections as well.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Bring one field observation back to campus",
+        "CSUMB lists crop research field scout among possible careers. A useful question for a faculty mentor is how you would document the same plant symptom across several rows. At the Capstone Festival, look for a poster that explains how the student chose what to measure and what the results could tell a grower.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What can I try before senior year?",
+        "Which class lets a transfer student start a research project? When do students learn their service schedule? Could I develop a capstone question from something I noticed during harvest, and who would help me decide whether I have enough data?",
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Plant and soil science service and career options",
+        "https://csumb.edu/academics/programs-degrees/agricultural-plant-and-soil-sciences/"
+      ],
+      [
+        "Transfer degree pathways and archives",
+        "https://csumb.edu/academics/academic-resources/advising/career-path-planning/degree-pathways/transfer/"
+      ],
+      [
+        "Undergraduate tuition and financial aid",
+        "https://csumb.edu/admissions-aid/costs-financial-aid/tuition-fees/"
+      ],
+      [
+        "MST routes and Otter ID",
+        "https://csumb.edu/transportation/local-transit/"
+      ],
+      [
+        "Agricultural Outreach Club",
+        "https://myraft.csumb.edu/agoc/home/"
+      ],
+      [
+        "Agribusiness Club",
+        "https://myraft.csumb.edu/agclub/home/"
+      ],
+      [
+        "Department capstone and festival",
+        "https://csumb.edu/biologychemistry/capstone/"
+      ]
+    ]
+  },
+  "182281": {
+    "name": "University of Nevada-Las Vegas",
+    "route": "/colleges/nevada/university-of-nevada-las-vegas/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Separate UNLV hospitality internship credit from work hours. Check prior jobs, transfer status, tuition, transit passes and tutoring in Las Vegas.",
+    "question": "Can I count a UNLV hospitality internship for credit toward my 1,000 work hours?",
+    "answer": "No. Harrah College excludes hours used for another academic requirement, including a credit-bearing internship. Plan for 1,000 hours of verified industry work separately, or 500 if you’re pursuing a second bachelor’s. Earlier jobs and work outside Las Vegas may qualify, so ask for a review before adding shifts.",
+    "sections": {
+      "path": [
+        "Which part of hospitality do you want to manage?",
+        "The hospitality management BS gives you 22 elective credits and makes a concentration optional. Think about one busy convention weekend. Would you rather manage room inventory, coordinate a banquet or solve a staffing problem? Compare electives with those responsibilities and ask how the two senior capstones put them into practice.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Sort your transcripts and employment records separately",
+        "UNLV considers students with college credit earned after high school transfer applicants. Students still in high school taking dual enrollment courses apply as first-year students. Have Admissions review your academic history and take questions about previous paid work to the Bob Boughner Career Center. Those decisions affect different parts of your plan.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Start with the annual tuition figure",
+        "For 2026–27, UNLV estimates undergraduate tuition and fees at $11,231 for Nevada residents and $31,420 for domestic nonresidents. The annual figures include a $200 new student fee. Ask Financial Aid to walk through your offer before building a budget that depends on picking up extra shifts every week.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Map the trip after the shift ends",
+        "With a valid RebelCard, students can buy a U-Pass through rideRTC or at the Student Union. UNLV lists $104 for a semester and $32.50 for a month. Check the return route from your workplace at closing time and decide how many months you’ll actually need the pass.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Use a gap between class and work",
+        "UNLV’s general tutoring lab offers drop-in help for supported subjects including math. Check the current schedule for your course before heading to Lied Library. Bring a practice question and the steps you tried so you can spend the time before your shift on the calculation that gave you trouble.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Ask before accepting a customer service role",
+        "The career center can approve up to 250 hours outside hospitality for work involving substantial customer service. Get a decision before relying on that exception. For the internship itself, consider how the accompanying three-credit online course would fit alongside a summer hotel or restaurant position.",
+        [
+          2,
+          7
+        ]
+      ],
+      "visit": [
+        "Take a job description to campus",
+        "Pair a campus tour with a request to speak to the career center. Who at your employer can verify hours? What should you submit if a supervisor leaves? Ask how to check your recorded total well before the semester you plan to graduate.",
+        [
+          8,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "UNLV hospitality management BS requirements",
+        "https://www.unlv.edu/degree/bs-hospitality-management"
+      ],
+      [
+        "UNLV transfer applicant definitions",
+        "https://www.unlv.edu/admissions/undergraduate/transfer"
+      ],
+      [
+        "Harrah College work experience rules and verification",
+        "https://www.unlv.edu/hospitality/bbcsc/work-experience"
+      ],
+      [
+        "UNLV 2026–27 tuition and fees",
+        "https://www.unlv.edu/admissions/paying-for-college/costs"
+      ],
+      [
+        "UNLV financial aid and scholarships",
+        "https://www.unlv.edu/finaid"
+      ],
+      [
+        "RebelCard U-Pass options",
+        "https://www.unlv.edu/parking/transportation/u-pass"
+      ],
+      [
+        "UNLV general subjects tutoring",
+        "https://www.unlv.edu/studentsuccess/services/tutoring"
+      ],
+      [
+        "Hospitality internships and coursework",
+        "https://www.unlv.edu/hospitality/bbcsc/wei"
+      ],
+      [
+        "UNLV campus visits",
+        "https://www.unlv.edu/visit"
+      ]
+    ]
+  },
+  "445735": {
+    "name": "Roseman University of Health Sciences",
+    "route": "/colleges/nevada/roseman-university-of-health-sciences/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan Roseman’s accelerated nursing degree in Henderson. Review hybrid attendance, clinical shifts, tuition, application documents and campus questions.",
+    "question": "Can I complete Roseman’s hybrid nursing degree in Henderson entirely from home?",
+    "answer": "No. Roseman delivers the academic lessons online, but you still attend campus labs and clinical rotations in person. The clinical blocks run two to five weeks. Before choosing the hybrid format, plan for weeks with three 12-hour shifts or five eight-hour shifts.",
+    "sections": {
+      "path": [
+        "What changes during a clinical block?",
+        "Roseman sets aside online coursework and labs during the rotations so you can concentrate on clinical work. If you’re comparing the campus and hybrid versions of the accelerated BSN, ask for both calendars. Highlight the weeks when moving a lecture online would actually save you a trip to Henderson.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Leave time for records before the interview",
+        "Apply through NursingCAS and identify the Henderson cohort and format you want. Roseman accepts applications with coursework underway and recommends including unofficial transcripts. Official transcripts from every institution must arrive before an interview can be scheduled. Ask whether seats remain before paying the nonrefundable application fee, since admissions roll throughout the cycle.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Match the tuition quote to your start date",
+        "For the spring 2027 hybrid cohort, Roseman lists $65,600 in program tuition, a $3,000 nursing lab fee and a $500 technology fee. Insurance and living costs need separate attention. Get a fresh quote for later starts and check your student portal for the attendance budget used by Financial Aid.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Plan for more than the campus drive",
+        "Clinical locations can change between rotations. Ask how far across the Las Vegas area students travel and when they learn where to report. Roseman’s 2026–27 monthly transportation allowance is $585 for undergraduates living with parents or independently. Compare your expected trips with that estimate before choosing a lease.",
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Find peers who know the rotation schedule",
+        "Roseman lists several nursing groups, including the Maternal and Neonatal Student Nurses’ Association. Ask which groups currently meet in Henderson and how hybrid students participate during clinical blocks. For questions about a specific placement, find out how to reach the clinical instructor or preceptor between shifts.",
+        [
+          7,
+          1
+        ]
+      ],
+      "career": [
+        "Compare specialties while the experience is fresh",
+        "Rotations include pediatrics, adult health and community health. After each block, write down one skill you want to develop and ask a supervisor for feedback without recording patient details. Leave room in your graduation plan for the separate NCLEX-RN application and exam.",
+        [
+          1,
+          2
+        ]
+      ],
+      "visit": [
+        "Ask to see a week on the calendar",
+        "At a Henderson visit or virtual information session, ask when a hybrid student first reports to the lab. How much notice comes before an early clinical shift, and who can explain what happens if a scheduled placement changes?",
+        [
+          6,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Roseman hybrid ABSN format and locations",
+        "https://www.roseman.edu/academic-programs/college-of-nursing/accelerated-bachelor-of-science-in-nursing/online-absn/"
+      ],
+      [
+        "Clinical rotation blocks and supervision",
+        "https://www.roseman.edu/academic-programs/college-of-nursing/accelerated-bachelor-of-science-in-nursing/clinical-rotations/"
+      ],
+      [
+        "Roseman accelerated nursing program",
+        "https://www.roseman.edu/academic-programs/college-of-nursing/accelerated-bachelor-of-science-in-nursing/"
+      ],
+      [
+        "NursingCAS applications and transcripts",
+        "https://www.roseman.edu/academic-programs/college-of-nursing/accelerated-bachelor-of-science-in-nursing/apply/"
+      ],
+      [
+        "Bursar tuition and fees by cohort",
+        "https://www.roseman.edu/about/university-service-units/bursar/tuition-fees/"
+      ],
+      [
+        "Roseman monthly attendance allowances",
+        "https://www.roseman.edu/student-experience/financial-aid/cost-of-attendance/"
+      ],
+      [
+        "Roseman Henderson campus",
+        "https://www.roseman.edu/student-experience/campuses-locations/henderson-nv-campus/"
+      ],
+      [
+        "Student nursing organizations",
+        "https://www.roseman.edu/student-experience/student-organizations/"
+      ]
+    ]
+  },
+  "482680": {
+    "name": "University of North Georgia",
+    "route": "/colleges/georgia/university-of-north-georgia/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore astrophysics at UNG in Dahlonega, from evening observatory labs and Friday telescope viewing to transfer rules, housing and financial aid.",
+    "question": "Can I try stargazing at the University of North Georgia before applying?",
+    "answer": "Yes. The North Georgia Astronomical Observatory offers free public telescope viewing on Fridays from 8 p.m. to midnight when weather permits. Check its opening status before driving out. The observatory sits four miles from UNG’s Dahlonega campus, and Monday through Thursday evenings are reserved for student labs.",
+    "sections": {
+      "path": [
+        "How much physics comes with the astronomy?",
+        "Dahlonega offers astrophysics as a concentration within the physics BS. You complete the physics major requirements plus four astrophysics courses. If the formation of galaxies draws you in, ask a professor to show you a problem from one of those courses and explain which earlier math skills it uses.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Count the credits UNG will accept",
+        "A college course taken after high school that transfers to UNG can put you on the transfer application route. With fewer than 30 transferable hours, the date you finished high school matters. Graduates from less than five years before the intended enrollment term must also meet freshman admission requirements.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Choose the right Dahlonega budget",
+        "UNG’s 2026–27 estimate for an in-state bachelor’s student living on campus totals $26,500 for fall and spring on the standard budget and $29,300 on the cadet budget. The difference appears under personal expenses. Compare your own spending with those allowances and check the Nighthawk Scholarship Center for aid opportunities.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How would you get home from an evening lab?",
+        "Living in a residence hall still leaves a trip to the observatory. Ask how students get there and what happens if clouds roll in after they arrive. When comparing rooms, remember that Dahlonega quotes housing per person per semester and prices meal plans separately.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Two stops for one tricky lab report",
+        "Start with drop-in STEM tutoring if you can’t follow a calculation in your notes. Once you can explain the result aloud, schedule a Writing Center appointment. Take your draft and ask whether the reader can tell what you actually observed and what you inferred from the measurements.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Try turning observations into an explanation",
+        "The observatory participates in NASA’s network of cameras tracking bright meteors. Ask what skills students need to analyze a recorded event. If explaining science interests you as much as collecting data, ask the planetarium staff how they turn a technical subject into a presentation for school groups.",
+        [
+          4,
+          7
+        ]
+      ],
+      "visit": [
+        "Make room for two different experiences",
+        "Check the planetarium calendar independently of Friday telescope hours. A program in the 46-seat dome can introduce the sky you’ll look for outdoors. Before leaving, ask which evening sessions a beginning physics student can attend and how a weather cancellation changes the lab schedule.",
+        [
+          7,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "UNG physics BS with astrophysics concentration",
+        "https://ung.edu/degrees/bachelors/physics-astrophysics.php"
+      ],
+      [
+        "UNG transfer applicant categories",
+        "https://ung.edu/undergraduate-admissions/how-to-apply/transfers.php"
+      ],
+      [
+        "Dahlonega 2026–27 attendance budgets",
+        "https://ung.edu/cost-aid/financial-aid/estimated-costs-for-financial-aid.php"
+      ],
+      [
+        "Nighthawk scholarships and financial aid",
+        "https://ung.edu/cost-aid/financial-aid/"
+      ],
+      [
+        "Observatory hours and meteor camera",
+        "https://ung.edu/observatory/index.php"
+      ],
+      [
+        "Dahlonega housing rates",
+        "https://ung.edu/residence-life/housing-information/index.php"
+      ],
+      [
+        "UNG STEM and writing tutoring",
+        "https://ung.edu/tutoring-services/index.php"
+      ],
+      [
+        "Planetarium programs and calendar",
+        "https://ung.edu/planetarium/"
+      ]
+    ]
+  },
+  "486840": {
+    "name": "Kennesaw State University",
+    "route": "/colleges/georgia/kennesaw-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Kennesaw State architecture visit in Marietta. Check the first-year portfolio review, studio sequence, Big Owl Bus schedule and materials budget.",
+    "question": "Which Kennesaw State campus should I visit for architecture?",
+    "answer": "Book the Marietta campus tour. Kennesaw State teaches its five-year Bachelor of Architecture face to face there. Ask to see first-year studio work while you visit. A mandatory portfolio review at the end of that year determines whether students move into the next phase.",
+    "sections": {
+      "path": [
+        "What changes across ten studios?",
+        "The 150-credit degree begins with design fundamentals and moves through building systems and urban questions before a fifth-year thesis. Imagine designing a neighborhood library. Would you enjoy revising the entrance after studying pedestrian traffic as much as drawing the original facade? That mix of research and design runs through the program.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can previous coursework shorten the studio sequence?",
+        "KSU’s transfer route calls for high school graduation and 30 transferable semester hours or 50 quarter hours. Bring examples from earlier design courses to architecture advising. Ask which studio you could enter, how the progression review applies to you and whether starting in spring would affect the next available course.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What should you reserve for models and printing?",
+        "KSU’s 2026–27 undergraduate budget for students living on campus allows $1,500 for books, course materials, supplies and equipment across fall and spring. Ask a studio instructor for a sample materials list. Compare your own estimate with the amount in Owl Express before deciding how far your financial aid will stretch.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "The Friday bus schedule deserves a second look",
+        "The fall 2026 Big Owl Bus schedule lists the intercampus route through 11:30 p.m. Monday through Thursday but only 7 p.m. Friday. It stops at Marietta Student Center. Check the current timetable before arranging a late critique or choosing housing near the Kennesaw campus.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find help on the Marietta side",
+        "The SMART Center has a drop-in location on the first floor of Norton Hall in suite R2-156. For a calculation that keeps holding up a project, take the original problem and your attempted solution. Check the subject schedule first for physics or engineering tutoring.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Show more than the final rendering",
+        "KSU shares architecture internship openings through Handshake and career fairs. Pick a posting and match its responsibilities to one studio project. A pair of drawings showing how you resolved a structural constraint could start a better conversation with a firm than a single polished image.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Compare a first-year project with a thesis",
+        "When you arrange the Marietta visit, ask to see how faculty comments changed one student project over several weeks. How often do students present work, where can they build models and which pieces should they keep for the first-year review?",
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "KSU Bachelor of Architecture degree and internships",
+        "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/architecture.php"
+      ],
+      [
+        "Department of Architecture progression review",
+        "https://campus.kennesaw.edu/colleges-departments/cacm/academics/architecture/index.php"
+      ],
+      [
+        "KSU transfer requirements",
+        "https://www.kennesaw.edu/admissions/undergraduate/admission-requirements/transfer.php"
+      ],
+      [
+        "KSU 2026–27 financial aid budgets",
+        "https://campus.kennesaw.edu/current-students/financial-aid/student-resources/cost-of-attendance.php"
+      ],
+      [
+        "Big Owl Bus routes and schedules",
+        "https://campus.kennesaw.edu/offices-services/parking/big-owl-bus/shuttle-routes.php"
+      ],
+      [
+        "Marietta SMART Center hours and location",
+        "https://campus.kennesaw.edu/faculty-staff/academic-affairs/student-success/smart-center/hours-location.php"
+      ],
+      [
+        "SMART Center tutoring options",
+        "https://campus.kennesaw.edu/faculty-staff/academic-affairs/student-success/smart-center/index.php"
+      ],
+      [
+        "KSU tour selection by degree",
+        "https://www.kennesaw.edu/visit/campus-tours/find-campus-by-degree.php"
+      ]
+    ]
+  },
+  "200022": {
+    "name": "Bismarck State College",
+    "route": "/colleges/north-dakota/bismarck-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan an online Power Process Technology degree at Bismarck State College around the final lab, worksite approval, travel costs and time off.",
+    "question": "Can I finish Bismarck State College’s online Power Process Technology degree entirely from home?",
+    "answer": "No. In the final semester, Practical Applications requires a competency workbook based on job shadowing or hands-on lab activities. You’ll need an energy site or the National Energy Center of Excellence lab in Bismarck. BSC describes about 80 hours as typical for the job-shadowing option.",
+    "sections": {
+      "path": [
+        "Choose a starting term that fits your job",
+        "Power Process Technology lists a spring start on campus and fall, spring or summer starts online. The associate degree covers operator responsibilities and the principles behind steam and electricity generation. Students interested in moving into management can explore BSC’s applied bachelor’s routes in Energy Management or Operations Management.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Include college work from high school",
+        "BSC’s application checklist includes college transcripts for dual credit. If you’re still taking classes elsewhere, arrange for both an in-progress record and a final transcript once grades post. Ask an adviser which credits will apply before deciding whether a spring campus start or an earlier online section makes sense.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for the practical semester separately",
+        "Start with BSC’s 2026–27 tuition and mandatory fee schedules. Then compare a trip to Bismarck with a worksite placement that might require vacation days. Include lodging, transportation and any unpaid hours in both estimates. Ask financial aid how to document unusual travel costs before booking a room.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Could your current employer host you?",
+        "Possibly. A supervisor at an energy employer needs to communicate with the Practical Applications instructor for approval. Openings are limited and arrangements can take two months. Explore options early and speak with the instructor during the first week of your final semester if you want an energy site.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Stay connected between shifts",
+        "BSC offers virtual and campus appointments with peer and professional tutors. Ask which sessions cover the math behind your current coursework. Bring a practice problem and a classmate’s alternative approach so you can work through the point where your reasoning diverges.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Start looking before the workbook is due",
+        "Career Services recommends beginning a job search at least a semester before finishing. Take two postings to a mock interview, perhaps one in electrical generation and one in water treatment. Practice explaining which course experiences match each role and what you still hope to observe in person.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask for a look at the Bismarck lab",
+        "BSC asks visitors to book at least three days ahead. Request time with the energy program. How many days should a traveling student set aside for the lab option? When would you know whether to switch from an unconfirmed worksite to campus?",
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Power Process Technology degree",
+        "https://bismarckstate.edu/academics/programs/powerprocesstechnology/"
+      ],
+      [
+        "New and transfer admissions",
+        "https://bismarckstate.edu/admissions/howtoapply/new/"
+      ],
+      [
+        "Tuition and fees",
+        "https://bismarckstate.edu/admissions/payingforcollege/tuitionfees/"
+      ],
+      [
+        "Practical Applications agreement",
+        "https://bismarckstate.edu/forms/practicalapps/"
+      ],
+      [
+        "Academic support",
+        "https://bismarckstate.edu/academics/academicservices/tutoring/"
+      ],
+      [
+        "Career preparation",
+        "https://bismarckstate.edu/students/services/careers/Career-Preparation-Resources/"
+      ],
+      [
+        "Bismarck campus visits",
+        "https://bismarckstate.edu/admissions/visitcampus/"
+      ]
+    ]
+  },
+  "200059": {
+    "name": "Dickinson State University",
+    "route": "/colleges/north-dakota/dickinson-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Use Dickinson State University’s Theodore Roosevelt Center for history research and compare first-year costs, peer tutoring and campus housing.",
+    "question": "Can I use Dickinson State University’s Theodore Roosevelt Center before I enroll?",
+    "answer": "Yes. The research library, reading room and exhibit gallery in Lowman Walton Hall are free and open to the public. Check seasonal hours or arrange an appointment. You can start with the digital library and arrive on the Dickinson campus with a research question already in hand.",
+    "sections": {
+      "path": [
+        "Try a history assignment before choosing a degree",
+        "Look up a Roosevelt document about the West. Who was he addressing, and whose perspective would you need to find elsewhere? Dickinson State’s history and social sciences department lists a Composite Social Science bachelor’s degree. Ask how its course rotation would let you bring a second discipline to that question.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which records does Dickinson need?",
+        "First-year applicants need official high school records and official transcripts of any college work, including classes taken during high school. Dickinson State lists a minimum cumulative GPA of 2.0 on a four-point scale. You can submit unofficial records for preliminary review while your schools send the official copies.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What happens to the bill after credit twelve?",
+        "For 2026–27, DSU lists undergraduate tuition of $269.35 per credit for students from all U.S. states. Mandatory fees of $68.68 per credit stop at twelve credits each semester. Adding a three-credit history class to a twelve-credit term would therefore add $808.05 in base tuition before any course charges.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Choose a room with study habits in mind",
+        "Woods Hall offers traditional doubles on the second floor and four-person suites on the first and third floors. Deluxe suites include a small shared lounge. Compare that common space with the quieter option of working in the Roosevelt Center reading room during its public hours.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Take one paragraph to a peer tutor",
+        "Currently enrolled DSU students can schedule free individual peer tutoring. Bring a paragraph that uses a letter as evidence and ask where your interpretation needs more support. To meet students pursuing similar questions, look into Delta Lambda Pi, Dickinson State’s chapter of the history honor society Phi Alpha Theta.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Try writing for someone outside your class",
+        "Turn one item from the digital library into a short exhibit label for a general audience. Take the sample to Career Services and ask about internships or volunteer work involving public history. Which local organizations need someone to research, fact-check or explain a collection?",
+        [
+          6,
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask how a document becomes an exhibit",
+        "Stop in the Fisher Industries Display Area for the rotating exhibition. Ask staff how they choose material and what a visitor can consult in the reading room. Could you trace a displayed item back to its original context during a return visit?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Theodore Roosevelt Center visitor information",
+        "https://www.theodorerooseveltcenter.org/about/visit-us/"
+      ],
+      [
+        "History and social sciences",
+        "https://dickinsonstate.edu/academics/fields-of-study/soe/history-and-social-sciences/index.html"
+      ],
+      [
+        "First-year requirements",
+        "https://dickinsonstate.edu/admissions/first-year/index.html"
+      ],
+      [
+        "Tuition and mandatory fees",
+        "https://dickinsonstate.edu/admissions/tuition-and-cost-to-attend/index.html"
+      ],
+      [
+        "Woods Hall and dining",
+        "https://dickinsonstate.edu/student-life/housing/index.html"
+      ],
+      [
+        "Peer tutoring",
+        "https://dickinsonstate.edu/academics/academic-resources/tutoring-and-peer-mentoring-center/index.html"
+      ],
+      [
+        "Career Services",
+        "https://dickinsonstate.edu/academics/academic-resources/career-services/index.html"
+      ]
+    ]
+  },
+  "240505": {
+    "name": "Casper College",
+    "route": "/colleges/wyoming/casper-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Casper College’s nine-month machining certificate and 18-month degree, including manual and CNC shop time at the Werner Technical Center.",
+    "question": "How quickly can I learn manual machining and CNC at Casper College?",
+    "answer": "Casper College lists a nine-month full-time Machine Tool Technology certificate and an 18-month full-time associate degree. The program covers manual equipment such as band saws and milling machines alongside multi-axis computer numerical control (CNC) turning centers. Ask which projects each credential includes.",
+    "sections": {
+      "path": [
+        "Making a part or designing an automated line",
+        "Machine Tool Technology emphasizes turning a blueprint into a precise physical part. If your interest extends to the digital controls behind a factory, also look at Manufacturing and Automation Technology. That program includes 3D modeling and programmable logic controllers. Compare assignments from the two shops before selecting a major.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How much lead time should you allow?",
+        "Casper encourages applicants to start six months before their intended entry date. Arrange official transcripts from every college attended. Transfer students with more than 30 transferable college credits can skip the high school transcript requirement. Ask whether earlier technical classes could change the order of your shop courses.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Get a quote for each credential",
+        "Casper flags extra course charges in its class schedule. Have financial aid compare the certificate and degree, including any shop charges and required personal purchases. Wyoming Works offers limited funding to Wyoming residents in selected technical programs. Confirm eligibility for the exact credential before subtracting a grant from your budget.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Plan for time at the Werner Technical Center",
+        "The college lists the associate degree as an in-person program at Werner. Use the virtual campus map to check the walk from housing. Room and board post as a semester charge, so settle payment, arrange a plan or confirm enough pending aid before moving in.",
+        [
+          0,
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Bring the drawing and your calculations",
+        "Find the STEM Learning Center in PS 104. When a measurement problem slows you down, bring the dimensions and your attempted calculation and ask about math help. For a written explanation of a project, the Writing Center in Strausner Hall 215 offers free revision support.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Make the work visible in a mock interview",
+        "Casper’s Career Services offers interview practice and résumé editing. With your instructor’s permission, bring a drawing and a photo of the finished piece. Practice describing how you checked that it met specifications. Which parts of that explanation would make sense to someone outside the shop?",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "Request a shop stop before the tour",
+        "Casper recommends arriving ten minutes early and offers designated visitor parking. Ask to see a first-term project and one from the second half of the degree. How much supervised machine time does each student get, and when can students return to finish a project?",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Machine Tool Technology",
+        "https://caspercollege.edu/program/machine-tool-technology/"
+      ],
+      [
+        "Manufacturing and Automation Technology",
+        "https://caspercollege.edu/program/manufacturing-technology/"
+      ],
+      [
+        "First-time and transfer admission",
+        "https://caspercollege.edu/admissions/types/first-time-transfer/"
+      ],
+      [
+        "Course charges",
+        "https://caspercollege.edu/financial-aid/tuition-fees/"
+      ],
+      [
+        "Wyoming Works Grant",
+        "https://caspercollege.edu/financial-aid/grants/wyoming-works/"
+      ],
+      [
+        "Housing payments",
+        "https://caspercollege.edu/housing/faq/"
+      ],
+      [
+        "Campus tours and map",
+        "https://caspercollege.edu/admissions/visit-campus/"
+      ],
+      [
+        "Study centers",
+        "https://caspercollege.edu/tutoring/"
+      ],
+      [
+        "Career Services",
+        "https://caspercollege.edu/student-success/career-services/"
+      ]
+    ]
+  },
+  "240514": {
+    "name": "Central Wyoming College",
+    "route": "/colleges/wyoming/central-wyoming-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan Outdoor Education and Leadership at Central Wyoming College around Lander housing, field courses, NOLS credit and equipment fees.",
+    "question": "Should I look for housing in Riverton or Lander for Central Wyoming College’s Outdoor Education and Leadership program?",
+    "answer": "Start near Lander. Central Wyoming College says most Outdoor Education and Leadership majors choose to live at its Alpine Science Institute near Sinks Canyon. Before signing a Riverton lease, find out which general education classes you can take near Lander or online and where field trips depart.",
+    "sections": {
+      "path": [
+        "How much of your degree could be outdoors?",
+        "CWC combines natural history and liberal arts with expeditions that can involve skiing, rafting, hiking or mountain biking. You can spend up to a semester on NOLS wilderness courses. To receive college credit, register concurrently for the corresponding CWC courses. Get the course numbers confirmed before paying for the expedition.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check placement before promising four semesters",
+        "The department’s four-semester plan assumes you’re ready for college-level classes. Placement into preparatory math or English may add a semester before the program begins. Ask an enrollment adviser when your placement will be clear and how a later start would affect courses tied to a particular season.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Price the lodge and gear separately",
+        "For 2026–27, CWC lists double occupancy in the Alpine Science Institute lodge at $2,068.10 per semester and single occupancy at $2,896. The program equipment fee provides access to gear including skis, boats and bikes. Ask financial aid which field expenses are already included in your attendance estimate.",
+        [
+          3,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Trace the route to the river campus",
+        "The institute sits along the Middle Fork of the Popo Agie River near Sinks Canyon State Park and the Shoshone National Forest. If you’re living in town, time the drive to the actual meeting point. Ask where students store equipment and how early groups leave for longer trips.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Arrange study time between expeditions",
+        "CWC offers individual and group tutoring, including appointments over Zoom. At the beginning of the term, compare the tutor schedule with the field calendar. Set up a session before a multiday trip and plan a time with classmates to turn field notes into a clear written account afterward.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Try conservation work or program management",
+        "CWC’s internship list includes past and current placements in environmental technology at the institute and cycling in Lander. Ask which are recruiting now. If you’d prefer to run a program, compare the outdoor option in the applied bachelor’s in Organizational Management and Leadership.",
+        [
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "See the lodge before choosing a room",
+        "Ask to visit the lodge and compare it with cabin housing. Where can students dry wet gear and prepare meals? Bring a sample semester schedule and ask which days you’d need transportation away from the institute for classes or supplies.",
+        [
+          3,
+          5,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Outdoor Education and Leadership",
+        "https://www.cwc.edu/outdoored/"
+      ],
+      [
+        "CWC Lander",
+        "https://www.cwc.edu/lander/"
+      ],
+      [
+        "Admissions and enrollment advisers",
+        "https://www.cwc.edu/admissions/"
+      ],
+      [
+        "2026–27 housing rates",
+        "https://www.cwc.edu/wp-content/uploads/2026/02/Housing-Cost-Sheet-2026-2027.pdf"
+      ],
+      [
+        "Cost of attendance",
+        "https://www.cwc.edu/coa/"
+      ],
+      [
+        "Alpine Science Institute",
+        "https://www.cwc.edu/alpinescience"
+      ],
+      [
+        "Tutoring",
+        "https://www.cwc.edu/tutoring/"
+      ],
+      [
+        "Internship placements",
+        "https://www.cwc.edu/careerservices/internships/"
+      ],
+      [
+        "Outdoor management bachelor’s option",
+        "https://www.cwc.edu/bachelors/outdoorleadership/"
+      ]
+    ]
+  },
+  "180902": {
+    "name": "Central Community College",
+    "route": "/colleges/nebraska/central-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Prepare for business classes at Central Community College in Grand Island. Find VA enrollment help, compare credentials and budget for living off campus.",
+    "question": "Where do I take my VA Certificate of Eligibility at Central Community College in Grand Island?",
+    "answer": "Give a copy to the school certifying official in the Registration Office. For help with enrollment verification or questions about starting college after service, visit the Veterans and Military Resource Center in Room 444 on the Grand Island campus.",
+    "sections": {
+      "path": [
+        "Bookkeeping or a broader business program?",
+        "If you want to organize financial records in an office, look at the one-semester Bookkeeping Certificate. The Business Administration Certificate gives you a broader introduction to running a business. Before choosing, ask which classes would carry into the two-year applied degree and how a change of program affects certification.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "What happens to credits I earned before service?",
+        "Have previous colleges send official transcripts directly to Central, including any dual credits earned in high school. Check Student Planner in WebCentral after the evaluation. Each semester, review the courses with your certifying official and report schedule changes, even when the new class has the same credit value.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "How much of the estimate is tuition?",
+        "Central’s 2026–27 Nebraska resident budget for 30 credits over two semesters lists $3,540 for tuition and fees. The off-campus estimate includes another $2,688 for transportation. Substitute your actual trips before comparing that budget with your aid offer. Ask which charges remain your responsibility while benefits are processed.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Arrange housing in Grand Island",
+        "This campus has no residence halls. Central lists private rentals and advises students to inspect properties themselves. Try the trip to 3134 W. Highway 34 at the hour of your earliest class. If you need public transportation, check how to arrange the return ride before signing a lease.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Two places to study between classes",
+        "The veterans center offers a place to meet other military-connected students and study. For an accounting assignment that ends with a written recommendation, bring the numbers and a draft to the Academic Success Center. Its free tutoring and writing support can help with different parts of the project.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "Describe the work behind your title",
+        "Use the college’s job board to compare office vacancies with internships. Pick a task you handled in service, such as tracking supplies, and write a résumé line explaining what you recorded and who used it. Career and Employment Services offers résumé help to alumni as well as students.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Arrange two conversations on one trip",
+        "Request an individual Grand Island visit and ask whether an advisor and the certifying official can meet that day. Bring your proposed schedule. If a required section fills, which alternative keeps you moving toward the same credential, and who needs to sign off?",
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CCC veterans resources and enrollment certification",
+        "https://cccneb.edu/success/veterans/"
+      ],
+      [
+        "Grand Island business administration and accounting options",
+        "https://cccneb.edu/programs/business/"
+      ],
+      [
+        "Transcript requests and enrollment",
+        "https://cccneb.edu/admissions-aid/get-started/"
+      ],
+      [
+        "2026–27 estimated attendance costs",
+        "https://cccneb.edu/admissions-aid/costs/"
+      ],
+      [
+        "Grand Island housing disclosure",
+        "https://cccneb.edu/success/housing/grand-island/"
+      ],
+      [
+        "Grand Island campus and library",
+        "https://cccneb.edu/locations/grand-island/"
+      ],
+      [
+        "Academic support and transfer planning",
+        "https://cccneb.edu/success/academic-support/"
+      ],
+      [
+        "Career and Employment Services",
+        "https://cccneb.edu/success/career-services/"
+      ],
+      [
+        "Individual visits and Central Visit Days",
+        "https://cccneb.edu/admissions-aid/visit/"
+      ]
+    ]
+  },
+  "180948": {
+    "name": "Chadron State College",
+    "route": "/colleges/nebraska/chadron-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Chadron State’s High Plains Herbarium, the Plant Sciences minor for students outside biology, lab transfer credits and residence costs in Nebraska.",
+    "question": "Can I study plants at Chadron State without majoring in biology?",
+    "answer": "Yes. Chadron State designed its 21-credit Plant Sciences minor for students majoring outside biology. To see what local plant research looks like, search the High Plains Herbarium records through the Great Plains Regional Herbarium Network before visiting.",
+    "sections": {
+      "path": [
+        "Which plants would you like to identify?",
+        "The minor starts with two general biology courses, botany and ecology, each paired with a lab. Then choose two subjects from cryptogamic botany, plant taxonomy and plant physiology. If you’re drawn to naming specimens, ask to see a taxonomy assignment before choosing your last six credits.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring records of your lab work",
+        "Chadron State counts you as a transfer student after 12 successful college credits earned since high school graduation. Have every college you attended send official transcripts directly, even if you earned no credit there. Ask how a biology course with an integrated lab maps to Chadron’s separate lab requirement.",
+        [
+          0,
+          3
+        ]
+      ],
+      "cost": [
+        "Could the State College Guarantee cover tuition?",
+        "New Pell-eligible first-year and transfer students can qualify whether they live in Nebraska or elsewhere. File the FAFSA by April 1 for priority consideration. You need at least 12 credits per semester with an on-campus class. Keep housing, food, books and fees in your budget.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Price a room separately from meals",
+        "For 2026–27, a double in Andrews Hall costs $2,575 per semester. The 200-meal plan with $250 in Eagle Bucks adds $2,490. Compare dining hours with afternoon lab times early. Chadron limits reductions or cancellations of food plans to the first two weeks of the semester.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Across campus between labs",
+        "Find the Office of Academic Success in Reta King Library and ask about the Learning Lab before your first practical exam. If your schedule has a long break between lecture and lab, look at recreation options at the Nelson Physical Activity Center.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "What does a collections job involve?",
+        "In 2022, Chadron reported more than 52,000 searchable specimen records and described a student’s imaging work. Some records lacked photographs. Book a career coaching appointment through Handshake to explore jobs involving specimen photography, data entry or matching collection locations to modern maps.",
+        [
+          1,
+          8
+        ]
+      ],
+      "visit": [
+        "Take a specimen number on your visit",
+        "Save a record that interests you and request a faculty meeting when booking a personal tour. Confirm access to the collection separately. Ask how students investigate a label with an unfamiliar place name and what details they record before sharing a new image online. Check whether visitors may photograph specimens for a class project.",
+        [
+          1,
+          2,
+          9
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Chadron State Plant Sciences minor",
+        "https://catalog.csc.edu/undergraduate/programs/biology/plant-sciences-minor/"
+      ],
+      [
+        "High Plains Herbarium digitization report from 2022",
+        "https://www.csc.edu/news/2022/high-plains-herbariums-digital-footprint-reaches-52000-entries.html"
+      ],
+      [
+        "Great Plains Regional Herbarium Network collections",
+        "https://ngpherbaria.org/portal/index.php"
+      ],
+      [
+        "Transfer application requirements",
+        "https://www.csc.edu/admissions/transfer/"
+      ],
+      [
+        "State College Guarantee eligibility",
+        "https://www.csc.edu/start/tuition-guarantee/"
+      ],
+      [
+        "2026–27 housing and food plans",
+        "https://www.csc.edu/housing/housing-rates/"
+      ],
+      [
+        "Office of Academic Success in Reta King Library",
+        "https://www.csc.edu/oas/"
+      ],
+      [
+        "Student Life and recreation",
+        "https://www.csc.edu/student-life/"
+      ],
+      [
+        "Career coaching and internship resources",
+        "https://www.csc.edu/careerservices/"
+      ],
+      [
+        "Personal campus visits",
+        "https://www.csc.edu/admissions/visit-campus/"
+      ]
+    ]
+  },
+  "219082": {
+    "name": "Dakota State University",
+    "route": "/colleges/south-dakota/dakota-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Dakota State’s high school computing visits, dual credit and Computer Science BS. Compare Madison housing rules, technology fees and career support.",
+    "question": "Can my high school try a Dakota State computing class before students sign up for dual credit?",
+    "answer": "Yes. Teachers can email cyberacademy@dsu.edu to arrange a Beacom College lesson or a full day in a technology class. For a broader introduction, the Governors Cyber Academy offers a one-day Cyber Roadshow with interactive activities in programming, networking and artificial intelligence.",
+    "sections": {
+      "path": [
+        "Where would I start if I liked programming?",
+        "Look at CSC 150, Computer Science I, which appears in both the computer science and artificial intelligence badge sequences. The Computer Science BS goes further into software development and systems design. Compare a sample programming assignment with a later project to see how much time you’d spend planning and testing.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check eligibility before building a senior schedule",
+        "The dual credit page sets out separate routes for South Dakota high school juniors and seniors. Review your transcript with a counselor and confirm how each course counts toward graduation. When you’re ready for the bachelor’s program, use the undergraduate admissions checklist and ask how completed academy credits apply.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What’s the technology charge in Madison?",
+        "In DSU’s 2026–27 on-campus example for 15 credits, the wireless computing fee is $435.35 per semester. It appears separately from undergraduate tuition and fees, housing and food. Check for additional program charges and use school code 003463 on the FAFSA when requesting federal aid.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Does living near campus change the housing requirement?",
+        "Full-time students within two years of high school graduation generally live on campus. One exception covers students living with a parent or legal guardian within 30 miles of 820 North Washington Avenue. Check the address with Residence Life before assuming your family’s commute qualifies.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Try programming with other students",
+        "The department points students toward a computer club, a programming team and undergraduate research. Ask when beginners can attend a meeting and whether someone can walk you through a past team problem. For online study, find out which groups offer ways to take part from home.",
+        [
+          1
+        ]
+      ],
+      "career": [
+        "Find out what employers want to see",
+        "Use Handshake to compare a software internship with a data analysis opening. Bring a class project to Career and Professional Development and ask which parts to demonstrate at the internship fair. The office also offers professional clothing at no charge through its Career Closet.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "Plan a visit around one question",
+        "Choose a program preview or arrange a group visit for your class. Bring a list of the dual credits you’re considering. Which combination would let you take a more advanced computing course in your first semester, and which would leave you waiting on another prerequisite?",
+        [
+          8,
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "DSU Governors Cyber Academy classroom visits and coursework",
+        "https://dsu.edu/admissions/undergraduate/cyber-academy.html"
+      ],
+      [
+        "Computer Science BS at Dakota State",
+        "https://dsu.edu/programs/computer-science-bs.html"
+      ],
+      [
+        "High school dual credit requirements",
+        "https://dsu.edu/admissions/undergraduate/dual-credit.html"
+      ],
+      [
+        "Undergraduate application checklist",
+        "https://dsu.edu/admissions/undergraduate/"
+      ],
+      [
+        "2026–27 Madison tuition and technology charges",
+        "https://dsu.edu/admissions/undergraduate/cost-aid/tuition-fees.html"
+      ],
+      [
+        "DSU financial aid process",
+        "https://dsu.edu/admissions/financial-aid/"
+      ],
+      [
+        "Residence Life requirements and exceptions",
+        "https://dsu.edu/student-life/housing/"
+      ],
+      [
+        "Career and Professional Development",
+        "https://dsu.edu/student-life/career-professional-development/"
+      ],
+      [
+        "Campus tours and program previews",
+        "https://dsu.edu/visit-dsu/"
+      ]
+    ]
+  },
+  "219143": {
+    "name": "Lake Area Technical College",
+    "route": "/colleges/south-dakota/lake-area-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Build Dakota sponsorship with the Robotics program at Lake Area Technical College. Check work commitments, Watertown rent and 2027 application dates.",
+    "question": "Can I choose any South Dakota employer after a sponsored Build Dakota scholarship at Lake Area Tech?",
+    "answer": "Under the Stretch-the-Million partnership, you commit to the sponsoring company. Build Dakota requires at least three years of full-time work in your field in South Dakota after graduation. Find out where the sponsor expects you to work before accepting.",
+    "sections": {
+      "path": [
+        "Why look at robotics?",
+        "Lake Area Tech lists Robotics among its eligible programs for 2027–28. The 18-month course of study includes machining and welding alongside programming and electronics. If you’re weighing the hybrid option, ask which parts of a project you can finish at home and how often you’ll need the Watertown lab.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Get the program decision first",
+        "The 2027 scholarship application runs January 1 through March 31. You need acceptance into an eligible program, so check entrance testing and transfer requirements early. Complete the FAFSA and both parts in AwardSpring, the general Foundation scholarship application and the additional Build Dakota questions.",
+        [
+          0,
+          3
+        ]
+      ],
+      "cost": [
+        "What’s left to pay?",
+        "The award covers tuition, fees, books and required program items, which can include tools or a laptop. Request the current robotics equipment list before buying anything. Plan separately for rent, food and the drive to campus. Confirm how to maintain full-time status if your class schedule changes.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Inspect the rental before leaving a deposit",
+        "Lake Area Tech has no college housing. Landlords submit listings, and the college doesn’t inspect the units. Set up appointments before traveling to Watertown. Ask faculty when an internship could take you out of town before agreeing to a lease that runs through graduation.",
+        [
+          4,
+          2
+        ]
+      ],
+      "support": [
+        "Finding people beyond the lab",
+        "Student Services can point you toward intramurals and organizations, useful when everyone heads to a different address after class. If you need help with a course, ask The Net about student success resources. The college also has IT support for questions about your laptop.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Interview the potential sponsor, too",
+        "Ask to shadow a robotics technician before signing. How much time goes into installing equipment compared with responding to production problems? Would you cover one facility or travel among several? Take those answers home and work out how the shift and location would fit your next three years.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "Meet employers and see the equipment",
+        "Lake Area Tech lists a January 14, 2027 partnership fair for high school juniors, seniors and nontraditional students. Check registration and bring your questions about job sites. For a closer look at the lab, book a separate tour and ask to see a student automation project.",
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Lake Area Tech scholarship and sponsor terms",
+        "https://www.lakeareatech.edu/paying-for-college/ways-to-pay-for-college/scholarships/build-dakota-scholarship/"
+      ],
+      [
+        "2027–28 eligible programs and partnership fair",
+        "https://my.lakeareatech.edu/ICS/Admissions/Build_Dakota_Day/Default_Page.jnz?portlet=Free-form_Content"
+      ],
+      [
+        "Robotics training and hybrid option",
+        "https://www.lakeareatech.edu/programs/explore-programs/robotics/"
+      ],
+      [
+        "Admissions, transfer and testing",
+        "https://www.lakeareatech.edu/become-a-student/admissions-process/"
+      ],
+      [
+        "Watertown rentals and roommates",
+        "https://www.lakeareatech.edu/life-at-lake-area-tech/living-dining/student-housing/"
+      ],
+      [
+        "The Net and student support services",
+        "https://www.lakeareatech.edu/life-at-lake-area-tech/support-services/"
+      ],
+      [
+        "Campus activities and Student Services",
+        "https://www.lakeareatech.edu/life-at-lake-area-tech/support-services/campus-life/"
+      ],
+      [
+        "Watertown lab tours",
+        "https://www.lakeareatech.edu/become-a-student/additional-information/visit/"
+      ]
+    ]
+  },
+  "160959": {
+    "name": "College of the Atlantic",
+    "route": "/colleges/maine/college-of-the-atlantic/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a human ecology degree at College of the Atlantic in Bar Harbor. Check Maine transfer admission, scholarship steps, internship hours and housing.",
+    "question": "Can I transfer from a Maine community college to College of the Atlantic with guaranteed admission?",
+    "answer": "Yes. College of the Atlantic guarantees admission to students who earn an associate degree from a Maine community college with a cumulative GPA of at least 3.0. In Bar Harbor, you’ll build a concentration within human ecology. Bring your transcript to find out which degree requirements remain.",
+    "sections": {
+      "path": [
+        "Start with a question about the island",
+        "How could a town feed summer visitors while supporting year-round growers? You might explore that question through COA’s food systems concentration or design one of your own. Compare your ideas with the college’s writing, history and quantitative reasoning requirements. Transfer students entering with at least nine COA credits receive certain first-year waivers.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Keep two sets of transcripts handy",
+        "Use COA’s application and identify yourself as a Maine community college transfer. Send community college transcripts with the application. The guarantee route drops the fee, admissions essays and recommendation letters. You’ll still need a final high school transcript to register. Fall, winter and spring entry have separate deadlines.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Confirm the scholarship paperwork",
+        "COA lists $50,895 in tuition for 2026–27 and $63,681 with fees, housing and food. Its Maine Transfer Guarantee includes $15,000 a year for up to two years. The scholarship page also lists a form for community college graduates. Ask admissions to confirm whether you need that form before your deadline.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "What does living off campus mean in Bar Harbor?",
+        "COA owns housing in town as well as on campus. Most of its off-campus houses are within a mile of campus, and the winter day bus serves campus, grocery stores and downtown. Ask Student Life how a transfer arriving midyear fits the housing selection process that begins in winter.",
+        [
+          7
+        ]
+      ],
+      "support": [
+        "Turn a local question into a proposal",
+        "The Writing Center works with students on presentations and professional writing. Take in a draft message to a potential internship supervisor. Ask a tutor whether your opening explains the project clearly enough for a busy reader to understand what you’re requesting.",
+        [
+          6,
+          2
+        ]
+      ],
+      "career": [
+        "Choose between two internship schedules",
+        "A 320-hour internship can meet the graduation requirement without academic credit. For three COA credits the commitment rises to 440 hours. Compare that extra 120 hours with your remaining coursework and ask a prospective supervisor to provide a written commitment for the proposal.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Ask about a senior project with interviews",
+        "If you want to interview growers and restaurant owners, which research review steps apply? Ask when to submit your project proposal and how to schedule interviews around a seasonal business’s busiest weeks.",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Human ecology and concentrations",
+        "https://www.coa.edu/about/the-basics/"
+      ],
+      [
+        "Academic requirements and project review",
+        "https://www.coa.edu/governance-and-policies/academic-policies/"
+      ],
+      [
+        "Internship hours and proposals",
+        "https://www.coa.edu/academics/career-development/internship-proposal-guidelines/"
+      ],
+      [
+        "Maine Transfer Guarantee",
+        "https://www.coa.edu/admissions/apply/maine-transfer-guarantee/"
+      ],
+      [
+        "COA tuition and living costs",
+        "https://www.coa.edu/admissions/tuition-fees/"
+      ],
+      [
+        "Community college scholarship process",
+        "https://www.coa.edu/admissions/financial-aid/scholarships/"
+      ],
+      [
+        "Writing Center services",
+        "https://www.coa.edu/academics/advising-support/writing-program/"
+      ],
+      [
+        "College housing in Bar Harbor",
+        "https://www.coa.edu/student-life/residential-life/off-campus-housing/"
+      ]
+    ]
+  },
+  "160977": {
+    "name": "Bates College",
+    "route": "/colleges/maine/bates-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Bates students try career fields during Short Term, plan summer internships and settle into Lewiston, with transfer and financial aid details.",
+    "question": "Can I try a career field in a Bates course before applying for a summer internship?",
+    "answer": "Yes. During spring Short Term, Bates offers classes taught by working professionals through its Center for Purposeful Work. Choose one to try skills from a field you’re considering. If you want an internship that same summer, start the search earlier because funding applications can be due before class begins.",
+    "sections": {
+      "path": [
+        "What can you do with one intensive course?",
+        "Bates students take one course at a time during Short Term. For a sense of the work possible, a past public history class built an interactive map of Lisbon Street in downtown Lewiston covering 1850 to 1940. Ask whether this year’s options involve a local project, an off-campus experience or instruction by a practitioner.",
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "admission": [
+        "Know when you qualify to transfer",
+        "Bates expects transfer applicants to have finished at least one semester at an accredited college or university by the application deadline. Both college and high school transcripts matter, especially if you haven’t completed your second semester. Ask how many Short Terms will fit alongside your remaining major requirements.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Read the single fee and the aid offer together",
+        "For 2026–27 Bates combines tuition, food and housing in a $94,560 annual fee. First-year students pay another $475. Bates meets calculated need with a mix that can include grants, loans and student employment. Separate the grant portion from money you must earn or repay before comparing offers.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Who will help you settle into Lewiston?",
+        "First-year students live in a First-Year Center with an older student serving as Junior Advisor. New transfers live in a Transfer Community with its own adviser. Ask how people stay connected in spring when classmates may spend Short Term in different locations.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Take a draft to Ladd Library",
+        "The Student Writing and Language Center is in the Peer Learning Commons on the ground floor. Writing tutors take drop-ins, while language tutors work by appointment. Check Penji for availability and leave time to revise if you’re preparing a presentation on a tight spring schedule.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Plan for an unpaid offer",
+        "For summer 2027, eligible Bates sophomores and juniors with unpaid or low-paying offers can compete for internship funding. Prepare a budget, short answers, employer verification and a résumé reviewed by Purposeful Work. The listed application rounds close March 1, April 1 and May 1.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask a practitioner about the final assignment",
+        "What could students show a future employer after the course? Could you see an example of feedback on an early attempt and learn how the student used it to improve the final project?",
+        [
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Bates academics and Short Term",
+        "https://www.bates.edu/academics/"
+      ],
+      [
+        "Purposeful Work internship funding",
+        "https://www.bates.edu/purposeful-work/purposeful-work-internships-2/"
+      ],
+      [
+        "Transfer application requirements",
+        "https://www.bates.edu/admission/apply/transfer-students/"
+      ],
+      [
+        "Annual fee and other costs",
+        "https://www.bates.edu/financial-services/costs-and-payment/"
+      ],
+      [
+        "Need-based aid at Bates",
+        "https://www.bates.edu/financial-services/financial-aid/"
+      ],
+      [
+        "Writing and language support",
+        "https://www.bates.edu/student-writing-language-center/"
+      ],
+      [
+        "First-year and transfer housing",
+        "https://www.bates.edu/residence-life/first-year-housing/"
+      ],
+      [
+        "Lewiston projects during Short Term",
+        "https://www.bates.edu/academics/programs-resources/short-term/"
+      ],
+      [
+        "Practitioner-taught courses",
+        "https://www.bates.edu/purposeful-work/practitioner-taught-courses/"
+      ]
+    ]
+  },
+  "230816": {
+    "name": "Bennington College",
+    "route": "/colleges/vermont/bennington-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Follow Bennington’s Plan from a first-year question to a third-term proposal. Compare Field Work Term choices, Vermont aid, transfer dates and housing.",
+    "question": "How long do I have to decide what I want to study at Bennington College?",
+    "answer": "Bennington gives you the first year to explore before you propose a formal Plan in your third term. You’ll write a first-year essay about the questions taking shape in your courses. Your faculty adviser and a committee help you turn those questions into a course of study.",
+    "sections": {
+      "path": [
+        "What makes two interests fit together?",
+        "Suppose you care about both dance and the design of public spaces. What would you need to learn to understand how people move through a town square? Bennington’s Plan committee checks whether your proposal is workable. Bring an example of something you could observe, make or measure to explain the connection.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Leave room to choose your first courses",
+        "Bennington lists April 7 as the priority application deadline for fall transfers and April 30 as the final deadline. Earlier applicants have more course choices. If a particular introductory studio matters to your Plan, ask when transfer students can register and which alternatives would prepare you for the next class.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "What does Vermont’s no-loan offer cover?",
+        "Bennington’s 2026–27 sample budget lists $71,700 in tuition, $10,800 for a room and $9,300 for board, plus fees. Its No-Loan Initiative meets demonstrated need toward direct costs for eligible first-year and transfer students whose families live in Vermont. Ask how to budget for travel to a field placement and for supplies.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Prepare to share a house",
+        "Bennington pairs students with roommates in their first three years. Use the housing questionnaire to describe when you work best and what you need for sleep. Before moving in, talk about late-night projects, quiet hours and how you’ll share responsibility for the kitchen and other common spaces.",
+        [
+          7
+        ]
+      ],
+      "support": [
+        "Take a rough idea to a writing tutor",
+        "First-year students have a first-year adviser alongside their faculty adviser. Writing tutors are available throughout the academic year. Bring a paragraph from your first-year essay and ask which question seems clearest. Save a more focused version for your next faculty meeting.",
+        [
+          1,
+          6
+        ]
+      ],
+      "career": [
+        "Try a different kind of fieldwork each year",
+        "The annual Field Work Term can include apprenticeships, community work or independent research. Take two examples from previous students to the career office in Barn 112. Ask which arrangement would give you direct supervision and which would leave you more freedom to shape a project.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "Ask to trace a change of direction",
+        "Can an adviser show how an early essay developed into a Plan? What happens if fieldwork raises a new question halfway through the year, and when could the committee review a revised proposal?",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "First-year Field Work Term advising",
+        "https://www.bennington.edu/welcome/your-first-year/welcome-field-work-term"
+      ],
+      [
+        "The Plan and its review process",
+        "https://www.bennington.edu/academics/plan"
+      ],
+      [
+        "Annual fieldwork options",
+        "https://www.bennington.edu/academics/career-development-and-field-work-term"
+      ],
+      [
+        "Application and aid deadlines",
+        "https://www.bennington.edu/admissions/apply/admissions-application-financial-aid-deadlines"
+      ],
+      [
+        "2026–27 undergraduate budget",
+        "https://www.bennington.edu/admissions/apply/financing-your-education/tuition-and-fees/undergraduate-sample-budget"
+      ],
+      [
+        "Vermont No-Loan Initiative",
+        "https://www.bennington.edu/admissions/apply/financing-your-education/financial-aid-undergraduates/no-loan-initiative-vermont"
+      ],
+      [
+        "Academic advisers and writing tutors",
+        "https://www.bennington.edu/academics/advising/academic-advising-and-support"
+      ],
+      [
+        "Residential life for new students",
+        "https://www.bennington.edu/welcome/your-first-year/student-life-and-residential-experience-fall-term"
+      ]
+    ]
+  },
+  "230852": {
+    "name": "Champlain College",
+    "route": "/colleges/vermont/champlain-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Champlain College’s Game Art and Game Design majors in Burlington, including transfer portfolios, studio teams, tuition and first-year housing.",
+    "question": "Should I choose Game Art or Game Design at Champlain College?",
+    "answer": "Choose Game Art if you want to make the characters, environments and animation players see. Look at Game Design if you want to decide how a level works, what choices players get and how a story unfolds. Both majors contribute to playable team projects in Champlain’s Game Studio.",
+    "sections": {
+      "path": [
+        "Imagine the same locked door twice",
+        "An artist might make the door look worn around the handle so a player notices it. A designer might decide what opens it and what happens if the player walks past. Champlain starts major classes in the first semester. Compare the first assignments for the art BFA and design BS before choosing.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "What goes into a transfer application?",
+        "Both Game Art and Game Design require portfolios from transfer applicants. Request official transcripts from your high school and every college you attended. If your strongest piece came from a group project, ask how the department wants you to identify your contribution and whether it accepts work in progress.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Calculate the cost of an extra semester",
+        "For 2026–27, Champlain lists traditional undergraduate tuition at $24,750 a semester for 12 to 18 credits, plus fees. Transfer students should ask how prior courses fit the studio sequence before estimating time to graduation. Applying for admission puts you in consideration for most scholarships. Check which require another step.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Pick a route through Burlington’s campus",
+        "First-year housing includes converted Victorian mansions. McDonald Hall backs onto Finney Quad, while Pearl Hall is close to dining. Walk from each toward the space where your team might meet. Consider which trip you will make most often when a project stretches into the evening.",
+        [
+          7
+        ]
+      ],
+      "support": [
+        "Where can you take a stuck project?",
+        "Champlain lists separate peer tutoring options for Game Studio, programming, math and writing. Drop in during subject hours with one specific problem. For example, show a tutor where players lose the thread of a level and bring notes from the last test.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Keep a record when teams change",
+        "Faculty select which senior games advance into full production. Students on other teams join projects that move ahead. Save early sketches or level maps and ask the Game Studio career coach how to show your contribution to both teams in a portfolio.",
+        [
+          2,
+          8
+        ]
+      ],
+      "visit": [
+        "Ask to see a game before and after testing",
+        "At a studio visit, ask which player decision surprised the team. Did the artists change a visual cue or did the designers change a rule? Find out how students document that choice for the Senior Show.",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Champlain’s first-semester curriculum",
+        "https://www.champlain.edu/about/"
+      ],
+      [
+        "Game Art and Game Design majors",
+        "https://www.champlain.edu/academics/learning-approach/experiential-learning/game-studio/majors/"
+      ],
+      [
+        "Game Studio teams and Senior Show",
+        "https://www.champlain.edu/academics/learning-approach/experiential-learning/game-studio/"
+      ],
+      [
+        "Transfer portfolio and transcript requirements",
+        "https://www.champlain.edu/admissions/transfer-applicants/"
+      ],
+      [
+        "Traditional undergraduate charges",
+        "https://www.champlain.edu/office/financial-aid/cost-of-attendance/"
+      ],
+      [
+        "Scholarships and grants",
+        "https://www.champlain.edu/financial-aid/types-of-aid/scholarships/"
+      ],
+      [
+        "Peer tutoring centers",
+        "https://www.champlain.edu/office/academic-support-services/tutoring-centers/"
+      ],
+      [
+        "Burlington housing for new students",
+        "https://www.champlain.edu/office/fall-admitted-students/fall-housing/"
+      ],
+      [
+        "Game Studio career coaching",
+        "https://www.champlain.edu/office/career-collaborative/contact-us/"
+      ]
+    ]
+  },
+  "100663": {
+    "name": "University of Alabama at Birmingham",
+    "route": "/colleges/alabama/university-of-alabama-at-birmingham/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare studio art degrees at UAB in Birmingham, plan a creative submission to the undergraduate Expo and budget for housing, tuition and materials.",
+    "question": "Can a studio art student show creative work at UAB’s Undergraduate Research Expo?",
+    "answer": "Yes. The University of Alabama at Birmingham invites undergraduates to present creative work at the Expo. Submitting an abstract registers you. Check the next deadline before finishing your piece, then look for a Canvas invitation. UAB also offers a separate exhibition experience for students pursuing the studio BFA.",
+    "sections": {
+      "path": [
+        "Which art degree fits the way you work?",
+        "UAB offers a BA with studio art in a liberal arts program and a BFA for more intensive work across media. Take printmaking as an example. Early classes emphasize technique, while advanced courses connect prints to other art forms. Ask to compare two student schedules to see how much studio time each degree allows.",
+        [
+          1,
+          2,
+          9
+        ]
+      ],
+      "admission": [
+        "Apply in time for scholarship consideration",
+        "UAB uses the freshman admission application to award merit scholarships. For 2027 scholarship consideration, the published dates are January 15 for Alabama residents and May 1 for students from outside the state. Resolve the test score question first. UAB says you cannot change that choice after submission.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Budget for work that leaves the studio",
+        "UAB lists $399 per semester hour for in-state College of Arts and Sciences undergraduates in 2026–27. Enter 001052 on your FAFSA. For a printmaking semester, ask for an estimate of paper, ink and mounting costs and whether the department provides shared supplies.",
+        [
+          4,
+          5,
+          9
+        ]
+      ],
+      "daily": [
+        "Try the walk with a portfolio",
+        "Freshmen should plan to live on campus under UAB’s housing requirement. Walk from a residence hall to the studio and on to the Hill Student Center. Check Blazer Express stops before signing up for an evening class that ends with a large project to carry home.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Rehearse with a reader outside your major",
+        "Look for tutoring through Arts and Sciences advising. Ask a classmate from another field to read your abstract. Can they explain what changed between the first and last print? Expo judges may be seeing your process for the first time. Look at UAB’s oral and poster presentation guidelines before deciding which format will best convey those differences.",
+        [
+          7,
+          0,
+          9
+        ]
+      ],
+      "career": [
+        "Turn a print series into an internship sample",
+        "UAB’s art department lists illustration and gallery management among possible careers. For an illustrator opening, lead with finished images. For a gallery role, add a layout and wall labels. Use the Career Center’s internship listings to see which samples employers want.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Questions for a Birmingham visit",
+        "Can I see where students store work in progress? How do students present a large installation at the Expo? Can I attend a BFA exhibition before choosing my degree?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "UAB Undergraduate Research Expo",
+        "https://www.uab.edu/service-research/expo"
+      ],
+      [
+        "Studio BFA and exhibition",
+        "https://www.uab.edu/cas/art/undergraduate/art-studio/bfa"
+      ],
+      [
+        "Studio BA",
+        "https://www.uab.edu/cas/art/undergraduate/art-studio/ba"
+      ],
+      [
+        "Freshman applications and scholarships",
+        "https://www.uab.edu/admissions/apply/freshman/how-to-apply"
+      ],
+      [
+        "Detailed 2026–27 tuition",
+        "https://www.uab.edu/cost-aid/cost/detailed-tuition-fees"
+      ],
+      [
+        "Financial aid steps",
+        "https://www.uab.edu/cost-aid/how-to-apply/steps-to-apply-for-aid"
+      ],
+      [
+        "Housing and campus travel",
+        "https://www.uab.edu/admissions/student-life/housing"
+      ],
+      [
+        "Arts and Sciences support",
+        "https://www.uab.edu/cas/advising/resources-tools/support-resources"
+      ],
+      [
+        "Careers in art",
+        "https://www.uab.edu/cas/art/undergraduate/careers"
+      ],
+      [
+        "Printmaking courses",
+        "https://www.uab.edu/cas/art/undergraduate/art-studio/areas-of-study/printmaking"
+      ]
+    ]
+  },
+  "100706": {
+    "name": "University of Alabama in Huntsville",
+    "route": "/colleges/alabama/university-of-alabama-in-huntsville/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore solar balloon projects at UAH in Huntsville, compare engineering degrees and plan for math placement, campus housing and co-op financial aid.",
+    "question": "Which Huntsville student team works on balloons lifted by heat from the sun?",
+    "answer": "Look for SHARC in the University of Alabama in Huntsville’s Space Hardware Club. The team studies materials for solar-heated balloons and builds payloads to collect scientific data. If you prefer software, ask what work is available on the team’s plans for predicting flights.",
+    "sections": {
+      "path": [
+        "Would you rather study flight or machines?",
+        "The aerospace engineering bachelor’s covers aerodynamics, materials and structures, propulsion and flight control. Mechanical engineering explores how machines and thermal systems work. Think about the balloon project. Would you rather explain its motion through the atmosphere or study how heat changes the behavior of a material? Compare both course plans with an advisor.",
+        [
+          0,
+          8
+        ]
+      ],
+      "admission": [
+        "Resolve math placement before registration",
+        "Freshmen can use Charger Status or the Common Application. Track missing records in Charger Status. If you applied without test scores or want your math placement reconsidered, UAH offers a placement test. Ask how your starting math class affects the first engineering courses you can take. UAH lists May 1, 2027, as the priority date for the $200 enrollment deposit.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Read beyond the campus tuition rate",
+        "For 2026–27, UAH lists $5,511 in resident campus tuition for 12 to 18 undergraduate hours. Mechanical and aerospace engineering courses with the MAE prefix also carry a $46 per hour instructional fee. Have the bursar check your proposed schedule before comparing offers. The FAFSA code is 001055.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Check the 30-mile rule",
+        "First-time, full-time freshmen with a permanent legal residence outside a 30-mile radius must live on campus their first year. UAH describes private bedrooms with shared bathrooms. On a tour, compare the evening walk back from a student team meeting with the morning trip to class.",
+        [
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "Ask how new team members learn",
+        "The club’s BalloonSat flight log includes an April 2026 flight with an MAE 311 project. Ask a member how students get involved before reaching that course. Academic advisors can help you work an experiential learning opportunity into a semester with labs.",
+        [
+          6,
+          9
+        ]
+      ],
+      "career": [
+        "Before accepting a co-op",
+        "Start with Career Services if you need special consideration for financial aid during a work term. After approval, the office directs you to register under a specific course number so Financial Aid can adjust your award. Ask for a revised budget before committing to a start date.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Questions for the club",
+        "What could a beginner contribute during a week without a flight? Who reviews the data afterward? Can I compare a prediction with the actual route from a past project?",
+        [
+          8,
+          9
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Aerospace and mechanical engineering degrees",
+        "https://www.uah.edu/eng/departments/mae/programs/undergraduate"
+      ],
+      [
+        "Freshman admission",
+        "https://www.uah.edu/admissions/undergraduate/apply-for-admission/freshmen"
+      ],
+      [
+        "Admitted student checklist",
+        "https://www.uah.edu/admissions/undergraduate/admitted-students/freshman-charger-checklist"
+      ],
+      [
+        "Campus tuition and instructional fees",
+        "https://www.uah.edu/bursar/tuition/tuition-rates-3"
+      ],
+      [
+        "UAH financial aid",
+        "https://www.uah.edu/admissions/undergraduate/financial-aid"
+      ],
+      [
+        "Residence hall options",
+        "https://www.uah.edu/housing/residence-halls"
+      ],
+      [
+        "Academic advising",
+        "https://www.uah.edu/academic-advising"
+      ],
+      [
+        "Co-op and internship aid",
+        "https://www.uah.edu/admissions/undergraduate/financial-aid/co-op-internships"
+      ],
+      [
+        "Space Hardware Club SHARC project",
+        "https://space.uah.edu/programs/balloonsat/sharc"
+      ],
+      [
+        "BalloonSat projects and flight history",
+        "https://space.uah.edu/programs/balloonsat/"
+      ]
+    ]
+  },
+  "175519": {
+    "name": "Coahoma Community College",
+    "route": "/colleges/mississippi/coahoma-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find Coahoma’s health programs in Clarksdale and compare phlebotomy with practical nursing, including test requirements, housing eligibility and costs.",
+    "question": "Where should I go in Clarksdale to compare Coahoma’s nursing and phlebotomy programs?",
+    "answer": "Start on Ohio Street. Coahoma Community College lists the Robert G. Mason Health Science Center at 901 and the Rena Butler Health Sciences Annex at 917. Confirm your appointment building before heading out. The Health Sciences office links separate application packets for each program.",
+    "sections": {
+      "path": [
+        "Can you finish in one semester?",
+        "Phlebotomy takes one semester and focuses on drawing blood in settings such as hospitals and doctors’ offices. Practical nursing takes twelve months and prepares students for supervised nursing work and the NCLEX-PN exam. Think about whether you want to concentrate on one laboratory skill or spend a year preparing for broader patient care duties.",
+        [
+          3,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring the right test results",
+        "For phlebotomy you can take the TABE or use an ACT score of at least 16. Practical nursing requires the ACT with science, a composite of at least 17 and at least 14 each in reading and math. Coahoma closed the 2026 nursing application window. Check the next dates with the department before scheduling tests. Give two recommenders enough time to write the letters the nursing application requires, even if your scores are ready now.",
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What should I set aside before classes?",
+        "Practical nursing applicants pay $70 for the TEAS, scheduled after a complete application arrives. Use 002401 for Coahoma on the FAFSA. If you choose the short phlebotomy course, get a separate quote and confirm aid eligibility before relying on the college’s semester tuition figure.",
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Check housing before choosing a schedule",
+        "Coahoma ties residence hall eligibility to a full load of 15 hours. Ask whether your program meets that condition. Residents must complete their financial aid files before placement. Time the trip to Ohio Street separately from the drive to an assigned clinical site.",
+        [
+          6,
+          0
+        ]
+      ],
+      "support": [
+        "A place to ask for help on Ohio Street",
+        "The Health Science Student Navigator works inside the Student Resource Center in the Mason building. If a change in childcare or a work shift threatens your attendance, bring the new schedule. You can also request help through your college email account.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Look past the first acceptance letter",
+        "Practical nursing students must pass their clinical requirements and maintain at least an 80 average in nursing courses to progress. Ask how clinical supervisors share feedback and when students can practice a skill again before an evaluation.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Questions to take to both buildings",
+        "When will I know my clinical hours? Which expenses come due before aid arrives? If I finish phlebotomy first, would any coursework count toward practical nursing?",
+        [
+          0,
+          2,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Health Sciences addresses and packets",
+        "https://www.coahomacc.edu/programs/health-sciences/"
+      ],
+      [
+        "Practical nursing certificate",
+        "https://www.coahomacc.edu/programs/health-sciences/lpn/index.html"
+      ],
+      [
+        "Nursing admission and progression",
+        "https://www.coahomacc.edu/programs/health-sciences/lpn/admission-guidelines.html"
+      ],
+      [
+        "Phlebotomy requirements",
+        "https://www.coahomacc.edu/programs/health-sciences/short-term-programs/phlebotomy/index.html"
+      ],
+      [
+        "Coahoma financial aid",
+        "https://www.coahomacc.edu/financialaid/index.html"
+      ],
+      [
+        "Tuition and registration charges",
+        "https://www.coahomacc.edu/admissions/tuition-fees/index.html"
+      ],
+      [
+        "Residence hall eligibility",
+        "https://www.coahomacc.edu/student-life/services/housing/index.html"
+      ],
+      [
+        "Health Science Student Navigator",
+        "https://www.coahomacc.edu/programs/health-sciences/student-navigator.html"
+      ]
+    ]
+  },
+  "175573": {
+    "name": "Copiah-Lincoln Community College",
+    "route": "/colleges/mississippi/copiah-lincoln-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Diesel Equipment Technology at Co-Lin in Wesson and Natchez, including shop training, registration, books, residence halls and campus support.",
+    "question": "Do I have to drive to Wesson for diesel equipment training at Co-Lin?",
+    "answer": "No. Copiah-Lincoln Community College offers Diesel Equipment Technology in both Wesson and Natchez. Students learn to maintain equipment ranging from farm tractors to commercial trucks and construction machinery. Check each campus’s shop timetable before choosing. A shorter drive matters less if the only available section overlaps your shift.",
+    "sections": {
+      "path": [
+        "Which equipment would you like to work on?",
+        "The diesel program covers engines, power trains and hydraulic systems. For someone interested in passenger cars, Wesson also offers Automotive Technology, with instruction in systems such as brakes and suspension. Ask to see a recent assignment from each program and picture which kind of repair you’d like to handle every day.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Confirm where you’re registered",
+        "Wesson students can check their program and ACT records with Enrollment Services in the Henley Building. Send official high school and college transcripts or the relevant equivalency records. The Wesson registration page lists a $40 placement test for students arriving without scores. In Natchez, look for Enrollment Services in the Tom Reed Academic Building.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Don’t copy the automotive tool budget",
+        "Co-Lin lists $550 for diesel books across all semesters. The separate tool estimate on the same page belongs to Automotive Technology. Request a diesel supply list from your instructor before buying anything. Use 002402 on the FAFSA and choose 2027–28 if you plan to start in fall 2027.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Would a room in Wesson help?",
+        "After you receive a Co-Lin student ID, use MyPack to apply for a Wesson room and pay the $75 application fee. Returning students have priority through March 30. If you’re waiting on a room, compare a backup commute with the cost of attending the Natchez program.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find support on the right campus",
+        "At Wesson, take a draft of a service report to The Write Place in Dow/Young 127 for a free consultation. In Natchez, students who qualify for SOAR can use tutoring, coaching and career development activities at no charge.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Compare a fleet job with farm service",
+        "Use Career Coach through Student Services to explore job options. Compare a truck fleet opening with an agricultural equipment position. Highlight requirements for field travel, after-hours work and personal tools, then ask which skills you can demonstrate through a shop assignment.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "On a shop visit",
+        "Ask Recruiting to include the diesel area on your tour. Which equipment do first-term students use? Can someone who starts in Natchez complete a later term in Wesson without repeating a course?",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Transportation programs and supplies",
+        "https://www.colin.edu/program/career-technical/transportation/"
+      ],
+      [
+        "Campus enrollment offices",
+        "https://www.colin.edu/future-students/enrollment-services/"
+      ],
+      [
+        "Wesson registration",
+        "https://www.colin.edu/future-students/orientation-registration/wesson-campus-registration/"
+      ],
+      [
+        "Co-Lin financial aid",
+        "https://www.colin.edu/students/financial-aid-scholarships/"
+      ],
+      [
+        "Wesson residence halls",
+        "https://www.colin.edu/future-students/housing/"
+      ],
+      [
+        "The Write Place and SOAR",
+        "https://www.colin.edu/students/student-services/tutoring-resources/"
+      ],
+      [
+        "Campus Student Services",
+        "https://www.colin.edu/students/student-services/"
+      ],
+      [
+        "Campus tour contacts",
+        "https://www.colin.edu/future-students/recruiting/"
+      ]
+    ]
+  },
+  "128771": {
+    "name": "Central Connecticut State University",
+    "route": "/colleges/connecticut/central-connecticut-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find New Britain service opportunities through CentralPulse, compare volunteering with the Community Engagement minor and plan a CTfastrak commute.",
+    "question": "How can I work with a New Britain organization while studying at Central Connecticut State?",
+    "answer": "Start with CentralPulse. Students can look for volunteer shifts, internships and research projects through the platform. For help matching a New Britain project to a course, visit the Center for Community Engagement and Social Research in Davidson Hall 115. Confirm what the organization needs before promising a semester of help.",
+    "sections": {
+      "path": [
+        "Would a minor fit better than a single project?",
+        "The Community Engagement minor takes at least 17 credits. Its requirements include a one-credit practicum and a four-credit internship seminar. You also choose electives with the program facilitator. Someone interested in documenting neighborhood history might pair Introduction to Public History with Introduction to Journalism. Ask how much room your major leaves for both.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Get the application moving while you explore",
+        "First-year applicants submit an online application and a $50 fee or waiver. Ask your school to send your official transcript directly. Central makes SAT and ACT scores optional. While you wait, take a sample first-year schedule to the center and look for a short project you could manage alongside it.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What would the internship add to your bill?",
+        "Central publishes full-time prices by term and part-time rates by credit. If the seminar pushes your last few credits into a summer term, payment is due when you register. Get an estimate for both schedules and book a Financial Aid Office appointment to see whether your aid would cover the extra term.",
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Plan for the second leg of the commute",
+        "Undergraduates can pick up a U-Pass CT at the Card Office for CTtransit and CTfastrak. Plot the trip between your last campus class and the partner’s address, then check service after your shift. Campus parking is free for drivers with a valid permit.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Keep science coursework on track",
+        "If you choose introductory ecology as an elective, check whether the Learning Center has a peer tutor for your section. Free STEM appointments can be virtual or in person. Use your Central email to book and identify the topic you need to review.",
+        [
+          1,
+          7
+        ]
+      ],
+      "career": [
+        "Make a record a supervisor could recognize",
+        "CentralPulse tracks contributions including volunteer hours. Keep a separate note about what you delivered, who used it and what you revised after feedback. Those details can help you explain your role in a later internship interview.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "Ask the center about credit",
+        "Could a volunteer role continue into the Community Engagement internship seminar? Who would approve that arrangement and what would need to change about the work? Would the organization need to name a supervisor before I could enroll?",
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Community Engagement minor overview",
+        "https://www.ccsu.edu/programs/community-engagement-minor"
+      ],
+      [
+        "Minor requirements and electives",
+        "https://www.ccsu.edu/programs/community-engagement-minor/curriculum"
+      ],
+      [
+        "Central first-year admissions",
+        "https://www.ccsu.edu/first-year-admissions/admissions-requirements"
+      ],
+      [
+        "CentralPulse for students",
+        "https://www.ccsu.edu/communityEngagement/centralpulse-students"
+      ],
+      [
+        "Undergraduate rates and payment timing",
+        "https://www.ccsu.edu/tuition-aid/undergraduate-tuition"
+      ],
+      [
+        "Central Financial Aid Office",
+        "https://www.ccsu.edu/financialaid"
+      ],
+      [
+        "Central transportation and parking",
+        "https://www.ccsu.edu/transportation"
+      ],
+      [
+        "Learning Center STEM tutoring",
+        "https://www.ccsu.edu/learning-center/tutoring"
+      ],
+      [
+        "Center for Community Engagement and Social Research",
+        "https://www.ccsu.edu/communityEngagement"
+      ]
+    ]
+  },
+  "128902": {
+    "name": "Connecticut College",
+    "route": "/colleges/connecticut/connecticut-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Connecticut College’s optional pathways through student projects, then plan for New London transit, application dates and a summer internship.",
+    "question": "Do I have to choose an Integrative Pathway at Connecticut College?",
+    "answer": "No. All students take part in Connections, the college’s general education program. Adding an Integrative Pathway or applying to a center certificate program is optional. To see what the extra work could lead to, browse the All-College Symposium, where students share their projects in talks, panels and poster sessions.",
+    "sections": {
+      "path": [
+        "Start with a question you could spend years on",
+        "At the November 2026 symposium, one student explored how interactive technology might help preserve South Asian craft traditions. Try describing a question of your own to a first-year seminar advisor. By sophomore year you can choose a major alone, pair it with a pathway or apply to a center that fits your project.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Give a teacher time to tell your story",
+        "For fall 2027 entry, Connecticut College lists January 15 for both Regular Decision applications and the corresponding financial aid documents. It requires one academic teacher recommendation and recommends two. Consider asking someone who has seen you turn a broad topic into a manageable project and revise it after criticism.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Understand the comprehensive fee",
+        "The $92,800 fee for 2026–27 includes housing, food and some course travel. The college budgets another $2,000 for books, miscellaneous expenses and transportation. Connecticut College says it meets admitted students’ full demonstrated need. Ask which parts of your offer involve borrowing or working before comparing out-of-pocket costs.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Two ways to reach a New London project",
+        "For fixed-route SEAT buses, active students download a fresh free pass in Token Transit for each ride. Smart Ride uses a different system. Pick up a physical ticket at the Gatehouse and use the stop behind Burdick for campus pickup or drop-off.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Try explaining the project to another student",
+        "Before turning a paper into a poster, bring your introduction to a Roth Writing Center peer tutor. Ask what makes sense without your course readings. Book online or stop by the second floor of Shain Library.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Check the summer requirements early",
+        "The Goodwin-Niering Center’s environmental studies certificate connects a summer internship or research project after junior year to senior work. Its funded internship requires sophomore and junior Hale Center sessions and a cumulative 3.0 GPA. Ask for that calendar when you apply to the center. The center describes eight weeks of full-time work, so allow for both living costs and a possible gap in summer earnings.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Bring one symposium project to the tour",
+        "Could I see which classes helped this presenter frame the question? What changed after fieldwork, and who helped them decide how to present the result?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Connections choices by year",
+        "https://www.conncoll.edu/connections/"
+      ],
+      [
+        "2026 All-College Symposium and student projects",
+        "https://www.conncoll.edu/connections/all-college-symposium/"
+      ],
+      [
+        "First-year deadlines and recommendations",
+        "https://www.conncoll.edu/admission/apply/first-year-requirements-deadlines/index.html"
+      ],
+      [
+        "2026–27 comprehensive fee and student budget",
+        "https://www.conncoll.edu/admission/tuition-fees/index.html"
+      ],
+      [
+        "Connecticut College financial aid",
+        "https://www.conncoll.edu/financial-aid/"
+      ],
+      [
+        "New London transportation options",
+        "https://www.conncoll.edu/campus-life/transportation/which-transportation-service-should-i-use/"
+      ],
+      [
+        "Roth Writing Center appointments",
+        "https://www.conncoll.edu/academics/office-of-academic-support/roth-writing-center/how-to-make-a-writing-center-appointment/"
+      ],
+      [
+        "Goodwin-Niering Center certificate internships",
+        "https://www.conncoll.edu/academics/majors-departments-programs/majors-and-minors/goodwin-niering-center-for-the-environment/certificate-internships/"
+      ]
+    ]
+  },
+  "217165": {
+    "name": "Bryant University",
+    "route": "/colleges/rhode-island/bryant-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan the January return to Smithfield for Bryant IDEA, see how teams test a design and compare tuition, housing and meal costs for the next year.",
+    "question": "Why do first-year students go back to Bryant early in January?",
+    "answer": "Bryant IDEA brings first-year students back to Smithfield for a required, graded, one-credit design course. Teams have 72 hours to tackle a problem together. Bryant lists January 13–15 for the 2027 session. If you’re planning travel, check your class’s IDEA dates before booking a return based on regular spring classes.",
+    "sections": {
+      "path": [
+        "Would you like learning through interviews?",
+        "In January 2026, one group took on the experience of attending Bryant games. Students interviewed longtime fans about what worked and where they saw problems. Alumni also helped teams refine their pitches. Consider how you would respond if the people you interviewed cared about something quite different from the problem you wanted to solve.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Decide how to present your strongest work",
+        "Bryant’s first-year checklist calls for an official transcript with senior courses and recent grades. It lists test-optional essays as an alternative to SAT or ACT scores. Read the prompts before choosing. If one invites an example of teamwork, describe a decision you changed after hearing a classmate’s objection.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Separate room choice from tuition",
+        "For 2027–28 Bryant lists annual tuition of $56,582 and a double in residence halls 1–17 at $11,975 for the year. Meal plans and student fees are separate. File the FAFSA and compare actual grant aid against the cost of the housing and dining options open to first-year students.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the first night back",
+        "Use the first-year residence hall tour to see the room layout before choosing what to bring. For January, ask Residential Life when card access resumes and which meal services operate before the regular semester. A commuter should check the first team meeting time for each of the three days.",
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Practice giving useful feedback",
+        "Bryant’s Academic Center for Excellence encourages group sessions. The Writing Center also helps with papers across courses. Take a short project proposal there and ask which claim needs a stronger example before you present it to a group.",
+        [
+          8
+        ]
+      ],
+      "career": [
+        "Keep one decision for an internship interview",
+        "Bryant describes a former IDEA participant applying the approach during a Textron internship. Save an early sketch and a later version of your team’s proposal. Practice explaining which feedback changed it and what you contributed personally.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask about choosing a challenge",
+        "Bryant used fall orientation for students to rank projects for January 2027. How are teams formed when several students want the same topic? Can a project continue into April’s Research and Engagement Day?",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Bryant IDEA and Research and Engagement Day",
+        "https://www.bryant.edu/undergraduate/academics/experiential-learning/academic-competitions"
+      ],
+      [
+        "Inside the January 2026 IDEA program",
+        "https://news.bryant.edu/largest-ever-idea-program-ignites-possibilities-first-year-class"
+      ],
+      [
+        "Bryant first-year application materials",
+        "https://www.bryant.edu/undergraduate/undergraduate-admission/applying-bryant/first-year-students"
+      ],
+      [
+        "Bryant undergraduate rates for 2027–28",
+        "https://www.bryant.edu/undergraduate/undergraduate-admission/tuition-and-financial-aid/tuition"
+      ],
+      [
+        "Financial aid and FAFSA",
+        "https://www.bryant.edu/undergraduate/undergraduate-admission/tuition-and-financial-aid"
+      ],
+      [
+        "First-year residence tours and dining",
+        "https://www.bryant.edu/undergraduate/campus-life"
+      ],
+      [
+        "Residential Life access and support",
+        "https://www.bryant.edu/undergraduate/campus-life/residential-life"
+      ],
+      [
+        "IDEA orientation and January 2027 dates",
+        "https://events.bryant.edu/event/idea-orientation-session-7016"
+      ],
+      [
+        "Academic Center for Excellence and Writing Center",
+        "https://studenthandbook.bryant.edu/academic-and-career-support/academic-center-excellence-ace-and-writing-center"
+      ]
+    ]
+  },
+  "217420": {
+    "name": "Rhode Island College",
+    "route": "/colleges/rhode-island/rhode-island-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See when Rhode Island College nursing shifts downtown, how BSN admission works and what to plan for between campus, simulation and clinical sites.",
+    "question": "Where do Rhode Island College nursing students take simulation classes?",
+    "answer": "Undergraduates begin at Rhode Island College’s main campus. In junior year they start taking classes at the Rhode Island Nursing Education Center at 350 Eddy Street in downtown Providence. Junior and senior nursing students use the center for simulation. RIC shares the facility with the University of Rhode Island.",
+    "sections": {
+      "path": [
+        "What happens after a practice scenario?",
+        "Students work with actors, mannequins and computer simulations. A debrief afterward gives you a chance to reflect on what happened. If you like to learn by trying something, discussing your choices and trying again, ask how faculty evaluate communication as well as technical work when the team reviews a case.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Read the exact wording in your admission letter",
+        "Most students enter as intended nursing majors. A direct offer explicitly names the Direct Admit Nursing Program and carries conditions for keeping that status. Both groups complete a secondary application. Ask your advisor to review your prerequisite grades and sign the application before the posted deadline. Meeting minimum requirements alone doesn’t guarantee an intended major a seat.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Price a semester before adding travel",
+        "For 2026–27, RIC lists in-state tuition of $5,230.50 per semester for 12 to 18 credits. Fees increase the bill. If you live across the Massachusetts line, ask whether you qualify for the Northeast Neighbors rate. Take a budget including trips to clinical sites to your financial aid counselor.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Time a trip to Eddy Street",
+        "RIC’s campus shuttle lists a campus loop with some evening stops on Manton Avenue. Plan a separate route downtown. When you get your schedule, identify which meetings are on the main campus, which are at the center and which take place with a clinical partner before committing to work shifts.",
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Find a mentor when you enter nursing",
+        "Students who have completed a year of the nursing program can mentor beginners. Ask a mentor how they scheduled study time around labs. For help with a particular nursing class, the school offers free peer tutoring individually or in a group.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Compare two kinds of clinical work",
+        "RIC places students in healthcare facilities and community agencies. The recommended senior fall schedule pairs pediatric and maternal newborn nursing. Ask where students encounter families outside a hospital and how the responsibilities differ between those settings.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to walk through a debrief",
+        "Could you show me how an instructor helps a team review a conversation with a simulated patient? Where would I practice again if I needed more time before clinical placement?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "RIC Nursing Simulation Program",
+        "https://www.ric.edu/academics/our-schools/discover-zvart-onanian-school-nursing/nursing-simulation-program"
+      ],
+      [
+        "Rhode Island Nursing Education Center location",
+        "https://www.ric.edu/academics/our-schools/discover-zvart-onanian-school-nursing/rhode-island-nursing-education-center"
+      ],
+      [
+        "Basic BSN admissions and direct entry FAQ",
+        "https://www.ric.edu/academics/undergraduate-degree-programs/nursing-bsn/nursing-bsn-frequently-asked-questions"
+      ],
+      [
+        "2026–27 RIC undergraduate tuition and fees",
+        "https://www.ric.edu/admissions-financial-aid/tuition-fees/undergraduate-tuition-and-fees"
+      ],
+      [
+        "RIC financial aid counselors",
+        "https://www.ric.edu/admissions-financial-aid"
+      ],
+      [
+        "Campus shuttle route",
+        "https://our.ric.edu/campus-shuttle"
+      ],
+      [
+        "Basic BSN degree and recommended term plan",
+        "https://www.ric.edu/academics/undergraduate-degree-programs/nursing-bsn"
+      ],
+      [
+        "Nursing peer tutoring and mentoring",
+        "https://our.ric.edu/department-directory/zvart-onanian-school-nursing/peer-tutor-and-mentor-programs-nursing-students"
+      ]
+    ]
   }
 }
