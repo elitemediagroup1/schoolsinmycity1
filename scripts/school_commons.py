@@ -39,7 +39,7 @@ SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 ROOT = "school-commons/"
 INTRO = "Projects and ideas from teachers and creators to try at home or in the classroom."
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
-NAV_PAGES = ("index.html", "guides.html", "k12.html", "college.html", "services.html", "states/index.html")
+NAV_PAGES = ("blueprint.html", "index.html", "guides.html", "k12.html", "college.html", "services.html", "states/index.html")
 START, END = "<!-- school-commons-nav -->", "<!-- /school-commons-nav -->"
 FSTART, FEND = "<!-- school-commons-footer -->", "<!-- /school-commons-footer -->"
 RSTART, REND = "<!-- school-commons-related -->", "<!-- /school-commons-related -->"
@@ -332,6 +332,17 @@ def path_for(route):
     return result
 
 
+def insert_nav(src, path):
+    menu = re.search(r'<header\b[^>]*>.*?<nav\b[^>]*>(.*?)</nav>', src, re.S | re.I)
+    if not menu:
+        raise ValueError(f"Missing header nav in {path}")
+    if 'href="/school-commons/"' in menu[1]:
+        return src
+    blueprint = re.search(r'<a\b[^>]*href=["\'][^"\']*blueprint(?:\.html)?["\']', menu[1], re.I)
+    idx = menu.start(1) + blueprint.start() if blueprint else menu.end(1)
+    return src[:idx] + START + anchor("/" + ROOT, "School Commons") + END + src[idx:]
+
+
 def synchronize_links(site, placements, previous, enabled):
     nav_paths = set(NAV_PAGES)
     guide_folder = site / "guides"
@@ -348,11 +359,7 @@ def synchronize_links(site, placements, previous, enabled):
         for begin, end in [(START, END), (FSTART, FEND), (RSTART, REND)]:
             src = re.sub(re.escape(begin) + r".*?" + re.escape(end), "", src, flags=re.S)
         if enabled and path in nav_paths:
-            match = re.search(r'<header\b.*?<nav\b[^>]*>.*?(</nav>)', src, re.S | re.I)
-            if not match:
-                raise ValueError(f"Missing header nav in {path}")
-            idx = match.start(1)
-            src = src[:idx] + START + anchor("/" + ROOT, "School Commons") + END + src[idx:]
+            src = insert_nav(src, path)
             explore = re.search(r'<footer\b.*?<strong>Explore</strong>\s*<p\b[^>]*>.*?(</p>)', src, re.S | re.I)
             if explore:
                 idx = explore.start(1)
@@ -366,6 +373,27 @@ def synchronize_links(site, placements, previous, enabled):
             src = src[:idx] + RSTART + block("School Commons activities", items("ul", placements[path])) + REND + src[idx:]
         if src != original:
             file.write_text(src, encoding="utf-8")
+
+
+    # Include legacy pages and generated directories without touching breadcrumbs,
+    # activity pages, footer content, or the separate draft preview.
+    for file in site.rglob("*.html"):
+        if file.is_symlink() or site / ROOT in file.parents:
+            continue
+        path = file.relative_to(site).as_posix()
+        if path in nav_paths:
+            continue
+        original = file.read_bytes()
+        head, close, rest = original.partition(b"</header>")
+        if not close or b"<nav" not in head:
+            continue
+        header = head.decode("utf-8")
+        if enabled:
+            updated = insert_nav(header + "</header>", path).removesuffix("</header>")
+        else:
+            updated = header.replace(START + anchor("/" + ROOT, "School Commons") + END, "")
+        if updated != header:
+            file.write_bytes(updated.encode("utf-8") + close + rest)
 
 
 def synchronize_sitemap(site, records):
