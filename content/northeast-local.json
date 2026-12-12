@@ -1126,5 +1126,485 @@
     "text": "The town’s resident guide describes secondary school choice for grades seven through twelve, including options outside Vermont. Contact Vernon’s school office about the school you’re considering, since admission, tuition and travel arrangements can depend on the destination.",
     "source_label": "Town of Vernon schools and secondary school choice",
     "source_url": "https://vernonvt.org/come-live-in-vernon/"
+  },
+  "connecticut/middletown": {
+    "heading": "Can a first-year Wesleyan student in Middletown explore more than one subject right away?",
+    "text": "Yes. Wesleyan uses General Education Expectations as a guide rather than a fixed core, so a new student can test different fields. Bring two possible interests to advising and ask how one course in each could fit the first-year schedule without closing off later choices.",
+    "source_label": "Wesleyan University open curriculum",
+    "source_url": "https://www.wesleyan.edu/academics/undergraduate-academics/open-curriculum/"
+  },
+  "connecticut/new-london": {
+    "heading": "Where can a New London family see the range of Connecticut College student projects?",
+    "text": "The All-College Symposium brings projects from Integrative Pathways and interdisciplinary centers into one program of talks, panels and posters. Use the mobile program to follow a topic across departments; that makes the event more useful than choosing sessions only by the name of a major.",
+    "source_label": "Connecticut College All-College Symposium",
+    "source_url": "https://www.conncoll.edu/connections/all-college-symposium/"
+  },
+  "connecticut/willimantic": {
+    "heading": "Can an Eastern Connecticut State student in Willimantic get support for summer research outside the sciences?",
+    "text": "Yes. Eastern’s summer fellowship covers undergraduate research and creative work across majors. Applicants need a faculty mentor and at least a 3.0 cumulative GPA. Start by asking a professor which part of an existing idea could realistically be completed or prepared for presentation during one summer.",
+    "source_label": "Eastern Connecticut State University undergraduate research",
+    "source_url": "https://www.easternct.edu/undergraduate-research/resources-to-support-your-research/otherresearchopportunities.html"
+  },
+  "massachusetts/amherst": {
+    "heading": "How does a Five College student arrange to take a class at Amherst College?",
+    "text": "Begin with the registrar at your home campus, not with a separate Amherst application. Amherst directs visiting Five College students through their own institution for interchange registration. Confirm the enrollment steps and travel time before building the rest of the week around a course in Amherst.",
+    "source_label": "Amherst College Five College registration",
+    "source_url": "https://www.amherst.edu/academiclife/registrar/fivecolleges/fc_students"
+  },
+  "massachusetts/bridgewater": {
+    "heading": "Where do Bridgewater State aviation students complete flight training?",
+    "text": "Flight training takes place at the university’s Aviation Training Center at New Bedford Regional Airport, not on the main Bridgewater campus. Students arrange their own transportation, and the university estimates about a 30-minute drive. Leave a realistic buffer between campus classes and scheduled flight work.",
+    "source_label": "Bridgewater State University flight training",
+    "source_url": "https://www.bridgew.edu/department/aviation-science/flight-training"
+  },
+  "massachusetts/buzzards-bay": {
+    "heading": "Should a prospective Facilities Engineering student in Buzzards Bay plan for a first-year Sea Term?",
+    "text": "Yes. Massachusetts Maritime Academy includes a Sea Term in the first year of the Facilities Engineering program. Before accepting a place, read the first-year guidance for your exact major and ask admissions how the Sea Term affects arrival dates, gear, medical preparation and costs.",
+    "source_label": "Massachusetts Maritime Academy first-year guidance",
+    "source_url": "https://www.maritime.edu/undergraduate-admissions/apply/first-year"
+  },
+  "massachusetts/danvers": {
+    "heading": "When must a North Shore Community College aviation student pay flight fees?",
+    "text": "A course’s full flight fee is due at registration, separate from tuition, and the account must show payment before flying. Read the row for the exact course. AVS204 treats the flight portion as optional, so a student declining it should notify the college while enrolling.",
+    "source_label": "North Shore Community College aviation fees",
+    "source_url": "https://www.northshore.edu/paying/cost/aviation-fees.html"
+  },
+  "massachusetts/fitchburg": {
+    "heading": "What capstone choices do Fitchburg State game design students have?",
+    "text": "Game design majors can complete either Game Studio or a Communication Media Internship for the capstone semester. A student deciding between them should ask how team-based studio production differs from the available workplace placements and which option best fits the portfolio they want to build.",
+    "source_label": "Fitchburg State University game design capstone",
+    "source_url": "https://www.fitchburgstate.edu/academics/academic-schools/school-arts-and-sciences/communications-media-department/game-design-bs/game-capstone"
+  },
+  "massachusetts/franklin": {
+    "heading": "Do Dean College dance applicants in Franklin audition differently for different degrees?",
+    "text": "No. Dean’s Palladino School of Dance says it uses the same audition standard across its degree plans. Prepare through the published audition portal, then keep a separate checklist for the academic requirements and application materials tied to the particular degree you intend to pursue.",
+    "source_label": "Dean College dance audition portal",
+    "source_url": "https://admission.dean.edu/portal/audition_dance"
+  },
+  "massachusetts/gardner": {
+    "heading": "Can Gardner-area residents reach Mount Wachusett Community College’s dental clinic by transit?",
+    "text": "Yes. MART Route 6 serves the Burbank stop near the public clinic at 36 Nichols Road in Fitchburg. The clinic is on the second floor and accepts community patients, including children, without requiring insurance. Call ahead to discuss scheduling and the care you need.",
+    "source_label": "Mount Wachusett Community College dental clinic",
+    "source_url": "https://mwcc.edu/academics/degree/dental-hygiene/become-a-patient/"
+  },
+  "massachusetts/greenfield": {
+    "heading": "How much of Greenfield Community College’s outdoor leadership certificate happens in the field?",
+    "text": "The college says most activities are field-based. Students prepare to lead paddling, mountain biking, climbing and winter travel, among other experiences. Compare the program’s technical standards and degree requirements with the activity you hope to pursue, then ask how often that activity appears in a typical term.",
+    "source_label": "Greenfield Community College outdoor leadership",
+    "source_url": "https://www.gcc.mass.edu/academics/programs/outdoor-leadership/"
+  },
+  "massachusetts/holyoke": {
+    "heading": "Where should a visitor go for Holyoke Community College’s culinary facilities?",
+    "text": "Go to the MGM Culinary Arts Institute at 164 Race Street in downtown Holyoke. The first floor contains the demonstration kitchen in CAI 105, bakery in CAI 108 and dining room in CAI 116. Culinary faculty and workforce-development offices are located upstairs.",
+    "source_label": "Holyoke Community College Culinary Arts Institute",
+    "source_url": "https://www.hcc.edu/about/visit-hcc/culinary-arts-institute-%28cai%29"
+  },
+  "massachusetts/medford": {
+    "heading": "Can a new Tufts student in Medford take an Experimental College course during the first semester?",
+    "text": "Yes. Tufts allows first-semester students to enroll in Experimental College offerings. Start with the page for prospective and incoming students, then compare the available seminar with major prerequisites and other first-term commitments before deciding how much room it should take in the schedule.",
+    "source_label": "Tufts Experimental College incoming-student guidance",
+    "source_url": "https://excollege.tufts.edu/students/prospective-and-incoming-students"
+  },
+  "massachusetts/milton": {
+    "heading": "Is Curry College’s general application enough to request PAL learning support?",
+    "text": "No. First-year applicants seeking the Program for Advancement of Learning must apply both to Curry and to PAL. The program also requests diagnostic materials and has limited space. Review the PAL checklist early so its records can be assembled alongside the undergraduate application.",
+    "source_label": "Curry College PAL application",
+    "source_url": "https://www.curry.edu/academics/program-for-advancement-of-learning/pal-admission/apply---pal"
+  },
+  "massachusetts/needham": {
+    "heading": "How long do Olin seniors work on a SCOPE engineering project?",
+    "text": "A multidisciplinary senior team works on one outside organization’s problem for the full academic year. Prospective students can use Olin’s annual report to review past sponsors and project settings, then ask during a Needham visit how teams are formed and matched with organizations.",
+    "source_label": "Olin College 2025 annual report",
+    "source_url": "https://www.olin.edu/sites/default/files/2025-11/Olin_AnnualReport2025_FINAL.pdf#page=59"
+  },
+  "massachusetts/north-adams": {
+    "heading": "Where can an MCLA student get hands-on gallery experience in downtown North Adams?",
+    "text": "MCLA’s Gallery 51 on Main Street involves students in exhibitions and gallery operations while presenting contemporary artists and joining local events. Check the college’s gallery information for the current exhibition, then ask which classes, internships or campus roles provide direct experience behind the scenes.",
+    "source_label": "MCLA Gallery 51",
+    "source_url": "https://omniupdate-prod.mcla.edu/mcla-in-the-community/bcrc/"
+  },
+  "massachusetts/north-dartmouth": {
+    "heading": "Which UMass Dartmouth marine science building has a controlled seawater laboratory?",
+    "text": "SMAST West in New Bedford contains the temperature-controlled seawater laboratory. UMass Dartmouth describes rooms for long-term experiments and acclimating marine organisms. A prospective researcher should ask the intended faculty adviser which lab group uses the facility and how often students travel there from North Dartmouth.",
+    "source_label": "UMass Dartmouth SMAST facilities",
+    "source_url": "https://www.umassd.edu/smast/about/facilities/"
+  },
+  "massachusetts/northampton": {
+    "heading": "Does the Conway School in Northampton use real client projects?",
+    "text": "Yes. Conway landscape-design students develop work for homeowners, nonprofit organizations and communities under faculty guidance. Review the school’s published project examples before visiting; they show the kinds of sites, environmental questions and client needs that can shape a student’s design work.",
+    "source_label": "Conway School project archive",
+    "source_url": "https://csld.edu/projects/"
+  },
+  "massachusetts/norton": {
+    "heading": "Can a summer internship satisfy Wheaton College’s Sophomore Experience?",
+    "text": "Yes. Wheaton says qualifying internships, research and sustained volunteer work may count, including projects in the summers before or after sophomore year. Confirm the proposed experience before starting it, and review Wheaton Edge funding if the placement would otherwise be difficult to afford.",
+    "source_label": "Wheaton College Sophomore Experience",
+    "source_url": "https://wheatoncollege.edu/academics/the-wheaton-curriculum/sophomore-experience/"
+  },
+  "massachusetts/roxbury-crossing": {
+    "heading": "Can a Boston community group use the Reggie Lewis Center for something other than track?",
+    "text": "Yes. Roxbury Community College lists meeting and conference space, fitness programming and a dance studio in addition to school, college and national track events. Identify the room setup your group needs, then check the center’s schedule before choosing a date or promising the space.",
+    "source_label": "Roxbury Community College Reggie Lewis Center",
+    "source_url": "https://www.rcc.mass.edu/reggie-lewis/"
+  },
+  "massachusetts/salem": {
+    "heading": "How do Salem State learning communities shape a first-year schedule?",
+    "text": "Students take at least two courses connected by one theme with a small cohort. Salem State describes enrollment as first come, first served, so review the learning-community choices early and compare each course pair with the requirements you already expect to take in the first year.",
+    "source_label": "Salem State University learning communities",
+    "source_url": "https://www.salemstate.edu/campus-life/student-services/first-year-experience/learning-communities"
+  },
+  "massachusetts/south-hadley": {
+    "heading": "What must a Mount Holyoke student arrange before applying for Lynk summer funding?",
+    "text": "First secure an eligible internship or research placement, then complete every part of the Lynk UAF application by the deadline. Mount Holyoke distinguishes domestic and international awards. Use the placement’s actual location and dates when preparing the budget rather than estimating a generic summer.",
+    "source_label": "Mount Holyoke College Lynk program",
+    "source_url": "https://www.mtholyoke.edu/academics/enhance-your-learning/career-focused-curriculum-lynk"
+  },
+  "massachusetts/waltham": {
+    "heading": "Where can a Bentley student in Waltham practice with Bloomberg terminals?",
+    "text": "Use the Trading Room in Bentley’s Hughey Center for Financial Services. It provides Bloomberg terminals, financial-analysis tools and live market feeds. Before visiting for a particular assignment or research idea, review the center’s student resources and check whether a class or reservation affects access.",
+    "source_label": "Bentley University Trading Room",
+    "source_url": "https://www.bentley.edu/centers/trading-room"
+  },
+  "massachusetts/wellesley": {
+    "heading": "How are Babson first-year student businesses financed?",
+    "text": "Babson provides the startup funding for teams in Foundations of Management and Entrepreneurship. Students develop and operate the venture, then connect its profits with a charitable project. A prospective student can ask how teams divide responsibilities and what happens when the first business idea needs to change.",
+    "source_label": "Babson College FME course description",
+    "source_url": "https://undergraduatecatalog.babson.edu/babson-college/fme1001"
+  },
+  "massachusetts/wellesley-hills": {
+    "heading": "Does MassBay’s Toyota and Lexus program cover electrified vehicles?",
+    "text": "Yes. The T-TEN curriculum includes electrified-vehicle training along with hands-on diagnosis and repair of Toyota and Lexus models. Compare the associate-degree and certificate course sheets, then follow the program’s separate T-TEN admissions steps in addition to the college’s general application.",
+    "source_label": "MassBay Toyota and Lexus program",
+    "source_url": "https://www.massbay.edu/academics/automotive/toyota-lexus"
+  },
+  "massachusetts/west-barnstable": {
+    "heading": "Where is Cape Cod Community College’s required aviation-maintenance information session?",
+    "text": "The session is held at the aviation training facility at Plymouth Municipal Airport, Gate 6, Building S2, 246 South Meadow Road. Register through admissions for an available date so you can tour the facility and ask directly about the curriculum, start dates and application sequence.",
+    "source_label": "Cape Cod Community College aviation session",
+    "source_url": "https://visit.capecod.edu/event/capecod.events.717209"
+  },
+  "massachusetts/westfield": {
+    "heading": "Which Westfield State parking permit is intended for commuting students?",
+    "text": "Commuters should choose a Commuter Lots permit. Westfield State limits commuting students to that permit type. Before the first class, compare the university parking map with the building schedule and allow time to walk from the assigned commuter area rather than planning around a closer restricted lot.",
+    "source_label": "Westfield State University parking information",
+    "source_url": "https://www.com.westfield.ma.edu/offices/department-university-police/university-parking-information"
+  },
+  "massachusetts/williamstown": {
+    "heading": "What does the listening partner do in a Williams College tutorial?",
+    "text": "Two students meet with the instructor, and the partner who is not presenting offers a critique of that week’s work. Preparation may mean testing an essay’s argument or following the logic of a problem set closely enough to ask useful questions, not simply attending the meeting.",
+    "source_label": "Williams College 2025–26 catalog",
+    "source_url": "https://catalog.williams.edu/pdf/wms_catalog_2526.pdf#page=24"
+  },
+  "maine/arundel": {
+    "heading": "What kind of boats do students build at The Landing School in Arundel?",
+    "text": "The Wooden Boatbuilding program uses wood and wood-composite craft to teach traditional construction alongside modern methods. Someone mainly interested in fiberglass or carbon fiber should compare the school’s separate composites track before choosing a shop, because the material focus changes the daily work.",
+    "source_label": "The Landing School program overview",
+    "source_url": "https://www.landingschool.edu/the-landing-school"
+  },
+  "maine/bar-harbor": {
+    "heading": "What major does a College of the Atlantic student declare in Bar Harbor?",
+    "text": "Every student earns a degree in human ecology and designs an individual route through that field. If you are arriving with two different interests, bring both to an admissions conversation and ask for examples of courses, projects and advisers that could connect them.",
+    "source_label": "College of the Atlantic academic overview",
+    "source_url": "https://www.coa.edu/about/the-basics/"
+  },
+  "maine/calais": {
+    "heading": "Does Washington County Community College connect outdoor leadership with tourism?",
+    "text": "Yes. Its 2026–27 catalog lists Adventure Recreation and Tourism within the Outdoor Leadership Certificate. The field experiences connect recreation with the economic, cultural and environmental sides of tourism. Check the current certificate requirements and ask where recent field sessions have taken place.",
+    "source_label": "Washington County Community College 2026–27 catalog",
+    "source_url": "https://wccc.me.edu/wp-content/uploads/College-Catalog-Program-Information-2026-2027-v-1.3.pdf#page=132"
+  },
+  "maine/castine": {
+    "heading": "Does every Maine Maritime Academy student in Castine have to join the regiment?",
+    "text": "No. The Regiment of Midshipmen is required for majors leading to an unlimited U.S. Coast Guard license, while other students may choose it. Check the academy’s program list for your exact major and compare daily life in the regiment with the non-regimental student experience.",
+    "source_label": "Maine Maritime Academy regimental program",
+    "source_url": "https://mainemaritime.edu/student-life/regimental-program/"
+  },
+  "maine/fairfield": {
+    "heading": "Where are culinary and electrical-lineworker facilities on KVCC’s Alfond Campus?",
+    "text": "Averill Hall contains the culinary demonstration kitchen, while Nutter Field House houses the electrical-lineworker lab and classroom. The campus catalog also places student services and the food cupboard in Averill. Check the map before a Fairfield visit because the two programs use different buildings.",
+    "source_label": "Kennebec Valley Community College catalog",
+    "source_url": "https://www.kvcc.me.edu/wp-content/uploads/2026/02/KVCC-2025-2026-CourseCatalog-v6.pdf#page=208"
+  },
+  "maine/new-gloucester": {
+    "heading": "Which Unity Environmental University site supports outdoor programs in Moose River?",
+    "text": "Unity identifies Sky Lodge as its 150-acre Moose River site for outdoor learning, activities and group events. Because it is separate from New Gloucester, review the visitor and event information before planning travel and ask which academic or community programs actually meet there.",
+    "source_label": "Unity Environmental University sustainable ventures",
+    "source_url": "https://unity.edu/sustainable-ventures/"
+  },
+  "maine/orono": {
+    "heading": "How early should an Orono teacher book a Hudson Museum class visit?",
+    "text": "Contact the museum at least two weeks before the preferred date and submit its tour request. Plan one adult for every ten students. One tour holds up to 20, though the museum can coordinate school groups as large as 60, so report the full group size.",
+    "source_label": "University of Maine Hudson Museum teacher resources",
+    "source_url": "https://umaine.edu/hudsonmuseum/teacher-resources/program-and-tours/"
+  },
+  "maine/presque-isle": {
+    "heading": "Does Northern Maine Community College combine logging and trucking training?",
+    "text": "NMCC reports that its 2025 graduates completed a combined mechanized logging operations and forest trucking program with the Professional Logging Contractors of the Northeast. Ask workforce training when the next cohort starts and which location, equipment and commercial-driving requirements apply to that specific intake.",
+    "source_label": "Northern Maine Community College workforce announcement",
+    "source_url": "https://www.nmcc.edu/press_release/new-workforce-ready-graduates-complete-nmcc-mechanized-logging-and-forest-trucking-program/"
+  },
+  "maine/rockport": {
+    "heading": "Where does Maine Media College hold its Book Artist in Residence program?",
+    "text": "Maine Media lists the residency at its Rockport campus. Before arranging travel or time away from work, use the official residency page to confirm the next session’s dates, eligibility and application requirements rather than relying on information from an earlier cohort.",
+    "source_label": "Maine Media Book Artist in Residence",
+    "source_url": "https://www.mainemedia.edu/life-at-mmwc/calls-for-entry/book-artist-residence/"
+  },
+  "maine/standish": {
+    "heading": "What should a community member know before an aqua-fitness class at Saint Joseph’s College?",
+    "text": "Classes use the six-lane, 25-yard pool in Standish’s Alfond Center, building 16 on the campus map. Participants complete a fitness waiver each year. Check the current events calendar for class times before traveling because the aquatics schedule can change between sessions.",
+    "source_label": "Saint Joseph’s College of Maine aquatics",
+    "source_url": "https://www.sjcme.edu/life-at-sjc/aquatics/"
+  },
+  "maine/waterville": {
+    "heading": "Can a Colby student live on Mayflower Hill during an off-campus January internship?",
+    "text": "A local, in-person internship approved by DavisConnects can qualify a student for January housing, with participation verified through the Registrar. Before planning a dorm-to-placement commute, have DavisConnects confirm that the exact internship meets the rule and note any separate housing deadline.",
+    "source_label": "Colby College mid-year housing process",
+    "source_url": "https://life.colby.edu/where-to-live/mid-year-housing-selection-process/"
+  },
+  "new-hampshire/berlin": {
+    "heading": "Which student supports can a Berlin-area learner use at WMCC’s Littleton center?",
+    "text": "The Littleton Academic Center lists advising, tutoring and counseling along with a small library, computer lab and science lab. A North Country commuter should contact the center before traveling to confirm which appointments can be scheduled on the same day as class.",
+    "source_label": "White Mountains Community College Littleton center",
+    "source_url": "https://www.wmcc.edu/about/our-locations/littleton/"
+  },
+  "pennsylvania/abington": {
+    "heading": "How does a Penn State Abington student start a disability-accommodation request?",
+    "text": "Start with Abington’s Student Disability Resources office, which reviews disability documentation, certifies eligibility and develops an individual accommodation plan. Use the campus Apply for Services link rather than asking an instructor to approve an adjustment on their own.",
+    "source_label": "Penn State Abington Student Disability Resources",
+    "source_url": "https://www.abington.psu.edu/academics/academic-support/disability-services"
+  },
+  "pennsylvania/annville": {
+    "heading": "What happens after an Annville student applies for accommodations at Lebanon Valley College?",
+    "text": "After the Accommodate portal application, the Center for Accessibility Resources contacts the student for a collaborative intake. Bring current documentation to that meeting; if approved, the student receives a semester letter to discuss with each professor.",
+    "source_label": "Lebanon Valley College accessibility resources for students",
+    "source_url": "https://www.lvc.edu/offices/accessibility-resources/students/"
+  },
+  "pennsylvania/aston": {
+    "heading": "Must a Neumann student renew an accommodation request each semester?",
+    "text": "Yes. Neumann asks students to file current documentation first and then communicate their needs to the Accessibility Services Director before every semester by completing a Request for Accommodations. Do not assume a prior-term arrangement activates automatically.",
+    "source_label": "Neumann University Accessibility Services Center",
+    "source_url": "https://www.neumann.edu/academics/ssc/accessibility-services-center"
+  },
+  "pennsylvania/beaver-falls": {
+    "heading": "When should a Geneva College student discuss disability accommodations?",
+    "text": "Geneva encourages students to contact the Student Success Center early in college planning. If you are visiting Beaver Falls, tell the admissions counselor or schedule an office appointment, and bring documentation of the diagnosed disability when requesting accommodations.",
+    "source_label": "Geneva College disability resources",
+    "source_url": "https://www.geneva.edu/student-life/academic-support/services/disability-resources"
+  },
+  "pennsylvania/bloomsburg": {
+    "heading": "How does a Commonwealth University student at Bloomsburg register for accommodations?",
+    "text": "Complete the initial request in the Accommodate portal and upload documentation early. University Disability Services then contacts the student for an interactive meeting. Bloomsburg’s office is in Warren Student Services Center, so choose that campus contact.",
+    "source_label": "Commonwealth University Disability Services",
+    "source_url": "https://www.commonwealthu.edu/offices-directory/disability-services"
+  },
+  "pennsylvania/blue-bell": {
+    "heading": "Where should a Montco student report an inaccessible classroom or furniture problem?",
+    "text": "Contact Montgomery County Community College Disability Services for the Blue Bell campus rather than waiting for the problem to resolve. The office handles access barriers and accommodation registration and lists weekday service hours from 9 a.m. to 5 p.m.",
+    "source_label": "Montgomery County Community College Disability Services",
+    "source_url": "https://www.mc3.edu/choosing-montco/academic-support/disability-services"
+  },
+  "pennsylvania/bradford": {
+    "heading": "What are the first steps for disability services at Pitt-Bradford?",
+    "text": "After admission, submit the Equity and Accessibility application and disability documentation, then schedule an initial review with the campus coordinator. Begin before the semester starts, especially for housing, so the office has time to evaluate the request.",
+    "source_label": "Pitt-Bradford Equity and Accessibility",
+    "source_url": "https://www.upb.pitt.edu/administrative-offices/inclusion-belonging/equity-and-accessibility"
+  },
+  "pennsylvania/bryn-athyn": {
+    "heading": "Does Bryn Athyn College require an intake meeting for accommodations?",
+    "text": "Yes. The Office of Disability Resources requires documentation and an intake appointment before developing an accommodation plan with the student. Approved students also follow the college’s procedures each semester and discuss issued accommodation letters with professors.",
+    "source_label": "Bryn Athyn College Office of Disability Resources",
+    "source_url": "https://www.brynathyn.edu/student-life/office-of-disability-resources/"
+  },
+  "pennsylvania/bryn-mawr": {
+    "heading": "Where can a Bryn Mawr student report an access barrier?",
+    "text": "Bryn Mawr’s Access Services page includes a direct Report a Barrier form for structural, instructional or attitudinal obstacles. For an individual accommodation, contact Access Services in Guild Hall so staff can begin the interactive process with the student.",
+    "source_label": "Bryn Mawr College Access Services",
+    "source_url": "https://www.brynmawr.edu/inside/offices-services/access-services"
+  },
+  "pennsylvania/butler": {
+    "heading": "How quickly does BC3 respond after a disability self-disclosure form?",
+    "text": "Butler County Community College says its access office emails within three business days with a link to schedule an intake. The meeting reviews barriers, past experience and documentation if needed, then produces an accommodation memo and support plan.",
+    "source_label": "Butler County Community College Access and Disability Resources",
+    "source_url": "https://www.bc3.edu/pioneer-life/student-success/academic-support/disability-services.html"
+  },
+  "pennsylvania/california": {
+    "heading": "Which accommodation form should a PennWest California student use?",
+    "text": "Use the California campus request link on PennWest’s Accessibility and Disability Services page. Submit supporting documentation directly to the Office for Students with Disabilities; the California contact is separate from Clarion and Edinboro campus contacts.",
+    "source_label": "PennWest Accessibility and Disability Services",
+    "source_url": "https://www.pennwest.edu/success/accessibility-disability-services.php"
+  },
+  "pennsylvania/carlisle": {
+    "heading": "How far ahead should a Dickinson student request accommodations?",
+    "text": "Dickinson says the review can take six weeks after necessary documentation arrives. For next-semester access, it recommends submitting by the end of June for fall, November for spring and April for summer rather than waiting for classes.",
+    "source_label": "Dickinson College Access and Disability Services",
+    "source_url": "https://www.dickinson.edu/homepage/71/disability_services"
+  },
+  "pennsylvania/center-valley": {
+    "heading": "Can a Penn State Lehigh Valley student use a high-school IEP by itself?",
+    "text": "No. The campus says students complete intake forms, attend an interview and provide disability-specific documentation; a high-school IEP alone is not accepted. Contact the Lehigh Valley disability coordinator before assuming earlier school supports will transfer.",
+    "source_label": "Penn State Lehigh Valley Disability Services",
+    "source_url": "https://lehighvalley.psu.edu/student-life/student-support-services/disability-services"
+  },
+  "pennsylvania/chester": {
+    "heading": "Can a Widener student request help for a temporary disability?",
+    "text": "Yes. Widener says Student Accessibility Services supports ongoing and temporary needs and reviews both documentation and requests. Start through the official request portal; academic and housing considerations are handled through the same accessibility support system.",
+    "source_label": "Widener University accessibility services",
+    "source_url": "https://www.widener.edu/academics/academic-resources-success/accessibility"
+  },
+  "pennsylvania/cheyney": {
+    "heading": "Does a Cheyney student need a new accommodation letter every semester?",
+    "text": "Yes. Cheyney instructs students to request accommodations each term, collect the resulting letter and give it to individual instructors. Housing requests should reach the Office for Student Accessibility early, ideally during summer when possible.",
+    "source_label": "Cheyney University accessibility services",
+    "source_url": "https://cheyney.edu/campus-experience/holistic-student-support/ada/"
+  },
+  "pennsylvania/collegeville": {
+    "heading": "Does Ursinus charge students for disability accommodations?",
+    "text": "No. Ursinus describes its individualized accommodations and holistic disability support as available without an additional charge. Begin with the Office of Disability and Access request process, then choose the documentation type matching the barrier being addressed.",
+    "source_label": "Ursinus College Office of Disability and Access",
+    "source_url": "https://www.ursinus.edu/offices/disability-and-access/"
+  },
+  "pennsylvania/cresson": {
+    "heading": "Can a Mount Aloysius student walk in for accessibility help?",
+    "text": "Yes, walk-ins are welcome, though the college recommends an appointment. Students requesting accommodations must provide documentation of a current disability. Early appointments are available before normal business hours, which can help around a Cresson class schedule.",
+    "source_label": "Mount Aloysius College Accessibility Services",
+    "source_url": "https://www.mtaloy.edu/student-life/health-wellness-services/accommodation-services/"
+  },
+  "pennsylvania/dallas": {
+    "heading": "What does Misericordia issue after approving disability accommodations?",
+    "text": "Eligible students receive an Accommodation Plan after submitting the request form, supporting documentation and completing the office’s interactive review. Start with the Office for Students with Disabilities rather than asking a professor to interpret medical paperwork.",
+    "source_label": "Misericordia University Disability Services",
+    "source_url": "https://www.misericordia.edu/life-at-mu/student-services/disability-services"
+  },
+  "pennsylvania/doylestown": {
+    "heading": "How long can a Delaware Valley University accommodation request take?",
+    "text": "DelVal says the individualized process can take two to three weeks after it receives the pre-intake form and adequate documentation. Academic letters must be renewed each semester, so students should not wait until an exam is near.",
+    "source_label": "Delaware Valley University Accessibility Services",
+    "source_url": "https://delval.edu/life-at-delval/health-services/accessibility-services/about-accessibility-services"
+  },
+  "pennsylvania/dubois": {
+    "heading": "Must a Penn State DuBois student register before receiving academic adjustments?",
+    "text": "Yes. Penn State DuBois says students must register with its Office for Student Disability Resources before receiving adjustments, aids or services. That office reviews documents, determines eligibility and develops the plan, while keeping disability information confidential.",
+    "source_label": "Penn State DuBois disability resources",
+    "source_url": "https://dubois.psu.edu/OSDR-Home"
+  },
+  "pennsylvania/dunmore": {
+    "heading": "When should a Penn State Scranton student request accommodations?",
+    "text": "Penn State Scranton encourages students to request accommodations early in the semester. The campus disability specialist reviews needs and documentation, coordinates reasonable supports and works from the Hawk Student Success Center rather than through individual instructors.",
+    "source_label": "Penn State Scranton Disability Services",
+    "source_url": "https://scranton.psu.edu/student-services/disability"
+  },
+  "pennsylvania/east-stroudsburg": {
+    "heading": "What extra support do new OASIS students receive at East Stroudsburg?",
+    "text": "New OASIS students are automatically enrolled in a first-semester support program with individual staff meetings, help understanding accommodations and connections to campus resources. Apply through the Accommodate portal to begin the disability-support process.",
+    "source_label": "East Stroudsburg University OASIS",
+    "source_url": "https://www.esu.edu/current-students/oasis/index.php"
+  },
+  "pennsylvania/elizabethtown": {
+    "heading": "Can Elizabethtown Disability Services help with dining or campus-job barriers?",
+    "text": "Yes. Etown says the office coordinates academic, housing, dining and campus-job accommodations. For a physical barrier that needs immediate attention, use Campus Safety; longer-term classroom or residence access concerns go to Disability Services.",
+    "source_label": "Elizabethtown College Disability Services",
+    "source_url": "https://www.etown.edu/offices/disability/"
+  },
+  "pennsylvania/elkins-park": {
+    "heading": "Must an Elkins Park health-professions student meet with accessibility staff each term?",
+    "text": "Yes. The campus says students meet with the Office for Academic Success coordinator before every enrolled term, though previously approved accommodations do not require new documentation each time unless the student asks for a different adjustment.",
+    "source_label": "Elkins Park campus ADA accommodations",
+    "source_url": "https://www.salus.edu/life/student-services/oas/adaadaaa-accommodations.html"
+  },
+  "pennsylvania/exton": {
+    "heading": "When do UTI Exton classroom accommodations take effect?",
+    "text": "They take effect only after approval and after the student gives the accommodation plan to each instructor; they are not retroactive. Start with Exton Student Services, submit the request and documentation, and meet to review the plan.",
+    "source_label": "Universal Technical Institute Disability Services",
+    "source_url": "https://www.uti.edu/support-services/disability-services"
+  },
+  "pennsylvania/gettysburg": {
+    "heading": "Does Gettysburg College use one process for academic, dining and housing accommodations?",
+    "text": "The Center for Student Success evaluates requests across all three areas after meeting with the student and reviewing required documentation. Early disclosure matters because the college uses that review to develop arrangements before the semester begins.",
+    "source_label": "Gettysburg College accessibility support",
+    "source_url": "https://www.gettysburg.edu/experience/support/center-student-success/accessibility"
+  },
+  "pennsylvania/glenside": {
+    "heading": "Where should an Arcadia student begin a disability-support request?",
+    "text": "Begin with Arcadia’s Disability Support Services office, the campus resource responsible for accommodation requests and documentation. Use the official office page and request process rather than relying on a private conversation with a professor to establish support.",
+    "source_label": "Arcadia University Disability Support Services",
+    "source_url": "https://www.arcadia.edu/academics/resources/disability-support-services/"
+  },
+  "pennsylvania/greensburg": {
+    "heading": "Can Pitt-Greensburg use a high-school IEP as accommodation documentation?",
+    "text": "Possibly, if the IEP includes test results and supports the requested accommodation. Otherwise the Learning Resources Center asks for additional documentation. Contact the disability coordinator early, especially before summer office availability becomes limited.",
+    "source_label": "Pitt-Greensburg Disability Resources",
+    "source_url": "https://www.greensburg.pitt.edu/academics/resources/disability-resources"
+  },
+  "pennsylvania/greenville": {
+    "heading": "What is Thiel College’s fall housing-accommodation paperwork deadline?",
+    "text": "Thiel lists June 15 for full consideration of first-year and returning-student fall housing requests, and the same date for emotional-support-animal paperwork. Start with the Accessibility Resource Center’s self-disclosure form and keep that deadline separate from academic requests.",
+    "source_label": "Thiel College Accessibility Resource Center",
+    "source_url": "https://www.thiel.edu/campus_life/campus-resources/accessibility-services"
+  },
+  "pennsylvania/grove-city": {
+    "heading": "Where does a Grove City College student submit a disability request?",
+    "text": "Use the Office of Disability Services, the college’s designated place to disclose a disability, submit documentation and request accommodations. The office is in the Academic Resource Center on the lower level of Henry Buhl Library.",
+    "source_label": "Grove City College Disability Services",
+    "source_url": "https://www.gcc.edu/Home/Experience-the-Grove/Campus-Life/Disability-Services"
+  },
+  "pennsylvania/gwynedd-valley": {
+    "heading": "Where can a Gwynedd Mercy student find the accommodation application?",
+    "text": "The Office of Accessibility Services page links to Student Accessibility Services, where the application and documentation process are collected. Use that student section rather than the separate faculty resources, which focus on implementation and universal design.",
+    "source_label": "Gwynedd Mercy University Accessibility Services",
+    "source_url": "https://www.gmercyu.edu/student-life/campus-resources/accessibility-services/"
+  },
+  "pennsylvania/haverford": {
+    "heading": "Can a Haverford student convert a document into an accessible format?",
+    "text": "Yes. Access and Disability Services provides a self-service file converter for anyone with a Haverford account, with the result delivered by email. The same page also has a form for reporting physical, electronic or programmatic barriers.",
+    "source_label": "Haverford College Access and Disability Services",
+    "source_url": "https://www.haverford.edu/access-and-disability-services"
+  },
+  "pennsylvania/hazleton": {
+    "heading": "Who should complete Penn State Hazleton’s disability registration forms?",
+    "text": "The student should complete the steps and forms, not a parent or other concerned person. Hazleton’s Student Disability Resources office asks students to self-disclose and use the process as part of building college-level self-advocacy.",
+    "source_label": "Penn State Hazleton Student Disability Resources",
+    "source_url": "https://hazleton.psu.edu/student-success-center/student-disability-resources"
+  },
+  "pennsylvania/hermitage": {
+    "heading": "Where can a Laurel Technical Institute student verify current Hermitage policies?",
+    "text": "Use Laurel’s consumer-information page and open the Hermitage-specific catalog rather than a catalog for Uniontown or another location. The page also links the July 2026 comprehensive consumer guide and offers paper copies by email.",
+    "source_label": "Laurel Institutes consumer information",
+    "source_url": "https://laurel.edu/about-us/consumer-information"
+  },
+  "pennsylvania/huntingdon": {
+    "heading": "Can a Juniata student request accessibility help without already choosing an accommodation?",
+    "text": "Yes. Juniata invites students to connect with Student Accessibility Services to identify as disabled or neurodivergent, learn what support is available, or make a request. The office’s portal is the practical first step for any of those paths.",
+    "source_label": "Juniata College Student Accessibility Services",
+    "source_url": "https://www.juniata.edu/student-accessibility-services/"
+  },
+  "pennsylvania/immaculata": {
+    "heading": "Where should an Immaculata student begin a disability-support conversation?",
+    "text": "Start with Disability Services within Learning Support Services, the office responsible for accommodation coordination and documentation guidance. Use the university’s current support page rather than assuming earlier school arrangements carry forward unchanged into college.",
+    "source_label": "Immaculata University Disability Services",
+    "source_url": "https://www.immaculata.edu/academics/advising-support/learning-support-services/disability-services/"
+  },
+  "pennsylvania/indiana": {
+    "heading": "How long can IUP take to process a new accommodation registration?",
+    "text": "IUP says to allow up to two weeks, with timing affected by documentation complexity and request volume. Register before the semester when possible so Disability Access and Advising can review the request before classes begin.",
+    "source_label": "IUP Disability Access and Advising",
+    "source_url": "https://www.iup.edu/disabilitysupport/"
+  },
+  "pennsylvania/jenkintown": {
+    "heading": "Must Manor College students renew academic accommodations every term?",
+    "text": "Yes. Manor says accommodations last one semester and students reapply each term. Submit the signed request and supporting documentation two to three weeks before the semester, then use the renewal form for later terms.",
+    "source_label": "Manor College accommodations",
+    "source_url": "https://manor.edu/academics/academic-resources-support/accommodations/"
+  },
+  "pennsylvania/johnstown": {
+    "heading": "Where does a Pitt-Johnstown student register for disability accommodations?",
+    "text": "Schedule an appointment with Disability Services in G-4 Student Union, bring current documentation and discuss the requested academic, environmental or housing support. Students are expected to return for reviews and report any problem with an arrangement.",
+    "source_label": "Pitt-Johnstown Disability Services",
+    "source_url": "https://www.johnstown.pitt.edu/student-life/living/health-and-counseling-services/disability-services"
+  },
+  "pennsylvania/king-of-prussia": {
+    "heading": "How early must an American College student request disability testing accommodations?",
+    "text": "The American College of Financial Services says to submit its accommodation form with medical documentation at least one month before the desired testing appointment. That deadline differs from the two-week window listed for English-language extra-time requests.",
+    "source_label": "American College of Financial Services student FAQs",
+    "source_url": "https://www.theamericancollege.edu/learn/faqs"
   }
 }

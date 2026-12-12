@@ -1,5 +1,15 @@
 # Nationwide release checkpoint · 2026-12-11
 
+## Verified 4,140-guide checkpoint and exact-ID research tools
+
+Commit `1c80f8e` passed the nationwide build and mobile School Commons workflow. Its artifact reconciled 4,140 individually sourced guides: all 50 states, 1,631 cities, 1,322 K–12 schools and 1,137 colleges. It records 63 evidence-backed historical or administrative exceptions separately and leaves 158,426 in-scope records for individual research. [Coverage and remaining IDs](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48907113247/artifacts/16586789255) · [Mobile and draft-visibility verification](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48907113245)
+
+The complete staged crawl inspected 321,448 pages. All were reachable from the homepage; all 25,611 statically indexable pages were in the sitemap and had an early explanatory paragraph. There were no error- or warning-level findings. The only remaining static finding was 266 review-only repeated normalized openings on K–12 city directories. [Packaged crawl report](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48907113247/artifacts/16587825726)
+
+This checkpoint adds 200 individually sourced answers from official sources: 80 cities in New England and Pennsylvania, 40 Philadelphia schools and 80 colleges in North Carolina and Ohio. The expected next reconciliation is 1,711 city, 1,362 school and 1,217 college guides, plus 50 states, leaving 158,226 records. A proposed group that repeated one district award across multiple schools was rejected rather than counted as complete.
+
+The renderer now leads each generated K–12 city directory with its authored local question, answer and source while retaining the directory explanation below it. A 1,372-city fixture preserved the three legacy pages' H1 and local copy, kept one main landmark and placed every authored source inside main. The research queue also retains exact state school and district IDs from the NCES CCD. These are research leads and receive zero editorial credit. The included NYC selector requires exact DBN-to-BEDS-to-NCES joins, passed five ambiguity and conflict tests and selected 393 still-uncovered high schools in the December 11 source snapshot. Each proposed guide still requires a current official school-specific source.
+
 ## Individually sourced coverage and search review
 
 The build of `ef6c718` reconciled 3,053 original guides: 50 states, 1,220 cities, 976 K–12 schools and 807 colleges. It recorded 48 historical exceptions separately and left 159,528 records in the writing queue. The mobile check passed with the six approved activities and the Pratt still-life placement. [Coverage by state and remaining IDs](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48888679207/artifacts/16575018758) · [Mobile and draft-visibility verification](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48888679237)

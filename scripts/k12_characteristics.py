@@ -66,6 +66,13 @@ def public_details(record):
         "grade_high": public_grade(record["GSHI"].strip()),
         "charter": record.get("CHARTER_TEXT", "").strip().casefold() == "yes",
     }
+    # These are state-assigned identifiers as reported by CCD. Preserve
+    # punctuation, internal spaces and leading zeroes for exact source joins.
+    for column, field in (("ST_SCHID", "state_school_id"), ("ST_LEAID", "state_district_id")):
+        value = (record.get(column) or "").strip()
+        if value.casefold() not in {"", "m", "n", "n/a", "s", "†", "‡", "–", "-1", "-2", "-3",
+                                    "missing", "not applicable", "not reported", "suppressed"}:
+            details[field] = value
     website = record.get("WEBSITE", "").strip()
     if website.lower().startswith("www."):
         website = "https://" + website
@@ -100,7 +107,8 @@ def private_details(record):
 def enrich(schools):
     """Leave location rows intact if a supplementary source isn't available."""
     for sector, year, identifier, required, decode in [
-        ("Public", "202425", "NCESSCH", {"GSLO", "GSHI", "LEA_NAME"}, public_details),
+        ("Public", "202425", "NCESSCH",
+         {"GSLO", "GSHI", "LEA_NAME", "ST_SCHID", "ST_LEAID"}, public_details),
         ("Private", "202324", "PPIN", {"LOGR2024", "HIGR2024", "NUMSTUDS"}, private_details),
     ]:
         candidates = {}

@@ -293,6 +293,8 @@ def collect(root, site, cities, schools, colleges, checked, output):
                 'route':route+'#school-'+ident,'district':row.get('district') or None,
                 'source_vintage':row.get('year') or None,'directory_source_url':directory_source,
                 'school_website_candidate':site_url,
+                **{field:row[field] for field in ('state_school_id','state_district_id')
+                   if row['sector']=='Public' and row.get(field)},
             },[citation(note,'content/school-local.json')] if note else [],review)
             sectors[row['sector']][status]+=1
         for ident,row in sorted(college_by_id.items(),key=lambda item:(item[1]['stateCode'],item[0])):

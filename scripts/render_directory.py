@@ -235,7 +235,7 @@ class Directory:
         result = template[template.index(start):template.index(end, template.index(start)) + len(end)]
         return re.sub(r'(href|src)="\.\./', r'\1="/', result)
 
-    def write(self, route, title, answer, parts, crumbs, indexed=True, preserve=True):
+    def write(self, route, title, answer, parts, crumbs, indexed=True, preserve=True, lead_note=None):
         relative = route.strip('/') + '/index.html'
         path = self.output / relative
         original = self.root / relative
@@ -247,18 +247,26 @@ class Directory:
             # Replace the import-ready dummy school search when real records exist.
             if 'class="school-results"' in body:
                 content = re.sub(r'<aside class="k12-search-card" data-school-directory=""[^>]*>.*?</aside>', '', content, flags=re.S)
-            content = append_to_main(content, body)
+            content = append_to_main(content, local_note(lead_note) + body)
             indexed = not re.search(r'<meta\b[^>]*noindex[^>]*>', content, re.I)
         else:
             meta = 'index,follow' if indexed else 'noindex,follow'
             trail = ' › '.join(link(url, label) for url, label in crumbs)
             elements = [{'@type': 'ListItem', 'position': i, 'name': label, 'item': BASE + url}
                         for i, (url, label) in enumerate([*crumbs, (route, title)], 1)]
+            if lead_note:
+                introduction = ('<h2>' + escape(lead_note['heading']) + '</h2><p class="lede">'
+                                + escape(lead_note['text']) + '</p><p>'
+                                + link(lead_note['source_url'], lead_note['source_label']) + '</p>')
+                body = section('About the school listings', '<p>' + escape(answer) + '</p>') + body
+                answer = lead_note['text']
+            else:
+                introduction = '<p class="lede">' + escape(answer) + '</p>'
             schema = {'@context':'https://schema.org','@graph':[
                 {'@type':'CollectionPage','name':title,'description':answer,'url':canonical},
                 {'@type':'BreadcrumbList','itemListElement':elements}]}
             schema_json = json.dumps(schema, ensure_ascii=False).replace('<', r'\u003c')
-            e_title, e_answer = escape(page_title), escape(answer)
+            e_title = escape(page_title)
             description = escape(shorten(answer, width=200, placeholder="…"))
             content = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -266,7 +274,7 @@ class Directory:
 <meta name="robots" content="{meta}"><meta property="og:title" content="{e_title}"><meta property="og:description" content="{description}">
 <meta property="og:url" content="{canonical}"><meta property="og:type" content="website"><link rel="stylesheet" href="/assets/styles.css">
 <script type="application/ld+json">{schema_json}</script></head><body>{self.header}<main><section class="hero"><div class="wrap">
-<nav aria-label="Breadcrumb">{trail}</nav><h1>{escape(title)}</h1><p class="lede">{e_answer}</p></div></section>{body}</main>{self.footer}</html>'''
+<nav aria-label="Breadcrumb">{trail}</nav><h1>{escape(title)}</h1>{introduction}</div></section>{body}</main>{self.footer}</html>'''
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding='utf-8')
         (self.sitemap if indexed else self.excluded).add(canonical)
@@ -408,10 +416,11 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
         school_answer = f'The K–12 directory records for {label} have operating-status updates. Read each update before making enrollment plans.'
     else:
         school_answer = school_opening(city, current_schools, nearby_schools)
-    answers = [editorial, *editorial.get('additional_answers', [])] if editorial else []
+    additional_answers = editorial.get('additional_answers', []) if editorial else []
     writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
-                 [*(local_note(answer) for answer in answers), school_list(schools, school_context),
-                  nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial))
+                 [*(local_note(answer) for answer in additional_answers), school_list(schools, school_context),
+                  nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial),
+                 lead_note=editorial)
     ipeds_url = 'https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?gotoReportId=7&year=2024'
     ipeds_source = link(ipeds_url, 'NCES IPEDS 2024–25 directory information (HD2024)')
     if current_colleges:

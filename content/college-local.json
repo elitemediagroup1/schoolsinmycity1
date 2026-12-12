@@ -4271,6 +4271,12 @@
     "source_label": "College of The Albemarle Aviation Systems Technology",
     "source_url": "https://www.albemarle.edu/programs-classes/credit/programs-of-study/aviation-systems-technology/"
   },
+  "197850": {
+    "heading": "How does a South Piedmont student start an accessibility-services request?",
+    "text": "Complete the online Accessibility Services intake application with your South Piedmont credentials, then work with the college on documentation and an individualized plan. Do not assume a high-school accommodation automatically carries into a college course.",
+    "source_label": "South Piedmont Community College accessibility services",
+    "source_url": "https://spcc.edu/student-life-resources/wellness-personal-support/accessibility-services/"
+  },
   "197869": {
     "heading": "Could an App State student live in Boone without driving to class?",
     "source_label": "App State University Parking and Transportation",
@@ -4283,11 +4289,35 @@
     "source_label": "A-B Tech Brewing, Distillation, and Fermentation associate degree",
     "source_url": "https://abtech.edu/program/brewing-distillation-and-fermentation-aas"
   },
+  "197911": {
+    "heading": "Who should a Barton College student contact about academic or housing accommodations?",
+    "text": "Contact Barton’s Coordinator of Access and Accommodations to schedule an appointment and provide the requested documentation. The same office handles both academic and housing requests, so identify which setting creates the barrier when you make contact.",
+    "source_label": "Barton College access and accommodations",
+    "source_url": "https://www.barton.edu/campus-life/health-wellness/access-accommodations/"
+  },
   "197966": {
     "heading": "What kind of boat does Beaufort County’s new Bayliss partnership give students as a model?",
     "text": "Bayliss Boatworks brought a completed 21-foot center-console boat to the Boat Manufacture and Service program. The college says it is a replica of the vessel students will build. Prospective builders can ask the department which stages of that project their incoming class will handle.",
     "source_label": "Beaufort County Community College Bayliss Boatworks partnership",
     "source_url": "https://www.beaufortccc.edu/bayliss-boatworks-visits-bccc-to-launch-new-boat-manufacturing-partnership/"
+  },
+  "197984": {
+    "heading": "What happens after a Belmont Abbey student submits an accommodation request?",
+    "text": "After the request form and disability documentation are submitted, Belmont Abbey schedules a meeting with the Director of Accessibility Services. Use that conversation to explain the current classroom barrier and confirm how approved adjustments reach instructors.",
+    "source_label": "Belmont Abbey College academic resources",
+    "source_url": "https://belmontabbeycollege.edu/academics/academic-assistance/"
+  },
+  "197993": {
+    "heading": "Does a Bennett College student have to identify themselves to receive accommodations?",
+    "text": "Yes. Bennett says students must voluntarily identify themselves to the Office of Accessibility Services and submit an application with current, appropriate documentation. Start with that office rather than asking an instructor to decide the accommodation informally.",
+    "source_label": "Bennett College Office of Accessibility Services",
+    "source_url": "https://www.bennett.edu/student-affairs/offices-resources/disability-services/"
+  },
+  "198011": {
+    "heading": "How are accommodations planned at Bladen Community College?",
+    "text": "Bladen’s Disability Services works individually with a qualified student to build an accommodation plan and coordinates with faculty and staff to put approved adjustments in place. Bring documentation that explains the disability’s current educational impact.",
+    "source_label": "Bladen Community College Disability Services",
+    "source_url": "https://bladencc.edu/support/campus-services/disability-services/"
   },
   "198039": {
     "heading": "Where can I buy plants grown through Blue Ridge Community College’s horticulture program?",
@@ -4300,6 +4330,18 @@
     "text": "Brevard’s catalog includes the immersion semester in its Wilderness Leadership minor. First come the required outdoor skills and education courses, including climbing and a choice of whitewater canoeing or kayaking. The immersion block then combines expedition planning, group leadership and a wilderness expedition.",
     "source_label": "Brevard College catalog, Wilderness Leadership minor",
     "source_url": "https://my.brevard.edu/ICS/icsfs/2025_Catalog_v1.pdf?target=304e6b4d-7d18-4af1-a308-b3cce67ca889#page=129"
+  },
+  "198084": {
+    "heading": "When should a Brunswick Community College student request accommodations?",
+    "text": "Brunswick encourages students to connect with the Office of Disability Services as soon as they are accepted so arrangements can be ready for the first day. Submit the accommodation request form and current supporting documentation through OneStop.",
+    "source_label": "Brunswick Community College accessibility services",
+    "source_url": "https://brunswickcc.edu/resource/accessibility-at-bcc/"
+  },
+  "198109": {
+    "heading": "How often does Cabarrus College require disability paperwork to be updated?",
+    "text": "Cabarrus College says its Documentation of Disability section should be completed once per academic year, with a medical provider updating it every three years for college students. Confirm the current form before asking for an accommodation.",
+    "source_label": "Cabarrus College disability services",
+    "source_url": "https://cabarruscollege.edu/current-students/student-life/disability-services"
   },
   "198118": {
     "heading": "Where do Caldwell’s Hudson truck-driver training classes and orientation meet?",
@@ -4348,6 +4390,24 @@
     "text": "The Culinary Arts AAS takes about two years, while the Culinary Skills certificate is listed at less than a year. Central Piedmont also offers short culinary, hospitality or pastry training lasting 16 weeks or less. The pathways table identifies prerequisites and format for each option.",
     "source_label": "Central Piedmont Community College Culinary Arts pathways",
     "source_url": "https://www.cpcc.edu/academics/browse-programs/culinary-arts"
+  },
+  "198303": {
+    "heading": "What is Chowan University’s TALON option for a student with a documented disability?",
+    "text": "TALON is an additional support program students can apply to after Chowan admission by contacting Accessibility Services. The university says applicants should provide disability documentation before the TALON interview, so gather records before requesting that meeting.",
+    "source_label": "Chowan University TALON program",
+    "source_url": "https://www.chowan.edu/talon/"
+  },
+  "198321": {
+    "heading": "What should a Cleveland Community College student submit for accommodations?",
+    "text": "Complete Cleveland Community College’s Student Accommodations Form and return it with documentation describing the disability’s functional impact. The accessibility office uses that information to determine academic or physical adjustments, not simply the diagnosis alone.",
+    "source_label": "Cleveland Community College accessibility services",
+    "source_url": "https://clevelandcc.edu/academic-physical-accommodations/"
+  },
+  "198330": {
+    "heading": "Can a health-care provider complete Coastal Carolina Community College’s disability form?",
+    "text": "Yes. Coastal Carolina says its ADA Disability Verification Form may be completed electronically or by hand by a medical provider. Start with the Request for Accommodation Form, then confirm with Disability Support Services which supporting records are needed.",
+    "source_label": "Coastal Carolina Community College disability support",
+    "source_url": "https://coastalcarolina.edu/services-and-support/disability-services/"
   },
   "198367": {
     "heading": "Which Craven campus offers both short courses and a degree in aircraft maintenance?",
@@ -4403,11 +4463,29 @@
     "source_label": "Elon University guide to the five Elon Experiences",
     "source_url": "https://www.elon.edu/u/academics/access-and-success/firstgen/the-5-elon-experiences/"
   },
+  "198534": {
+    "heading": "Do Fayetteville Tech online students use the same disability-support process?",
+    "text": "Yes. Fayetteville Tech says support is available to registered day, evening and online students. Students must request accommodations, provide documentation, sign the service contract and submit a semester request so notices can be sent to instructors.",
+    "source_label": "Fayetteville Technical Community College disability support",
+    "source_url": "https://faytechcc.edu/campus-life/disability-support-services/"
+  },
+  "198543": {
+    "heading": "Will a high-school IEP by itself qualify a Fayetteville State student for accommodations?",
+    "text": "No. Fayetteville State says an IEP or 504 plan alone is not sufficient for a full eligibility decision. Review the university’s documentation guidelines and submit records that explain the condition’s present functional impact.",
+    "source_label": "Fayetteville State University Accessibility Services",
+    "source_url": "https://www.uncfsu.edu/faculty-and-staff/divisions-departments-and-offices/division-of-student-affairs/center-for-counseling-and-accessibility-services/accessibility-services"
+  },
   "198552": {
     "heading": "Can I take Forsyth Tech’s race-car chassis certificate part time?",
     "text": "Yes. Forsyth Tech lists one to two semesters of part-time study, with classes during the day. The Chassis Fabrication certificate covers welding, materials, reading blueprints and chassis design. Check daytime sections against your work schedule before enrolling.",
     "source_label": "Forsyth Tech Race Car Technology chassis fabrication",
     "source_url": "https://www.forsythtech.edu/program_tracks/race-car-technology-chassis-fabrication/"
+  },
+  "198561": {
+    "heading": "How early should Gardner-Webb students send disability documentation?",
+    "text": "Gardner-Webb asks students to place current documentation on file with the Noel Center at least three weeks before services are needed. Begin with the center’s new-student application, then work with an accessibility adviser on reasonable accommodations.",
+    "source_label": "Gardner-Webb Noel Center services",
+    "source_url": "https://gardner-webb.edu/resources/student-success/noel-center/services/"
   },
   "198570": {
     "heading": "Where can a small textile company ask Gaston College to test or prototype a sample?",
@@ -4415,11 +4493,29 @@
     "source_label": "Gaston College Textile Technology Center",
     "source_url": "https://www.gaston.edu/textile-technology-center/"
   },
+  "198598": {
+    "heading": "Which Greensboro College office handles classroom, housing and dining accommodations?",
+    "text": "The Office of Academic AccessAbility coordinates academic, residential and dining-service accommodations. Submit its student request form with supporting documentation, and specify which campus setting creates the access problem so the office can evaluate the right adjustment.",
+    "source_label": "Greensboro College accommodation request",
+    "source_url": "https://www.greensboro.edu/academics/student-success/academic-support/accommodation-request-form/"
+  },
+  "198613": {
+    "heading": "How does a Guilford College student build an academic accommodation plan?",
+    "text": "Submit the Accessibility Resource Center registration agreement with current disability documentation, then meet with the center to discuss individual needs. Guilford uses that meeting and documentation to develop reasonable, appropriate academic adjustments.",
+    "source_label": "Guilford College disability accommodation policy",
+    "source_url": "https://catalog.guilford.edu/student-handbook/college-policies-procedures/disability-accommodation-policy/"
+  },
   "198622": {
     "heading": "Which Greensboro campus should I look up for aircraft structures or avionics training?",
     "text": "Guilford Technical Community College lists both on its Aviation Campus, alongside aerospace machining, non-destructive testing and the career pilot program. Its campus directory distinguishes the buildings by number. Aviation I is the T.H. Davis Aviation Center at 260 North Regional Road, so check the building on your schedule before setting out.",
     "source_label": "Guilford Technical Community College Aviation Campus",
     "source_url": "https://www.gtcc.edu/about/campuses/aviation.php"
+  },
+  "198640": {
+    "heading": "Who decides disability accommodations at Halifax Community College?",
+    "text": "Halifax says accommodations are determined by the documentation presented to the Disability Counselor and a consultation with the student. Bring current records to the Counseling and Career Center and explain the barrier you are encountering.",
+    "source_label": "Halifax Community College counseling services",
+    "source_url": "https://halifaxcc.edu/services-support/counseling-services/"
   },
   "198668": {
     "heading": "Who is the Pottery Open Studio at Haywood Community College for?",
@@ -4427,11 +4523,35 @@
     "source_label": "Haywood Community College Pottery Open Studio",
     "source_url": "https://www.haywood.edu/continuing-education/creative-arts/classes/clay/pottery-open-studio.php"
   },
+  "198695": {
+    "heading": "How does a High Point University student request academic accommodations?",
+    "text": "Register formally with the Office of Accessibility Resources and Services, submit documentation and meet with an accessibility specialist. OARS reviews both the records and the student’s account of current barriers before approving particular accommodations.",
+    "source_label": "High Point University academic accommodations",
+    "source_url": "https://www.highpoint.edu/oars/academic-accommodations/"
+  },
   "198710": {
     "heading": "Does Isothermal Community College offer a certificate for podcasting and streaming?",
     "text": "Yes. Isothermal lists a Podcast Streaming Certificate through Audio and Video Production Technology. Its broader curriculum covers script writing, production planning, editing and using audio equipment. Compare the podcast certificate’s requirements with the basic audio certificate if you want to focus your time on a first podcast.",
     "source_label": "Isothermal Community College Audio and Video Production Technology",
     "source_url": "https://isothermal.edu/academics/audio-video-production-technology/index.html"
+  },
+  "198729": {
+    "heading": "How are disability accommodations decided at James Sprunt Community College?",
+    "text": "James Sprunt’s accessibility counselor reviews the student’s documentation and discusses the request with the student before accommodations are set. Students using testing adjustments should also coordinate with Disability Services and notify the instructor.",
+    "source_label": "James Sprunt counseling and accessibility services",
+    "source_url": "https://jamessprunt.edu/academics/counseling-career-and-accessibility-services/"
+  },
+  "198756": {
+    "heading": "What are the first steps for accommodations at Johnson C. Smith University?",
+    "text": "Submit appropriate medical or psychological documentation to the Office of Disability Services and meet with the office for an interactive discussion of your needs. JCSU uses that process for academic, housing and university-service access.",
+    "source_label": "Johnson C. Smith University student accommodations",
+    "source_url": "https://www.jcsu.edu/life-jcsu/jcsu-disability-services/student-accommodations"
+  },
+  "198774": {
+    "heading": "Does a Johnston Community College student renew accommodations each semester?",
+    "text": "Yes. After registering with Accessibility Services and supplying current verification, Johnston students are responsible for requesting their approved accommodations each semester and staying in contact with the coordinator if their needs change.",
+    "source_label": "Johnston Community College student development services",
+    "source_url": "https://courseleaf.johnstoncc.edu/student-life-activities/student-development-services/"
   },
   "198808": {
     "heading": "Can a Lees-McRae student spend a summer learning wildlife rehabilitation for credit?",
@@ -4444,6 +4564,24 @@
     "text": "Aviation Management Technology is the applied associate route focused on the business and operations side. It introduces general, corporate, commercial and government aviation and prepares students for areas such as flight dispatch, airport management and fixed-base operations. Look for the management AAS when comparing the college’s aviation pathways.",
     "source_label": "Lenoir Community College Aviation Management Technology",
     "source_url": "https://www.lenoircc.edu/ace/aceaviationmanagement/"
+  },
+  "198835": {
+    "heading": "Where does a Lenoir-Rhyne student take disability documentation?",
+    "text": "Send the documentation to Accessibility Services in the Cornerstone Student Support and Wellness Center. It should come from a qualified professional and explain the diagnosis, current functional limits and how those limits affect the student educationally.",
+    "source_label": "Lenoir-Rhyne University accessibility services",
+    "source_url": "https://www.lr.edu/student-experience/health-and-wellness/accessibility-services"
+  },
+  "198862": {
+    "heading": "Can a Livingstone College student email disability documentation?",
+    "text": "No. Livingstone’s catalog says the Office of Disability Services does not receive this confidential documentation by email. Students may hand-deliver it to the Price Building office or send it through the postal service.",
+    "source_label": "Livingstone College 2024–26 catalog",
+    "source_url": "https://dev.livingstone.edu/_files/lc-catalog-2024-2026-final-v.1.pdf"
+  },
+  "198871": {
+    "heading": "How far ahead should a Louisburg College student request accommodations?",
+    "text": "Louisburg accepts requests throughout the year but asks for the form and documentation at least 14 calendar days before services are needed. Meet with Accessibility Services afterward to review eligibility and approved adjustments.",
+    "source_label": "Louisburg College accessibility qualification process",
+    "source_url": "https://www.louisburg.edu/academics/accessibility-services/how-to-qualify.php"
   },
   "198899": {
     "heading": "Do I need an appointment to research in Mars Hill’s Southern Appalachian Archives?",
@@ -4463,11 +4601,53 @@
     "source_label": "Mayland Community College Bare Dark Sky Observatory",
     "source_url": "https://www.mayland.edu/foundation/foundation-events/earth-to-sky-observatory/"
   },
+  "198923": {
+    "heading": "How early should a McDowell Tech student request an accommodation?",
+    "text": "McDowell Tech’s resource manual asks students to request modifications or accommodations through the Accessibility Services Coordinator 30 working days before an event or activity. Eligibility also requires documentation that verifies the disability and functional limitation.",
+    "source_label": "McDowell Technical Community College student resource manual",
+    "source_url": "https://mcdowelltech.edu/pdf/StudentResourceManual-2024-2025.pdf"
+  },
+  "198950": {
+    "heading": "Who is responsible for starting the accommodation process at Meredith College?",
+    "text": "The student must disclose the disability, contact Disability Services and provide current, comprehensive documentation. Meredith then evaluates eligibility using the records, the student’s self-report and federal guidelines, with accommodations decided individually.",
+    "source_label": "Meredith College graduate catalog disability policy",
+    "source_url": "https://gradcatalog.meredith.edu/sites/default/files/pdf/academic_page/students-with-disabilities.pdf"
+  },
+  "198969": {
+    "heading": "Can Methodist University arrange short-term accommodations after surgery or injury?",
+    "text": "Yes. Complete the Student Information Form, provide a dated professional letter stating the diagnosis, limitations and recovery period, and schedule an intake meeting. Methodist sets an end date for temporary accommodations during that meeting.",
+    "source_label": "Methodist University temporary accommodations",
+    "source_url": "https://www.methodist.edu/academics/one-stop/accessibility/temporary-accommodations/"
+  },
+  "198978": {
+    "heading": "What academic support can Miller-Motte Wilmington students use?",
+    "text": "Miller-Motte lists academic advising, tutoring, library access and career services among its student supports. Ask the Wilmington campus how tutoring is scheduled and which services are available in person versus online for your program.",
+    "source_label": "Miller-Motte College student support services",
+    "source_url": "https://www.miller-motte.edu/support-services/"
+  },
+  "199032": {
+    "heading": "How current must disability documentation be at Montreat College?",
+    "text": "Montreat’s on-campus process asks for documentation no older than three years, with clear recommendations from a professional provider. Students also complete the disclosure and accommodation request form, while returning students renew through a separate request.",
+    "source_label": "Montreat College disability services",
+    "source_url": "https://www.montreat.edu/thrive/disability-services/"
+  },
   "199069": {
     "heading": "Does Mount Olive’s precision agriculture minor go beyond learning how to use farm software?",
     "text": "Yes. Students assess how a precision agriculture platform fits an operation, including its economic and environmental effects. The program asks them to demonstrate the system and train others to use it. That focus is relevant to students interested in advising growers as well as using field data themselves.",
     "source_label": "University of Mount Olive Precision Agriculture",
     "source_url": "https://umo.edu/precision-agriculture/"
+  },
+  "199087": {
+    "heading": "What happens when a Nash Community College student asks for accommodations?",
+    "text": "The ADA Coordinator meets with the student to assess needs, review current documentation and decide reasonable accommodations. Bring records from a licensed professional and a current schedule when arranging the accessibility-services appointment.",
+    "source_label": "Nash Community College accessibility services",
+    "source_url": "https://www.nashcc.edu/campus-life/student-resources/accessibility-services/"
+  },
+  "199102": {
+    "heading": "Where does an NC A&T student upload accommodation documentation?",
+    "text": "Upload documentation through the AIM portal as part of the Office of Accessibility Resources application. NC A&T says requests may take up to two weeks to review, so submit before the accommodation is urgently needed.",
+    "source_label": "North Carolina A&T documentation guidelines",
+    "source_url": "https://www.ncat.edu/provost/academic-affairs/accessibility-resources/documentation.php"
   },
   "199111": {
     "heading": "Where can a UNC Asheville student try fabrication before committing to a full studio project?",
@@ -4475,11 +4655,29 @@
     "source_label": "UNC Asheville STEAM Studio",
     "source_url": "https://www.unca.edu/steamstudio/"
   },
+  "199120": {
+    "heading": "How does a UNC-Chapel Hill student connect with accommodations support?",
+    "text": "Submit the university’s accommodation request form through Accommodate with supporting documentation. UNC’s Student Accommodations Team works with undergraduate, graduate, continuing-education and auditing students, so identify your program and the barrier in the request.",
+    "source_label": "UNC-Chapel Hill health and wellness resources",
+    "source_url": "https://unc-public.courseleaf.com/resources/health-wellness/"
+  },
+  "199139": {
+    "heading": "How does a new UNC Charlotte student send disability documentation?",
+    "text": "Use the secure Student Accommodation Portal with your NinerNET credentials and student ID, complete the intake webform and upload the documentation there. Newly approved students then schedule an interactive meeting with an accommodation coordinator.",
+    "source_label": "UNC Charlotte accommodation portal",
+    "source_url": "https://accommodation.charlotte.edu/portal"
+  },
   "199148": {
     "heading": "Where can I see UNC Greensboro art students show work downtown and on campus?",
     "text": "Greensboro Project Space is the School of Art’s downtown venue, with programming by students, faculty and community artists. On campus, the Weatherspoon Art Museum at Spring Garden and Tate streets hosts the MFA thesis exhibition. Check which venue is named before going to a student show.",
     "source_label": "UNC Greensboro School of Art partnerships",
     "source_url": "https://vpa.uncg.edu/art/degrees-and-programs/partnerships/"
+  },
+  "199157": {
+    "heading": "How long should an NCCU student allow for an accommodation review?",
+    "text": "NCCU asks students to connect before the semester or as soon as possible and allow at least ten business days after the request and provider documentation arrive. The Student Accessibility Center then schedules a meeting.",
+    "source_label": "NCCU request for accessibility services",
+    "source_url": "https://myeol.nccu.edu/Request-SAC-Services"
   },
   "199184": {
     "heading": "Which high school year can I spend in UNCSA’s intensive Drama program?",
@@ -4493,17 +4691,59 @@
     "source_url": "https://studentservices.ncsu.edu/academics/degrees/coda/",
     "text": "Use the Change of Degree Application, known on campus as CODA. In MyPack Portal, open Planning & Enrollment from the Student Homepage and choose the option to manage majors and minors. Before submitting, bring your current course plan to an adviser so you can see how the change would affect the next semester."
   },
+  "199209": {
+    "heading": "Is an IEP alone enough for accommodations at North Carolina Wesleyan?",
+    "text": "No. North Carolina Wesleyan says an IEP, 504 plan or previous college accommodation letter may support a request but is not sufficient by itself. Students should meet with Counseling and Accessibility Services and provide comprehensive current documentation.",
+    "source_label": "North Carolina Wesleyan orientation guidance",
+    "source_url": "https://ncwu.edu/admissions/orientation/"
+  },
   "199218": {
     "heading": "Can a Wilmington class take part in MarineQuest without going to the marsh?",
     "text": "Yes. MarineQuest can bring the lab experience to a classroom, or students can work in UNCW’s Center for Marine Science lab. Marsh field research is another option. Choose among those settings when requesting a school program so the visit fits your class and transportation plans.",
     "source_label": "University of North Carolina Wilmington MarineQuest",
     "source_url": "https://www.uncw.edu/seahawk-life/get-involved/community/teens-children/marinequest/"
   },
+  "199263": {
+    "heading": "What forms start a disability request at Pamlico Community College?",
+    "text": "Complete Pamlico’s Documented Disability Form, submit supporting records and file the accommodation request through Student Services. The college says documentation and consultation with the student guide the Services for Students Committee’s decision.",
+    "source_label": "Pamlico Community College disability services",
+    "source_url": "https://pamlicocc.edu/about-pcc/disability-services/"
+  },
+  "199272": {
+    "heading": "When can an admitted William Peace student start requesting accommodations?",
+    "text": "Deposited students may begin after receiving their student ID and Peace email address. Contact Disability Support Services for the disclosure form, provide documentation, and meet with the office to discuss academic, dining, housing or other access needs.",
+    "source_label": "William Peace University Disability Support Services",
+    "source_url": "https://peace.edu/academics/disability-support-services/"
+  },
   "199281": {
     "heading": "Which Pembroke museum activities teach children about life along the Lumbee River?",
     "text": "The Museum of the Southeast American Indian offers Life by the River, a hands-on exploration of farming, community and traditional life. Our Stories Matter adds recorded accounts from Indigenous elders, veterans and community leaders. A teacher can pair those resources when planning a Discovery Center visit.",
     "source_label": "UNC Pembroke Museum of the Southeast American Indian education",
     "source_url": "https://uncp.edu/community-and-culture/museum-of-the-southeast-american-indian/education.html"
+  },
+  "199306": {
+    "heading": "Where does a Pfeiffer student arrange testing accommodations?",
+    "text": "Submit professional documentation to the Wick Sharp Student Success Center and schedule a meeting to establish approved adjustments. Students using testing accommodations then arrange the exam with the center rather than assuming the instructor has scheduled it.",
+    "source_label": "Pfeiffer University accessibility handbook",
+    "source_url": "https://www.pfeiffer.edu/wp-content/uploads/2024/07/Accessibility-Services-Handbook-2024-2025.pdf"
+  },
+  "199324": {
+    "heading": "How early should a Piedmont Community College student contact Accessibility Services?",
+    "text": "Piedmont strongly suggests beginning at least 30 days before the semester. Contact the office in Building E at the Person County Campus, submit the forms and disability documentation, and confirm the approved accommodations before classes begin.",
+    "source_label": "Piedmont Community College Accessibility Services",
+    "source_url": "https://piedmontcc.edu/accessibility-services/"
+  },
+  "199333": {
+    "heading": "Can a Pitt Community College student email disability documentation?",
+    "text": "No. Pitt’s Office of Accessibility Services says it cannot accept sensitive documentation by email. Submit records by the secure portal, fax, hand delivery to Everett 114 or mail, and keep your own copy.",
+    "source_label": "Pitt Community College disability documentation",
+    "source_url": "https://pittcc.edu/academics/student-development-services/accessibility-services/documenting-a-disability/"
+  },
+  "199412": {
+    "heading": "What is the first step for accommodations at Queens University of Charlotte?",
+    "text": "Complete the Student Accommodation Request Form. Queens Student Accessibility Services then meets with the student to discuss how the disability affects academic or campus life and whether additional professional documentation is needed.",
+    "source_label": "Queens University Student Accessibility Services FAQ",
+    "source_url": "https://www.queens.edu/studentsuccess/student-accessibility-services-faqs/"
   },
   "199421": {
     "heading": "Can I complete Randolph Community College’s photography AAS entirely at night?",
@@ -4661,11 +4901,71 @@
     "source_label": "Valley City State University Great Plains STEM Education Center",
     "source_url": "https://www.vcsu.edu/academics/academic-centers/great-plains-stem-education-center/"
   },
+  "200785": {
+    "heading": "What documentation should a Herzing University-Akron student provide for disability accommodations?",
+    "text": "Give the Student Services Specialist documentation that establishes the disability and explains its functional limitations in enough detail to identify appropriate accommodations. Start before a course problem arises so the review can focus on access rather than a missed deadline.",
+    "source_label": "Herzing University disability services",
+    "source_url": "https://www.herzing.edu/services-disabled-students"
+  },
+  "200800": {
+    "heading": "How does a University of Akron student start an accessibility request?",
+    "text": "Use STARS, the university’s online accommodation system. A student who is not registered should choose the start-or-resume application option; registered students sign in with their UAnet credentials to manage approved requests and accommodation letters.",
+    "source_label": "University of Akron Office of Accessibility",
+    "source_url": "https://www.uakron.edu/access/"
+  },
+  "200846": {
+    "heading": "Where can an Akron Wayne College student ask about disability support?",
+    "text": "Start at the Smucker Learning and Testing Center, where Wayne lists an Office of Accessibility disability specialist and service coordinator. Bring questions about both paperwork and classroom barriers so the first conversation identifies the correct university process.",
+    "source_label": "University of Akron Wayne Smucker Learning and Testing Center",
+    "source_url": "https://wayne.uakron.edu/learning-center/"
+  },
+  "200873": {
+    "heading": "Who coordinates accommodations at Allegheny Wesleyan College?",
+    "text": "The Registrar’s Office coordinates the process. A student seeking a reasonable accommodation should visit that office for instructions and complete its process before expecting adjustments to instructional materials, equipment, campus access or other parts of college life.",
+    "source_label": "Allegheny Wesleyan College disability services",
+    "source_url": "https://awc.edu/disability-services/"
+  },
+  "201061": {
+    "heading": "How can an Art Academy of Cincinnati student request learning-disability accommodations?",
+    "text": "Contact the Disability and Accessibility Coordinator or complete the academy’s accommodation request form. The page also identifies the coordinator’s campus room, which gives students an in-person route if an email exchange does not answer their questions.",
+    "source_label": "Art Academy of Cincinnati counseling and assistance",
+    "source_url": "https://www.artacademy.edu/student-services/counseling-assistance/"
+  },
+  "201104": {
+    "heading": "When should an Ashland student request a disability-related housing change?",
+    "text": "Ashland advises new and transfer students to submit the housing accommodation form and requested documentation at least 30 days before the fall or spring semester begins. Filing early gives the review team a better chance to consider the request before assignments settle.",
+    "source_label": "Ashland University Student Accessibility Center",
+    "source_url": "https://www.ashland.edu/student-accessibility-center"
+  },
+  "201177": {
+    "heading": "Where does an Aultman College student begin a disability-services conversation?",
+    "text": "Begin with the Student Success Center. Aultman describes it as the hub for academic guidance and disability support, so explain the barrier you are encountering and ask which documentation and next meeting the center needs for an individualized review.",
+    "source_label": "Aultman College Student Success Center",
+    "source_url": "https://www.aultmancollege.edu/current-students/student-services/student-success-center"
+  },
   "201195": {
     "heading": "Can a classical music applicant send Baldwin Wallace a recorded audition?",
     "text": "Classical instrumentalists, including pianists, and classically trained vocalists may choose the recorded option on the conservatory application. After paying the application fee, use the applicant portal to upload the recording. Check the requirements for your instrument or voice before recording so the materials fit the program you selected.",
     "source_label": "Baldwin Wallace University conservatory audition instructions",
     "source_url": "https://www.bw.edu/undergraduate-admission/conservatory/auditions/"
+  },
+  "201283": {
+    "heading": "Does a Belmont College student ask an instructor directly for an accommodation?",
+    "text": "No. Register with Accessibility Services first. After the meeting, the office prepares a letter listing approved accommodations for the student to give each instructor, keeping the eligibility decision with the designated office rather than an individual faculty member.",
+    "source_label": "Belmont College accommodations process",
+    "source_url": "https://belmontcollege.edu/student-resources/accessibility-services/accommodations-process/"
+  },
+  "201371": {
+    "heading": "When should a Bluffton student register for disability accommodations?",
+    "text": "Bluffton tells students to register with the disability-services counselor early in the semester and provide supporting documentation. Do not wait for the first major exam; the Learning Resource Center needs time to review the request and coordinate approved access.",
+    "source_label": "Bluffton University disability services",
+    "source_url": "https://www.bluffton.edu/academiclife/development/disability/index.aspx"
+  },
+  "201432": {
+    "heading": "Where is Accessibility Services located for BGSU Firelands students?",
+    "text": "BGSU lists the Firelands office in Room 106B of George Mylander Hall. Students apply through the university accessibility process and select the relevant academic, dining or housing application, then submit disability documentation for staff review.",
+    "source_label": "Bowling Green State University student accessibility resources",
+    "source_url": "https://www.bgsu.edu/accessibility-services/students"
   },
   "201441": {
     "heading": "How do new Bowling Green students get access to learning community rooms?",
@@ -4673,11 +4973,47 @@
     "source_label": "Bowling Green State University new student learning community housing guide",
     "source_url": "https://www.bgsu.edu/content/bgsu/en/housing/future-students/new-student-housing-guide/new-learning-community-housing.html"
   },
+  "201548": {
+    "heading": "What steps does Capital University use for a new accommodation request?",
+    "text": "Capital’s process combines a written request, relevant medical documentation and an intake meeting. Submit the accommodation form and supporting material through Accommodate, then use the meeting to explain the specific university barriers the request is meant to address.",
+    "source_label": "Capital University Accessibility Services",
+    "source_url": "https://www.capital.edu/about/accessibility-services/"
+  },
   "201645": {
     "heading": "Can I use Case Western Reserve’s think[box] to make a production run?",
     "text": "The public makerspace is set up for prototyping. Its policy says making more than ten copies of the same item is rarely permitted, and machine time cannot be guaranteed. If a prototype is ready for a larger order, ask the think[box] staff to point you toward commercial manufacturers.",
     "source_label": "Case Western Reserve University Sears think[box] makerspace policies",
     "source_url": "https://case.edu/thinkbox/about/policies/makerspace-policies"
+  },
+  "201654": {
+    "heading": "Is a high-school IEP automatically enough for Cedarville accommodations?",
+    "text": "Not necessarily. Cedarville says an IEP or 504 plan can show history and effective strategies but may not fully document a current postsecondary need. Complete the Disability Services application and provide professional documentation explaining the disability’s present impact.",
+    "source_label": "Cedarville University disability documentation guidance",
+    "source_url": "https://www.cedarville.edu/academics/offices/academic-enrichment/disabilities/documentation"
+  },
+  "201672": {
+    "heading": "How does a Central Ohio Technical College student manage accommodation letters?",
+    "text": "Use AIM, the college’s online disability-services portal, for the application, documentation and accommodation workflow. Students already registered with the office still need to request their accommodation letters every semester rather than assuming last term’s letters carry forward.",
+    "source_label": "Central Ohio Technical College AIM portal guidance",
+    "source_url": "https://www.cotc.edu/post/aim"
+  },
+  "201690": {
+    "heading": "What should Central State documentation explain for an accommodation request?",
+    "text": "Documentation should identify the current functional limitations and explain how the condition affects the student in a college setting. Central State’s accessibility office uses that information with the student’s request to determine reasonable supports, so connect evidence to the actual barrier.",
+    "source_label": "Central State University accessibility documentation guidelines",
+    "source_url": "https://www.centralstate.edu/student-services-health-services-office-academic-empowerment-and-accessibility/guidelines"
+  },
+  "201821": {
+    "heading": "How does a Christ College student apply for academic accommodations?",
+    "text": "Complete the academic-accommodation application and send it with the requested documentation to the Student Success Center director. The college frames support for documented mental, emotional and physical disabilities, so describe the classroom or testing access issue in the request.",
+    "source_label": "Christ College academic accommodations",
+    "source_url": "https://mytcc.thechristcollege.edu/ICS/About_Us.jnz?portlet=Free-form_Content_8"
+  },
+  "201867": {
+    "heading": "When should a Cincinnati College of Mortuary Science student raise an accommodation need?",
+    "text": "Use the college’s disability and accommodation request during the admitted-student enrollment process rather than waiting until orientation is over. Review the policy first, then submit the request with enough detail for the college to evaluate access before classes begin.",
+    "source_label": "Cincinnati College of Mortuary Science admitted-student checklist",
+    "source_url": "https://www.ccms.edu/admissions/admitted-students/admitted-students/"
   },
   "201885": {
     "heading": "How long is a mandatory co-op term at the University of Cincinnati?",
@@ -4685,17 +5021,161 @@
     "source_label": "University of Cincinnati mandatory co-op program",
     "source_url": "https://www.uc.edu/campus-life/career-co-op-support/gain-experience/co-op/mandatory.html"
   },
+  "201928": {
+    "heading": "What is the first step for Cincinnati State disability accommodations?",
+    "text": "Submit the Academic Accommodations Registration Request Form with supporting documentation. Cincinnati State also provides a verification form for a qualified healthcare professional, giving students a structured option when their existing records do not clearly explain the current academic impact.",
+    "source_label": "Cincinnati State Disability Services",
+    "source_url": "https://www.cincinnatistate.edu/disability-services/"
+  },
+  "201946": {
+    "heading": "What records can a UC Clermont student use for an accessibility request?",
+    "text": "UC Clermont lists IEPs, 504 plans, psychological evaluations, medical records, letters from medical professionals and its verification form as possible documentation. Bring the record that best explains the current barrier instead of assuming one school-era document is always required.",
+    "source_label": "UC Clermont Accessibility Resources",
+    "source_url": "https://www.ucclermont.edu/students/accessibility-resources.html"
+  },
+  "201955": {
+    "heading": "Can UC Blue Ash accessibility support include communication access?",
+    "text": "Yes. The college identifies ASL-English interpreters and CART writers through its Communication Access Team, alongside academic resources such as alternative-format textbooks. Register with Accessibility Resources and discuss which communication barrier exists in the student’s actual courses.",
+    "source_label": "UC Blue Ash Accessibility Resources",
+    "source_url": "https://www.ucblueash.edu/students/services/accessibility-resources.html"
+  },
+  "201964": {
+    "heading": "What forms can Ohio Christian University request for disability accommodations?",
+    "text": "The university begins with its Request for Accommodation form and may also require a Verification of Disability form. The compliance review checks both eligibility and documentation completeness, so answer the functional-impact questions instead of submitting only a diagnosis label.",
+    "source_label": "Ohio Christian University disability services policy",
+    "source_url": "https://www.ohiochristian.edu/about/about-ocu/disability-services-non-discrimination-equal-access-to-education/"
+  },
+  "201973": {
+    "heading": "How does a Clark State student begin an accommodation request?",
+    "text": "Complete the Accommodation Request Form, then upload supporting documentation when prompted. Clark State says the student’s own account of barriers is important alongside qualified-provider information, so explain what has and has not worked in prior learning settings.",
+    "source_label": "Clark State College Accessibility Services",
+    "source_url": "https://www.clarkstate.edu/student-life/student-supports/accessibility-services/"
+  },
   "202046": {
     "heading": "When do drawing majors at Cleveland Institute of Art get their own studio?",
     "text": "Drawing majors receive individual studio space starting in their sophomore year. They can keep supplies there as they develop a sustained body of work. For someone comparing studio programs, the drawing major page also shows how students can work across physical and digital media within that practice.",
     "source_label": "Cleveland Institute of Art drawing major",
     "source_url": "https://www.cia.edu/majors/drawing/"
   },
+  "202134": {
+    "heading": "Does a Cleveland State student request accommodations once or each class term?",
+    "text": "After registering with Disability and Testing Services, students request accommodations for each class through the AIM portal. If a student later asks for something not originally approved, the office may require additional documentation or another meeting before changing the plan.",
+    "source_label": "Cleveland State Disability and Testing Services FAQ",
+    "source_url": "https://www.csuohio.edu/disability/disability-and-testing-services-faq"
+  },
   "202170": {
     "heading": "Is help available with Saturday Art Class fees at Columbus College of Art & Design?",
     "text": "CCAD offers a limited number of need-based scholarships and a separate Rebecca & Sheldon Taft merit scholarship for foundational drawing and painting skills. Use the application for the award that fits your student, and check the deadline for the upcoming term before assuming aid will be available for a particular class.",
     "source_label": "Columbus College of Art & Design Saturday Art Classes",
     "source_url": "https://www.ccad.edu/take-class/saturday-art-classes"
+  },
+  "202222": {
+    "heading": "What happens after Columbus State receives disability documentation?",
+    "text": "Watch the Columbus State email account for either a request for more information or an invitation to schedule an intake appointment. The student then meets an Access Advisor to build a college-level accommodation plan based on documented needs and barriers.",
+    "source_label": "Columbus State accessibility registration",
+    "source_url": "https://www.cscc.edu/services/disability/register.shtml"
+  },
+  "202356": {
+    "heading": "How does a Tri-C student activate accessibility support?",
+    "text": "Submit appropriate disability documentation and schedule an intake appointment with a Student Accessibility Services advisor. After approval, request an accommodation letter through the student portal each semester; Tri-C does not send those letters automatically without the student’s request.",
+    "source_label": "Cuyahoga Community College accessibility FAQ",
+    "source_url": "https://www.tri-c.edu/student-accessibility-services/frequently-asked-questions.html"
+  },
+  "202480": {
+    "heading": "What does the University of Dayton require for academic accommodations?",
+    "text": "Complete the initial accommodation request, submit documentation and meet with an access coordinator. Dayton’s form asks about the disability or medical condition and the accommodations requested, so describe the specific access problem instead of listing a condition alone.",
+    "source_label": "University of Dayton disability services",
+    "source_url": "https://udayton.edu/success/learning-resources/disability-services/index.php"
+  },
+  "202523": {
+    "heading": "How early should a Denison student ask for an accommodation?",
+    "text": "Contact the Academic Resource Center with advance notice because staff need time to review documentation and arrange access. The intake appointment is also the student’s chance to explain their experience and discuss which accommodations fit the current campus setting.",
+    "source_label": "Denison University accommodation process",
+    "source_url": "https://denison.edu/academics/accessibility-disability-services/how-to-obtain-an-accommodation"
+  },
+  "202648": {
+    "heading": "What happens after an Edison State student submits disability documentation?",
+    "text": "Call Student Services to schedule a pre-service interview with Accessibility and Disability Support Services. After review, the student receives an approved self-identification letter listing usable accommodations and recommendations, so plan the interview before support is needed in class.",
+    "source_label": "Edison State accessibility and disability support",
+    "source_url": "https://www.edisonohio.edu/services-support/accessibility-disability-support-services"
+  },
+  "202763": {
+    "heading": "What documentation can a University of Findlay student use for accessibility services?",
+    "text": "Findlay reviews records such as an IEP, a 504 plan, accommodation history from another college or workplace, and impact letters from medical or mental-health providers. Choose evidence that clearly connects the condition to the present campus barrier.",
+    "source_label": "University of Findlay Office of Accessibility",
+    "source_url": "https://www.findlay.edu/about/offices/accessibility/"
+  },
+  "202806": {
+    "heading": "Is an intake appointment required for Franklin University accommodations?",
+    "text": "Yes. Franklin requires students to schedule an intake interview before the office determines what accommodations may create equitable access. Submit the accessibility application and relevant documentation, then use the meeting to explain how the disability affects current coursework.",
+    "source_label": "Franklin University Office of Accessibility Services",
+    "source_url": "https://www.franklin.edu/about-us/policy-information/office-accessibility-services"
+  },
+  "203085": {
+    "heading": "How can a Heidelberg student start an accessibility request?",
+    "text": "Submit an incident form using the accommodation-request type, email the accessibility coordinator or visit Campus Center 314. Heidelberg then uses an interactive intake to review documentation, discuss the disability’s university impact and identify reasonable accommodations.",
+    "source_label": "Heidelberg University student accessibility process",
+    "source_url": "https://inside.heidelberg.edu/departments-offices/accessibility"
+  },
+  "203128": {
+    "heading": "Why should a Hiram student register early for disability support?",
+    "text": "Hiram notes that many accommodations require significant advance planning. Register with the disability-access office, provide current documentation where needed and discuss the requested adjustment before the relevant class, program or housing situation makes a delayed arrangement harder.",
+    "source_label": "Hiram College disability services",
+    "source_url": "https://www.hiram.edu/student-resources/student-academic-career-services/disability-services/"
+  },
+  "203368": {
+    "heading": "How does a John Carroll student send approved accommodations to instructors?",
+    "text": "Register with Student Accessibility Services, provide disability verification and complete the required intake meeting. Once approved, use the AIM portal in myJCU each semester to request accommodations and send Letters of Accommodation to the instructors who need them.",
+    "source_label": "John Carroll University Student Accessibility Services",
+    "source_url": "https://www.jcu.edu/offices-and-services/student-accessibility-services/"
+  },
+  "203535": {
+    "heading": "When should a new Kenyon student register with accessibility services?",
+    "text": "Kenyon recommends starting as soon as the student is enrolled by completing the SASS Accommodate Intake Survey. After the intake interview and supporting documentation are complete, the office approves accommodations and sends the accommodation email to faculty.",
+    "source_label": "Kenyon College SASS registration process",
+    "source_url": "https://www.kenyon.edu/offices-and-services/student-accessibility-and-support-services/accommodations/how-to-register-with-sass/"
+  },
+  "203544": {
+    "heading": "What are the steps for a Kettering College accommodation request?",
+    "text": "Complete the request form, meet with Student Success and submit documentation from a qualified provider. Kettering says documentation may arrive before, during or after the appointment, and the student receives an email with the decision and next steps.",
+    "source_label": "Kettering College accommodations process",
+    "source_url": "https://kc.edu/campus-resources/student-success/student-success-center/accommodations/"
+  },
+  "203599": {
+    "heading": "What evidence does Lakeland require for student accommodations?",
+    "text": "Lakeland asks students to present recent disability documentation from an appropriate physician, psychologist, school district or other qualified professional. Contact the Student Accommodation Center and use records that explain current access needs across the college’s classes and programs.",
+    "source_label": "Lakeland Community College Student Accommodation Center",
+    "source_url": "https://www.lakelandcc.edu/web/about/student-accommodation-center"
+  },
+  "203678": {
+    "heading": "Can a Rhodes State student attend an accommodation intake before gathering every record?",
+    "text": "Yes. Rhodes State says students with existing documentation should bring it during or before the intake interview, while its FAQ explains staff meet one-on-one during the introduction. Start the conversation, then confirm whether the office needs additional current evidence.",
+    "source_label": "Rhodes State accommodative services",
+    "source_url": "https://www.rhodesstate.edu/testing-center-and-accommodative-services/accommodative-services-for-students/"
+  },
+  "203748": {
+    "heading": "What does a Lorain County Community College student do to receive accommodations?",
+    "text": "Schedule an intake appointment with a Student Accessibility Services advisor and provide appropriate disability documentation. The office then considers supports such as testing access, assistive technology, interpreting and alternative formats based on the student’s documented needs.",
+    "source_label": "Lorain County Community College ADA guidance",
+    "source_url": "https://catalog.lorainccc.edu/campus-policies/americans-with-disabilities-act/"
+  },
+  "203757": {
+    "heading": "Does a Lourdes student renew accessibility services each semester?",
+    "text": "Yes. Lourdes says students should contact Accessibility Services each semester to continue services or request changes. Begin with the disclosure and accommodation form, provide documentation, and arrange any approved testing support with the Academic Success Center and instructors.",
+    "source_label": "Lourdes University Accessibility Services",
+    "source_url": "https://lourdes.edu/accessibility-services/"
+  },
+  "203775": {
+    "heading": "Who decides academic accommodations at Malone University?",
+    "text": "Students first meet with the Director of Student Accessibility Services, who reviews professional documentation and determines appropriate accommodations. Instructors rely on the resulting authorization letter, so do not ask a faculty member to approve a disability adjustment independently.",
+    "source_label": "Malone University Accessibility Services",
+    "source_url": "https://www.malone.edu/academics/center-for-student-success/accessibility-services/"
+  },
+  "203845": {
+    "heading": "Where does a Marietta College student submit an accessibility request?",
+    "text": "Complete the Accessibility Services Request Form and provide documentation to the Accessibility Services Office. Students can also discuss the request with the director in Thomas 212; diagnostic records should stay with that office rather than being handed to instructors.",
+    "source_label": "Marietta College Accessibility Services",
+    "source_url": "https://www.marietta.edu/accessibility-services"
   },
   "204024": {
     "heading": "Does a Miami University student studying in Luxembourg have to live with a host family?",
