@@ -2,17 +2,19 @@
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Registry, routes and sources](content/college-profiles-local.json) · [Pre-batch nationwide export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48965406933/artifacts/16613053752) · [Intermediate coverage at 122 guides](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48970782478/artifacts/16615376159)
 
-This pass added **100 full college profiles**. Of these, 85 previously had no registered guidance and 15 expanded existing answers. The [first nine](https://github.com/elitemediagroup1/schoolsinmycity1/commit/59055d2cb9f9e2286ad6cf5097b518ccf3b39c9d) and [next 16](https://github.com/elitemediagroup1/schoolsinmycity1/commit/5477d0d740c1031a9fa351a0b998c9f6aef49160) preceded a separate [three-campus SUNY contribution](https://github.com/elitemediagroup1/schoolsinmycity1/commit/c53b5c8939a4c35da95aff65fddb5bdb52b84181). We preserved those entries and the subsequent navigation changes, then integrated [26 guides](https://github.com/elitemediagroup1/schoolsinmycity1/commit/7820b0681dd1af99f4d959eed963b12d194d2323), [24 guides](https://github.com/elitemediagroup1/schoolsinmycity1/commit/21e7cddab91793e79fc04c3ba9870464c3217711) and [25 guides](https://github.com/elitemediagroup1/schoolsinmycity1/commit/bdd8f605ebdc4a0db53dde00d3d996acc470ab65). The increase from 94 to 197 includes the three SUNY guides once.
+The registry now contains **200 full college profiles**. Alfred State, SUNY Delhi and SUNY Cobleskill added three formerly uncovered records after the 197-profile checkpoint. The combined college build passed. The three guides have seven sections each, and their 16 source links returned HTTP 200. Full-site verification of this revision is pending.
+
+The previous pass added **100 full college profiles**. Of these, 85 previously had no registered guidance and 15 expanded existing answers. The [first nine](https://github.com/elitemediagroup1/schoolsinmycity1/commit/59055d2cb9f9e2286ad6cf5097b518ccf3b39c9d) and [next 16](https://github.com/elitemediagroup1/schoolsinmycity1/commit/5477d0d740c1031a9fa351a0b998c9f6aef49160) preceded a separate [three-campus SUNY contribution](https://github.com/elitemediagroup1/schoolsinmycity1/commit/c53b5c8939a4c35da95aff65fddb5bdb52b84181). We preserved those entries and the subsequent navigation changes, then integrated [26 guides](https://github.com/elitemediagroup1/schoolsinmycity1/commit/7820b0681dd1af99f4d959eed963b12d194d2323), [24 guides](https://github.com/elitemediagroup1/schoolsinmycity1/commit/21e7cddab91793e79fc04c3ba9870464c3217711) and [25 guides](https://github.com/elitemediagroup1/schoolsinmycity1/commit/bdd8f605ebdc4a0db53dde00d3d996acc470ab65). The increase from 94 to 197 includes the three SUNY guides once.
 
 | Local reconciliation | Sourced | Still needed | Held separately |
 | --- | ---: | ---: | ---: |
-| Full college guides across 37 states | 197 | 3,678 | 72 |
-| College records with any guidance, including full guides | 1,475 | 2,400 | 72 |
+| Full college guides across 37 states | 200 | 3,675 | 72 |
+| College records with any guidance, including full guides | 1,478 | 2,397 | 72 |
 | State answers | 50 | 0 | 0 |
 | City guides | 1,729 | 33,507 | 0 |
 | K–12 school answers | 1,610 | 121,767 | 19 |
 
-The 3,678 outstanding colleges include 1,278 with only a short answer. We expanded six Maryland, four New Hampshire, four Delaware and one Alaska note. Fairbanks now points to the current URSA office after a 404. Delaware State’s simulator page returned 403, so we used the aviation department’s flight fee guidance instead. Delaware State remains short-only. Four new city guides and nine school answers match Maryland routes and NCES IDs. The city count includes 12 sourced pilot pages outside the regional registries.
+The 3,675 outstanding colleges include 1,278 with only a short answer. We expanded six Maryland, four New Hampshire, four Delaware and one Alaska note. Fairbanks now points to the current URSA office after a 404. Delaware State’s simulator page returned 403, so we used the aviation department’s flight fee guidance instead. Delaware State remains short-only. Four new city guides and nine school answers match Maryland routes and NCES IDs. The city count includes 12 sourced pilot pages outside the regional registries.
 
 ## Verification and remaining risks
 

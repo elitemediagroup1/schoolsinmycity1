@@ -19150,5 +19150,264 @@
         "https://apply.unh.edu/portal/durham-transfer-sessions?tab=general-sessions"
       ]
     ]
+  },
+  "196006": {
+    "name": "SUNY College of Technology at Alfred",
+    "route": "/colleges/new-york/suny-college-of-technology-at-alfred/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore automotive training at Alfred State in Wellsville, including the campus shuttle, shop practice, credit review and the cost of supplies.",
+    "question": "Where do Alfred State automotive students spend their class days?",
+    "answer": "The Automotive Service Technician AOS runs at the Wellsville campus. Start your visit in the shop, then try the shuttle trip you would make between classes and where you expect to live.",
+    "sources": [
+      [
+        "Automotive Service Technician AOS",
+        "https://www.alfredstate.edu/academics/majors-and-programs/automotive-service-technician"
+      ],
+      [
+        "Preliminary transfer evaluation",
+        "https://admissions.alfredstate.edu/register/transfer-credit-evaluation"
+      ],
+      [
+        "Attendance budget",
+        "https://www.alfredstate.edu/cost-aid/tuition-and-fees/cost-attendance"
+      ],
+      [
+        "Travel and transportation",
+        "https://www.alfredstate.edu/student-life/housing-and-dining/housing/residential-life-resources/travel-and-transportation"
+      ],
+      [
+        "Tutoring and academic support",
+        "https://www.alfredstate.edu/academics/academic-support/tutoring-academic-supports"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What does a student actually repair?",
+        "Students work on registered vehicles with instructors supervising the work. Pick a topic from the course list, such as cooling system diagnosis, and ask how the shop assigns vehicles. Would you get another chance to practice a repair if the right problem appeared only once during the course?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Send transcripts before assuming you can skip a term",
+        "Alfred State accepts transcripts for an unofficial transfer evaluation. Send records from each college you attended and keep the course outlines for previous shop classes. Ask how much practical work you would still need to demonstrate even if the college awards credit.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Separate your tool list from the college bill",
+        "The attendance budget includes estimates for supplies alongside billed costs. Ask the automotive department for the current equipment list before buying a kit. Mark what you already own, what the shop provides and what you need before the first lab. Compare the remainder with the supply allowance.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Can you stay for extra practice without a car?",
+        "Alfred State offers a free shuttle for students attending classes in Wellsville. Check both ends of the route against the shop timetable. If a lab runs long or you stay for help, when is the next ride back? Ask about the plan on a day with a modified schedule.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where to get another explanation",
+        "The academic support listings include after-school labs in Automotive Services. Bring a description of the symptom, the tests you tried and the readings that confused you. Ask whether the next session offers equipment time or a chance to work through the diagnosis on paper.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Practice the conversation at the service counter",
+        "The shop management coursework covers repair orders and communication with customers. Try explaining a suspected fault twice, first to the technician who will test it and then to the owner who must approve the work. Save an anonymized classroom example to discuss in an interview.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Follow one repair order through the shop",
+        "Ask an instructor how a vehicle moves from intake through diagnosis, repair and the final check. Who decides the job is ready to leave? Then ask a student which part of the process took the most practice and where they found extra help.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "196024": {
+    "name": "SUNY College of Technology at Delhi",
+    "route": "/colleges/new-york/suny-delhi/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare SUNY Delhi’s veterinary technology path with its science advising track. Plan transfer questions, lab expenses, travel and clinical experience.",
+    "question": "Does the veterinary science advisement track mean you have a seat in veterinary technology?",
+    "answer": "Check the exact program on your offer. Delhi publishes a science advisement track and separate Veterinary Science Technology requirements. Ask for the decision process and timing in writing before planning your first year around a later change of program.",
+    "template_sha256": "d5afc56b90d3e340cd7f1112bd2a558b4994f8d52694dcf269995404a0c7126d",
+    "sources": [
+      [
+        "Veterinary Science Technology",
+        "https://www.delhi.edu/vetsci/"
+      ],
+      [
+        "Science advising track and requirements",
+        "https://www.delhi.edu/academics/majors-programs/associates/science/advisement-track-for-vet-tech.php"
+      ],
+      [
+        "Tuition and fees",
+        "https://www.delhi.edu/admission/tuition-fees/"
+      ],
+      [
+        "Directions to Delhi",
+        "https://www.delhi.edu/admission/visit-delhi/directions/"
+      ],
+      [
+        "Math Center",
+        "https://www.delhi.edu/academics/academic-achievement-center/tutoring/math-center/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Trace the science courses to the first clinical class",
+        "Take the suggested first-semester schedule to an adviser and highlight every course you have already taken. Delhi notes that availability and prior college work can change the plan. Ask which science classes move you closer to a veterinary technology requirement and which would stay general electives.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "How should a transfer student read the requirements?",
+        "The advising page lists a 3.0 GPA for transfer students alongside math and science preparation. Have admissions review your actual courses and confirm the requirements for your entry term. If a prerequisite is missing, find out whether completing it over the summer would change the earliest possible start.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Plan for the term spent away from campus",
+        "Begin with Delhi’s tuition and fee schedule, then ask the veterinary program about lab clothing, equipment and travel to an internship. A placement close to home and a placement near a distant hospital can have different housing costs. Request both estimates before choosing a preferred location.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Try the trip from home before move-in",
+        "Delhi lists Trailways connections from New York City, Utica and Oneonta. A bus that works for a weekend visit may leave too early for a Friday lab. Compare the timetable with an actual lab section and check how you would get from the stop to your residence.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Bring the calculation that slowed you down",
+        "Professional and peer tutors work in the Math Center in Bush Hall, Room 223. If the arithmetic in a science class feels manageable until units change, take a worked classroom example to a tutor. Ask where your reasoning first diverges from the instructor’s solution.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Compare the work at two kinds of placement",
+        "Delhi describes internships in clinics, hospitals and research settings. Ask a coordinator what a student observes and what they practice under supervision in each setting. If you are drawn to specialty care, ask how students prepare for that environment and how placement preferences are considered.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask for a plan that works even if your timing changes",
+        "Bring the offer letter and ask an adviser to draw two schedules, one for your preferred veterinary start and one if you spend another term in science. Which classes count toward both plans? Where would the additional term leave you academically and financially?",
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "196033": {
+    "name": "SUNY College of Agriculture and Technology at Cobleskill",
+    "route": "/colleges/new-york/suny-cobleskill/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore canine training at SUNY Cobleskill, from detector and therapy dog coursework to transfer credit, transportation and student employment.",
+    "question": "What is the difference between learning dog handling and designing a training plan at Cobleskill?",
+    "answer": "Students study how to choose a training method, observe a dog’s response and revise the plan. Courses involving therapy, detection and sporting dogs offer different ways to apply that process.",
+    "template_sha256": "55359e4e8ffb198f6d64b3f2271483c2d8a72adc25a7234ec00502013ff5b216",
+    "sources": [
+      [
+        "Canine Training and Management",
+        "https://www.cobleskill.edu/academics/programs/canine-training-and-management/index.aspx"
+      ],
+      [
+        "Transfer information",
+        "https://www.cobleskill.edu/admissions/transfer-students.aspx"
+      ],
+      [
+        "Financial aid questions",
+        "https://www.cobleskill.edu/admissions/financial-aid/faq.aspx"
+      ],
+      [
+        "Campus transportation",
+        "https://www.cobleskill.edu/campus-life/student-life/public-transportation-from-suny-cobleskill.aspx"
+      ],
+      [
+        "Learning Commons",
+        "https://www.cobleskill.edu/academics/learning-commons.aspx"
+      ],
+      [
+        "Student employment",
+        "https://www.cobleskill.edu/academics/career-development/student_employment.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare two working-dog assignments",
+        "Ask how a handler would measure progress for a detector dog compared with a therapy dog. Cobleskill’s curriculum gives you a reason to explore both. A student who enjoys recording small changes in behavior may find the evaluation work as appealing as the handling itself.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring prior animal science coursework into the transfer discussion",
+        "Cobleskill requests official transcripts from previous colleges. For a practical course, bring a syllabus describing what you did with animals and how your work was assessed. Ask whether the credit fulfills a particular requirement or changes the semester when you can enter a training course.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Who pays for the practical work?",
+        "The financial aid office explains how the cost of attendance limits an aid package. Ask for a separate breakdown of equipment, travel and any optional credential fees connected to the canine program. Check which expenses the standard allowance covers before estimating your remaining costs.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Walk the route with your gear in mind",
+        "Use the campus shuttle map to find the stops closest to a proposed classroom and practical session. Then walk the remaining distance. Ask where students store training equipment between sessions and whether the shuttle schedule still works on a day with an early start.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Use the Learning Commons before a schedule becomes crowded",
+        "The Learning Commons brings together first-year advising, tutoring, academic coaching and accessibility services. Bring a weekly calendar that includes practice and time for written observation notes. Ask a coach where students usually find a dependable study block during a hands-on semester.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Look for experience beyond handling",
+        "Cobleskill’s Handshake listings include student jobs, internships and work-study roles. Search for work involving client communication, recordkeeping or scheduling as well as animal care. Ask an employer how much of a shift involves explaining a training plan to someone else.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see how a plan changed",
+        "During a visit, ask a student to describe a training goal that required a different approach. What did they notice, what did they change and what evidence convinced them it worked? Listen for how instructors help students decide when to pause and reassess.",
+        [
+          0
+        ]
+      ]
+    }
   }
 }
