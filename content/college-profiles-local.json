@@ -45836,5 +45836,1429 @@
         ]
       ]
     }
+  },
+  "189228": {
+    "name": "Berkeley College-New York",
+    "route": "/colleges/new-york/berkeley-college-new-york/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Midtown campus programs and WindowsWear museum",
+        "https://berkeleycollege.edu/campuses/nyc-midtown/index.html"
+      ],
+      [
+        "Fashion Merchandising and Management degrees",
+        "https://berkeleycollege.edu/academics/undergraduate-degrees/fashion-merchandising-management/index.html"
+      ],
+      [
+        "Undergraduate transfer policy",
+        "https://berkeleycollege.edu/catalogs/undergraduate-2026-2027/policies-procedures/transfer-credit-policy/index.html"
+      ],
+      [
+        "2026–27 undergraduate tuition and fees",
+        "https://berkeleycollege.edu/catalogs/undergraduate-2026-2027/admissions/undergraduate-degree-program-tuition-fees-2026-2027/index.html"
+      ],
+      [
+        "New York State grant programs",
+        "https://berkeleycollege.edu/catalogs/undergraduate-2026-2027/financial-aid/new-york-state-financial-aid/index.html"
+      ],
+      [
+        "Midtown address and housing assistance",
+        "https://berkeleycollege.edu/catalogs/undergraduate-2026-2027/overview/campuses/new-york-city/index.html"
+      ],
+      [
+        "Student activities",
+        "https://berkeleycollege.edu/student-life/index.html"
+      ],
+      [
+        "Career counseling and internships",
+        "https://berkeleycollege.edu/catalogs/undergraduate-2026-2027/student-experience/career-services/index.html"
+      ]
+    ],
+    "description": "Plan a Midtown visit for Berkeley College’s fashion business program, from the WindowsWear displays to transfer credit, tuition and commuting via Grand Central.",
+    "question": "Can I study the business side of fashion at Berkeley College in Manhattan?",
+    "answer": "Yes. Berkeley College lists Fashion Merchandising and Management at its Midtown campus. The program covers how products reach customers, including consumer behavior and product development. If you’re deciding between fashion business and making garments, ask to see the assignments students complete before you choose a degree.",
+    "sections": {
+      "path": [
+        "What could I learn from a shop window?",
+        "The Midtown campus houses the WindowsWear museum, with displays from Fifth and Madison avenues. Pick one and ask yourself which customer the brand seems to have in mind. If you enjoy that question, compare the Fashion Merchandising and Management AAS and BBA. Ask which courses take you from observing a display to planning the merchandise behind it.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Will online business classes transfer?",
+        "Berkeley evaluates how a course fits the degree and typically looks for at least a C. Delivery format does not determine credit. Bring descriptions of your online classes and ask which requirements each would meet. Keep the final quarter of the degree credits in your Berkeley plan under the college’s residency rule.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What changes when I take twelve credits?",
+        "The 2026–27 catalog lists tuition of $985 per credit for one through eleven credits. At twelve through eighteen credits, semester tuition is $15,100 before fees. Get a net cost estimate for each schedule. Eligible New York residents studying part time should also ask about prorated TAP assistance.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where should I end my trial commute?",
+        "Walk all the way to 3 East 43rd Street, between Fifth and Madison. If your train comes into Grand Central, include the time from the platform through the station to the classroom. For a long suburban commute, compare that cost and travel time with a room found through Berkeley’s off-campus housing assistance.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "How do I make use of a long class break?",
+        "Midtown has library and lounge space. Take your proposed schedule to Student Life and ask which service activities or club meetings happen during that gap. A regular midday commitment could help you meet people without adding an evening train ride or another day of travel each week.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How soon can I discuss a fashion internship?",
+        "Career Services introduces its resources during the first term. Bring a résumé that describes any retail responsibilities you have had, including inventory counts or floor displays. Ask a counselor how an employer might read that experience and what makes a work assignment eligible for your particular fashion degree.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask a program advisor?",
+        "Ask to follow a recent student project from the original product idea to a decision about selling it. Where did students use customer research? Which parts would an associate degree student complete? If you continue to the BBA, when could you start exploring a concentration?",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "190424": {
+    "name": "Weill Medical College of Cornell University",
+    "route": "/colleges/new-york/weill-medical-college-of-cornell-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "MD curriculum and areas of concentration",
+        "https://teach.weill.cornell.edu/medical-education/programs/curriculum"
+      ],
+      [
+        "Admissions questions and letters",
+        "https://teach.weill.cornell.edu/medical-education/admissions/admissions-faqs"
+      ],
+      [
+        "Cost of attendance and aid limits",
+        "https://teach.weill.cornell.edu/student-services/financial-services/cost-attendance"
+      ],
+      [
+        "Student housing assignments",
+        "https://housing.weill.cornell.edu/prospective-housing-residents/students/housing-assignment-process"
+      ],
+      [
+        "Well at Weill student activities",
+        "https://teach.weill.cornell.edu/student-services/student-life/well-weill"
+      ],
+      [
+        "Early and specialty career advisors",
+        "https://teach.weill.cornell.edu/medical-education/student-resources/office-academic-affairs"
+      ]
+    ],
+    "description": "How the MD program at Weill Cornell in New York handles specialty exploration, project mentors, the Olin Hall move and the student budget.",
+    "question": "Do I need to know my specialty when I start medical school at Weill Cornell?",
+    "answer": "No. In New York, Weill Cornell assigns an early career advisor for the first two MD years. Students receive specialty advising in year three based on their preferences. Your first advisor can help you explore options even if you arrive with no single field in mind.",
+    "sections": {
+      "path": [
+        "Can I study how physicians teach?",
+        "Medical education is one possible focus for the required Area of Concentration. You explore interests in the first phase, select a project in the second and complete it with a mentor in the third. Compare that timeline with the clerkship calendar. Would you enjoy developing a scholarly project while exploring different clinical settings?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Who could write a useful recommendation?",
+        "Weill Cornell accepts a composite letter from your university’s prehealth advising office or at least two letters from people familiar with your work. Consider pairing a teacher who read several drafts of a project with a supervisor who saw how you took responsibility for a team. Check that both letters arrive before assuming your file is complete.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Why is my budget higher than my bill?",
+        "The cost of attendance sets the upper limit on aid eligibility for an academic year. It includes expenses you pay on your own, such as transportation and supplies. Compare each term bill with your aid package and put those separate expenses on a monthly calendar so you can see when cash will get tight.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Will I stay in Olin Hall for four years?",
+        "First-year medical students who take Weill Cornell housing live in Olin Hall across from the main campus. Expect to move after year one. A spring lottery usually determines reassignment. If you want to stay with friends, compare building preferences and apartment types well before you list possible roommates.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Can I keep running with other students?",
+        "Well at Weill lists running among its student fitness activities, along with basketball and swimming. Ask the group to share a recent week of meetups. Compare those times with a clerkship schedule as well as a first-year calendar before deciding how much flexibility you need to exercise on your own.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Who helps with residency applications?",
+        "The specialty advisor helps with fourth-year planning and the residency application process. Before you meet, list the tasks you most enjoyed and those you found draining during each clerkship. Ask which electives would give you another chance to test a possible field before you commit to an application strategy.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What can I ask an advisor privately?",
+        "The early career advisor has no final grading role, and meetings stay out of the academic file. Ask how a student who feels torn between two fields could use those conversations to choose a mentor or explore a project. How does that relationship change when specialty advising begins?",
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "446224": {
+    "name": "Eastern School of Acupuncture and Traditional Medicine",
+    "route": "/colleges/new-jersey/eastern-school-of-acupuncture-and-traditional-medicine/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Admissions, transfer and 2026–27 charges",
+        "https://esatm.edu/admissions/"
+      ],
+      [
+        "Master’s study schedule",
+        "https://esatm.edu/academics/"
+      ],
+      [
+        "Enrollment questions",
+        "https://esatm.edu/faqs/"
+      ],
+      [
+        "Bloomfield directions and parking",
+        "https://esatm.edu/contact/"
+      ],
+      [
+        "Julie Puretz Library",
+        "https://esatm.edu/library/"
+      ],
+      [
+        "Eastern School Intern Clinic",
+        "https://www.esatminternclinic.com/"
+      ],
+      [
+        "Postgraduate clinical rotation",
+        "https://esatm.edu/post-graduate-clinical-rotation-program/"
+      ]
+    ],
+    "description": "Compare the Eastern School’s 60-credit entry point with its financial aid timing, weekend course schedule and supervised clinic work in Bloomfield.",
+    "question": "Can I start acupuncture school in Bloomfield with 60 credits and get aid right away?",
+    "answer": "Eastern School accepts applicants with 60 college credits, but its admissions page warns that students entering with fewer than 90 credits may have to wait until roughly the second year for financial aid. Before enrolling, ask the aid director to identify the first term you could receive funds based on your transcript.",
+    "sections": {
+      "path": [
+        "How long would I be in class?",
+        "Eastern School lists 2,512.5 hours for the acupuncture master’s program, with a minimum commitment of three years. Expect a mix of theory and clinical work. Ask to see how a topic introduced in a classroom returns in a supervised session and how much independent preparation goes into each clinic day.",
+        [
+          1,
+          5
+        ]
+      ],
+      "admission": [
+        "Will all my college courses shorten the program?",
+        "Starting credits can come from different fields. Transfer review is a separate question. If you have already studied acupuncture in the United States, gather descriptions of your coursework and records of hours completed. Ask the school to mark which classes match its curriculum and whether those decisions will change your actual graduation date.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "How large could the first-year gap be?",
+        "The 2026–27 schedule lists $18,810 in first-year tuition. The school estimates another $2,300 for books and supplies across three years. Find out which purchases come due in the opening trimester. Compare the amount you could cover yourself with the cost of earning additional college credits before applying.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "What happens to my weekends?",
+        "Set aside Saturday and Sunday as well as one weekday afternoon or evening. If you work weekends, ask for the dates of mandatory sessions before agreeing to a shift change. Test the route to 440 Franklin Street in Bloomfield and use the school’s parking map. The school and clinic are on the fifth floor.",
+        [
+          1,
+          3
+        ]
+      ],
+      "support": [
+        "Can I borrow a book between classes?",
+        "At the Julie Puretz Library, a student ID lets you search the online catalog and place holds. Physical checkout requires a trip to the library with staff assistance. Ask whether the desk will be open during a break in your weekend schedule, particularly before a long research assignment.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Where can I practice after graduation?",
+        "Eastern offers an optional noncredit rotation for eligible graduates looking for more supervised experience. The program includes documentation and practice management. Compare what you would learn there with your final internship and ask about the separate eligibility requirements, time commitment and cost before adding it to your plans.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask on the fifth floor?",
+        "Have the clinic director sketch the progression from classwork to supervised patient sessions. How many students share a supervisor? When do interns review their documentation, and how soon after a session can they discuss observations with a clinician? Check whether that feedback time overlaps your ride home.",
+        [
+          3,
+          5
+        ]
+      ]
+    }
+  },
+  "495314": {
+    "name": "Hackensack Meridian School of Medicine",
+    "route": "/colleges/new-jersey/hackensack-meridian-school-of-medicine/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Three-year core and individualization phase",
+        "https://www.hmsom.edu/en/education/curriculum"
+      ],
+      [
+        "Human Dimension and community programs",
+        "https://www.hmsom.edu/en/education/curriculum/human-dimension-overview"
+      ],
+      [
+        "Medical school application process",
+        "https://www.hmsom.edu/en/admissions/admission-process-and-procedures"
+      ],
+      [
+        "2026–27 student budgets",
+        "https://www.hmsom.edu/en/student-resources/student-financial-services/cost-of-attendance"
+      ],
+      [
+        "Housing resources",
+        "https://www.hmsom.edu/en/student-resources/student-affairs/housing-resources"
+      ],
+      [
+        "Nutley parking rules",
+        "https://www.hmsom.edu/en/student-resources/ihs-campus/parking-rules-and-regulations"
+      ],
+      [
+        "Academic Coaching and Enrichment",
+        "https://www.hmsom.edu/en/student-resources/student-affairs/academic-support"
+      ],
+      [
+        "Pre-clerkship career exploration",
+        "https://www.hmsom.edu/en/student-resources/student-affairs/advising-and-career-development/pre-clerkship-career-exploration-program"
+      ],
+      [
+        "Physician specialty mentors",
+        "https://www.hmsom.edu/en/student-resources/student-affairs/advising-and-career-development/physician-specialty-mentor-program"
+      ]
+    ],
+    "description": "Explore how Hackensack Meridian medical students work with a family across three years, compare Nutley housing costs and plan supervised career exploration.",
+    "question": "How long do Hackensack Meridian medical students follow the same family?",
+    "answer": "Students work in pairs with an individual or family throughout the three-year core. The Human Dimension course takes them into community and health care settings. They also meet regularly in small groups with a faculty mentor to make sense of what they are learning.",
+    "sections": {
+      "path": [
+        "How does that commitment fit around clerkships?",
+        "The first 16 months combine classroom learning with clinical and community experiences. Clerkships and other immersive work occupy the next 20 months. The family connection runs across both phases. If a long project appeals to you, ask how a question you identify through community work might lead to research during the individualized fourth year.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How close together are the application deadlines?",
+        "The school lists December 1 for the AMCAS application and December 8 for the required secondary. That gives you only a week between deadlines. Allow time for three short responses about motivation and goals, and budget for a $100 secondary fee unless you qualify for the listed waiver.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What does living with parents change in the first-year budget?",
+        "For 2026–27, Hackensack Meridian estimates $102,994 for a first-year student living with parents and $128,157 for someone living off campus independently. The $25,163 difference comes from the food and housing allowance. Tuition stays at $74,620 either way. Compare your actual share of household expenses and travel costs against those estimates.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Should I rent near the Nutley classrooms?",
+        "Check likely clerkship destinations before signing a lease. The school posts housing contacts but says it has not vetted them. If you drive to Nutley, plan for a permit and test the walk from the South Lot or the garage on Ideation Way to your first class.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Who can help me adapt my study routine?",
+        "Academic Coaching and Enrichment offers individual consultations with medical education learning specialists. Take along a week of your actual calendar, including travel and family meetings for Human Dimension. Ask where to schedule review sessions on weeks when the classroom timetable changes and which study habits to revisit before immersion.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "How can I explore a specialty early?",
+        "Start with an informational interview and a specialty interest group meeting. Those count among the preliminary activities the school recommends before requesting optional shadowing. During observation, pay attention to how physicians divide their day. Take your remaining questions about a particular career path to a physician specialty mentor.",
+        [
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "What would I ask a current student pair?",
+        "How do you coordinate visits when your clerkship schedules diverge? What happens if a family needs to reschedule at short notice? Ask how the faculty group helped them interpret a community experience, and invite them to describe the learning process without sharing a family’s personal details.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "133854": {
+    "name": "Concorde Career Institute-Miramar",
+    "route": "/colleges/florida/concorde-career-institute-miramar/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Respiratory therapy course and clinical hours",
+        "https://miramar-catalogs.concorde.edu/respiratory-therapy-miramar"
+      ],
+      [
+        "Miramar transfer rules",
+        "https://miramar-catalogs.concorde.edu/transfer-of-credit-to-concorde-miramar"
+      ],
+      [
+        "Miramar program costs",
+        "https://miramar-catalogs.concorde.edu/program-costs-miramar"
+      ],
+      [
+        "Grant and loan information",
+        "https://miramar-catalogs.concorde.edu/financial-aid-miramar"
+      ],
+      [
+        "Miramar campus location",
+        "https://www.concorde.edu/campus/miramar-florida"
+      ],
+      [
+        "Clinical assignments and travel",
+        "https://miramar-catalogs.concorde.edu/clinical-experienceexternship-miramar"
+      ],
+      [
+        "Library databases",
+        "https://miramar-catalogs.concorde.edu/learning-resources-miramar"
+      ],
+      [
+        "Graduate Employment support",
+        "https://miramar-catalogs.concorde.edu/graduate-employment-miramar"
+      ]
+    ],
+    "description": "Plan for respiratory therapy at Concorde Miramar with a breakdown of clinical hours, travel, transfer science credits and the program budget.",
+    "question": "Can I complete respiratory therapy clinical hours online at Concorde Miramar?",
+    "answer": "No. The Miramar catalog schedules all 870 clinical hours in person. The associate program combines online and campus coursework, but you must also pass written and oral preclinical exams before you can move into clinical training.",
+    "sections": {
+      "path": [
+        "What part of the program can I study from home?",
+        "The published plan puts anatomy, microbiology and psychology together in the second term, with online hours listed for all three subjects. General education delivery can vary with availability. If the ability to work daytime shifts matters to you, request your cohort’s calendar before assuming those first terms will be flexible.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will the science courses I already took count?",
+        "Check your transcript for both dates and grades. Miramar considers general education science and math courses completed within five years with at least a B. A class in your previous major could fall under a different rule. Ask which category applies to each course before estimating your remaining credits.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How much should I budget beyond tuition?",
+        "Miramar’s December 10, 2026 schedule lists $50,312 for tuition, $2,895 for estimated books and digital content and $1,050 for technology. That brings the program total to $54,257 before travel and living expenses. File the FAFSA for grant consideration and ask which expenses come due before the first disbursement.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How far might a hospital shift take me?",
+        "The campus sits near Miramar Parkway and Red Road. The clinical policy allows travel up to 200 miles from campus depending on the program. That figure is a possible limit under the general policy. Ask respiratory faculty which hospitals recent groups actually used and how early their first shifts started.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I find material for an oral explanation?",
+        "Miramar provides Gale databases through Canvas. Pick a topic from cardiopulmonary anatomy, find a relevant article and practice explaining its main point without looking at your notes. Bring the article and any terms you found confusing to your instructor before the oral exam.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "Which work setting would suit me?",
+        "Respiratory therapists work in settings ranging from hospitals to home care and diagnostic labs. Ask the Graduate Employment team to review your résumé for two of those settings. Compare what each employer expects in a first interview and which experiences from your rotations illustrate those skills.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask during a lab tour?",
+        "Ask a preceptor or instructor to describe a typical evaluation. When does the student first receive feedback, and what help is available before the next assessment? Find out when clinical assignments become final so you can arrange a backup ride for early starts. Ask whether the final capstone term uses the same site as the previous rotation.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "133863": {
+    "name": "Concorde Career Institute-Tampa",
+    "route": "/colleges/florida/concorde-career-institute-tampa/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Medical Assistant diploma curriculum",
+        "https://tampa-catalogs.concorde.edu/medical-assistant-tampa"
+      ],
+      [
+        "Transfer credit deadlines",
+        "https://tampa-catalogs.concorde.edu/transfer-of-credit-to-concorde-tampa"
+      ],
+      [
+        "Tampa tuition and expenses",
+        "https://tampa-catalogs.concorde.edu/program-costs-tampa"
+      ],
+      [
+        "Tampa financial aid",
+        "https://tampa-catalogs.concorde.edu/financial-aid-tampa"
+      ],
+      [
+        "Westshore campus directions",
+        "https://www.concorde.edu/campus/tampa-florida"
+      ],
+      [
+        "Tampa externship requirements",
+        "https://tampa-catalogs.concorde.edu/clinical-experienceexternship-tampa"
+      ],
+      [
+        "Online Success Coach services",
+        "https://tampa-catalogs.concorde.edu/student-services-tampa"
+      ],
+      [
+        "Employment preparation",
+        "https://tampa-catalogs.concorde.edu/graduate-employment-tampa"
+      ]
+    ],
+    "description": "See how the Tampa Medical Assistant diploma divides classroom, lab and externship hours, what the program costs and how to plan a Westshore commute.",
+    "question": "How much time does Concorde Tampa’s Medical Assistant diploma spend on externships?",
+    "answer": "The Tampa catalog allocates 230 of the diploma’s 800 contact hours to two externships. Each includes 80 hours on site and 35 online. Completing the first is a prerequisite for the second. You’ll also spend time on campus for classes and labs.",
+    "sections": {
+      "path": [
+        "Would I enjoy the office side of the job?",
+        "The 26-credit program mixes patient care with scheduling, records and insurance work. Look closely at the course that pairs diagnostic procedures with medical billing. If your interest is working directly with patients, ask how much of a typical practice session involves handling documentation and explaining next steps at the front desk.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I bring over a recent medical assisting class?",
+        "Request an evaluation promptly after enrolling. Tampa requires the transfer request at least 72 hours before the program starts, along with an official transcript and the course description from your original catalog. Its rule for courses outside general education calls for a B or better within the previous 12 months.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What does the published price include?",
+        "The December 10, 2026 Tampa schedule totals $20,948 for Medical Assistant. That combines $19,875 in tuition, $673 for estimated learning materials and $400 for technology. Ask for a budget that reflects your living arrangements and separate possible Pell Grant funding from loans you would repay.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Will the trip to Westshore be my only commute?",
+        "Use Spruce Street and Lois Avenue near International Plaza to test the trip to class. The extern coordinator arranges your field assignment, so your route could change. Ask for examples of recent start times and locations before making a carpool agreement that runs through graduation. Allow time to park and walk into the building on each practice trip.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Who can help when an online assignment won’t open?",
+        "Ask to meet Tampa’s Online Success Coach when you first get access to your coursework. That person can help troubleshoot the learning platform and refer students to Student Affairs. Try opening a practice file on your own computer while help is available instead of waiting until the first deadline.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Can an externship lead to a job?",
+        "A site has no obligation to hire its students. Use the two experiences to collect examples of your work without recording patient information. During a résumé review with Graduate Employment, practice explaining how you would prioritize a full waiting room, a ringing phone and a request from the clinical team.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I see before signing up?",
+        "Ask for a blank time verification sheet and walk through who signs it after a shift. The Tampa policy calls for submission within seven calendar days. Ask how you will document the online portion of each externship and who can correct missing hours before the next course begins.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "137962": {
+    "name": "Trinity College of Florida",
+    "route": "/colleges/florida/trinity-college-of-florida/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Traditional bachelor’s degree options",
+        "https://www.trinitycollege.edu/academics/bachelor-of-arts/"
+      ],
+      [
+        "Application steps and essay rules",
+        "https://www.trinitycollege.edu/application-steps/"
+      ],
+      [
+        "2026–27 tuition and residence rates",
+        "https://www.trinitycollege.edu/tcf-admissions/tuition/"
+      ],
+      [
+        "Financial aid consultations",
+        "https://www.trinitycollege.edu/tcf-admissions/financial-aid/"
+      ],
+      [
+        "Living in Speer and Munce halls",
+        "https://www.trinitycollege.edu/student-life/residential/"
+      ],
+      [
+        "Student Life and Community Impact",
+        "https://www.trinitycollege.edu/student-life/"
+      ]
+    ],
+    "description": "Weigh the Bible major, business concentrations, weekly service requirement and residence costs in Trinity College of Florida’s traditional BA.",
+    "question": "If I study business at Trinity College of Florida, will I also major in Bible?",
+    "answer": "Yes. Trinity builds a Bible major with at least 36 Bible credits into its traditional Bachelor of Arts programs. Business Organizational Leadership students choose a concentration and complete the Bible curriculum as part of the same degree.",
+    "sections": {
+      "path": [
+        "Which business concentration should I explore?",
+        "A student hoping to run a youth sports league might gravitate toward Sports Leadership. Someone interested in building an audience for the league could compare Social Media Management. General Business and Leadership are also options. Ask for both of your preferred course plans and highlight where the professional classes actually differ.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Who can speak for me on the application?",
+        "Line up a church reference and a personal reference. Neither can be a relative. Set aside time to write the essay yourself, since Trinity says using AI can lead to denial. Expect questions about your testimony, your understanding of academic excellence and spiritual growth, and what being a Christian means to you.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What happens to tuition at twelve credits?",
+        "For 2026–27 the traditional rate changes from $550 per credit at eleven credits to $8,200 per semester at twelve through eighteen. Going from eleven to twelve raises base tuition by $2,150. Take both schedules to Financial Aid and ask how your grants, fees and time to graduation would change.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Which room rate should I use?",
+        "Trinity lists $6,300 a semester for double occupancy with full meals in Speer Hall and $5,700 in Munce for 2026–27. The residence page describes mixed uses for Munce, including classrooms. Confirm a room is available at the lower price before building your housing budget around it.",
+        [
+          2,
+          4
+        ]
+      ],
+      "support": [
+        "How does chapel affect a commuter’s week?",
+        "Keep Wednesday in view when arranging shifts off campus. Trinity requires chapel for full-time students and for part-time students with classes that day. Discipleship groups also meet on Mondays and Tuesdays. Check the Student Life calendar against your drive home before committing to afternoon work.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Could weekly ministry help me practice leadership?",
+        "Community Impact calls for approved weekly ministry and at least fifteen hours per semester for full-time students carrying twelve or more credits. Ask whether coordinating volunteers for a church event could fit an ongoing assignment. Keeping track of staffing needs and studying turnout would give you a concrete project to discuss in interviews.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I bring to a campus meeting?",
+        "Bring a sample week showing both church commitments and work hours. Ask Student Life who approves your service site and how you would record a week missed because of illness. Then have an advisor point out which business classes would be hardest to move if your job schedule changed.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "161554": {
+    "name": "University of Southern Maine",
+    "route": "/colleges/maine/university-of-southern-maine/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Tourism and Hospitality BA",
+        "https://usm.maine.edu/academics/academic_programs/tourism-and-hospitality/"
+      ],
+      [
+        "Professional experience and program options",
+        "https://usm.maine.edu/tourism-hospitality/about-us/"
+      ],
+      [
+        "Transfer credit evaluation",
+        "https://usm.maine.edu/office-of-admissions/transfer-faq-transfer-credit-evaluation/"
+      ],
+      [
+        "Undergraduate cost estimates",
+        "https://usm.maine.edu/student-financial-services/undergraduate-full-cost-attendance-estimates/"
+      ],
+      [
+        "Husky Line and METRO access",
+        "https://usm.maine.edu/parking-transportation/husky-line/"
+      ],
+      [
+        "Learning Commons locations and tutoring",
+        "https://usm.maine.edu/learning-commons/frequently-asked-questions/"
+      ]
+    ],
+    "description": "Plan a Tourism and Hospitality BA around a Portland work schedule with USM’s live classes, transfer credit review, internships and Husky Line service.",
+    "question": "Can I watch my University of Southern Maine tourism classes after a hotel shift?",
+    "answer": "Plan on attending at the scheduled time. USM describes its Tourism and Hospitality BA as HyFlex. You can attend a class in person or join its live stream. If you regularly work evenings, check the actual meeting times before you count on the online option.",
+    "sections": {
+      "path": [
+        "Do I want to run a hotel or plan for visitors?",
+        "Hospitality Management and Sustainable Tourism Innovation & Development approach a busy Portland weekend from different angles. Think about a sold-out event. Are you curious about staffing a front desk and handling late arrivals, or how the surrounding neighborhood manages a sudden increase in visitors? Compare the business and planning courses for each concentration.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Will my community college classes shorten the degree?",
+        "Use the Transfer Equivalency tool to estimate how earlier coursework may come across. After admission, watch your email for the official evaluation. Lay that report beside the concentration requirements. A course that comes in as elective credit can still leave a prerequisite in your path, especially if your earlier program emphasized operations.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What should a working student budget for?",
+        "Separate USM charges from the expenses of taking a class during a shift you usually work. Estimate the wages and tips you might give up each week. New England residents outside Maine should ask whether their home state and intended program qualify for the regional Tuition Break before comparing financial aid offers.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Can I get between Gorham and Portland without a car?",
+        "The METRO Husky Line connects the two campuses with stops in Westbrook. Show your USM Campus ID each time you board for free travel. If a placement takes you farther into Portland, check other METRO routes too. Compare the return schedule with the time your supervisor actually expects you to finish.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I study between shifts and class?",
+        "The Portland Learning Commons is upstairs on the second floor of Glickman Library. In Gorham, look for the library in Bailey Hall. Online tutoring could save you a trip if you need help structuring a report. For advice about balancing industry hours with coursework, try the Tourism and Hospitality Student Group.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Can I use the job I already have?",
+        "The department includes internships and practicums in its professional preparation. Ask whether a new assignment with your present employer could qualify. Propose work outside your regular shift duties, perhaps analyzing cancellations or planning a small event, and find out who would need to supervise and evaluate it before you start.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I test on a Portland visit?",
+        "Bring a real week of shifts. Ask an advisor to place one required course, a live online session and a prospective internship on that calendar. Walk from the bus stop to Glickman and identify where you could take part in class without disturbing other students working nearby.",
+        [
+          0,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "161253": {
+    "name": "University of Maine",
+    "route": "/colleges/maine/university-of-maine/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Forest Resources field camps and SFR 207",
+        "https://forest.umaine.edu/undergraduate-programs/field-experience/"
+      ],
+      [
+        "UMaine first-year applications",
+        "https://umaine.edu/admissions/apply/"
+      ],
+      [
+        "Orono tuition and fees for 2026–27",
+        "https://umaine.edu/sfs/tuition-and-fees/"
+      ],
+      [
+        "Forestry scholarships and prospective student resources",
+        "https://forest.umaine.edu/undergraduate-programs/prospective-students/"
+      ],
+      [
+        "Campus and regional transit",
+        "https://umaine.edu/parking/public-transportation/"
+      ],
+      [
+        "Academic Success peer tutoring",
+        "https://umaine.edu/studentacademicsuccess/tutoring/"
+      ],
+      [
+        "Forest Resources internships",
+        "https://forest.umaine.edu/sfr-internships/"
+      ]
+    ],
+    "description": "Find out when University of Maine forestry students leave Orono for field camp, how to plan for May Term and which costs to check before you enroll.",
+    "question": "Does the University of Maine forestry program start with time in the woods?",
+    "answer": "Yes. The School of Forest Resources brings students in all its majors to Tanglewood near Lincolnville for a week toward the end of summer. The course is called Fall Field Camp, so check the actual SFR 101 dates before agreeing to a final week of summer work.",
+    "sections": {
+      "path": [
+        "Would forestry suit someone who likes numbers?",
+        "Expect a mix of navigation, field observations and measurements. After the introductory camp, look at SFR 207. This week in Eddington during May Term puts statistics alongside plant identification and tree biology. If you like collecting evidence outdoors and figuring out what it means back at a desk, ask to see a field notebook assignment.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How early should I apply?",
+        "UMaine lists the Common App and ApplyMaine as options. For fall entry the university identifies December 1 as its Early Action date for maximum financial aid consideration. If that date has passed, check the March 1 regular deadline and ask which awards still have funds, particularly for applicants to the forestry bachelor’s degree.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "How much could a fifteen-credit term cost?",
+        "For 2026–27, the standard undergraduate rate in Orono is $441 per credit for Maine residents. Fifteen credits come to $6,615 in tuition before fees, housing or meals. Request a separate estimate for field expenses and May Term. Check the Forest Resources Scholars Program for scholarships specific to the BS in Forestry.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Which trips can I make by bus?",
+        "Show your Mobile MaineCard for a free ride on the Community Connector between Bangor and campus. The Black Bear Orono Express serves downtown Orono on weekdays during the academic year. Plan the trips to Lincolnville and Eddington separately. Find out where students meet and what transportation the school arranges for camp.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "How can I prepare for the quantitative work?",
+        "UMaine uses Knack to arrange individual tutoring online or at approved campus locations. Look up your current course and check tutor availability before a major assignment. Practice explaining how you got from a set of tree measurements to an estimate for the whole plot, including the units you used.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "What kinds of summer jobs should I look for?",
+        "The school connects students with forestry employers in Maine and beyond, including opportunities in private, nonprofit and federal work. Look through its internship timeline and compare two job descriptions. One might emphasize taking measurements while another emphasizes working with visitors. Ask which experience would be hardest to get through coursework alone.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask while visiting Orono?",
+        "Take the dates of your summer job, family plans and expected move into housing. Ask where SFR 101 fits, what to bring to Tanglewood and whether you can store belongings on campus before leaving. Then ask when SFR 207 ends so you can give a future internship supervisor a realistic start date.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "208390": {
+    "name": "Chemeketa Community College",
+    "route": "/colleges/oregon/chemeketa-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Wine Studies at the Northwest Wine Studies Center",
+        "https://www.chemeketa.edu/programs-classes/program-finder/wine-studies/"
+      ],
+      [
+        "First-time student enrollment steps",
+        "https://www.chemeketa.edu/admission/first-time-college-student/"
+      ],
+      [
+        "2026–27 tuition and universal fee",
+        "https://www.chemeketa.edu/cost-aid/tuition-fees/"
+      ],
+      [
+        "Chemeketa Foundation scholarships",
+        "https://www.chemeketa.edu/cost-aid/scholarships/"
+      ],
+      [
+        "Financial aid disbursement schedule",
+        "https://www.chemeketa.edu/cost-aid/financial-aid/"
+      ],
+      [
+        "Peer tutoring locations and Zoom appointments",
+        "https://www.chemeketa.edu/students/student-services/academic-support/tutoring-study-skills/"
+      ]
+    ],
+    "question": "Should I choose Vineyard Operations or Vineyard Management at Chemeketa?",
+    "answer": "Choose the Vineyard Operations certificate if you want to start as a vineyard technician. The Vineyard Management associate degree adds business planning and managing the timing of work across the season. Both paths involve decisions out among the vines at Chemeketa’s Eola campus in Salem.",
+    "description": "Compare Chemeketa’s vineyard certificate and degree in Salem, from seasonal fieldwork and internships to tuition, financial aid timing and travel to Eola.",
+    "sections": {
+      "path": [
+        "What if the harvest itself interests me most?",
+        "Think about a day when the grapes are nearly ready. Would you like to plan the work in the rows, or test the fruit and decide how to handle it in the cellar? The Winemaking degree offers another route at Eola, with grape maturity checks, fruit chemistry and quality control in the teaching winery.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When can I start working in the vineyard?",
+        "First-time college students pursuing a certificate or degree can apply without an application fee. Activate your student email when instructions arrive. Before registering for a convenient mix of general courses, ask the Wine Studies staff which seasonal class comes next and how long you would wait if you missed it.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How much cash will I need before aid arrives?",
+        "For 2026–27, Oregon and border-state students pay $150 per credit including the universal fee. Twelve credits come to $1,800 before course-specific costs. Chemeketa says aid disbursement begins in the third week. Budget for the first trips to Eola and check the Foundation scholarship windows while you plan your funding.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Will all my classes meet at Eola?",
+        "The Northwest Wine Studies Center has an eight-acre vineyard and a working winery. Check the meeting place for every course, especially if you pair fieldwork with a math class elsewhere in Salem. Try driving the route at the time you would normally leave and allow for changing out of muddy clothes.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Can I work on math after a late shift?",
+        "Chemeketa offers free peer tutoring by Zoom, including evening and weekend options. Use Navigate to check whether a tutor covers your course. Bring an example from a vineyard report and show exactly where your calculations stop making sense, such as converting a figure for one row into a whole-block estimate.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "How can I use an internship to test my choice?",
+        "Vineyard Management and Winemaking both include internships. Ask about the responsibilities at two possible sites. A small operation might let you observe several stages of the harvest, while a specialized assignment could give you repeated practice documenting conditions and reporting changes to a supervisor. Get the duties in writing.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I look for on the Eola visit?",
+        "Arrange to see the teaching vineyard. Ask an instructor to show how a student records a seasonal task, who reviews the report and how that work changes at the degree level. If you start with the certificate, which classes would count toward the management degree?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "208822": {
+    "name": "George Fox University",
+    "route": "/colleges/oregon/george-fox-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Servant Engineering projects and timeline",
+        "https://www.georgefox.edu/college-admissions/academics/article/engineering-servant.html"
+      ],
+      [
+        "Engineering disciplines at George Fox",
+        "https://www.georgefox.edu/college-admissions/academics/major/engineering.html"
+      ],
+      [
+        "Traditional undergraduate transfer admission",
+        "https://www.georgefox.edu/college-admissions/apply/transfer/index.html"
+      ],
+      [
+        "Undergraduate charges for 2026–27",
+        "https://www.georgefox.edu/offices/student-accounts/current-undergrad/index.html"
+      ],
+      [
+        "Grants and merit awards",
+        "https://www.georgefox.edu/offices/financial-aid/undergrad/grants.html"
+      ],
+      [
+        "Residence requirements and exceptions",
+        "https://www.georgefox.edu/offices/student-life/housing/resources/faq.html"
+      ],
+      [
+        "Academic Resource Center at Murdock Library",
+        "https://www.georgefox.edu/offices/arc/index.html"
+      ]
+    ],
+    "question": "Can I bring my own project to George Fox University’s Servant Engineering course?",
+    "answer": "Yes, you can propose a project, but you might work on someone else’s idea. Students research a need over the summer. The program selects feasible proposals early in the first semester, then assigns teams of four or five students to develop them with faculty guidance.",
+    "description": "Plan for Servant Engineering at George Fox in Newberg, including summer preparation, transfer credit, commuting and the two semesters before senior design.",
+    "sections": {
+      "path": [
+        "What does service mean in this engineering program?",
+        "George Fox connects its Christian mission with design work for people and organizations facing practical problems. A project might need several engineering disciplines. Consider how you feel about starting with a conversation about someone else’s priorities and adapting your favorite technical idea when it turns out to be too difficult to maintain.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can I join the junior team right after transferring?",
+        "Confirm two things separately. For transfer admission George Fox looks for at least 30 quarter or 20 semester hours of transferable coursework attempted after high school at a regionally accredited college. For Servant Engineering, ask the department when you could start summer research and whether your prior classes prepare you for both semesters.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What if a required course adds another semester?",
+        "George Fox lists full-time undergraduate tuition of $45,154 for 2026–27. Admissions determines the merit scholarship at acceptance, and that award expects full-time enrollment. Request a term-by-term estimate if you may finish with a lighter course load. Compare the price of your remaining credits with the aid available in that final term.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Could I commute to Newberg for team meetings?",
+        "The housing FAQ lists junior standing and commuting from home among exceptions to the two-year residency rule. Confirm your eligibility with housing. Then ask to see a recent engineering team’s weekly schedule. A gap between a morning class and a late project meeting can easily turn into a second round trip.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Who could read a draft proposal?",
+        "Traditional undergraduates can book free peer writing help at the Academic Resource Center on the first floor of Murdock Library. Bring a short explanation of who needs the design and why. Ask the reader to describe the problem back to you before you show them any drawings or calculations.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "What can I show an employer from team design?",
+        "Use the weekly faculty mentor meetings to track a specific choice you helped make. Keep an early sketch, a test result and a change the team made in response. Before sharing anything publicly, check with the faculty mentor and partner about what can appear in your portfolio.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask a student on the tour?",
+        "Ask to see a project that changed direction after the first conversation with its intended user. What did the team drop, and what did it build instead? Ask which part of that experience proved useful when the student moved into senior design.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "209296": {
+    "name": "National University of Natural Medicine",
+    "route": "/colleges/oregon/national-university-of-natural-medicine/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Nutrition bachelor’s completion program",
+        "https://nunm.edu/programs/bscn/"
+      ],
+      [
+        "BScN course sequence and credit summary",
+        "https://nunm.edu/programs/bscn/curriculum-bachelor-of-science-in-nutrition/"
+      ],
+      [
+        "Undergraduate application requirements",
+        "https://nunm.edu/admissions/application-requirements/"
+      ],
+      [
+        "Program tuition and fee estimates",
+        "https://nunm.edu/admissions/tuition/"
+      ],
+      [
+        "Financial aid and enrollment thresholds",
+        "https://nunm.edu/financial-aid/"
+      ],
+      [
+        "Portland campus transportation",
+        "https://studentservices.nunm.edu/student-life-resources/housing/"
+      ],
+      [
+        "Center for Academic Success",
+        "https://studentservices.nunm.edu/student-life-resources/academic-success/"
+      ]
+    ],
+    "question": "How many credits should I budget for in NUNM’s nutrition bachelor’s completion program?",
+    "answer": "Use 99 credits for a preliminary budget, then get a written degree plan. As of December 12, 2026, National University of Natural Medicine’s program page and tuition table both use 99, but the curriculum summary lists 93 required credits. Ask which catalog applies to your entry term before accepting a loan offer.",
+    "description": "Compare Portland and online nutrition degree completion at NUNM. Resolve a credit discrepancy, estimate costs and check which undergraduate courses you need.",
+    "sections": {
+      "path": [
+        "Is this a place to start from scratch?",
+        "The two-year nutrition program assumes about two years of prior undergraduate work. The first fall already combines culinary skills with anatomy and physiology, including a lab. If you enjoy cooking but are unsure about the science load, review those classes together and ask what a typical week of lab preparation involves.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should I send for a prerequisite review?",
+        "NUNM lists at least 55 semester credits or 85 quarter credits from a regionally accredited institution or a foreign equivalent for its bachelor’s programs. Program prerequisites require a C or higher. Mark the relevant classes on each transcript and request confirmation of any missing requirements before paying for another course.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much does online study save in university charges?",
+        "At the posted $296 per credit, both estimates show $29,304 for tuition. The fee estimates put online study at $30,394 overall and Portland at $30,459. That $65 gap is small compared with travel costs. Ask financial aid how dropping below six undergraduate credits in a term would affect your eligibility.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Would the trip to campus work for me?",
+        "The Portland campus sits on the west side of the Ross Island Bridge, just south of downtown. Compare your actual TriMet trip with the cost of a parking pass. If you choose online study, find out how the culinary course and lab work are delivered and which supplies you must buy yourself.",
+        [
+          5,
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Where can I get help if the lab moves too fast?",
+        "The Center for Academic Success coordinates free peer tutoring. Email early with your course number and the part of the assignment you find difficult. If you attend from outside Portland, ask whether your tutor can meet remotely and share diagrams on screen before you schedule the session.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Can I build a work sample before finishing?",
+        "The second winter includes a course on moving from undergraduate study into employment, followed by the spring capstone. Bring a job posting to the career course. Ask whether your capstone could demonstrate a skill from it, such as explaining nutrition research clearly to a community audience.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Which numbers should I take to advising?",
+        "Print the curriculum summary and the fee table. Have an advisor mark each required elective, reconcile the six-credit difference and show how many credits would actually appear on your first bill. Would any choice of elective change your final term or the availability of an online section?",
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  "207397": {
+    "name": "Oklahoma State University-Oklahoma City",
+    "route": "/colleges/oklahoma/oklahoma-state-university-oklahoma-city/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Horticulture Technology AAS and embedded certificates",
+        "https://osuokc.edu/academics/degrees/horticulture-technology"
+      ],
+      [
+        "Horticulture and floral career options",
+        "https://osuokc.edu/academics/degrees/horticulture-technology-certificate"
+      ],
+      [
+        "Transfer admission and prior learning",
+        "https://osuokc.edu/admissions/transfer-students"
+      ],
+      [
+        "2026–27 student expenses",
+        "https://osuokc.edu/cost-aid/cost-attendance"
+      ],
+      [
+        "Filing for financial aid",
+        "https://osuokc.edu/cost-aid/applying-aid"
+      ],
+      [
+        "Student parking regulations",
+        "https://osuokc.edu/student-life/safety-security/parking-traffic-regulations"
+      ],
+      [
+        "Academic Success Coaching",
+        "https://osuokc.edu/academics/student-success-opportunity-center/academic-success-coaching"
+      ],
+      [
+        "Career Services appointments",
+        "https://osuokc.edu/careerservices"
+      ]
+    ],
+    "description": "Compare OSU-OKC’s Retail Floral Design and Horticulture certificates, find the John Kirkpatrick Building and plan transfer credits, commuting and aid.",
+    "question": "Which OSU-OKC certificate fits someone who wants to work in a flower shop?",
+    "answer": "Choose Retail Floral Design for arranging flowers and working as a retail or independent florist. If you’d rather grow the plants in a greenhouse, look at Horticulture. OSU-Oklahoma City lists both certificates within its Horticulture Technology associate degree options.",
+    "sections": {
+      "path": [
+        "How do I keep the associate degree open?",
+        "Pull up the degree sheet for each embedded certificate alongside the Associate in Applied Science plan. Highlight courses that appear in more than one column and ask the department which to take first. If you want to grow cut flowers and design arrangements, find out whether the second specialty would add another semester.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Do my earlier college classes count?",
+        "OSU-OKC considers you a transfer student after you’ve attempted at least seven semester hours of college work at another accredited institution, excluding concurrent high school credit. Use the transfer lookup for coursework. For an industry certification, check the separate prior learning process before assuming you can skip an introductory course.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What would a lighter schedule cost?",
+        "For 2026–27, calculate tuition using your residency rate and proposed credits, then add per-credit fees. Ask whether you’ll purchase flowers or tools for particular classes. Enter OSU-Oklahoma City’s code 009647 on the FAFSA and have financial aid check eligibility for the exact certificate and course load you’ve chosen.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Which Portland Avenue address should I use?",
+        "The horticulture department lists the John Kirkpatrick Building at 400 N. Portland Avenue. The general campus address is 900 N. Portland. If you drive, arrange a student parking hangtag with the Business Office on the second floor of the Administration Building. Allow time for both stops on your first trip.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "How can I plan around wedding season?",
+        "If you’re helping a florist on weekends, take your busiest delivery weeks and the course calendar to an academic success coach. The coaches meet students on the second floor of the Learning Resource Center. Ask for help working backward from project deadlines that coincide with large orders.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "How do I approach a shop about work?",
+        "Schedule a Career Services appointment through the OSU portal. Bring a photo of an arrangement you designed and a brief account of how you handled the customer’s budget. Practice explaining both the design choices and what you did when a requested flower was unavailable. Ask how to present that work on a résumé.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I look for at Kirkpatrick?",
+        "Ask to see an early floral assignment beside a later one. When do students start selecting their own materials? How often do they practice pricing an arrangement or working against a delivery deadline? If your interest is growing, ask to see where students learn about crop production.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "207403": {
+    "name": "Oklahoma Baptist University",
+    "route": "/colleges/oklahoma/oklahoma-baptist-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Creative Media studios and courses",
+        "https://www.okbu.edu/programs/creative-media"
+      ],
+      [
+        "OBU undergraduate application",
+        "https://www.okbu.edu/admissions/how-to-apply"
+      ],
+      [
+        "Undergraduate cost estimates",
+        "https://www.okbu.edu/financial-aid/cost-of-attendance"
+      ],
+      [
+        "Financial aid and the Bison Pact",
+        "https://www.okbu.edu/financial-aid/"
+      ],
+      [
+        "Housing and parking questions",
+        "https://www.okbu.edu/student-life/student-housing/faq"
+      ],
+      [
+        "Milburn Student Success Center",
+        "https://www.okbu.edu/academics/student-success/"
+      ],
+      [
+        "OBU Career Portal",
+        "https://www.okbu.edu/career-development/resources"
+      ]
+    ],
+    "description": "Explore Oklahoma Baptist University’s Creative Media major in Shawnee, from field recording and design coursework to the Bison Pact and internship planning.",
+    "question": "Do I need to buy a camera before starting Creative Media at Oklahoma Baptist University?",
+    "answer": "Check the first course’s equipment list before buying one. OBU makes cameras and audio gear available to Creative Media students for fieldwork. The department also lists two recording suites, a studio for video and photography and computer labs with Adobe Creative Cloud. Confirm checkout hours for any shoot away from Bison Hill.",
+    "sections": {
+      "path": [
+        "How much drawing comes with a media degree?",
+        "OBU pairs film production, photography and editing with drawing, illustration and typography. That combination could suit someone who wants to shoot interviews and also design the titles and promotional materials. If you’d rather focus entirely on audio, ask how many semesters you can spend recording and mixing once you’ve covered the art fundamentals.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which transcript shows a concurrent art class?",
+        "A new freshman can apply with an official high school transcript showing at least six completed semesters. If you took drawing through a college while still in high school, OBU needs an official transcript from that institution too. Save the syllabus and ask whether the course meets a specific requirement in Creative Media.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Could the Bison Pact cover my equipment?",
+        "The Bison Pact addresses remaining tuition and student fees after other aid for qualifying Oklahoma’s Promise students who complete the required steps. Budget separately for books and supplies. Ask which storage drives, printing expenses and off-campus travel you’ll pay for yourself. Run those expenses against your actual award before pricing a camera.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What changes if I live on Bison Hill?",
+        "Residential students have a meal plan. Check serving hours against when the crew expects to wrap. If you’ll drive to a location, register the car before picking up your permit at University Police. Work out where you can return borrowed gear before walking back to your hall.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I get a second read on a script?",
+        "Milburn’s Student Success Center offers writing help and study group support. Take in an assignment and a short scene that makes sense to your production team. Ask someone unfamiliar with the story where the action becomes hard to follow, then use that feedback before recording dialogue.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Which internship would stretch my skills?",
+        "OBU identifies KOCO-TV and Insight Creative Group among past internship hosts. Use the Career Portal to look for current openings. Compare a news deadline with an agency revision cycle by asking who edits your first cut, how much time you have and what work you can retain for a reel.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What would a studio tour tell me?",
+        "Ask to follow an interview project from recording to delivery. Where does a student reserve an audio suite? When can a beginner borrow lighting? If the editor works in a campus lab, can the producer access the same footage between classes without buying another software subscription?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "207582": {
+    "name": "Oral Roberts University",
+    "route": "/colleges/oklahoma/oral-roberts-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Cinema and Media Arts pathways",
+        "https://oru.edu/academics/coacs/undergraduate/bf-a-bs-in-cinema-and-media-arts.php"
+      ],
+      [
+        "Transfer application checklist",
+        "https://oru.edu/admissions/complete-enrollment/application-checklist/transfer-application-checklist.php"
+      ],
+      [
+        "Residential undergraduate budget",
+        "https://oru.edu/tuition-and-financial-aid/undergraduate/undergraduate-tuition-and-fin-aid-detailed.php"
+      ],
+      [
+        "ORU residential policy",
+        "https://oru.edu/life-at-oru/student-life/residential-policy.php"
+      ],
+      [
+        "Advising and tutoring center",
+        "https://oru.edu/academics/caat/about-the-caat.php"
+      ],
+      [
+        "College of Arts and Cultural Studies internships",
+        "https://oru.edu/academics/coacs/internships.php"
+      ],
+      [
+        "Internship credit and Handshake",
+        "https://oru.edu/current-students/my-services/career-services/internship.php"
+      ]
+    ],
+    "description": "Compare ORU’s two cinema degrees, the separate Media Mastery Institute application, transfer timing, residential costs and paid production opportunities in Tulsa.",
+    "question": "Does declaring the cinema BFA at Oral Roberts University get me into the Media Mastery Institute?",
+    "answer": "No. The institute takes applications from BFA students after foundation courses such as Field Production and Screenwriting. It runs for two years. Ask when you can apply and what your degree plan would look like if you weren’t selected.",
+    "sections": {
+      "path": [
+        "Which degree fits a live sports producer?",
+        "At ORU, both the BS and BFA cover filmmaking and storytelling. The BFA offers a path through the institute into senior work in sports media or multi-camera production. If you’d also like to explore writing for film, compare the room each degree leaves for electives once you add Live Sports Production.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Do dual credits make me a transfer applicant?",
+        "ORU uses a threshold of 15 credits earned after high school graduation or the GED for its transfer application. Have each college send its transcript, including dual enrollment work. For someone bringing media credits, the next question is whether previous audio or production courses satisfy the prerequisites for the institute application.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What does the block rate cover?",
+        "For fall and spring 2027–28 ORU lists $37,340 in residential undergraduate tuition. The block covers 12 through 18.5 credits per semester. Compare a proposed production schedule against those limits before adding a class. Add room, food and fees, then subtract confirmed grants and scholarships before estimating any earnings on a crew.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Could I commute to evening productions?",
+        "Freshmen should plan to live on campus. For older undergraduates under 23, living with a parent or guardian within the Tulsa area’s 50-mile radius is one possible basis for an exception. ORU requires a petition and parent verification for that route. Wait for a decision before committing to a driving budget.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "How do I keep up during a busy shoot?",
+        "Bring the Center for Academic Advising and Tutoring a calendar that includes rehearsals, live events and editing time. Ask for help protecting a regular study block before a shoot runs late. The center offers mentoring alongside tutoring, so you can revisit the plan once you know your production commitments.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Can a student get paid on a crew?",
+        "ORU reports paid student work on its sports network. Ask how beginners qualify and whether shifts fit your classes. For experience outside campus, look through Handshake and ask the department which production or postproduction internships qualify for academic credit. Treat pay and academic credit as separate questions.",
+        [
+          0,
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask at the media center?",
+        "On a tour of the Peggy V. Helmerich Media Arts Center, ask to follow a live broadcast from camera setup to replay. Who assigns first-year roles? Which equipment can a BS student reserve independently, and when can students use footage from chapel or athletics in a personal reel?",
+        [
+          0
+        ]
+      ]
+    }
   }
 }
