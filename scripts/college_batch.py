@@ -17,11 +17,12 @@ import csv
 import io
 import zipfile
 from collections import Counter
+from copy import deepcopy
 import hashlib
 import json
 from pathlib import Path
 import re
-from render_college_guides import REGISTRY, unique_keys
+from render_college_guides import REGISTRY, unique_keys, validate_profiles
 from colleges import RESOURCES, external
 
 
@@ -158,6 +159,9 @@ def main():
                     raise ValueError(f'{file}: compare current edits for {uid}')
             added.add(uid)
             profiles[uid] = item
+    # Catch bad citation indices, missing sections and duplicates before creating
+    # the replacement registry. Rendering enriches older guides in memory only.
+    validate_profiles(deepcopy(profiles), inventory)
     with args.out.open('x',encoding='utf8') as dest:
         json.dump(profiles,dest,indent=2,ensure_ascii=False)
         dest.write('\n')

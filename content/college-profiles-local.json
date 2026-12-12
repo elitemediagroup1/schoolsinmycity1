@@ -42473,5 +42473,2510 @@
         "https://obu.edu/dietetics/gradprograms.php"
       ]
     ]
+  },
+  "181215": {
+    "name": "University of Nebraska at Kearney",
+    "route": "/colleges/nebraska/university-of-nebraska-at-kearney/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore industrial distribution at the University of Nebraska at Kearney, from technical sales courses and internship credit to freshman aid and housing.",
+    "question": "Can you study both technical products and sales at UNK?",
+    "answer": "Yes. Kearney’s Industrial Distribution BS combines work on electrical and mechanical systems with professional selling, purchasing and a required internship. It suits someone who enjoys figuring out why a part failed and then explaining a replacement to a customer.",
+    "sections": {
+      "path": [
+        "Follow a product from the shop to the customer",
+        "Try a small test before choosing this major. Would you rather calculate how a hydraulic system works, decide which components a distributor should stock or do both? The 2026–27 curriculum pairs Fluid Power with branch operations and wholesale purchasing. Compare the minor if you already have a primary technical field in mind.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "Check the transcript rules for your home state",
+        "Nebraska freshmen can report high school courses and GPA themselves when applying. Applicants from outside Nebraska should send an unofficial transcript through junior year. Both groups need a final transcript before enrollment. Ask which awards need official grades or test scores sooner, especially if you plan to apply without scores.",
+        [
+          4
+        ]
+      ],
+      "cost": [
+        "Budget for the first semester separately",
+        "At the 2026–27 Nebraska resident rate of $244 per on-campus undergraduate credit, 15 credits cost $3,660 in tuition. Add the $100 first-semester enrollment fee, mandatory fees and any lab charges. Check the Industrial Distribution Incoming Freshman Scholarship before borrowing. Compare your offer with UNK’s budget using the same room and meal plan.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Work out the housing decision before signing a lease",
+        "For fall 2027, UNK says students under 19 on the first day of classes fall under its one-year campus residency rule. The housing and exemption applications open January 6, 2027 in MyBLUE. If you hope to commute from family housing near Kearney, get the exemption decision before relying on those savings.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Try a company lunch with classmates",
+        "The Industrial Distribution Student Organization holds monthly meetings and company lunch sessions. Take a question about a component you have seen at work or on a farm. Ask an upper-level student how they learned to read its specification sheet and which classes helped them feel comfortable speaking with a supplier.",
+        [
+          1,
+          7
+        ]
+      ],
+      "career": [
+        "Build a short list for the distribution fair",
+        "The major includes three credits of ITEC 475B internship work. UNK gives priority invitations to companies offering internships at its distribution career fair. Look for one manufacturer and one distributor to interview. Compare time spent calling on customers, shadowing branch staff and handling product questions, then confirm academic approval with faculty.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to see the work behind a sale",
+        "On a Kearney visit, ask an instructor to show how students turn a technical drawing into a recommendation. Which course first requires explaining a product choice to someone outside the lab? Ask the internship coordinator how a student who needs to stay in central Nebraska should approach the next recruiting event.",
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Industrial Distribution degrees and scholarships",
+        "https://www.unk.edu/academics/itec/industrial-distribution/index.php"
+      ],
+      [
+        "Industrial Distribution Student Organization",
+        "https://www.unk.edu/academics/itec/industrial-distribution/id-organization/index.php"
+      ],
+      [
+        "UNK annual cost estimates",
+        "https://www.unk.edu/costs.php"
+      ],
+      [
+        "Undergraduate tuition and fees",
+        "https://www.unk.edu/offices/student_accounts/tuition/undergraduate_costs.php"
+      ],
+      [
+        "Entering freshman admission procedures",
+        "https://catalog.unk.edu/undergraduate/admissions/admission-procedures-entering-freshmen/"
+      ],
+      [
+        "Housing and exemptions",
+        "https://www.unk.edu/offices/reslife/housing-frequently-asked-questions.php"
+      ],
+      [
+        "Industrial Distribution career event",
+        "https://www.unk.edu/academics/itec/industrial-distribution/career-events.php"
+      ],
+      [
+        "Industrial Distribution BS requirements",
+        "https://catalog.unk.edu/undergraduate/departments-programs/industrial-technology/industrial-distribution-comprehensive-bs/"
+      ]
+    ]
+  },
+  "181303": {
+    "name": "Metropolitan Community College Area",
+    "route": "/colleges/nebraska/metropolitan-community-college-area/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Prototype Design and Mechanical Design Technology at Metropolitan Community College in Omaha, including quarterly costs, lab access and bus passes.",
+    "question": "Which Omaha design program leads from a sketch to a working prototype?",
+    "answer": "Choose MCC’s Prototype Design pathway if you want to build and test physical objects while exploring robotics and connected devices. Mechanical Design Technology puts more emphasis on drafting, solid models and the materials and processes behind manufactured parts.",
+    "sections": {
+      "path": [
+        "Choose the kind of project you want to finish",
+        "Picture making an enclosure for a sensor. Prototype Design brings SolidWorks, rapid prototyping and Internet of Things coursework into one pathway. Mechanical Design Technology starts with skills like hand sketching and moves into computer models. Both offer applied associate degrees. Compare the shorter career certificates against the part of the build you enjoyed most.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Put placement ahead of an accelerated plan",
+        "MCC asks students to apply before starting guided self-placement. Gather your math and English background and ask which prerequisites affect the first quarter of design work. Prototype Design has an accelerated option. Have an advisor draw the sequence at both speeds before you commit to a particular shift at work.",
+        [
+          1,
+          6
+        ]
+      ],
+      "cost": [
+        "Use the quarter printed on the rate table",
+        "Beginning winter quarter 2026, MCC lists standard domestic tuition at $72 per credit plus a $5 facility fee. Ten credits at those rates come to $770 before supplies. F-1 and F-2 students have a separate rate. Ask financial aid which credits apply to your chosen certificate and whether fabrication materials add to the bill.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Map the trip for each design class",
+        "Credit students can get a Pass to Class from Student Services for eligible education trips on Metro during the quarter. South Omaha has a transit station in the Connector Building. Check the actual campus on each class listing before planning around that stop, especially if you also intend to reserve evening equipment time.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Find help between builds",
+        "Fort Omaha’s Learning Commons is upstairs in Building 23. MCC offers free in-person drop-in tutoring and posts schedules through AccuCampus. If a project stalls, bring a screenshot and the step where the file stopped behaving as expected. Check for a technology tutor or ask the instructor about software-specific help.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Turn a revision into an interview story",
+        "Save the initial sketch, a failed version and the working part. Some Prototype Design projects involve industry partners, so check what you have permission to share. Ask Career Experiences to help you practice explaining the change in an interview and look for internships where students contribute to fabrication decisions.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Bring a file to the lab tour",
+        "Arrange a Prototype Design Lab visit and ask which file format the technician would need for your design. How would you book another session if the first part came out too large? Ask the program instructor how public appointment hours relate to supervised class time and whether students supply their own material.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Prototype Design Lab access",
+        "https://www.mccneb.edu/community-business/workforce-education/facilities-tour/prototype-design-lab"
+      ],
+      [
+        "Prototype Design credentials",
+        "https://www.mccneb.edu/programs/prototype-design"
+      ],
+      [
+        "Mechanical Design Technology options",
+        "https://www.mccneb.edu/programs/mechanical-design-technology"
+      ],
+      [
+        "MCC tuition and facility fees",
+        "https://www.mccneb.edu/become-a-student/tuition-financial-aid/tuition"
+      ],
+      [
+        "Pass to Class transportation",
+        "https://www.mccneb.edu/about-mcc/mission-vision-values/mission-strategic-focus-and-budget/sustainability-plan/goals-and-resources/transportation"
+      ],
+      [
+        "Learning and Tutoring Centers",
+        "https://www.mccneb.edu/student-resources/academic-support-and-tutoring/learning-and-tutoring-center"
+      ],
+      [
+        "Placement and testing",
+        "https://www.mccneb.edu/student-resources/testing-services"
+      ],
+      [
+        "Career Experiences services",
+        "https://www.mccneb.edu/student-resources/career-experiences/about-career-experiences"
+      ]
+    ]
+  },
+  "181312": {
+    "name": "Mid-Plains Community College",
+    "route": "/colleges/nebraska/mid-plains-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan an auto body degree at Mid-Plains Community College in North Platte with a look at summer shop work, regional tuition, duplex housing and careers.",
+    "question": "How much of the Mid-Plains auto body degree is technical training?",
+    "answer": "The Auto Body Technology AAS combines 45 technical credits with 15 general education credits. Look closely at summer before taking a seasonal job. Mid-Plains places frame work, mechanics and paintless dent repair together in a 12-credit summer term.",
+    "sections": {
+      "path": [
+        "Decide what you want to repair",
+        "If the challenge you like is finding the source of a warning light, compare Automotive Technology and its diagnostic work. For panel replacement and collision damage, look at Auto Body Technology. The department offers a 45-credit diploma alongside the AAS. The classic restoration certificate takes a different path across both shops.",
+        [
+          0,
+          5,
+          6,
+          7
+        ]
+      ],
+      "admission": [
+        "Make room for the first fall shop block",
+        "The degree plan opens with 17 credits covering safety, basic collision work, painting and welding. Send ACT, SAT or Accuplacer results less than three years old for placement. Ask North Platte advising where the additional general education courses fit around that first fall and which class to take first if you are working.",
+        [
+          3,
+          5
+        ]
+      ],
+      "cost": [
+        "Price the technical year by residency",
+        "In 2026–27 the standard $130 combined rate per credit applies to residents of Nebraska, Colorado, Kansas, South Dakota and Wyoming. The suggested 17-credit fall comes to $2,210 at that rate before tools and supplies. Ask whether the NPCC Foundation Sorenson Technical Scholarship can help with the first bill and when awards arrive.",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "daily": [
+        "Plan for summer in North Platte",
+        "North Campus duplexes house four students in two bedrooms with a shared kitchen. The 2026–27 room and 14-meal option totals $3,910 per semester. Compare grocery expenses and shared kitchen supplies with the larger meal plan. Ask separately about summer occupancy and food service during the frame repair sequence.",
+        [
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "Take the estimate to South Campus",
+        "The North Platte Learning Commons sits in McDonald-Belton on South Campus. Students can check out laptops, reserve group space and get proofreading help. When spring brings Job Estimating and Blue Printing, try comparing sample estimates with classmates there. Check with your instructor before sharing any information from a repair order.",
+        [
+          1,
+          5
+        ]
+      ],
+      "career": [
+        "Explore the customer side of collision work",
+        "Mid-Plains lists both repair shops and insurance adjusting among potential directions. Use the estimating course to test whether you like explaining a repair as much as doing it. Ask a shop manager what an entry-level estimator needs to document and which tasks a new technician generally learns under supervision.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "Trace a damaged door through the shop",
+        "During a North Platte tour, ask a faculty member to walk you through a sample door replacement from initial estimate to paint inspection. Which steps would a first-semester student handle? Where do students store tools? Ask for the latest summer timetable and the travel time between the shop and your preferred housing.",
+        [
+          3,
+          5,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Classic car restoration certificate",
+        "https://mpcc.edu/academics/programs/classic-car-restoration.php"
+      ],
+      [
+        "Learning Commons services",
+        "https://www.mpcc.edu/student-experience/academic_support.php"
+      ],
+      [
+        "North Platte housing options",
+        "https://www.mpcc.edu/student-experience/housing/housing-at-npcc.php"
+      ],
+      [
+        "New student checklist",
+        "https://www.mpcc.edu/admissions/new-student-checklist.php"
+      ],
+      [
+        "Mid-Plains tuition and fees",
+        "https://mpcc.edu/cost-and-aid/index.php"
+      ],
+      [
+        "Auto Body Technology AAS sequence",
+        "https://catalog.mpcc.edu/course-catalog/programs/auto-body-technology/auto-body-technology-aas/"
+      ],
+      [
+        "Auto Body Technology awards and careers",
+        "https://www.mpcc.edu/academics/programs/auto-body-technology.php"
+      ],
+      [
+        "Automotive Technology service training",
+        "https://www.mpcc.edu/academics/programs/automotive-technology.php"
+      ]
+    ]
+  },
+  "181394": {
+    "name": "University of Nebraska at Omaha",
+    "route": "/colleges/nebraska/university-of-nebraska-at-omaha/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore air transport administration at the University of Nebraska at Omaha, including internship hours, campus shuttles, admissions and tuition options.",
+    "question": "Can you study airport management at UNO while working another job?",
+    "answer": "Plan for an internship of at least eight hours each week during the internship semester. UNO’s Air Transport Administration students must complete one to graduate. Students find their own hosts, so look for an arrangement that leaves enough hours for paid work and travel.",
+    "sections": {
+      "path": [
+        "Look at an airport from two sides",
+        "Consider what happens when an airline wants to add a route to Omaha. Who decides how to use the gates? How does the carrier work out whether the route will pay? UNO’s aviation BS in Air Transport Administration covers both perspectives through airport planning, airline management, transportation economics and aviation law.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match high school courses to the first-year requirements",
+        "UNO’s first-year checklist pairs 16 academic units with one qualifying academic measure. A 3.0 cumulative GPA or a rank in the top half of your class are two ways to meet that measure. Check the lab science and language details with admissions, then ask the Aviation Institute about any additional steps.",
+        [
+          0,
+          5
+        ]
+      ],
+      "cost": [
+        "Compare the commuter budget with the aid offer",
+        "UNO estimates 2026–27 undergraduate tuition and fees at $9,880 for Nebraska residents and $14,528 for eligible Omaha Urban Rate students, assuming at least 28 credits across the academic year. Check your assigned rate. If your housing plans change after an aid offer, complete the MavLINK Student Data Questionnaire for a budget adjustment.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Schedule travel across Omaha",
+        "UNO’s Durango and Maverick shuttles link Dodge and Scott campuses. Check the tracker between classes and look up Friday service separately. Campus shuttles take weekends off. Before accepting an airport placement, time a separate trip to the employee entrance during the actual shift and count any parking charges against your earnings.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Meet classmates interested in operations",
+        "The Maverick Chapter of Women in Aviation welcomes students across the industry. UNO also has an Organization of Black Aerospace Professionals chapter offering mentorship and outreach. Ask about attending a meeting and meeting a student who has worked on the ground. Find out how they approached their first airport contact.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "Get academic approval for the placement",
+        "Contact the internship coordinator as soon as you identify a host for AVN 4200. The graded course carries three credits. UNO advises assuming the work is unpaid unless otherwise arranged. Ask for the project scope, hours and compensation in writing, especially if the assignment involves moving away from Omaha.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to compare two internship projects",
+        "At the Aviation Institute, ask to compare a past airline assignment with a project at a smaller airport. What did each student deliver to the host and submit for a grade? Ask Career Services to review an introductory email and identify when you should start contacting employers for your preferred semester.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Air Transport Administration BS",
+        "https://www.unomaha.edu/college-of-public-affairs-and-community-service/aviation/academics/bachelor-of-science-air-transport-admin.php"
+      ],
+      [
+        "Aviation Institute Internship Program",
+        "https://www.unomaha.edu/college-of-public-affairs-and-community-service/aviation/academics/internships.php"
+      ],
+      [
+        "Aviation student organizations",
+        "https://www.unomaha.edu/college-of-public-affairs-and-community-service/aviation/student-involvement/index.php"
+      ],
+      [
+        "Undergraduate cost of attendance",
+        "https://www.unomaha.edu/undergraduate-admissions/tuition-and-aid/estimated-cost-of-attendance.php"
+      ],
+      [
+        "Dodge and Scott shuttle services",
+        "https://www.unomaha.edu/business-and-finance/support-services/parking-services/shuttle-services.php"
+      ],
+      [
+        "First-year admission requirements",
+        "https://www.unomaha.edu/undergraduate-admissions/apply/first-year/requirements.php"
+      ]
+    ]
+  },
+  "133465": {
+    "name": "South University-West Palm Beach",
+    "route": "/colleges/florida/south-university-west-palm-beach/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See which South University healthcare management classes meet in Royal Palm Beach and how to plan online study, transfer credit and the full program cost.",
+    "question": "Can I study healthcare management in person at South University’s West Palm Beach campus?",
+    "answer": "Only part of the bachelor’s degree may be available in person. South says some general education classes may meet at University Centre in Royal Palm Beach. All other coursework, including the specialized management classes, takes place online. You can still use campus resources while studying online.",
+    "sections": {
+      "path": [
+        "What would you do with a clinic’s numbers?",
+        "Consider a clinic that’s adding appointments but taking longer to collect payments. If you’d like to investigate how billing, staffing and information systems affect that problem, the curriculum connects all three. It includes a series of accounting classes alongside insurance reimbursement, healthcare finance and case studies in administration. Expect substantial business coursework.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match semester credits to the quarter system",
+        "South’s transfer admission criteria refer to at least 24 quarter hours or the equivalent of 16 semester hours. Request official transcripts from every college you’ve attended. Ask for a separate evaluation showing which of your previous classes satisfy specific requirements in the 180-credit degree, especially if you’ve already studied accounting or economics.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Ask for a revised program total",
+        "The May 27, 2026 West Palm Beach cost sheet estimates $92,425 for the full healthcare management degree, including digital textbooks and fees. It lists $475 per credit for tuition. Request a new estimate after the transfer review. If you already work in healthcare, ask an aid adviser to check whether your employer participates in South’s education partnership.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Map the trip to Belvedere Road",
+        "The campus name can throw off a commute estimate. Use 9801 Belvedere Road in Royal Palm Beach as your destination when checking Palm Tran connections. Ask which general education sections meet there next quarter. If none fit your hours, decide whether traveling in for a library session still makes sense.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Build a study routine around the library",
+        "The campus has group and individual study space, a computer lab and librarians who can help locate materials. Try a database search with a librarian before tackling a case study from home. Students can reach the library portal around the clock, a useful option if your shift ends after campus closes.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Practice explaining a business decision",
+        "Choose a setting from the program’s career examples, such as a dental office. Turn a class case study into a short recommendation about expenses or scheduling. Bring it to Career Services for interview practice and ask which local openings would let you build the experience that management roles may require.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Try a campus day as an online student",
+        "Arrange a tour and bring your work calendar. Where could you log in between shifts? Can a group use the library for a project while others join remotely? Stop by the student lounge and ask how to meet classmates when most people in your major attend their courses from home.",
+        [
+          5,
+          4,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Healthcare Management BS format, curriculum and transfer criteria",
+        "https://www.southuniversity.edu/west-palm-beach/healthcare-management-bs"
+      ],
+      [
+        "Royal Palm Beach program cost sheet (PDF)",
+        "https://www.southuniversity.edu/-/media/files/cost-sheets/west-palm-beach-under-and-grad-program-cost-sheet.pdf"
+      ],
+      [
+        "Financial aid planning and employer partnerships",
+        "https://about.southuniversity.edu/paying-for-college"
+      ],
+      [
+        "University Centre address and library services",
+        "https://catalog.southuniversity.edu/south-university-west-palm-beach"
+      ],
+      [
+        "West Palm Beach campus resources and transit",
+        "https://www.southuniversity.edu/west-palm-beach"
+      ],
+      [
+        "Campus tour inquiries",
+        "https://www.southuniversity.edu/west-palm-beach/open-house"
+      ]
+    ]
+  },
+  "133845": {
+    "name": "Concorde Career Institute-Jacksonville",
+    "route": "/colleges/florida/concorde-career-institute-jacksonville/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a dental hygiene degree at Concorde Career Institute in Jacksonville, from entrance tests and clinic hours to Baymeadows parking and program costs.",
+    "question": "How much of Concorde Jacksonville’s dental hygiene program can I complete from home?",
+    "answer": "The catalog assigns 55 of the 550 clinical hours to online work. The other 495 require attendance in person. The associate degree also includes lab and classroom hours with their own mix of online and in-person work, so check the calendar for each term before arranging your shifts.",
+    "sections": {
+      "path": [
+        "Look past the first term",
+        "The sample plan starts with online coursework in subjects including anatomy and psychology. Later on, Dental Hygiene V Clinic alone accounts for 150 clinical hours. If you enjoy explaining home care to patients as much as the technical side of dental work, ask how instructors assess those conversations during the clinics.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Find the right row in the assessment table",
+        "Jacksonville lists Dental Assistant and Dental Hygiene separately. For hygiene, the standard minimums for high school or GED applicants are 20 on the Wonderlic SLE and 70 on the HESI A2. Check whether prior scores qualify you for a Wonderlic waiver. Also put the CPR requirement on your calendar before the third term.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Separate tuition from required materials",
+        "The Jacksonville schedule effective December 10, 2026 lists $82,217 for dental hygiene, including estimated books and digital content plus the technology fee. A footnote adds a $100 application fee. Request the supply list before buying anything independently and ask the aid team to walk you through the FAFSA and any remaining balance.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Time the drive to Baymeadows",
+        "The Jacksonville campus has parking at 7259 Salisbury Road, Suite 120, near Interstate 95. Try driving there for an early start and leaving at your usual pickup time. Ask for the exact locations of your clinical assignments before assuming every in-person hour will involve the same route through Baymeadows.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Practice moving between home and campus",
+        "Visit the learning resource center and ask a classmate to try a study session there between labs. For trouble with an online assignment, the campus catalog identifies an Online Success Coach who can help with basic learning platform issues and connect you with Student Affairs. Save that contact before the first deadline.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Plan for the exams after coursework",
+        "Jacksonville includes Board Review in its curriculum. Ask how the class prepares students for written testing and what separate practice is available for clinical assessments. Graduate Employment offers interview guidance. Try explaining how you would relay a concern to a dentist and then discuss it with a patient in plain language.",
+        [
+          0,
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask how a clinic session actually runs",
+        "Bring the Dental Hygiene V timetable to your tour. What do students complete during the 20 online clinic hours in that course? Who arranges the patient appointments for the in-person portion? Ask what happens to your schedule if a patient cancels and you still need time to demonstrate a skill.",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Jacksonville dental hygiene curriculum by term",
+        "https://jacksonville-catalogs.concorde.edu/dental-hygiene-jacksonville"
+      ],
+      [
+        "Dental hygiene patient care and program overview",
+        "https://www.concorde.edu/dental-programs/dental-hygiene/jacksonville"
+      ],
+      [
+        "Jacksonville entrance assessments and waivers",
+        "https://jacksonville-catalogs.concorde.edu/entrance-assessment-requirements-jacksonville"
+      ],
+      [
+        "Jacksonville program costs and application fees",
+        "https://jacksonville-catalogs.concorde.edu/program-costs-jacksonville"
+      ],
+      [
+        "Concorde financial aid assistance",
+        "https://www.concorde.edu/admissions/financial-aid"
+      ],
+      [
+        "Jacksonville campus facilities and directions",
+        "https://www.concorde.edu/campus/jacksonville-florida"
+      ],
+      [
+        "Jacksonville student services for online coursework",
+        "https://jacksonville-catalogs.concorde.edu/student-services-jacksonville"
+      ],
+      [
+        "Jacksonville graduate employment services",
+        "https://jacksonville-catalogs.concorde.edu/graduate-employment-jacksonville"
+      ]
+    ]
+  },
+  "369400": {
+    "name": "Universal Technical Institute-Orlando",
+    "route": "/colleges/florida/universal-technical-institute-orlando/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Universal Technical Institute Orlando’s marine diploma and diesel degree by extra courses, program costs, apartment options and job preparation.",
+    "question": "Do I need UTI Orlando’s longer marine degree to learn about diesel engines?",
+    "answer": "No. The 51-week Marine Technician Specialist diploma already includes Diesel 1 and Diesel 2. The 60-week occupational associate degree adds hydraulics, diesel fuel systems and accessories, and transport refrigeration. Decide whether those particular subjects would help with the work you want to do before paying for nine more weeks.",
+    "sections": {
+      "path": [
+        "Look at the work on either side of the capstone",
+        "Both routes include 17 marine courses. Alongside boat rigging and electrical diagnostics, you’ll study how a service department communicates with customers and work through manufacturer courses including Yamaha and Suzuki. The marine capstone comes before the three additional diesel courses. Ask a prospective employer which skills a new technician would use first.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check the program code on the agreement",
+        "UTI asks for a high school diploma or equivalent and requires guardian consent for applicants ages 16 and 17. When you review the Orlando enrollment paperwork, look for M00687 for the diploma or M00689 for the longer degree. An older 60-week listing on the same tuition chart has closed to new students.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Calculate what the nine extra weeks cost",
+        "For enrollment on or after August 1, 2026, Orlando lists $36,475 for the diploma and $44,175 for the degree with standard fees. That’s a $7,700 difference before living expenses. Ask Financial Aid to compare both packages and check whether bringing your own qualifying laptop or multimeter could reduce the fees.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Read the apartment terms against your training dates",
+        "Orlando Student Services works with Collegiate Housing Services on local apartments. A typical shared arrangement puts four students in two bedrooms with individual leases. Find out when yours ends if you extend your training. Test the commute to 2202 West Taft Vineland Road at the hour your lab would start.",
+        [
+          6,
+          5
+        ]
+      ],
+      "support": [
+        "Work out a shift you can keep",
+        "The diploma catalog lists nearly 894 lab hours and a sequence of electrical courses that depend on one another. Ask instructors where to get extra practice before the next course begins. Bring the lab calendar to a local career adviser for help finding part-time work that leaves those hours clear.",
+        [
+          0,
+          7
+        ]
+      ],
+      "career": [
+        "Check what a manufacturer credential requires",
+        "If you want to work in a Mercury Marine dealership, ask about provisional technician certification. UTI incorporates core Mercury University work in both programs and specifies additional online coursework for certification. Ask Career Services to review your résumé so it distinguishes completed training from any credential you’re still working toward.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "See a service problem through a customer’s eyes",
+        "Schedule an Orlando marine tour and ask to see where students learn diagnostics. What would an instructor expect you to record for the next technician? Could you see a sample customer explanation of the same problem? Those answers can help you judge how much practice you’ll get communicating your findings.",
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Marine Technician Specialist course sequence",
+        "https://catalogs.uti.edu/marine-technician-specialist/marine-technician-specialist"
+      ],
+      [
+        "Marine and diesel degree requirements",
+        "https://catalogs.uti.edu/marine-diesel-technician-training/marine-diesel-technician-training-0"
+      ],
+      [
+        "UTI admission requirements",
+        "https://www.uti.edu/admissions/admissions-requirements"
+      ],
+      [
+        "Orlando marine tuition and equipment fees",
+        "https://catalogs.uti.edu/universal-technical-institute-orlando-florida-campus-marine"
+      ],
+      [
+        "UTI cost of attendance and aid",
+        "https://www.uti.edu/financial-aid/cost-of-attendance"
+      ],
+      [
+        "Orlando campus resources and contact details",
+        "https://www.uti.edu/locations/florida/orlando-uti"
+      ],
+      [
+        "Orlando shared housing and lease options",
+        "https://www.uti.edu/support-services/housing-assistance/orlando-student-housing"
+      ],
+      [
+        "UTI career and employment assistance",
+        "https://www.uti.edu/support-services/employment-assistance"
+      ],
+      [
+        "Marine training and Orlando tour times",
+        "https://www.uti.edu/locations/florida/orlando/marine"
+      ]
+    ]
+  },
+  "386472": {
+    "name": "Herzing University-Orlando",
+    "route": "/colleges/florida/herzing-university-orlando/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for Herzing University Orlando’s physical therapist assistant degree in Winter Park, including in-person labs, clinical sites and transfer credit.",
+    "question": "Could I keep the same work hours throughout Herzing Orlando’s hybrid physical therapist assistant program?",
+    "answer": "Plan for a change before the core classes start. You can take general education online, but the physical therapist assistant group moves through full-time core classes together on campus in Winter Park. Most of the 560 clinical hours come near the end, when you’ll also need to get to a placement site.",
+    "sections": {
+      "path": [
+        "Follow a movement from class to practice",
+        "Functional Kinesiology introduces the science of movement through lectures and labs. Later, the clinical practicums include recording how a patient progresses and communicating that information. Think about whether you’d enjoy both tasks. Ask a faculty member to show how students move from describing an exercise in class to documenting what they observed in practice.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get the lab credits reviewed too",
+        "Bring unofficial college transcripts to the admissions interview for an initial review. Herzing needs official records to apply transfer credit. Check both anatomy and physiology courses and their labs individually. The program requires at least a C in each to continue. Ask whether prior college work also satisfies the entrance testing requirement.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for travel near the end of the degree",
+        "Herzing’s Orlando program lists tuition of $630 per credit. Start with the credits remaining after your transfer review and request a breakdown of grants and fees. The university’s 2026–27 off-campus budget assumes $222 a month for transportation. Compare that with your actual mileage and tolls once you know the clinical location.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Use Winter Park as one destination",
+        "Herzing has no dorms. Before signing a lease, time a trip to 1865 State Road 436 in Winter Park for lab days. Clinical partners can be farther afield, including in Kissimmee and Lake Mary. Ask how site preferences work and when you’ll know whether a shared ride is realistic.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Build a study group before the schedule changes",
+        "Students progress together once the professional courses begin. Find classmates with similar work hours and try a regular review session after lab. Your assigned adviser can help plan around academic demands. Student Affairs also connects students with basic needs assistance and counseling if cutting back paid shifts strains the household budget.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Read the exam results carefully",
+        "The curriculum includes mock licensing exams and individual preparation. Herzing’s Orlando disclosure for 2025 counts all exam attempts in its reporting period. Ask for first-attempt results separately and find out how faculty use practice scores to plan review. A career coach can help you describe both clinical placements in an interview.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Compare two very different weeks",
+        "Ask to see a weekly timetable for the first core term alongside one for Clinical Practicum II. How much notice do students get about their reporting times? Where can they practice a skill with feedback between labs? If a shift at work conflicts with the practicum, whom should a student contact first?",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Orlando physical therapist assistant program, clinicals and tuition",
+        "https://www.herzing.edu/healthcare/physical-therapist-assistant/florida/orlando"
+      ],
+      [
+        "Herzing transfer credit review",
+        "https://www.herzing.edu/faq/how-do-i-get-transfer-credits-applied"
+      ],
+      [
+        "Tuition and living expense assumptions",
+        "https://www.herzing.edu/tuition-cost"
+      ],
+      [
+        "Student housing guidance",
+        "https://www.herzing.edu/faq/does-herzing-have-dorms"
+      ],
+      [
+        "Herzing Orlando campus in Winter Park",
+        "https://www.herzing.edu/orlando"
+      ],
+      [
+        "Student Affairs support and advising",
+        "https://www.herzing.edu/resources/student-affairs"
+      ],
+      [
+        "Herzing non-nursing licensing exam results",
+        "https://www.herzing.edu/consumer-disclosures/pass-rates/non-nursing"
+      ]
+    ]
+  },
+  "208275": {
+    "name": "Blue Mountain Community College",
+    "route": "/colleges/oregon/blue-mountain-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Blue Mountain agriculture degree around Pendleton and Hermiston. Compare farm work with agribusiness, check tuition and map your lab trips.",
+    "question": "Do I need farm experience to study agriculture at Blue Mountain Community College?",
+    "answer": "No. Blue Mountain welcomes beginners. Choose Agriculture Production if you want to work with crops, livestock and greenhouse plants on the teaching farm. Agriculture Business puts more emphasis on how products reach customers and how an operation runs. Ask which classes include time at the Hermiston irrigation facility.",
+    "sections": {
+      "path": [
+        "Which part of a harvest interests you?",
+        "Picture a grower deciding how much hay to put up. Would you rather work with the crop in the field or figure out how to market it? BMCC offers applied associate degrees for both interests. Students in the agriculture department have access to a 100-acre farm and can gain experience baling hay.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check for an old WolfWeb account",
+        "Anyone who has taken a BMCC class should look for an existing student account first. New degree seekers can apply online for free. If you still need to meet college math and writing requirements, check your placement options. Hermiston offers proctored testing and requires current photo identification on test day.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Will living in Washington change tuition?",
+        "BMCC includes Washington residents in its in-state rate of $127 per credit beginning summer 2026. Twelve credits at that rate cost $1,524 before fees and supplies. Use 003186 on the FAFSA. Ask the aid team in Morrow Hall how your award lines up with the fifth-day deadline to pay or arrange a payment plan.",
+        [
+          4,
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "Allow time for two different Hermiston destinations",
+        "The Hermiston center is 30 miles west of the Pendleton campus. The Precision Irrigated Agriculture Facility sits on Oregon State University’s Hermiston research and extension campus. Before signing up for back-to-back classes, verify each meeting address and check whether field sessions end in time for your return trip.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Meet students outside your degree",
+        "Competitive livestock judging welcomes students from other majors and beginners. It offers practice explaining a decision to others. Ask when the group travels if you also work weekends. For help with coursework between trips, the Math Café serves Pendleton and Hermiston, and students can reach Brainfuse tutoring through Canvas.",
+        [
+          1,
+          6
+        ]
+      ],
+      "career": [
+        "What would a farm data analyst show a grower?",
+        "Hermiston lists farm data analyst and irrigation manager among possible careers. Ask an instructor for an example of a project where students interpret field measurements. Could you save a chart and a short explanation of a decision it informed? Those two pieces could help you describe your work in an interview.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "Arrange a farm visit before choosing classes",
+        "Ask the department to show you where beginners learn on the farm and who supervises their first assignments. Which activities happen only in certain seasons? If you want to compare that work with irrigated crop production in Hermiston, ask whether you can visit the research campus on the same day.",
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Agriculture degrees and certificates",
+        "https://bluecc.edu/pathways-programs/agriculture-diesel-welding/"
+      ],
+      [
+        "Teaching farm and livestock judging",
+        "https://bluecc.edu/pathways-programs/agriculture/"
+      ],
+      [
+        "Application and placement",
+        "https://bluecc.edu/apply/"
+      ],
+      [
+        "Hermiston testing and irrigation facility",
+        "https://bluecc.edu/about/locations/bmcc-hermiston/"
+      ],
+      [
+        "Tuition rates and payment date",
+        "https://bluecc.edu/college-costs/"
+      ],
+      [
+        "Financial aid contacts",
+        "https://bluecc.edu/cost-aid/financial-aid/"
+      ],
+      [
+        "Math Café and online tutoring",
+        "https://bluecc.edu/tutoring/"
+      ]
+    ]
+  },
+  "208318": {
+    "name": "Central Oregon Community College",
+    "route": "/colleges/oregon/central-oregon-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Central Oregon Community College’s Culinary Arts AAS in Bend, from restaurant rotations and kitchen lab fees to summer internships and housing.",
+    "question": "Can I work in both the kitchen and dining room at Elevation while studying at COCC?",
+    "answer": "Yes. The Culinary Arts AAS in Bend includes CUL 200 for kitchen operations and HM 190 for the dining room. Both are associated with Elevation Restaurant and have limited enrollment. Work out when to take each with an advisor before building your work schedule around restaurant service.",
+    "sections": {
+      "path": [
+        "Would you rather run a kitchen or a bakery?",
+        "At the Jungers Culinary Center, students operate a bakery kiosk, a food truck and a restaurant as part of their coursework. Compare the Baking and Pastry Arts degree with Culinary Arts. In the latter, you can choose introductory baking or a three-course foundations sequence. Ask how much room each choice leaves for other interests.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check the math requirement before shopping for supplies",
+        "Start with COCC’s first-time or transfer application as appropriate. Culinary Arts requires Basic Mathematics or placement at Math Level 7 or above. Students can take Composition I or Business Communications concurrently with program entry. If you have credits from another college, ask which of those requirements your transcript already satisfies.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "How much extra does a four-credit lab cost?",
+        "For 2026–27 the culinary fee on designated lab courses is $185 per credit. That adds $740 for Culinary Foundations I alone. The catalog exempts the Elevation courses from this fee. Price the supplies separately and ask Financial Aid about covering them. In-district tuition rises from $130 to $137 per credit in winter 2027.",
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Walk from Wickiup Hall to Jungers",
+        "Wickiup Hall offers study areas and a communal kitchen on the Bend campus. Time the trip to your kitchen classroom before deciding how early you could report for a lab. Ask Residence Life how winter closures affect your plans if you expect to keep a local restaurant job during the break.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Where can you find fellow students between services?",
+        "The Coats Campus Center has a coffee shop, food market and dining hall. In the same building, you’ll find Student Life in Office 208. Ask about club meetings and volunteer opportunities between labs. You could meet classmates there to compare notes on ingredient costs before the next round of menu planning.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Keep a record of your summer internship",
+        "COCC’s sample plan includes six credits of industry internship in summer. Ask the supervisor what you can document for the degree’s later eFolio presentation. A recipe costed for a busy service and a note explaining how actual yield changed your calculations could give you a concrete example to discuss with an employer.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Follow one dish from order to table",
+        "Check Elevation’s menu and service hours before visiting Bend. Ask an instructor how the dining room team communicates a change to the kitchen and which class evaluates that exchange. If you enjoyed the menu more than the cooking itself, compare the Hospitality Management coursework while you are there.",
+        [
+          6,
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Cascade Culinary Institute and Jungers Culinary Center",
+        "https://catalog.cocc.edu/degrees-and-certificates/cascade-culinary-institute/"
+      ],
+      [
+        "Culinary Arts AAS requirements, fees and sample plan",
+        "https://catalog.cocc.edu/degrees-and-certificates/cascade-culinary-institute/culinary-arts-aas/"
+      ],
+      [
+        "Application routes",
+        "https://cocc.edu/departments/admissions/getting-started/"
+      ],
+      [
+        "Term tuition and fees",
+        "https://cocc.edu/departments/admissions/tuition-fees-payment/"
+      ],
+      [
+        "Financial aid office",
+        "https://cocc.edu/departments/financial-aid/"
+      ],
+      [
+        "Wickiup Hall and break dates",
+        "https://cocc.edu/departments/residence-life/"
+      ],
+      [
+        "Campus dining and Elevation",
+        "https://cocc.edu/departments/student-life/campus-food-options"
+      ],
+      [
+        "Student Life office",
+        "https://cocc.edu/departments/student-life/"
+      ]
+    ]
+  },
+  "208406": {
+    "name": "Clackamas Community College",
+    "route": "/colleges/oregon/clackamas-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Map the Clackamas arboriculture degree in Oregon City, including two summers of field experience, term fees and the shuttle stop for Horticulture Club.",
+    "question": "Can a job with a tree care company count toward the Clackamas arboriculture degree?",
+    "answer": "It can if your Cooperative Work Experience instructor approves the job. Clackamas includes work experience in both summers of its arboriculture plan and in the second spring. Arrange a meeting with the instructor before you count on earning credit at your current workplace.",
+    "sections": {
+      "path": [
+        "Follow the same trees through three seasons",
+        "In the Landscape Management AAS arboriculture option, the first year includes separate plant identification courses in fall, winter and spring. Ask how students identify a deciduous tree after the leaves fall. If you want to learn the basics before committing to the full degree, the department also offers community workshops.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Does it matter when I start?",
+        "Clackamas has open general admission, but the suggested sequence begins in fall with horticulture safety, plant science and insect identification. Schedule an admissions appointment for help with placement and orientation. If you plan to begin in January, request a revised sequence showing when you can catch up on fall classes.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Price the first 14 credits",
+        "For 2026–27, the in-state rate is $136 per credit. The general student and technology fee adds $14 per credit and the college services fee adds $40 per term. That puts a 14-credit fall at $2,140 before other charges. Submit the FAFSA or ORSAA as appropriate and ask how summer work credits affect aid.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Which Oregon City shuttle stops at Clairmont?",
+        "The free CCC Xpress route connects Clackamas Town Center, Harmony, the Oregon City Transit Center, Clairmont and the CCC Transit Station. For a club meeting at Clairmont, try that stop before riding to the end. Work experience may take you away from campus, so check the job site separately.",
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Bring one mystery plant to lunch",
+        "The Horticulture Club lists a Monday noon meeting in Clairmont C117 and welcomes anyone curious about plants. Check the current meeting time and take a photo of a tree you had trouble identifying on the walk to class. For questions about fitting another course into a busy term, stop at the Wacheno Welcome Center for advising.",
+        [
+          6,
+          8
+        ]
+      ],
+      "career": [
+        "Can you fit six credits into a summer job?",
+        "The final summer plan calls for six credits of work experience. Clackamas estimates about 30 hours of work per credit and requires a seminar alongside the placement. Take your proposed schedule to the instructor. Which duties would let you practice evaluating tree health and explaining observations to a customer?",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Compare a first-year observation with a diagnosis",
+        "Ask faculty to walk you through a sample assignment from winter plant identification and another from second-year Tree Diagnostics. How does the evidence a student collects change between those courses? If you already work in the field, ask what an instructor would want to see in a supervisor’s assessment.",
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Horticulture programs and workshops",
+        "https://www.clackamas.edu/academics/departments/horticulture-department"
+      ],
+      [
+        "Arboriculture AAS plan by term",
+        "https://catalog.clackamas.edu/associate-applied-science-aas/landscape-management-arboriculture-option-aas/"
+      ],
+      [
+        "Getting started at Clackamas",
+        "https://www.clackamas.edu/admissions-financial-aid/get-started"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://catalog.clackamas.edu/getting-started/tuition-fees/"
+      ],
+      [
+        "Aid application procedures",
+        "https://catalog.clackamas.edu/getting-started/financial-aid-scholarships/"
+      ],
+      [
+        "Shuttles and transit",
+        "https://www.clackamas.edu/student-life/campuses-buildings-hours/transportation"
+      ],
+      [
+        "Horticulture Club listing",
+        "https://www.clackamas.edu/student-life/student-involvement/student-clubs-at-clackamas"
+      ],
+      [
+        "Cooperative Work Experience requirements",
+        "https://catalog.clackamas.edu/cooperative-work-experience-cwe/"
+      ],
+      [
+        "Oregon City campus and student services",
+        "https://www.clackamas.edu/student-life/campuses-buildings-hours/oregon-city-campus"
+      ]
+    ]
+  },
+  "208415": {
+    "name": "Clatsop Community College",
+    "route": "/colleges/oregon/clatsop-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare modular maritime classes with vessel training in Astoria, confirm a seat at Clatsop and plan trips to the MERTS and Lexington campuses.",
+    "question": "Can I study maritime navigation at Clatsop around an irregular work schedule?",
+    "answer": "Yes, for some classes. Clatsop lists Introduction to Navigation among its shore-based modules with flexible attendance. Practical Navigation takes place aboard a training vessel on set dates. Check both schedules with the Maritime Science office in Astoria before you agree to another shift.",
+    "sections": {
+      "path": [
+        "What does open enrollment mean on shore?",
+        "In the modular classroom, students can come and go as their schedules allow. An instructor is available for questions and the department tracks attendance by the hour. Ask how many hours your chosen module requires and when you can complete them. A short break between jobs might cover only part of the course.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When is a course reservation confirmed?",
+        "Call Maritime Science at 503-325-7962 or send the reservation form with your course and preferred date. Wait for staff to confirm the registration before booking lodging. If you’re working toward a degree or certificate, complete the college’s free application as well and watch for the email explaining your next steps.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Ask for a price on the exact course",
+        "Clatsop’s 2026–27 information lists standard tuition of $132 per credit for Oregon residents and $135 for Washington residents. Request an itemized quote for the maritime module before applying those rates to it. Ask which courses qualify for aid. If you file the FAFSA, use school code 003189 and review the MyCCC checklist.",
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "daily": [
+        "Two Astoria addresses to put on your calendar",
+        "Maritime Science is at 6550 Liberty Lane on the MERTS campus. For financial aid help in Columbia Hall, head to the Lexington campus at 1651 Lexington Avenue. If you have time for only one trip, call ahead to see which documents you can submit online and where you should report for a vessel session.",
+        [
+          6,
+          5,
+          2
+        ]
+      ],
+      "support": [
+        "Can you fit tutoring between trips?",
+        "Clatsop offers free tutoring for academic courses. Students meet weekly over a quarter, so discuss any stretches away from Astoria before agreeing on a regular time. For a short maritime module, ask the department about working directly with the instructor during classroom hours if the tutoring schedule would exceed your course dates.",
+        [
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "Organize your licensing records while you train",
+        "Clatsop partners with MM-SEAS to help maritime students prepare Coast Guard applications. The college lists three years of complimentary Pro access for Maritime Science degree students and one year for students pursuing credential upgrades. Ask when your access begins and which records a specialist can review with you before submission.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Bring a month of work dates to Liberty Lane",
+        "Ask the office to mark the fixed vessel sessions for a course you are considering. Which shore modules could you fit between those dates? Find out how to reach the department if your employer changes an assignment, what you would need to reschedule and when another vessel session might be available.",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Modular classroom and course options",
+        "https://www.clatsopcc.edu/maritime/maritime-courses/"
+      ],
+      [
+        "Shore and vessel schedules",
+        "https://www.clatsopcc.edu/maritime/maritime-schedule/"
+      ],
+      [
+        "Maritime registration and rescheduling",
+        "https://www.clatsopcc.edu/maritime/maritime-register/"
+      ],
+      [
+        "Degree and certificate admissions",
+        "https://www.clatsopcc.edu/applynow/"
+      ],
+      [
+        "Tuition and 2026–27 attendance estimates",
+        "https://www.clatsopcc.edu/tuition-fees/"
+      ],
+      [
+        "FAFSA and MyCCC checklist",
+        "https://www.clatsopcc.edu/financial-aid-scholarships/"
+      ],
+      [
+        "MERTS and Lexington campus maps",
+        "https://www.clatsopcc.edu/locations/"
+      ],
+      [
+        "Tutoring commitments",
+        "https://www.clatsopcc.edu/tutoring/"
+      ],
+      [
+        "Maritime licensing support",
+        "https://www.clatsopcc.edu/maritime/maritime-help/"
+      ]
+    ]
+  },
+  "186122": {
+    "name": "Princeton Theological Seminary",
+    "route": "/colleges/new-jersey/princeton-theological-seminary/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Master of Divinity curriculum",
+        "https://ptsem.edu/academics/programs-courses/master-of-divinity/"
+      ],
+      [
+        "Master of Theological Studies",
+        "https://ptsem.edu/academics/programs-courses/master-of-theological-studies/"
+      ],
+      [
+        "Field education requirements",
+        "https://ptsem.edu/academics/our-curriculum/field-education/students/"
+      ],
+      [
+        "Placement options",
+        "https://ptsem.edu/academics/our-curriculum/field-education/placements/"
+      ],
+      [
+        "Master’s application requirements",
+        "https://ptsem.edu/admissions-aid/how-to-apply/masters-degree-students/"
+      ],
+      [
+        "Scholarships and financial aid",
+        "https://ptsem.edu/admissions-aid/cost-financial-aid/"
+      ],
+      [
+        "Housing options",
+        "https://ptsem.edu/community-life/housing/options/"
+      ],
+      [
+        "Library research appointments",
+        "https://ptsem.edu/library/services/book-an-appointment/"
+      ]
+    ],
+    "description": "Compare the MDiv and MTS at Princeton Theological Seminary, including the church placement, hospital chaplaincy training and costs beyond tuition.",
+    "question": "Can hospital chaplaincy training count as my required Princeton Seminary MDiv placement?",
+    "answer": "Usually you should plan for a separate church placement. Princeton Theological Seminary requires an approved, church-related placement in the United States after the first year. Hospital-based Clinical Pastoral Education can earn elective credit. If you have a vocational reason for an exception, talk with your faculty advisor and the field education office before committing to a hospital.",
+    "sections": {
+      "path": [
+        "How much time will I spend in the field?",
+        "The three-year, 78-credit Master of Divinity includes 400 hours of field education during an academic year. A practicum brings students together for ten sessions to discuss the work. If your main goal is to research a theological question before applying for doctoral study, compare the two-year, 48-credit Master of Theological Studies. It leaves 32 credits for electives and specialization.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Who should write my recommendations?",
+        "An MDiv applicant needs a pastoral endorsement, an academic reference and a third letter. Give your pastor a specific example of work you did in the congregation and your professor a paper you would like to build on. Upload unofficial transcripts from every college attended. The optional interview carries weight in scholarship decisions.",
+        [
+          4
+        ]
+      ],
+      "cost": [
+        "What belongs in my hospital training budget?",
+        "Ask the hospital for a tuition quote. Clinical Pastoral Education has a separate application and a tuition charge through the provider. Princeton lists a $4,500 fellowship for the required academic-year placement and possible funding for one elective. Until the seminary confirms that second award, leave it out of your spending plan. Compare the result with your residential master’s scholarship offer.",
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "How far are the apartments from class?",
+        "Brown Hall is on the main campus. The Charlotte Rachel Wilson apartments are about three miles away. Try the trip from the apartment to your prospective placement at the time you would actually leave. Weekday breakfast and lunch come with housing in fall and spring. An early hospital shift could change how often you use them.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Who can help me explore a question from practicum?",
+        "At Wright Library you can request a personal tour or sit down with a research librarian. Bring a general question from your practicum, such as how different traditions approach end-of-life care. Leave identifying details about patients and parishioners out of your notes and searches.",
+        [
+          7,
+          2
+        ]
+      ],
+      "career": [
+        "Can I try a ministry outside the parish?",
+        "Campus ministries, retreat centers and church-affiliated nonprofits appear among the church-related options. If you want to work with young adults, compare how an approved campus supervisor and a retreat director would observe your work. Ask each for an example of feedback a student receives after leading a group.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "What should I bring to a field education meeting?",
+        "Draw a week with your class times, travel, congregational responsibilities and paid work. Ask an advisor to mark where the practicum fits and when to apply for a summer hospital placement. If ordination is the goal, take that proposed sequence back to your denomination for review before you enroll.",
+        [
+          0,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "230861": {
+    "name": "Community College of Vermont",
+    "route": "/colleges/vermont/community-college-of-vermont/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a CCV senior year in Montpelier around high school requirements, the Free Degree Promise and a potential transfer to the University of Vermont.",
+    "question": "Can I start planning a CCV transfer to UVM while I’m still in high school?",
+    "answer": "Yes. Vermont seniors can apply to the CCV to UVM Transfer Pathways Program during high school. If you also want to use CCV’s Free Degree Promise after Early College, choose that option and your degree on the Early College application. Bring the transfer map to your first advising meeting.",
+    "sections": {
+      "path": [
+        "Which courses will do three jobs?",
+        "Make a column for your remaining high school requirements, another for the CCV associate degree and a third for the UVM major. A 2+2 map shows how specific courses apply to a bachelor’s degree. Find a class that appears in both college plans and ask your school counselor whether it could also meet a graduation requirement.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Put the school paperwork on the calendar",
+        "CCV lists May 5, 2027 as the priority application deadline for Early College. Give your counselor time to complete the graduation form and request principal approval. Your school sends official transcripts. Check the application portal for short responses and plan for Accuplacer or qualifying official SAT or ACT results, even if you already took a dual enrollment course.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What changes after graduation?",
+        "Early College covers tuition. Budget for the $125 administrative fee each semester, books and any course fees. The Free Degree Promise can cover second-year tuition and fees after other aid and help with transportation and books. Confirm your cohort’s eligibility, earn at least 20 college credits, graduate, continue full time and complete both the FAFSA and Vermont Grant application.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Try the trip to Elm Street on a school day",
+        "CCV’s Montpelier center is at 660 Elm Street. If you plan to keep playing a high school sport, compare the trip back to practice with your class end times. Online classes can help with travel. Ask the center’s United Way resource coordinator about transportation if the schedule leaves you without a ride.",
+        [
+          3,
+          1
+        ]
+      ],
+      "support": [
+        "Arrange feedback around your busiest week",
+        "When a college essay and high school activities compete for the same evening, CCV offers online essay review and round-the-clock subject tutoring. Ask a classmate to join a study session at a Learning Center. Use the online option for a second pass once you have revised the draft.",
+        [
+          4,
+          3
+        ]
+      ],
+      "career": [
+        "Test a major against local work",
+        "Use Handshake’s location and internship filters to compare positions near Montpelier with opportunities closer to Burlington. Bring one posting to Career Development for a résumé review. Which skill could you demonstrate with a project from a course already on your transfer map? Check age and enrollment requirements before applying.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask what happens if a course fills",
+        "Schedule an appointment with a Montpelier advisor and bring a backup spring schedule. If a required section closes, which online alternative would UVM accept? Would the change keep you above Early College’s 12-credit semester minimum and on track for the second year of your associate degree?",
+        [
+          3,
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CCV transfer agreements and UVM pathways",
+        "https://ccv.edu/academics/transfer-from-ccv/transfer-pathways-agreements/"
+      ],
+      [
+        "Early College application, fees and credit minimum",
+        "https://ccv.edu/academics/programs-for-middle-high-school-students/early-college/"
+      ],
+      [
+        "Free Degree Promise eligibility and aid",
+        "https://ccv.edu/academics/programs-for-middle-high-school-students/free-degree-promise/"
+      ],
+      [
+        "Montpelier academic center services",
+        "https://ccv.edu/about/locate-and-contact/academic-center-locations/montpelier/"
+      ],
+      [
+        "CCV study groups and online tutoring",
+        "https://ccv.edu/student-support/academic-career-support-services/academic-support/"
+      ],
+      [
+        "CCV internships and résumé support",
+        "https://ccv.edu/academics/experiential-learning/internships/"
+      ]
+    ]
+  },
+  "230995": {
+    "name": "Norwich University",
+    "route": "/colleges/vermont/norwich-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Norwich’s Architectural Studies degree in Northfield. Compare studio work, civilian and cadet schedules, undergraduate costs and the M.Arch. route.",
+    "question": "How soon can I work on a full-size building project at Norwich University?",
+    "answer": "Norwich describes first-year studio work in sketches and models, with full-scale Design+Build construction in the second year of Architectural Studies. Ask which community project your studio could join. The four-year degree also leads toward a separate professional Master of Architecture.",
+    "sections": {
+      "path": [
+        "Which degree would you finish in four years?",
+        "At Northfield, the undergraduate sequence moves from drawing to structures, materials and environmental systems. Norwich identifies the M.Arch. as its professionally accredited architecture degree and lists 35 graduate credits after its undergraduate program. Compare the cost and time of that route with the preparation you would want for a design or facilities role after college.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Get your studio sequence in writing",
+        "Use the Norwich application or the Common App for undergraduate admission. Once you are getting ready to enroll, the Center for Academic Success and Achievement helps build your first schedule from placement results, prior work and degree requirements. If you took college drawing in high school, ask whether it changes your studio placement or only your electives.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Price the two residential options separately",
+        "For 2026–27, Norwich lists $48,730 in annual undergraduate tuition for 12 to 19 credits a semester. A first-year cadet should also account for the $2,982 fall uniform fee. Ask the bursar which art and architecture charges apply to your courses. Check the merit offer in your acceptance letter and submit the FAFSA for additional aid consideration.",
+        [
+          4,
+          2
+        ]
+      ],
+      "daily": [
+        "Where do the models go at the end of the day?",
+        "Civilian students have more latitude over room contents than first-year cadets in the barracks. Ask both groups where they store a model that needs another evening of work. Compare a week leading up to a studio review, including the time each group has available to meet classmates outside class.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Make room for revision before a review",
+        "Norwich offers professional academic coaching and course-specific peer tutoring. Take a calendar with two overlapping deadlines to a coach. Work backward from the model presentation to reserve time for feedback, a second build and photographs. Check whether peer tutors cover the other course before deciding which assignment to start first.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Show a design decision you can explain",
+        "The Design+Build Collaborative has worked on affordable housing prototypes. On a team project, keep a record of one design constraint, two approaches the team considered and the contribution you made. Use the career center’s Handshake portal to find an internship listing and tailor your portfolio to the work described there.",
+        [
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "Ask to see a drawing beside the finished project",
+        "Request a walkthrough of an earlier Design+Build project such as the LIFT House. What changed when a detail moved from the drawing board to construction? Which parts did students build themselves, and how did the community partner respond once the design was in use?",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Architectural Studies studio sequence",
+        "https://home.norwich.edu/on/academics/programs/architecture-art"
+      ],
+      [
+        "Architecture accreditation and degree sequence",
+        "https://www.norwich.edu/academics/colleges-and-schools/college-professional-schools/school-architecture-and-art/architecture-accreditation"
+      ],
+      [
+        "Undergraduate application and scholarship review",
+        "https://home.norwich.edu/on/admissions-aid/apply/undergraduate-admissions"
+      ],
+      [
+        "First-semester advising and registration",
+        "https://home.norwich.edu/info-for/incoming-students"
+      ],
+      [
+        "Norwich bursar tuition and fee schedules",
+        "https://www.norwich.edu/offices/bursar"
+      ],
+      [
+        "Norwich civilian and cadet living arrangements",
+        "https://www.norwich.edu/reel-life/life-good-inside-our-dorms-barracks"
+      ],
+      [
+        "Academic coaching and peer tutoring",
+        "https://www.norwich.edu/offices/center-academic-success-and-achievement"
+      ],
+      [
+        "Design+Build Collaborative projects",
+        "https://www.norwich.edu/academics/colleges-and-schools/college-professional-schools/designbuild-collaborative"
+      ],
+      [
+        "Career center internship search",
+        "https://home.norwich.edu/on/campus-life/student-resources-services/center-career-readiness-experiential-learning/career-coaching/find-internships-jobs-events"
+      ]
+    ]
+  },
+  "231165": {
+    "name": "Vermont State University",
+    "route": "/colleges/vermont/vermont-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare the two-year and four-year Mechanical Engineering Technology routes at Vermont State’s Randolph campus, including lab work, tuition and housing.",
+    "question": "Can I finish a two-year engineering degree at Randolph and come back for a bachelor’s?",
+    "answer": "Yes. Vermont State offers an Associate of Engineering in Mechanical Engineering Technology at Randolph and describes a route to its bachelor’s degree in two more years. If you plan to work between degrees, ask which requirements would apply when you return and when the next required lab runs.",
+    "sections": {
+      "path": [
+        "Start with a part or study the whole production line?",
+        "Associate students learn to draw machine parts, choose materials, analyze forces and test assemblies. In years three and four of the BS, you can stay with general mechanical engineering technology or concentrate in manufacturing or renewable energy. Manufacturing adds a different question. How would you change the process to produce the same part reliably at scale?",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Specify the degree and campus on your application",
+        "First-year students can apply directly to Vermont State or use the Common App. Check the personal requirements on your Application Status Page. Bring the Randolph associate and bachelor’s maps to advising and compare the first math and manufacturing courses. Ask how existing technical credits would affect the semester you could start each one.",
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Include the engineering charge in both budgets",
+        "Vermont State places both degrees in the engineering and technology tuition group. For 2026–27, the annual full-time Vermont rate combines $11,088 in general tuition with $4,536 in program tuition for a total of $15,624 before fees. Ask how a break between degrees could affect renewal of a Trailblazer Scholarship.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Check which Randolph rooms are open",
+        "The residence guide warns that some buildings are unavailable for new students in 2026–27 during renovations and capacity reviews. Morey Hall houses dining and Student Life. Walk from there to your prospective lab and compare the trip with the route from the rooms actually available for your entry term. Are both routes practical with a bag of materials?",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Where would you go for help with heat and energy?",
+        "Randolph lists a Thermodynamics Club for students who want extra practice and a Manufacturing Club for discussing technology. For regular tutoring, Vermont State asks students to speak with their professor and an academic coordinator and try drop-in or online help twice. Bring a calculation that produced an unexpected result.",
+        [
+          7,
+          8
+        ]
+      ],
+      "career": [
+        "Ask what a local company needed changed",
+        "The manufacturing concentration includes opportunities to work with local companies through internships and capstone projects. Ask for an example involving quality control. What did the team measure before proposing a change? Find out whether students could share their methods or results with a prospective employer.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Compare one assignment at each degree level",
+        "Ask to see an associate student’s drawing and an example from the manufacturing capstone. Where do students first test a finished assembly? If your goal is to work after two years, ask which project would demonstrate your ability to communicate a design change to someone making the part.",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Randolph Mechanical Engineering Technology associate degree",
+        "https://vermontstate.edu/academic-programs/mechanical-engineering-technology-ae/"
+      ],
+      [
+        "Bachelor’s routes and associate transfer",
+        "https://vermontstate.edu/academic-programs/mechanical-engineering-technology-bs/"
+      ],
+      [
+        "Manufacturing coursework and employer projects",
+        "https://vermontstate.edu/academic-programs/mechanical-engineering-technology-bs/manufacturing/"
+      ],
+      [
+        "Vermont State undergraduate application checklist",
+        "https://vermontstate.edu/admission/how-to-apply/undergraduate-application-information/"
+      ],
+      [
+        "Tuition by program and residency",
+        "https://vermontstate.edu/admission/tuition-and-fees/"
+      ],
+      [
+        "Scholarships and tuition programs",
+        "https://vermontstate.edu/admission/financial-aid/types-of-financial-aid/scholarships/"
+      ],
+      [
+        "Randolph residence halls and availability",
+        "https://vermontstate.edu/student-life/residence-life/randolph-residence-life/"
+      ],
+      [
+        "Randolph student clubs",
+        "https://vermontstate.edu/student-life/clubs-activities/randolph-clubs-activities/"
+      ],
+      [
+        "Vermont State tutoring requests",
+        "https://vermontstate.edu/academics/student-success/academic-support/tutoring/"
+      ]
+    ]
+  },
+  "231174": {
+    "name": "University of Vermont",
+    "route": "/colleges/vermont/university-of-vermont/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore UVM forestry from Burlington to Jericho. Plan for field courses, campus transportation, Vermont tuition, peer mentoring and paid summer internships.",
+    "question": "Can I get field experience in forestry while studying in Burlington?",
+    "answer": "Yes. University of Vermont students use the university’s research forests for classes and projects. The 496-acre Jericho Research Forest also hosts forestry internships. Before choosing a section, ask where the group meets and how students get from Burlington to the field site.",
+    "sections": {
+      "path": [
+        "How do you go from naming a tree to managing a forest?",
+        "UVM’s Dendrology course covers identification of native and introduced trees and shrubs. At Jericho, former farmland planted with conifers now has native hardwoods coming in at some sites. Ask how students would use an inventory of young trees to decide whether to intervene or let the forest continue changing on its own.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Who has seen you work with evidence?",
+        "UVM requires at least one recommendation and prefers a teacher. Consider someone who watched you revise a conclusion after collecting more observations, whether that happened outdoors or in a statistics class. Arrange for your high school to send your official transcript directly and follow up when first-quarter or midyear grades become available.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Which charges apply to a forestry student?",
+        "For a Vermont resident taking 12 to 19 credits in 2026–27, UVM lists $8,469 in tuition and a $1,529 comprehensive fee each semester. Rubenstein falls outside the three schools listed for the additional $500 program fee. UVM automatically considers first-time Vermont first-year applicants for the Vermont Scholars and Patrick Family awards.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the Burlington trip and the field trip separately",
+        "Track the Campus Area Transportation System shuttle to see how long it takes to reach your first meeting point. Students can also use Green Mountain Transit with the Ride Ready app. For a day at Jericho, verify the field transportation arrangements with your instructor before scheduling work immediately after class.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Ask a peer mentor about a first field course",
+        "The Rubenstein School pairs new first-year and transfer students with more experienced students. Ask your mentor which field assignments required the most time back on campus. Compare notes on organizing observations while outdoors so you can still interpret them when you start a report several days later.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "When can you apply for a paid summer project?",
+        "Rubenstein’s competitive Perennial program offers 12-week paid internships for credit to eligible sophomores and juniors. Summer 2027 applications are due February 3, 2027. Prior recipients and May 2027 graduates are excluded. Compare the work hours and location of each opening before estimating how much of your pay would go toward travel.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to compare two stands at Jericho",
+        "Arrange a visit through the school and ask whether you could see a conifer planting and an area where hardwoods are returning. How do students tell what the earlier farm use changed? Ask to see an example of a class project built from field measurements there. Which observations would another class be able to repeat next year?",
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "UVM forestry courses and field curriculum",
+        "https://catalogue.uvm.edu/undergraduate/rubensteinschool/forestry/"
+      ],
+      [
+        "Jericho Research Forest land history and teaching",
+        "https://www.uvm.edu/rsenr/jericho-research-forest-and-conservation-center"
+      ],
+      [
+        "UVM first-year application checklist",
+        "https://www.uvm.edu/admissions/undergraduate/how-apply-first-years"
+      ],
+      [
+        "2026–27 undergraduate semester charges",
+        "https://www.uvm.edu/studentfinancialservices/undergraduate-tuition-and-fees"
+      ],
+      [
+        "Vermont resident scholarship review",
+        "https://www.uvm.edu/studentfinancialservices/scholarships-prospective-vermont-resident-students"
+      ],
+      [
+        "UVM shuttle tracking and local bus access",
+        "https://www.uvm.edu/transportation/campus-area-transportation-system"
+      ],
+      [
+        "Rubenstein peer mentoring",
+        "https://www.uvm.edu/rsenr/student-organizations"
+      ],
+      [
+        "Perennial internship eligibility and applications",
+        "https://www.uvm.edu/rsenr/perennial-internship-program"
+      ],
+      [
+        "Student projects in UVM research forests",
+        "https://www.uvm.edu/rsenr/uvm-forests"
+      ]
+    ]
+  },
+  "191676": {
+    "name": "Houghton University",
+    "route": "/colleges/new-york/houghton-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Houghton University’s equestrian options, from starting out on a lesson horse to teaching local riders. Check class fees, housing and equipment.",
+    "question": "Do I need my own horse to study riding at Houghton University?",
+    "answer": "No. Houghton supplies lesson horses for beginners through experienced riders. You provide your riding clothes and equipment, including a helmet that meets the school’s standard. If you already own a horse, ask about boarding costs and whether the horse is suitable for riding classes before arranging transport.",
+    "sections": {
+      "path": [
+        "Which part of a riding program would you like to run?",
+        "At the Houghton, New York campus, Equestrian Studies is a concentration in the 124-credit Sport, Recreation and Wellness Management BS. You can emphasize performance or management. Compare the appeal of developing a horse’s skills over several months with the challenge of staffing a barn and organizing a season of lessons.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start with your transcript and a riding conversation",
+        "First-year applicants send a personal essay and high school transcript after choosing an application. Test scores are optional. Send official transcripts for prior college courses too. If your experience amounts to a few trail rides, ask how Horsemanship 1 fits into the degree and when a beginner can start supervised practice.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Separate riding expenses from the campus price",
+        "Houghton lists $24,830 in full-time undergraduate tuition for 2026–27 and $26,320 for 2027–28. Use the figure for your starting year when comparing scholarship offers and filing for aid. Ask for the lab fee for each riding class. If you compete, add your entry fees to the budget.",
+        [
+          3,
+          4,
+          2
+        ]
+      ],
+      "daily": [
+        "Who gets to commute to the barn?",
+        "First- and second-year students generally live in traditional residence halls as part of Houghton’s Christian community. One exception covers commuters living with qualifying family within 30 driving miles. Try the route to the equestrian center after dinner. Several supervised weekday riding sessions run in the evening, with separate limits for beginners.",
+        [
+          5,
+          2
+        ]
+      ],
+      "support": [
+        "Leave time for classes outside the arena",
+        "The Center for Student Success on the first floor of Chamberlain Center offers study advising and peer tutoring. Bring a week that includes a barn shift and a competition. Check for scheduled course reviews first, then request individual or small-group tutoring if you need another time to work through a difficult unit.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Try teaching a rider from the community",
+        "Houghton requires instructor certification through the Certified Horsemanship Association for its equestrian program. Certified students can teach community lessons. Ask what preparation goes into a beginner’s first session, who observes your teaching and how you learn to adapt a lesson when a rider loses confidence partway through.",
+        [
+          2,
+          0
+        ]
+      ],
+      "visit": [
+        "Watch the same skill from two angles",
+        "Ask to observe a mounted class and a supervised practice session. Watch how the instructor divides attention among riders and gives each person a specific goal for the week. Then ask a student how often they ride the same horse, how they arrange extra practice and what changes when the horse they usually ride needs a day off.",
+        [
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Equestrian concentration and degree requirements",
+        "https://www.houghton.edu/health/equestrian-studies/"
+      ],
+      [
+        "Undergraduate application materials",
+        "https://www.houghton.edu/undergraduate/admission/apply/"
+      ],
+      [
+        "Horses, teaching, competition and club riding",
+        "https://www.houghton.edu/health/equestrian-studies/faqs/"
+      ],
+      [
+        "2026–27 undergraduate fee schedule",
+        "https://www.houghton.edu/undergraduate/tuition-aid/fee-schedule/"
+      ],
+      [
+        "2027–28 Houghton tuition and financial aid",
+        "https://www.houghton.edu/undergraduate/tuition-aid/"
+      ],
+      [
+        "Residential life and commuter exceptions",
+        "https://www.houghton.edu/undergraduate/student-life/residence-life/housing/"
+      ],
+      [
+        "Academic support and peer tutoring",
+        "https://www.houghton.edu/undergraduate/student-life/student-success/academic-support-and-accessibility/"
+      ]
+    ]
+  },
+  "188687": {
+    "name": "American Academy McAllister Institute of Funeral Service",
+    "route": "/colleges/new-york/american-academy-mcallister-institute-of-funeral-service/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See which parts of AAMI’s online funeral service degree require a trip to Manhattan, how the campus schedule differs and what to budget beyond tuition.",
+    "question": "Can I earn AAMI’s online funeral service degree without traveling to New York City?",
+    "answer": "No. American Academy McAllister Institute of Funeral Service schedules in-person work in Restorative Art, Clinical Embalming and Funeral Home Practicum in New York City during the final semester. Ask for all three dates and locations before arranging time off, travel or lodging.",
+    "sections": {
+      "path": [
+        "How long can you keep your current work schedule?",
+        "AAMI offers the same 69-credit curriculum in both formats. Online students can finish in as few as five full-time semesters and should plan around scheduled midterms and finals. Campus students normally take four semesters without transfer credit. Compare the value of finishing sooner with the income you might lose attending daytime classes.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check your computer before sending the application",
+        "Online students need a diploma or approved equivalent and continuous access to a computer. A tablet alone won’t work. Make sure you can install required software, particularly on a device provided by your employer. You can save the application and come back with your PIN. Look for confirmation after the final submission.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "What does the $41,055 figure include?",
+        "At $595 per credit in 2026–27, all 69 credits come to $41,055 in tuition. AAMI separately lists a $585 clinical fee for PHT 412 and a $25 registration fee each semester. File the FAFSA, look for the school’s follow-up email and include a Manhattan travel estimate when reviewing your aid offer.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Test a weekday trip to the Paramount Building",
+        "Campus classes run Monday through Friday from 8:50 a.m. to 4 p.m. near Times Square. Take your likely train or bus into Manhattan on a weekday and time the walk from your terminal to the building. If you’re coming just for practical sessions, confirm their hours separately before booking a return ticket.",
+        [
+          1,
+          0
+        ]
+      ],
+      "support": [
+        "If your first class is missing from Blackboard",
+        "AAMI says courses may stay hidden until the start date. If that day passes without access, use the Blackboard support form and include the course, section and a screenshot of any error. Ask an instructor how to connect with classmates for group review before the first timed assessment.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Decide where you want to work after graduation",
+        "A commuter from New Jersey may plan to return there to work. AAMI flags that state for additional requirements or alternative licensing paths. Ask the school and the relevant licensing board to review your education against the specific role you want before assuming the degree covers every step.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask how a student learns to speak with families",
+        "Request a look at the Restorative Art Lab and ask how students prepare for conversations with grieving relatives. Who observes a student explaining options to a family? How does feedback from the practicum reach students who completed the earlier courses from home? Ask for an example of an assignment that connects the two.",
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Online degree and final-semester attendance",
+        "https://aami.edu/mortuary-science-degree/online/"
+      ],
+      [
+        "Manhattan campus schedule and facilities",
+        "https://aami.edu/mortuary-science-degree/campus/"
+      ],
+      [
+        "Application steps and confirmation",
+        "https://aami.edu/admissions/how-to-apply/"
+      ],
+      [
+        "2026–27 tuition and additional charges",
+        "https://aami.edu/admissions/tuition-fees/"
+      ],
+      [
+        "Aid application and follow-up",
+        "https://aami.edu/admissions/financial-aid-available/"
+      ],
+      [
+        "Blackboard access and support",
+        "https://aami.edu/students/blackboard-support/"
+      ],
+      [
+        "AAMI state licensing information",
+        "https://aami.edu/state-licensure-requirements/"
+      ],
+      [
+        "Career options and professional skills",
+        "https://aami.edu/admissions/life-after-graduation/"
+      ]
+    ]
+  },
+  "190053": {
+    "name": "Clinton Community College",
+    "route": "/colleges/new-york/clinton-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Clinton’s electrician certificate and AOS, check travel between Plattsburgh locations and understand which SUNY Plattsburgh services cost extra.",
+    "question": "Can I start with Clinton’s electrician certificate and apply the courses toward a degree?",
+    "answer": "Yes. Clinton Community College describes its 28-credit Industrial/Commercial Electrician certificate as part of the 61-credit AOS curriculum. Both include circuits, blueprint reading and project estimation. Ask for a current degree worksheet before enrolling so you know how the remaining classes would fit around a job.",
+    "sections": {
+      "path": [
+        "Would you like to work with industrial controls?",
+        "The certificate can prepare you to pursue a helper or apprentice position. The degree adds coursework in programmable logic controllers, industrial electricity and networking. If manufacturing work interests you, ask an instructor how students bring those subjects together in a project and when they first get to try the equipment in a supervised lab session.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Choose the credential on your first application",
+        "Clinton directs new, transfer and adult applicants to the free SUNY application. Students who previously attended as degree-seeking students should follow the readmission process. Bring a copy of the certificate plan to advising. Ask which math class to take first and how to switch into the AOS without missing a required course.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Check the bill at 11 and 12 credits",
+        "For 2026–27, Clinton lists New York resident tuition of $243 per credit below full time and $2,916 per semester starting at 12 credits. Add course-specific lab fees and submit any required residence certificate. After filing the FAFSA, ask Financial Aid at 46 Beekman Street how changing your schedule affects your award.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Which Plattsburgh address is on your schedule?",
+        "Clinton lists its Technology Department at the Institute for Advanced Manufacturing, 53 Clinton Point Drive. The college’s main address is 46 Beekman Street. Confirm each room before setting up a carpool. If you plan to park in Lot 4 near the George Moore Building, register your vehicle and buy a permit through MyPlattsburgh.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Find help with Technical Mathematics early",
+        "Both credentials include Technical Mathematics I and II. Clinton’s Tutoring Center offers free walk-in math help and coaching on study habits. Take an example involving measurements from class and mark the step where the numbers stopped making sense. Ask which hours work best for regular practice between labs.",
+        [
+          0,
+          1,
+          8
+        ]
+      ],
+      "career": [
+        "Would you use a semester of career services?",
+        "Clinton students can opt into SUNY Plattsburgh career services for $42 a semester at 2026–27 rates. The office offers mock interviews, résumé feedback and career fairs. Check the employer list first. Ask which companies interview certificate students for apprenticeships and which prefer applicants with industrial controls coursework.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to see an estimate alongside a blueprint",
+        "On a visit to the Institute for Advanced Manufacturing, ask whether you can see a sample assignment from Project Estimation. How do students account for changes to a plan? Ask where the estimating course meets and whether the next class that day could be across town at Beekman Street.",
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Electrician certificate course list",
+        "https://www.clinton.edu/degrees-and-programs/degrees-and-certificates/industrial-commercial-electrician-Certificate.php"
+      ],
+      [
+        "Industrial and commercial electrician AOS",
+        "https://www.clinton.edu/degrees-and-programs/degrees-and-certificates/industrial-commercial-electrician-aos.php"
+      ],
+      [
+        "Admissions and readmission instructions",
+        "https://admissions.clinton.edu/how-to-apply/new-students/"
+      ],
+      [
+        "2026–27 credit loads and rates",
+        "https://catalog.clinton.edu/2026-2027-rates"
+      ],
+      [
+        "Bursar tuition and fees",
+        "https://www.clinton.edu/tuition-and-aid/tuition-and-cost/tuition-and-fees.php"
+      ],
+      [
+        "Financial Aid office and FAFSA",
+        "https://www.clinton.edu/tuition-and-aid/financial-aid/index.php"
+      ],
+      [
+        "Technology Department location and programs",
+        "https://www.clinton.edu/degrees-and-programs/technology-department/"
+      ],
+      [
+        "Plattsburgh services, parking and fees",
+        "https://clinton.edu/student-life/suny-plattsburgh-services/index.php"
+      ],
+      [
+        "Clinton Tutoring Center",
+        "https://catalog.clinton.edu/tutoring-center"
+      ]
+    ]
+  },
+  "192040": {
+    "name": "Jewish Theological Seminary of America",
+    "route": "/colleges/new-york/jewish-theological-seminary-of-america/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for List College’s fall 2027 housing rule, compare the Columbia and Barnard degree paths and find out which office handles need-based aid.",
+    "question": "Can I commute from home to the List College Joint Program with Columbia in fall 2027?",
+    "answer": "JTS says that beginning in fall 2027, students in List College’s Joint Program must live in JTS housing for their first two years. If you’re applying to the separate Double Degree Program with Barnard, check housing with that program before using the same rule in your budget.",
+    "sections": {
+      "path": [
+        "Where does the second bachelor’s degree come from?",
+        "At the Jewish Theological Seminary of America, List College students work with Jewish texts in their original languages while pursuing another major nearby. The Joint Program pairs List with Columbia’s School of General Studies. The Double Degree Program pairs it with Barnard. Compare the actual major requirements at each partner if you want room for a laboratory science.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Map two majors before applying",
+        "Start with the Common Application and the List supplement instructions for your chosen program. Each route aims for four years, though some students need summer courses. Take a tentative schedule to deans at both institutions. Which requirements run only once a year, and where could a change in Hebrew placement shift your plans?",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Which financial aid office should you call?",
+        "JTS processes need-based aid for the Columbia partnership. Barnard handles it for the Double Degree Program. Check the FAFSA and CSS Profile requirements with the appropriate office. For the Columbia route, ask for a revised tuition estimate once you know your Hebrew placement. Each institution sets its own per-credit rate.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Walk from West 122nd Street to a likely first class",
+        "The residence hall at 563 West 122nd Street connects to the JTS campus. Students share kitchens that must be kept kosher. Ask a resident how people divide shopping, cooking and cleanup, then walk to a classroom at the partner institution to see how much time you need between seminars.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Find a place to ask questions about Jewish life",
+        "The Jewish Life Directors work with students exploring Jewish identity and practice. The List College Student Council organizes a retreat, Shabbat dinners and activities by class year. Ask how a new student can help organize a dinner and still keep an evening open for a club at the other school.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Ask what alumni can teach you about combining majors",
+        "List described a mentorship pilot in 2023 that connected sophomores and juniors with alumni in fields including medicine and sustainability reporting. Ask whether matching is available this year. Bring a résumé to a conversation and try explaining how close reading of a source informed a project in your other major.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Can you see the week when deadlines collide?",
+        "Ask admissions to connect you with someone in your prospective degree pairing. Look together at a week with a Hebrew assignment, an exam across campus and a holiday. Which deadlines could move? Find out whom students contact first when the two academic calendars leave little time to prepare.",
+        [
+          8,
+          2,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "List College undergraduate fields and degree requirements",
+        "https://www.jtsa.edu/albert-a-list-college-of-jewish-studies/"
+      ],
+      [
+        "List admissions and writing supplement",
+        "https://www.jtsa.edu/list/"
+      ],
+      [
+        "Program applications and coordinated planning",
+        "https://www.jtsa.edu/apply-to-list/"
+      ],
+      [
+        "Need-based and merit aid at List College",
+        "https://www.jtsa.edu/list-college-financial-aid/"
+      ],
+      [
+        "JTS cost estimates and Columbia billing",
+        "https://www.jtsa.edu/understanding-your-cost-of-attendance/"
+      ],
+      [
+        "Fall 2027 housing policy and residence facilities",
+        "https://www.jtsa.edu/residence-life/"
+      ],
+      [
+        "Jewish Life Directors and Student Council",
+        "https://www.jtsa.edu/student-life-at-list/"
+      ],
+      [
+        "List College alumni mentorship pilot",
+        "https://www.jtsa.edu/list-college-mentorship-program/"
+      ],
+      [
+        "Undergraduate admissions contacts",
+        "https://www.jtsa.edu/contact-list-college-admissions/"
+      ]
+    ]
+  },
+  "161226": {
+    "name": "University of Maine at Farmington",
+    "route": "/colleges/maine/university-of-maine-at-farmington/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Farmington’s Alpine Operations certificate and recreation business major, from teaching at Titcomb Mountain to fitting a ski internship into college.",
+    "question": "Can I train to teach skiing at UMaine Farmington while majoring in something else?",
+    "answer": "Yes. Farmington opens its 18-credit Alpine Operations certificate to students in any major. You’ll work with young skiers through UMF Snowcats at Titcomb Mountain and complete an on-mountain internship. If your interest extends to running a resort, compare the recreation business major’s Snowsports concentration.",
+    "sections": {
+      "path": [
+        "Choose between teaching a turn and running a resort",
+        "Think about what you would want to do on a day when the lifts are closed. Outdoor Recreation Business Administration offers concentrations that include Hospitality and Tourism as well as Snowsports. Someone drawn to managing lodging year-round could pair hospitality coursework with the certificate’s experience teaching children and adults on snow.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Build a winter schedule before applying",
+        "Farmington’s first-year application is free. Ask your high school to send your official transcript, then bring the requirements for your intended major to an Alpine Operations professor. Which winter classes have to come before the internship? Find out where a required afternoon science lab or teaching placement might create a conflict.",
+        [
+          4,
+          0
+        ]
+      ],
+      "cost": [
+        "How many credits will the certificate add?",
+        "Farmington lists Maine undergraduate tuition at $329 per credit in 2026–27. Ask an adviser to mark which of the 18 credits could satisfy electives you already need. Eligible Maine students using the Tuition Pledge should check the 15-credit semester limit before counting on coverage for an extra class.",
+        [
+          3,
+          6,
+          0
+        ]
+      ],
+      "daily": [
+        "Get from the residence hall to Titcomb",
+        "UMF expects incoming first-year students to live on campus for two years. Even if you plan to seek a waiver, complete the housing application first. Titcomb is across town, so ask how students without cars get themselves and their equipment to the hill for their earliest lesson and back afterward.",
+        [
+          5,
+          2,
+          0
+        ]
+      ],
+      "support": [
+        "Try a different sport with Mainely Outdoors",
+        "If your winter week revolves around teaching, use a free outing to meet people outside the program. Mainely Outdoors also offers students free equipment rentals and lessons. Check which gear you can borrow for a weekend trip and which personal items you’ll need to supply for regular instruction at Titcomb.",
+        [
+          2,
+          0
+        ]
+      ],
+      "career": [
+        "Practice giving feedback to beginners",
+        "The certificate prepares students to pursue PSIA Level 1 certification. Ask how an instructor evaluates a lesson with Snowcats and whether you get another chance to teach the same group after feedback. Find out which assessment, travel or membership expenses to budget for if you pursue the professional credential.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Visit with a specific lesson in mind",
+        "Ask a student to walk you through a day when a child is nervous about getting started. Who helps redesign the lesson? How much time goes into preparation? Ask the internship coordinator how those teaching responsibilities change if you work at another Maine ski area. Who observes those lessons and helps you improve?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Alpine Operations and Snowcats",
+        "https://farmington.edu/academics/majors-programs/alpine-operations/"
+      ],
+      [
+        "Outdoor Recreation Business Administration concentrations",
+        "https://farmington.edu/academics/majors-programs/outdoor-recreation-business-administration/"
+      ],
+      [
+        "Mainely Outdoors and local trails",
+        "https://farmington.edu/student-life/athletics-recreation/outdoor-recreation/"
+      ],
+      [
+        "Undergraduate costs for 2026–27",
+        "https://farmington.edu/admissions-aid/financial-aid-costs/"
+      ],
+      [
+        "First-year application",
+        "https://farmington.edu/admissions-aid/first-year-students-freshmen/"
+      ],
+      [
+        "Residence requirement and waiver",
+        "https://farmington.edu/student-life/living-dining/residence-halls/housing-policy/"
+      ],
+      [
+        "Scholarships and Tuition Pledge",
+        "https://farmington.edu/admissions-aid/financial-aid-costs/scholarships-aid/"
+      ]
+    ]
+  },
+  "161235": {
+    "name": "University of Maine at Fort Kent",
+    "route": "/colleges/maine/university-of-maine-at-fort-kent/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare forestry degrees at UMaine Fort Kent, with practical advice on fieldwork, transfer records, equipment costs and travel in northern Maine.",
+    "question": "What’s the difference between the two forestry degrees at UMaine Fort Kent?",
+    "answer": "Fort Kent offers an associate degree in Applied Forest Management and a bachelor’s in Forest Management. Compare the field assignments you’d handle at each level. If professional licensure in Maine is your goal, ask about the state forestry board’s approval of the bachelor’s program and the steps after graduation.",
+    "sections": {
+      "path": [
+        "Would you enjoy working with a forest owner?",
+        "Consider a woodlot where the owner wants income from timber and a trail for visitors. Fort Kent’s students learn to measure standing timber, mark trees and plan access roads. A useful test of fit is whether you’d enjoy explaining why protecting a patch of wildlife habitat might change the route you recommend.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which transcripts belong in your file?",
+        "UMFK puts students currently in college and those who have completed at least 12 college credits on its transfer checklist. Request official transcripts from every college you attended. Below 60 completed college credits, transfer applicants also need their high school transcript. Ask how previous lab science classes fit each forestry degree.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Set aside a fieldwork budget",
+        "Fort Kent estimates $10,110 in Maine resident tuition and fees for 30 credits in 2026–27. First-time, full-time Maine students who qualify for a Pell Grant should check the Promise Program after filing the FAFSA. Ask the forestry department for a separate list of boots, outdoor clothing and tools you’ll need to buy.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Coordinate the shuttle with your room",
+        "Before booking travel home, check UMFK’s published shuttle dates and reserve a place at least 72 hours ahead. Check your return date with Residential Life separately if you plan to arrive before regular move-in. For field days during the term, ask where the class gathers and who provides transportation to the woods.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Explore northern Maine with classmates",
+        "The campus sits where the Fish and St. John rivers meet. Student Activities lists both downhill and cross-country skiing among the local options. Ask how to find other beginners or organize a weekend group if you want to see the landscape in winter outside your forestry classes.",
+        [
+          1,
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Take a map to a job interview",
+        "Fort Kent also lists a geographic information systems minor and certificate. Ask how either could fit your degree. A map showing two possible access roads, annotated with evidence from a timber cruise, could help you explain to an employer how you turn observations in the woods into recommendations.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to see two management plans",
+        "Can a professor show you examples from each degree with the owners’ identifying information removed? Who collected the measurements and decided how much timber to harvest? If you start with the associate degree, which courses carry into the bachelor’s and when could you join its next field class?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Associate degree fieldwork",
+        "https://www.umfk.edu/program_type/associates/"
+      ],
+      [
+        "Forestry degrees and mapping options",
+        "https://www.umfk.edu/academics/programs/forestry/"
+      ],
+      [
+        "Application checklists",
+        "https://www.umfk.edu/admissions/application-checklists/"
+      ],
+      [
+        "2026–27 estimated expenses",
+        "https://www.umfk.edu/admissions/financialaid/cost-of-attendance/"
+      ],
+      [
+        "Financial aid and Promise Program",
+        "https://www.umfk.edu/admissions/financialaid/"
+      ],
+      [
+        "Shuttle dates and booking policy",
+        "https://www.umfk.edu/student-life/shuttle-service/"
+      ],
+      [
+        "Student Activities",
+        "https://www.umfk.edu/student-life/student-activities/"
+      ],
+      [
+        "Outdoor recreation",
+        "https://www.umfk.edu/student-life/student-activities/get-outside/"
+      ]
+    ]
+  },
+  "161341": {
+    "name": "University of Maine at Presque Isle",
+    "route": "/colleges/maine/university-of-maine-at-presque-isle/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a YourPace term at UMaine Presque Isle with project management examples, transfer credit checks, eight-week tuition and online study support.",
+    "question": "If I finish an undergraduate YourPace course early, does UMPI charge me to start another?",
+    "answer": "UMPI charges a flat $1,800 in undergraduate tuition per eight-week YourPace session for 2026–27. Completing another course within that session carries no extra tuition. Before adding one, check the remaining time for assignments, feedback and a final assessment with the enrollment team.",
+    "sections": {
+      "path": [
+        "Is self-paced project management a good fit?",
+        "Presque Isle’s online project management options cover budgeting, scheduling and coordinating teams. Try sketching a project you already manage at work. If you can explain why you divided responsibilities as you did but struggle to forecast costs, expect to spend more study time on that second task. YourPace lets you adjust accordingly.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Check eligibility and transfer credits together",
+        "The usual undergraduate application age is 20. Younger applicants who already hold an eligible associate or bachelor’s degree can request consideration. Have official college transcripts sent early, since UMPI sets the same deadline for applications and documents. After acceptance, review the transfer evaluation before choosing courses with the enrollment team.",
+        [
+          4,
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "What if work gets unusually busy?",
+        "At the published rate, needing a second paid session to finish your coursework could bring total tuition for the two sessions to $3,600. Compare that possibility with delaying your start until after peak season. File the FAFSA early and ask financial aid how your intended course load affects eligibility.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Set up a reliable place to work",
+        "YourPace runs online, so you can plan study blocks without a regular drive to Presque Isle. UMPI calls for a suitable desktop or laptop and cautions that some coursework may be difficult on a Chromebook. Try editing a spreadsheet and uploading a report from the computer you’ll actually use.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Get help before the final assessment",
+        "UMPI’s YourPace resources include contacts for tutoring and writing assistance. A milestone assignment such as a case study can reveal where you need help. Ask a tutor to help you spot the gap between your calculations and the explanation a reader needs before you submit your final work.",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "Show an employer how you respond to delays",
+        "Take a sample project and imagine a supplier misses a deadline. Update the schedule, revise the budget and explain which team member you would reassign first. Those choices illustrate the risk and resource planning UMPI teaches. Build a second example using fictional figures to protect any confidential workplace information.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask for an online walkthrough",
+        "During a virtual meeting, ask to see a course milestone and the steps for submitting a draft. When should you request comments to allow time for revision? Who can review a missing transfer credit in MaineStreet, and would correcting it change which class you take first? How soon would you receive a revised evaluation?",
+        [
+          0,
+          3,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "YourPace assessments and technology",
+        "https://www.umpi.edu/yourpace/faqs/"
+      ],
+      [
+        "Online project management",
+        "https://www.umpi.edu/yourpace/academic_programs/project-management/"
+      ],
+      [
+        "YourPace tuition and aid",
+        "https://www.umpi.edu/yourpace/tuition/"
+      ],
+      [
+        "YourPace student services",
+        "https://www.umpi.edu/yourpace/student-resources/"
+      ],
+      [
+        "Undergraduate admission requirements",
+        "https://www.umpi.edu/yourpace/admissions-requirements/"
+      ],
+      [
+        "Transfer evaluation and enrollment",
+        "https://www.umpi.edu/admissions/yourpace-accepted-whats-next/"
+      ]
+    ]
+  },
+  "161545": {
+    "name": "Southern Maine Community College",
+    "route": "/colleges/maine/southern-maine-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Southern Maine Community College’s culinary arts degree in South Portland, from student lunches on Casco Bay to the required 400-hour externship.",
+    "question": "How much work outside class does SMCC’s culinary arts degree require?",
+    "answer": "Southern Maine Community College includes a 400-hour externship in its culinary arts associate degree. At 20 hours a week, that’s 20 weeks of work. Ask which schedules the department approves and whether a restaurant where you already work could host the placement.",
+    "sections": {
+      "path": [
+        "Try the dining room before choosing a major",
+        "The Culinary Arts Dining Room overlooking Casco Bay hosts public lunches where culinary and hospitality students practice service. Watch how the team handles the pause between courses. If that coordination interests you as much as the cooking, look closely at the degree’s instruction in menu planning, inventory control and dining room service.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring your math credits to admissions",
+        "SMCC’s application instructions call for official transcripts sent directly by your schools. If you’ve already taken college math or accounting, ask which requirements those courses satisfy. Culinary students learn to calculate costs and portions, so find out how work in the kitchen connects with any general education math you still need.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Put a price on the first kitchen lab",
+        "Start with the department’s uniform and equipment list, including the approximate costs. Ask which tools you may already own and what has to be ready on day one. File the FAFSA and take that list to financial aid to discuss how supply costs fit your budget and when funds become available.",
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Choose the right campus for your commute",
+        "Surfsite and Spring Point halls are in South Portland. SMCC also offers housing in Brunswick and prioritizes students beyond a reasonable commute when demand is high. Compare a South Portland room with the actual travel time from home. Ask whether the free METRO ride with student ID covers your earliest start.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Plan study time around service",
+        "Surfsite has two common areas for studying, including group work. If you live there, try meeting classmates after a lunch service to compare ingredient estimates with actual portions served. Commuters can ask the department for a similar meeting spot near the kitchen before everyone heads off to evening jobs.",
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Turn externship hours into interview examples",
+        "Ask Career Development for help describing a specific kitchen responsibility on your résumé. One useful example would be how you changed a prep list after seeing what went unused. When reviewing potential externships with the department, ask who gives feedback on both food quality and the cost of waste.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "Reserve a seat and ask about the menu",
+        "In December 2026 SMCC listed public lunches at $20 per person in cash before gratuity. Check the next dates and reserve ahead. Ask how students cost out an international menu, what happens when an ingredient is unavailable and how often students rotate through dining room responsibilities. Who reviews the final food costs after service?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Public luncheons and reservations",
+        "https://www.smccme.edu/business-community/culinary-arts-luncheons/"
+      ],
+      [
+        "Culinary Arts associate degree",
+        "https://www.smccme.edu/academics/pathways/business-hospitality/culinary-arts-associate-degree/"
+      ],
+      [
+        "Application and transcript instructions",
+        "https://www.smccme.edu/admissions-aid/steps-to-apply-to-smcc/"
+      ],
+      [
+        "Campus housing and transportation",
+        "https://www.smccme.edu/student-life/housing/"
+      ],
+      [
+        "Cost of attendance categories",
+        "https://www.smccme.edu/admissions-aid/financial-aid/financial-aid-cost-of-attendance/"
+      ],
+      [
+        "Financial aid application",
+        "https://www.smccme.edu/admissions-aid/financial-aid/"
+      ],
+      [
+        "Career Development and Partnerships",
+        "https://www.smccme.edu/academics/resources/career-development-and-partnerships/"
+      ]
+    ]
   }
 }

@@ -1,3 +1,30 @@
+# 460 verified full college profiles · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Full profiles and citations](content/college-profiles-local.json) · [435-profile checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/f11543fce8f677356db56313d2cacbf19ccad8c6) · [Last inventory used](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48985446695/artifacts/16621613038)
+
+**The latest group added 25 full guides across seven states.** Nine were previously uncovered and 16 replaced short-answer-only status. The short answers remain available. Since the 385-profile inventory, 75 guides have been added across 17 states, including 38 first guides and 37 upgrades. Across the longer stretch since 91c6b47 the increase is 210 across 40 states, including 147 first guides and 63 upgrades. These counts overlap. No release to production.
+
+| Draft coverage | Authored | Remaining | Status review |
+| --- | ---: | ---: | ---: |
+| Full college profiles | 460 | 3,412 | 75 |
+| Any college guidance including full profiles | 1,655 | 2,217 | 75 |
+| States | 50 | 0 | 0 |
+| Cities | 1,739 | 33,497 | 0 |
+| K–12 | 1,630 | 121,747 | 19 |
+
+Of the 3,412 outstanding campuses, 1,195 have only short answers and 2,217 have neither. The 75 status reviews and the separate Medaille closure outside the modeled inventory do not count as completed profiles. No unmatched in-scope campus remained among the priority state card links in this build. The broader state directories still have gaps.
+
+## What changed and what was tested
+
+- The 25 new pages address decisions such as how much Jacksonville dental hygiene training is in person, which Princeton Seminary placements count and whether a Houghton rider needs a horse. All 195 citations in this group returned HTTP 200 on direct checks. Repaired Central Oregon’s dining link and clarified seasonal access to the Randolph orchard. CUNY Graduate Center 190576 remains in the queue after seven blocked requests.
+- The batch tool now checks the complete proposed registry with the renderer’s own rules before writing it. A draft with out-of-range citation references for Presque Isle failed the regression test without creating an output file. The corrected copy passed. Original pages and earlier registry entries were preserved.
+- All 25 directory journeys passed at 320, 375, 390 and 1,280 pixels. All 460 full profiles passed focused checks for reachability, early answers, citations, canonicals and structured data. The six approved School Commons activities passed layout and original-link checks at 320, 375, 390, 430, 768 and 1,280 pixels. This does not verify third-party playback.
+- Full-site sign-off remains open. The earlier crawl is a baseline only. Recheck production HTTP behavior, redirects, indexing, source access, mobile performance, accessibility and editorial quality during the final audit. The next build regenerates the national inventory and crawl for this revision.
+
+## Next research queue
+
+Use the latest successful coverage with scripts/college_batch.py. Start with NY 188580 and 190424, NJ 185758 and 455202, FL 133854 and 133863. Reserves include 161253, 161484, 161554, 208390 and 208646. There are 126 original HTML pages to inspect individually. The updated federal directory supplies 7,480 additional research links across 3,012 unprofiled campuses. None of those links establish coverage by themselves.
+
 # 435 full college guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Registry](content/college-profiles-local.json) · [Previous 385-profile inventory](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48985446695/artifacts/16621613038)

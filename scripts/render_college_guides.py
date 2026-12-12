@@ -27,6 +27,11 @@ def unique_keys(pairs):
 
 def load_profiles(root, records):
     profiles = json.loads((root / REGISTRY).read_text(encoding='utf8'), object_pairs_hook=unique_keys)
+    return validate_profiles(profiles, records)
+
+
+def validate_profiles(profiles, records):
+    """Check both guide formats and prepare the original guides for rendering."""
     inventory = {r['unitid']: r for r in records}
     seen = set()
     for uid, p in profiles.items():
