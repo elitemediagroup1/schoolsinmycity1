@@ -1,6 +1,7 @@
 """Queue and assemble independent campus research files without changing live pages.
 
 python scripts/college_batch.py --site STAGE --coverage COVERAGE --workers 6
+python scripts/college_batch.py --site STAGE --coverage COVERAGE --workers 2 --state NY --state NJ --group-by-state --hd2025 HD2025.zip --unflagged
 python scripts/college_batch.py --site STAGE --coverage COVERAGE --combine a.json b.json --out proposed.json
 
 Run from the repository root after colleges.py. Review the proposed registry,
@@ -59,15 +60,25 @@ def main():
     parser.add_argument('--coverage', type=Path, required=True)
     parser.add_argument('--hd2025', type=Path, help='Optional NCES HD2025.zip for identity and status flags')
     parser.add_argument('--workers', type=int, default=1)
+    parser.add_argument('--state', type=str.upper, action='append', help='Limit the research queue to a state code (repeatable)')
+    parser.add_argument('--group-by-state', action='store_true', help='Keep each state with one worker and balance by pending campus count')
+    parser.add_argument('--unflagged', action='store_true', help='Omit HD2025 identity exceptions from this selection only')
     parser.add_argument('--combine', type=Path, nargs='+')
     parser.add_argument('--out', type=Path)
     args = parser.parse_args()
     if bool(args.combine) != bool(args.out) or args.workers < 1:
         parser.error('Use --combine with --out. Workers must be positive.')
+    if args.combine and (args.state or args.group_by_state or args.unflagged):
+        parser.error('State and identity filters apply to queue selection only.')
+    if args.unflagged and not args.hd2025:
+        parser.error('--unflagged requires --hd2025')
     profiles = read(Path(REGISTRY))
     notes = read(Path('content/college-local.json'))
     holds = read(Path('content/college-status-review.json'))
     inventory = read(args.site / 'content/college_inventory_nationwide.json')
+    states = set(args.state or ())
+    if states - {r['stateCode'] for r in inventory}:
+        parser.error('Use state codes present in the campus inventory.')
     flags = compare_directory(args.hd2025, inventory) if args.hd2025 else {}
     available = {}
     for filename in ('remaining-colleges.jsonl', 'individualized-editorial.jsonl'):
@@ -88,12 +99,25 @@ def main():
             raise ValueError(f'Reconcile name or route for {uid}')
         work[uid] = (row,route)
     if not args.combine:
+        work = {uid: pair for uid, pair in work.items()
+                if (not states or pair[0]['stateCode'] in states)
+                and not (args.unflagged and uid in flags)}
+        owners = {}
+        if args.group_by_state:
+            sizes = Counter(row['stateCode'] for row, _ in work.values())
+            loads = [0] * args.workers
+            for state in sorted(sizes, key=lambda code: (-sizes[code], code)):
+                worker = min(range(args.workers), key=loads.__getitem__)
+                owners[state] = worker + 1
+                loads[worker] += sizes[state]
+
         def priority(uid):
             row, route = work[uid]
             return (route not in cards, uid in notes, -cards[route], row['stateCode'], uid)
         for number, uid in enumerate(sorted(work, key=priority)):
             row, route = work[uid]
-            print(json.dumps(dict(worker=number % args.workers + 1, unitid=uid, name=row['name'],
+            worker = owners.get(row['stateCode'], number % args.workers + 1)
+            print(json.dumps(dict(worker=worker, unitid=uid, name=row['name'],
                                   route=route, cards=cards[route], existing_note=notes.get(uid),
                                   hd2025_review=flags.get(uid),
                                   leads=available[uid].get('reported_topic_links', {})), ensure_ascii=False))

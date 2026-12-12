@@ -14266,5 +14266,2397 @@
         "https://loc.edu/lemoyne-owen-college-opens-technology-innovation-and-research-center-to-campus-and-community/"
       ]
     ]
+  },
+  "150172": {
+    "name": "Calumet College of Saint Joseph",
+    "route": "/colleges/indiana/calumet-college-of-saint-joseph/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore biology at Calumet College of Saint Joseph in Whiting, with details on transfer labs, science fees, Clark House and internship planning.",
+    "question": "How much should a Calumet College biology student set aside for lab fees?",
+    "answer": "Allow $250 for each science lab course on the 2026–27 fee schedule. Two such courses would add $500 to the bill. Ask your adviser to mark the sections carrying that charge, particularly if you’ve already taken a science course with a lab elsewhere.",
+    "sections": {
+      "path": [
+        "What would you do at the lab bench?",
+        "Calumet’s four-year biology program covers organisms as well as cells and molecules. The department emphasizes preparing samples, taking quantitative measurements and designing experiments. If you’re deciding between healthcare and research, consider whether you enjoy investigating an unexpected result enough to repeat the measurements and explain what changed.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring the lab syllabus into your transfer review",
+        "Have every college you attended send official transcripts directly to Calumet. Even with a course still underway, the college wants your completed work submitted now. At the credit review, bring lab descriptions and ask whether each course clears both the lecture and practical requirements for the next biology class.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Add the costs outside the laboratory",
+        "Calumet lists $23,900 in traditional full-time tuition for fall and spring 2026–27 combined. Textbook rental adds $520 each semester at 12–18 credits. Allow for technology and other fees as well. Send your FAFSA to 001834 and compare grant offers against the full bill before deciding how many hours to work.",
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Would you share a room in Clark House?",
+        "Clark House puts you a short walk from the main academic building in Whiting. Rooms hold two students, and each floor shares bathrooms and gathering space. Separate the $200 nonrefundable application fee from the $300 housing deposit in your savings plan. Ask when the deposit becomes due.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Bring a graph to Specker Memorial Library",
+        "Inside the library, Student Success Center tutors help with assignments and academic writing. Take a lab report draft with one graph and its caption. Ask a tutor to explain the result back to you, then revise the passage where the reader lost track of your argument.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Consider a lab outside a hospital",
+        "Food and cosmetics laboratories appear among the department’s career examples. Visit Career Services in room 101 with a list of techniques you’ve practiced. Ask for help identifying internship descriptions that use those techniques and explaining your contribution to a group experiment on your résumé.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Trace one sample from preparation to report",
+        "Request a biology stop when arranging your campus tour. Where would a first-year student prepare a sample, record observations and meet an instructor about the results? If you plan to commute, ask when the last lab usually wraps up before timing the trip home.",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Calumet biology program and career options",
+        "https://www.ccsj.edu/academics/degrees/bs-biology/"
+      ],
+      [
+        "Transfer transcript and credit review",
+        "https://www.ccsj.edu/admissions/overview/transfer/"
+      ],
+      [
+        "Calumet 2026–27 tuition and laboratory charges",
+        "https://www.ccsj.edu/admissions/tuition-and-fees/"
+      ],
+      [
+        "Calumet financial aid",
+        "https://www.ccsj.edu/admissions/financial-aid/"
+      ],
+      [
+        "Clark House rooms and application steps",
+        "https://www.ccsj.edu/student-life/residence-hall/"
+      ],
+      [
+        "Student Success Center tutoring",
+        "https://www.ccsj.edu/student-services/student-success-center/"
+      ],
+      [
+        "Career Services and internship planning",
+        "https://www.ccsj.edu/alumni/career-services/"
+      ],
+      [
+        "Visiting the Whiting campus",
+        "https://www.ccsj.edu/more/schedule-a-visit/"
+      ]
+    ]
+  },
+  "150251": {
+    "name": "College of Court Reporting Inc",
+    "route": "/colleges/indiana/college-of-court-reporting-inc/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare online stenography programs at the College of Court Reporting in Valparaiso, from transfer credit and tuition to dictation tests and internship hours.",
+    "question": "Will transfer credit shorten my time at the College of Court Reporting?",
+    "answer": "It might reduce your coursework, but your writing speed and accuracy still determine how quickly you can finish. The online court reporting degree and certificate both require nine five-minute dictation tests at 95% accuracy or better, including three tests of two-voice testimony.",
+    "sections": {
+      "path": [
+        "Choose between the two machine shorthand programs",
+        "The associate degree calls for 85 credits over a projected seven full-time semesters. The court reporting certificate calls for 55 credits over five. Before choosing the shorter plan, compare the courses beyond dictation practice and ask a prospective employer which credential it looks for when hiring a new reporter.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What if you learned another shorthand system?",
+        "CCR says transfer students who already know another theory can keep using it. Request official transcripts for credit evaluation and select the steno admissions survey for machine shorthand. Voice writing has a different survey. Ask where you’ll start in the skill sequence based on your current speed.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Price one semester and a possible extension",
+        "For students starting in July 2026 or later, CCR lists $435 per credit plus a $500 semester technology fee. That makes $5,720 for 12 credits before equipment and registration. File the FAFSA annually. Ask how an additional term of speed practice would affect your remaining aid and technology charges.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Set up for live classes from home",
+        "Valparaiso is the address for sending records. For online study, plan around class meetings with instructors and classmates as well as recorded lessons. The sample theory schedule uses Central time. Translate it into your own time zone and reserve a quiet place for uninterrupted listening and writing.",
+        [
+          3,
+          2
+        ]
+      ],
+      "support": [
+        "Get to know your testing mentor",
+        "CCR describes a mentor who supervises dictation testing at different speed levels. Ask how to connect with one near home and when you should arrange a session. Bring a question about a passage where you kept pace with the speakers but lost accuracy on the transcript.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "Count time at the machine during your internship",
+        "The associate degree requires 60 hours actually writing on the shorthand machine and at least 50 pages of transcription from the internship. Ask a potential host how much writing time a typical day provides. Time spent observing could make the placement longer than your first estimate.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request a demonstration of online practice",
+        "Before buying equipment, ask admissions to walk you through an EV360 practice session. How would you find a recording, review missed words and show an instructor a recurring error? Confirm which pieces of your current setup you could use for the first live class.",
+        [
+          5,
+          6,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Court reporting associate degree requirements",
+        "https://ccr.edu/program/court-reporting-degree/"
+      ],
+      [
+        "Machine shorthand certificate requirements",
+        "https://ccr.edu/program/court-reporting-certificate/"
+      ],
+      [
+        "CCR transfer, class format and mentor questions",
+        "https://ccr.edu/about/frequently-asked-questions/"
+      ],
+      [
+        "Applications and admissions surveys",
+        "https://ccr.edu/admissions/how-to-apply/"
+      ],
+      [
+        "CCR tuition and financial aid questions",
+        "https://ccr.edu/financial/frequently-asked-questions/"
+      ],
+      [
+        "EV360 and the online learning system",
+        "https://ccr.edu/about/our-technologies/"
+      ],
+      [
+        "Contact CCR admissions",
+        "https://ccr.edu/resources/request-information/"
+      ]
+    ]
+  },
+  "150677": {
+    "name": "Grace College and Theological Seminary",
+    "route": "/colleges/indiana/grace-college-and-theological-seminary/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore environmental science at Grace College in Winona Lake, including aquatic ecology labs, Lilly Center internships, transfer rules and housing costs.",
+    "question": "Can I work with local lake data as an undergraduate at Grace College?",
+    "answer": "Yes. Start with the Lilly Center for Lakes & Streams, which publishes measurements from streams around Winona Lake and other nearby lakes. Grace also identifies research sampling as one possible environmental science internship assignment. Ask which field positions are open for the season you’ll be there.",
+    "sections": {
+      "path": [
+        "From a stream reading to a senior seminar",
+        "Grace frames environmental work through Christian stewardship. Biology, chemistry and ecology provide the science foundation, and a senior seminar gives you room to present your own research. Curious about local streams? Compare flow and temperature readings before and after rain. Ask what other evidence you’d need to explain a change.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which college credits count toward transfer status?",
+        "For on-campus study in Winona Lake, Grace looks for at least 12 credits from an accredited college or university earned after high school graduation and before starting at Grace. Separate dual enrollment credits from that tally. When reviewing prior science work, flag Aquatic Ecology and its required concurrent lab.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What does the residential estimate leave out?",
+        "For 2026–27, Grace lists first-year main-campus direct costs of $44,556 for residents and $33,358 for commuters. Its separate textbook fee of $21 per credit adds $315 for a 15-credit term. Schedule a virtual aid meeting to compare a scholarship offer with those costs and your expected travel expenses.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Choose a room with field days in mind",
+        "Omega lists two students per room and a shared kitchen. The Lodge lists rooms for two to four. Both have laundry on site and community bathrooms. Ask which buildings you’re eligible for and where you could leave muddy boots or hang wet gear after a morning outside.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "When the numbers make sense but the paper doesn’t",
+        "Bring a difficult calculation to the drop-in Math Lab, then try the Online Writing Lab for feedback on your explanation. Grace provides both services free. If interpreting the results is the sticking point, request an individual content tutor for the course that assigned the project.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Sampling water or teaching about it?",
+        "Grace requires an internship for graduation. At the Lilly Center, helping develop lessons for elementary students could suit someone considering science outreach. A research sampling assignment would test your interest in repeated measurements instead. Ask how supervisors choose interns and what work you could show a future employer.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "Make time for the Miller Science Complex",
+        "Request a faculty meeting on a weekday visit and ask to see the Lilly Center’s Learning Lab. How would you turn a local stream reading into an activity for a visiting class? Find out when undergraduates can observe an educator leading one.",
+        [
+          9,
+          10,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Grace environmental science major and internships",
+        "https://www.grace.edu/programs/environmental-science/"
+      ],
+      [
+        "Lilly Center live stream data",
+        "https://lakes.grace.edu/research/live-data/"
+      ],
+      [
+        "Grace transfer applicant criteria",
+        "https://www.grace.edu/admissions/students/transfer-students/"
+      ],
+      [
+        "Environmental science course and lab descriptions",
+        "https://www.grace.edu/academics/academic-schools-departments/school-of-science-and-engineering/science-and-engineering-course-descriptions/environmental-science-course-descriptions/"
+      ],
+      [
+        "Main campus tuition, housing and fees",
+        "https://www.grace.edu/admissions/tuition-costs/"
+      ],
+      [
+        "Grace financial aid and meetings",
+        "https://www.grace.edu/admissions/financial-aid-scholarships/"
+      ],
+      [
+        "Winona Lake residence hall details",
+        "https://www.grace.edu/campus/campus-facilities/residence-halls/"
+      ],
+      [
+        "Grace Learning Center assistance",
+        "https://www.grace.edu/academics/student-resources/academic-assistance/"
+      ],
+      [
+        "Center for Career Connections internships",
+        "https://www.grace.edu/academics/center-for-career-connections/"
+      ],
+      [
+        "Grace weekday visits",
+        "https://www.grace.edu/visit-us/"
+      ],
+      [
+        "Miller Science Complex and Learning Lab",
+        "https://www.grace.edu/campus/campus-facilities/dr-dane-a-miller-science-complex/"
+      ]
+    ]
+  },
+  "150774": {
+    "name": "Holy Cross College",
+    "route": "/colleges/indiana/holy-cross-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a visual arts degree at Holy Cross College in Notre Dame, Indiana, with studio fees, housing rules, internship preparation and a gallery visit.",
+    "question": "Where do Holy Cross College visual arts students exhibit their work?",
+    "answer": "Visual arts students present their work during their final semester in the St. Joseph Gallery in Driscoll Lounge. On a visit to Holy Cross in Notre Dame, Indiana, ask to see the space and find out how students choose pieces from earlier classes for that exhibition.",
+    "sections": {
+      "path": [
+        "Which approach to making art fits you?",
+        "Holy Cross offers graphic design, studio arts and Catholic media tracks. Take one interest, such as creating an image for a community celebration, and describe three versions to a professor. How would a design brief, an independent studio project and a piece intended for a faith community differ?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Decide which application fits your art credits",
+        "If you’re still in high school taking college art classes, Holy Cross directs you to the first-year application. Attending college after high school puts you on the transfer route. Submit official high school and college transcripts for transfer review and ask whether earlier studio courses satisfy requirements in your chosen track.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Price the studio classes separately",
+        "For 2026–27, annual full-time tuition is $37,470 for a 12–19 credit semester load. Studio courses may carry additional fees of $25 to $200 each. Ask what the charge covers before buying materials. Submit your FAFSA early so you can compare the resulting aid offer with supplies, housing and required student fees.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can you commute from nearby?",
+        "Full-time first-year students and sophomores must live on campus unless exempted. Check the exemption process before signing a lease. On-campus housing includes a meal plan at Siegfried Dining Hall. Look at dining hours alongside your studio schedule and ask where residents can store larger pieces between work sessions.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Talk through the first critique",
+        "Your first-year personal mentor is also your academic adviser. Bring a sketch, the assignment and the comments you received. If revisions keep spilling into time you need for another class, use the meeting to decide what to ask the instructor and how to space out the next project.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Build an internship portfolio before applying",
+        "Career Development lists COLL 205 as a prerequisite for the internship course. Put it on your degree plan early. Look through Handshake for local openings, then ask a mentor to help select work samples that demonstrate both a finished design and how you responded to feedback.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Walk the route a visitor would take",
+        "A weekday visit pairs an admissions session with a student-led tour. Ask your guide to take you to Driscoll Lounge. Where would a visitor first see the work, and how could someone presenting digital art handle sound, power and screens in that space?",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Holy Cross visual arts tracks and senior exhibition",
+        "https://www.hcc-nd.edu/visual-arts/"
+      ],
+      [
+        "Holy Cross transfer application",
+        "https://www.hcc-nd.edu/transfer-applicants/"
+      ],
+      [
+        "2026–27 tuition and studio fees",
+        "https://www.hcc-nd.edu/tuition-and-fees/"
+      ],
+      [
+        "Holy Cross aid application process",
+        "https://www.hcc-nd.edu/applying-for-financial-aid/"
+      ],
+      [
+        "Residence requirements and dining plans",
+        "https://www.hcc-nd.edu/residence-life/"
+      ],
+      [
+        "Office of Student Success mentoring",
+        "https://www.hcc-nd.edu/student-success/"
+      ],
+      [
+        "Career Development and internship preparation",
+        "https://www.hcc-nd.edu/career-development/"
+      ],
+      [
+        "Holy Cross campus visit options",
+        "https://www.hcc-nd.edu/visit-campus/"
+      ]
+    ]
+  },
+  "206923": {
+    "name": "Carl Albert State College",
+    "route": "/colleges/oklahoma/carl-albert-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for physical therapist assistant training in Poteau at Carl Albert State College, including the separate application, housing and clinical travel.",
+    "question": "Can I study to become a physical therapist assistant at Carl Albert State College in Sallisaw?",
+    "answer": "Plan on Poteau for the physical therapist assistant program. Carl Albert State College lists that campus for the associate degree. Before deciding whether to drive from Sallisaw each day, ask the clinical education coordinator where students train and how early those days start.",
+    "sections": {
+      "path": [
+        "Would the assistant role suit you?",
+        "Picture the difference between guiding someone through a task a physical therapist has selected and deciding what goes into that person’s plan of care. CASC prepares assistants for supervised work. If your goal is to conduct the initial evaluation, ask an advisor to map the education required for that role instead.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep track of two applications",
+        "First-time freshmen receive an enrollment form after full college admission. The advisor’s schedule reserves classes until you attend Vike Ready. Separately, the PTA application asks for a CASC student ID. Check the program packet and clinical observation form before arranging time away from work to observe a therapist.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Take two estimates to Hemphill Hall",
+        "Enter online and campus credits separately in the tuition calculator. Take the result and the PTA student financial fact sheet to the Poteau Financial Aid office in room 102. Ask which expenses fall before aid arrives and whether work-study hours could move when clinical assignments change.",
+        [
+          3,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "What does a room cover?",
+        "As of December 2026, Residential Life lists $2,650 a semester for double occupancy with meals. The meal plan is required for fall and spring residents. Laundry and internet are included. Price a commute against that combined figure, allowing for meals you’d still buy near a clinical site.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Use the time between classes",
+        "The Poteau tutoring contact is in OCAE 1301. Check the science tutoring schedule before choosing a regular study hour, or try Blackboard for help from home. For a break from coursework, ask the Arts & Crafts Club sponsor about meeting times.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Read the two exam figures separately",
+        "CASC reports both first-attempt and eventual licensure pass rates. Look at the same graduating period for each. Ask what exam preparation students receive before graduation and what help remains available to graduates who need another attempt.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Questions for the clinical team",
+        "How far in advance do I learn my placement? Could two students who share a car request compatible sites? What happens if a placement starts before campus breakfast? Use the Welcome Center’s campus tour request to arrange a visit and confirm the clinical team’s availability before driving to Poteau.",
+        [
+          0,
+          5,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CASC physical therapist assistant program",
+        "https://carlalbert.edu/2023/06/28/physical-therapist-assistant/"
+      ],
+      [
+        "First-year enrollment and Vike Ready",
+        "https://carlalbert.edu/admissions/"
+      ],
+      [
+        "PTA program application",
+        "https://carlalbert.edu/physical-therapist-assistant-application/"
+      ],
+      [
+        "CASC tuition calculator",
+        "https://carlalbert.edu/tuition-calculator/"
+      ],
+      [
+        "Poteau Financial Aid office",
+        "https://carlalbert.edu/admissions/financial-aid/"
+      ],
+      [
+        "Residential Life and meals",
+        "https://carlalbert.edu/student-life/residential-life/"
+      ],
+      [
+        "Poteau and online tutoring",
+        "https://carlalbert.edu/academics/tutoring/"
+      ],
+      [
+        "Student clubs",
+        "https://carlalbert.edu/student-life/clubs-and-organizations/"
+      ]
+    ]
+  },
+  "207050": {
+    "name": "Eastern Oklahoma State College",
+    "route": "/colleges/oklahoma/eastern-oklahoma-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare forestry options at Eastern Oklahoma State College in Wilburton, from a certificate to a transfer degree, with fieldwork and housing costs.",
+    "question": "Which forestry degree at Eastern Oklahoma State College should I choose if I want a bachelor’s?",
+    "answer": "Start with the Associate in Science in Forestry and Natural Resources Management and look at the Forestry option. Eastern designed this route for transfer. The applied degree in Forest Technology prepares students to start work as technicians, though some of the coursework overlaps.",
+    "sections": {
+      "path": [
+        "What if you want to work sooner?",
+        "The Forest Technology certificate covers subjects such as measuring timber and managing forests. Compare it with the applied degree before committing to a shorter stay in Wilburton. Eastern says all general education and several major courses in the applied program can count toward the science degree. Ask for that overlap marked on both checklists.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring your high school record",
+        "Eastern adds a one-time $15 application fee at initial enrollment. Students who finished high school within seven years may use their final GPA and coursework for placement. If you plan to transfer, bring the receiving university’s math requirements when you discuss placement with an advisor.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Allow for the agriculture charge",
+        "Oklahoma residents pay $158.90 per credit in basic tuition and mandatory fees for 2026–27. Eastern also lists a $25 academic services fee per agriculture credit. Ask which forestry courses carry it. The Eastern scholarship application puts you in consideration for departmental and foundation awards as well as institutional help.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Choose a room with your field schedule in mind",
+        "Traditional halls at the main campus offer different meal counts. Ask how breakfast fits an early field day. If you have a housing waiver, check its terms before considering East Campus Apartments. Eastern specifically excludes those apartments from housing waiver use. The traditional residence halls require a nonrefundable $150 reservation fee, so check the field calendar before sending that payment.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Meet other majors in Wilburton",
+        "The Aggie Club organizes activities such as dances and miniature golf. For a closer look at life after Eastern, qualifying TRIO participants can join transfer campus tours and get individual help with scholarship applications and career planning.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "Follow a tree from nursery to stand",
+        "Eastern has a nursery and greenhouse, and students practice planting and thinning in the Ouachita Mountains. Ask what observations students record at each stage. A sample field notebook could help you explain to a prospective employer how you tracked changes in a stand.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Start a visit at Baker Hall",
+        "Can I see a forest measurements assignment? Where do field groups meet? Which field courses should I complete before leaving Wilburton if I want to study wildlife conservation next?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Eastern forestry degrees and field experience",
+        "https://www.eosc.edu/academics/explore-programs-majors/agriculture"
+      ],
+      [
+        "Wilburton campus",
+        "https://www.eosc.edu/about/about-eastern/locations"
+      ],
+      [
+        "Getting started at Eastern",
+        "https://www.eosc.edu/admissions-aid/getting-started"
+      ],
+      [
+        "2026–27 tuition and course fees",
+        "https://www.eosc.edu/admissions-aid/tuition-fees"
+      ],
+      [
+        "Eastern scholarships",
+        "https://www.eosc.edu/admissions-aid/scholarships"
+      ],
+      [
+        "Student housing and waivers",
+        "https://www.eosc.edu/student-life/student-housing"
+      ],
+      [
+        "TRIO student support",
+        "https://www.eosc.edu/academics/academic-support/trio"
+      ]
+    ]
+  },
+  "207740": {
+    "name": "Seminole State College",
+    "route": "/colleges/oklahoma/seminole-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Map the trips between Seminole State College in Oklahoma, Shawnee labs and hospital rotations before applying to Medical Laboratory Technology.",
+    "question": "Can I finish Seminole State College’s medical laboratory degree without leaving Seminole?",
+    "answer": "No. Most general education and supporting science classes meet at SSC in Seminole, Oklahoma. The program holds Medical Laboratory Technology lectures and labs at Gordon Cooper Technology Center in Shawnee. Your clinical work takes place at an assigned hospital, so plan for a third destination.",
+    "sections": {
+      "path": [
+        "Can you split the rotations over two terms?",
+        "SSC puts all four clinical rotations in a single semester. Expect hematology, chemistry, microbiology and blood banking. When that semester comes depends on completing prerequisites and finding space in an affiliated hospital lab. If you work full time, find out when you’ll have enough notice to request a shift change.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start with MLT 1402",
+        "College admission lets you declare the major. Formal program selection comes separately. You get the application packet in MLT Orientation, the one MLT class you can take before selection. Check that your ACT composite and reading scores each meet the published minimum of 19 within five years. The director also interviews applicants. Bring your course history to check the 2.0 GPA threshold and the requirement for at least a C in required courses.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What should the budget include?",
+        "File the FAFSA and submit SSC’s scholarship application separately. The financial assistance office lists March 1 as the scholarship deadline. Before accepting a work schedule, price the background check and travel to each site. Ask whether the hospital term leaves time for paid hours on campus.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Decide where to live by semester",
+        "SSC’s 2026–27 housing page describes residence centers with Wi-Fi and round-the-clock computer labs. That makes late study sessions possible at home. Before signing, compare weekly mileage during a science-heavy semester in Seminole with mileage during a semester of Shawnee lab classes.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Make a stop in the Tanner Building",
+        "Take a general chemistry problem to room 303 during free drop-in math and science tutoring. For a written assignment, try the writing tutors next door in room 302. If you live on campus, residence hall activities include movies and karaoke.",
+        [
+          4,
+          3
+        ]
+      ],
+      "career": [
+        "Practice the technician interview",
+        "Graduates can sit for the ASCP Board of Certification MLT exam. Visit the Career Center in David L. Boren Library, room 116, for a practice interview. Bring a job description and rehearse explaining what you learned in each rotation without including patient details.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Before you arrange a carpool",
+        "Can you see both teaching sites on one visit? How often do students travel between them on the same day? When does the program confirm hospital start times?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "SSC laboratory technology program and locations",
+        "https://www.sscok.edu/academics/degree-programs/health-sciences/medical-laboratory-technology-associate-in-applied-science/index.html"
+      ],
+      [
+        "College admission",
+        "https://www.sscok.edu/admissions/index.html"
+      ],
+      [
+        "Financial assistance and scholarships",
+        "https://www.sscok.edu/admissions/financial-assistance/index.html"
+      ],
+      [
+        "SSC residence centers",
+        "https://www.sscok.edu/life-at-ssc/housing/index.html"
+      ],
+      [
+        "Tanner Building tutoring",
+        "https://www.sscok.edu/life-at-ssc/tutoring-resource-center/index.html"
+      ],
+      [
+        "SSC Career Center",
+        "https://www.sscok.edu/academics/library/career-center/index.html"
+      ]
+    ]
+  },
+  "208035": {
+    "name": "Western Oklahoma State College",
+    "route": "/colleges/oklahoma/western-oklahoma-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare early childhood and child development programs at Western Oklahoma State College in Altus, including course projects, tuition and tutoring.",
+    "question": "Which Western Oklahoma State College program should I choose if I already work in child care?",
+    "answer": "Start with Western’s Child Development certificate and applied associate degree if you want an occupational credential. If your next step is a bachelor’s, compare both against the Early Childhood Associate in Science. Ask the university you have in mind to identify which Altus courses count toward its major.",
+    "sections": {
+      "path": [
+        "Try the assignments before choosing",
+        "Western lists a child case study, a learning plan and a children’s book activity among its assessments. Pick a book you use at work and think through what an activity might teach. Ask the instructor how that assignment changes with the age of the children and which courses build on it.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What if you’ve been away from school?",
+        "If you last attended Western a year ago, submit a new admission application to update your record. New applicants over 21 can skip the high school transcript under Western’s published rules. Send official records of previous college study and ask your assigned advisor to check them against both degree plans.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Budget for six credits in Altus",
+        "At the Oklahoma resident rate posted in December 2026, six credits cost $987 in tuition and mandatory hourly fees. Allow separately for semester charges, books and course fees. Ask about the $35 per credit internet fee before switching to an online section. Take FAFSA payment questions to Financial Aid in SSC201.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Would living on campus save a trip?",
+        "Western includes meal plan choices in the housing contract and provides dorm Wi-Fi. Compare the travel time from your workplace to an afternoon class with the trip from campus to your earliest shift. Ask whether dining hours work on days you open a classroom.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Rehearse a presentation",
+        "WINDS Student Support Services members can walk in for tutoring in speech, reading, English and math. Check the schedule on the lab door. If explaining a learning activity to a group is new to you, try presenting it to a tutor first.",
+        [
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "Bring your employer into the decision",
+        "Show your director all three credential names. Ask which would qualify you for a specific opening and whether a project from work could serve as a class assignment. Before using a classroom example, ask your instructor how to protect children’s privacy.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Questions for an advising visit",
+        "Which Child Development certificate credits apply to the associate degree? Can I complete observations at my workplace? How often do required courses meet during a typical child care shift?",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Western early childhood programs and assessments",
+        "https://www.wosc.edu/index.php?page=early-childhood-child-development"
+      ],
+      [
+        "Degree and certificate directory",
+        "https://www.wosc.edu/index.php?page=degree-programs"
+      ],
+      [
+        "New and returning students",
+        "https://www.wosc.edu/index.php?page=admissions"
+      ],
+      [
+        "Academic advising",
+        "https://www.wosc.edu/index.php?page=advisement"
+      ],
+      [
+        "Tuition and course fees",
+        "https://www.wosc.edu/index.php?page=new-tuition-fees"
+      ],
+      [
+        "Western Financial Aid",
+        "https://www.wosc.edu/index.php?page=financial-assistance"
+      ],
+      [
+        "Altus campus housing",
+        "https://www.wosc.edu/index.php?page=housing"
+      ],
+      [
+        "WINDS tutoring",
+        "https://www.wosc.edu/index.php?page=tutoring"
+      ]
+    ]
+  },
+  "127732": {
+    "name": "Northeastern Junior College",
+    "route": "/colleges/colorado/northeastern-junior-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Northeastern Junior College’s equine options in Sterling, Colorado. Learn when a riding test applies and plan travel between the arena and main campus.",
+    "question": "Do I need a riding test to study horses at Northeastern Junior College?",
+    "answer": "Northeastern requires a riding test and interview for degrees specializing in horse training. If you’re interested in equine business or transferring for a science degree, start with that specific curriculum. Entry requirements vary by program.",
+    "sections": {
+      "path": [
+        "Training, business or transfer?",
+        "The applied associate in Equine Management runs 71.5 credits. Equine Business Management takes 60. Both have shorter certificate options. For a bachelor’s, compare the two 60-credit Equine Science transfer routes. Take the destination university’s science requirements to advising and see which plan leaves room for the labs you need.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Put the riding assessment on your calendar",
+        "You can apply to the college for free. For a training degree, follow up with the equine coordinator before planning a trip to Sterling. Ask which riding skills you’ll demonstrate, who supplies the horse and whether the colt training application applies to the classes you want.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Why do fees jump at 12 credits?",
+        "For 2026–27, the Colorado resident schedule adds a $130 event center fee and a $30 health center fee per term at 12 credits. Filter the scholarship directory by Equine and ask how a lighter load affects eligibility. Price stalling separately if you’re bringing a horse.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Plan for the mile between campuses",
+        "Northeastern puts the equine facilities about a mile from main campus and cautions against counting on rideshare service in Sterling. Arrange a reliable ride before choosing back-to-back classes. Parking is free, though students living on campus still need to register vehicles in the housing portal.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I study between arena sessions?",
+        "On the first floor of Knowles Hall, the Monahan Learning Center offers free tutoring. Ask about the library’s study rooms and anatomical models. For time with classmates outside the arena, compare Equine Club with Horse Judging and find out which meetings fit around your ride home.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "What if I want to run shows?",
+        "Ranch Horse Versatility welcomes novice and advanced western riders. The team hosts two shows during the academic year, giving students event management experience. Ask which jobs involve coordinating competitors and tracking expenses. Check how fundraising affects the amount covered for team travel and entries.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Allow time for a second stop",
+        "Ask Admissions to include the indoor facility and stalling area in an individual visit. Time the return trip to your likely first classroom. Before you leave, ask who looks after horses during breaks and what arrangements students need to make during competition weekends.",
+        [
+          0,
+          4,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "NJC equine degrees and entry requirements",
+        "https://www.njc.edu/program/equine"
+      ],
+      [
+        "Admissions and registration routes",
+        "https://www.njc.edu/admissions"
+      ],
+      [
+        "2026–27 tuition and fees by residency",
+        "https://www.njc.edu/cashier/tuition-and-fees/tuition-costs"
+      ],
+      [
+        "Scholarships by program",
+        "https://www.njc.edu/scholarships"
+      ],
+      [
+        "Sterling transportation and vehicle registration",
+        "https://www.njc.edu/parking-and-transportation"
+      ],
+      [
+        "Monahan Learning Center",
+        "https://www.njc.edu/mlc"
+      ],
+      [
+        "Ranch Horse Versatility team and classes",
+        "https://www.njc.edu/ranch-horse-versatility"
+      ],
+      [
+        "Campus visit and map",
+        "https://www.njc.edu/admissions/campus-map-directions"
+      ]
+    ]
+  },
+  "127820": {
+    "name": "Pikes Peak State College",
+    "route": "/colleges/colorado/pikes-peak-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Zoo Keeping Technology degree at Pikes Peak State College. Check two internship commitments, Colorado Springs travel and how credits transfer.",
+    "question": "Does the Zoo Keeping Technology degree at Pikes Peak State College lead directly into a four-year program?",
+    "answer": "No. Pikes Peak designed the applied associate degree for entry into animal care, with two required internships. If you’re aiming for a bachelor’s in biology, ask both schools to map individual credits before choosing the zoo keeping route.",
+    "sections": {
+      "path": [
+        "How much of the job involves animals?",
+        "The program combines animal husbandry with topics like conservation and exhibit design. Picture a shift spent outdoors in poor weather or working through a holiday. If you want a shorter introduction before committing to a degree, ask which Core Animal Care certificate courses carry into the associate program.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Get an answer about internship timing early",
+        "The college application is free. Before registering, ask the department chair whether you need specific classes finished before applying for your first internship. Request a sample schedule showing both placements. A semester with fewer lectures could still be the hardest one to fit around paid work.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "What if I move one class online?",
+        "In 2026–27, a resident with the College Opportunity Fund stipend pays $183.75 per credit at the standard on-campus rate versus $301.85 for CO Home Online or CO Online Pooled. Compare the extra tuition with trips saved. PPSC lists March 31 as its FAFSA or CASFA priority deadline.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Check both ends of Colorado Springs",
+        "Rampart Range is on Interquest Parkway in the north. Centennial is on South Academy Boulevard in the south. Campus parking is free, but check each class location before pairing sections. Add the drive to any prospective internship site at the time you’d actually report.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Meet other students interested in animal care",
+        "Look up Students Concerned for Animals in Trouble in the club directory and ask when members meet. For help keeping up with science assignments, check tutoring availability in Rampart Range N200 or Centennial A300. Online help through D2L depends on the subject.",
+        [
+          7,
+          8
+        ]
+      ],
+      "career": [
+        "Read a keeper posting before choosing placements",
+        "Use Handshake to look for animal-care jobs and compare experience requirements with what the degree covers. Take a posting to a career advisor and ask which skills you could document during each internship. PPSC cautions that individual zoos may set additional qualifications.",
+        [
+          1,
+          9
+        ]
+      ],
+      "visit": [
+        "What should I ask at Centennial?",
+        "PPSC lists a January 14, 2027 technical education open house at Centennial for students who’ve already applied. Confirm the event and register first. Ask instructors how students find internship hosts, how far placements can be and what a student typically does on a weekend shift.",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Zoo Keeping Technology training and internships",
+        "https://www.pikespeak.edu/programs/zoo-keeping-technology/index.php"
+      ],
+      [
+        "PPSC degree, certificate and transfer guidance",
+        "https://www.pikespeak.edu/programs/zoo-keeping-technology/zoo-keeping-technology-program-options.php"
+      ],
+      [
+        "Applying to Pikes Peak",
+        "https://www.pikespeak.edu/admissions/enroll/index.php"
+      ],
+      [
+        "2026–27 tuition by course format",
+        "https://www.pikespeak.edu/costs-scholarships-aid/costs/tuition-fees.php"
+      ],
+      [
+        "Financial aid applications",
+        "https://www.pikespeak.edu/costs-scholarships-aid/financial-aid/apply-for-aid.php"
+      ],
+      [
+        "Visit locations in Colorado Springs",
+        "https://www.pikespeak.edu/admissions/enroll/visit-campus/index.php"
+      ],
+      [
+        "Campus maps and parking",
+        "https://www.pikespeak.edu/about/locations-maps.php"
+      ],
+      [
+        "PPSC student organizations",
+        "https://www.pikespeak.edu/student-support/student-life/clubs-organizations.php"
+      ],
+      [
+        "Tutoring by location",
+        "https://www.pikespeak.edu/academics/learning-commons/tutoring/index.php"
+      ],
+      [
+        "Career advising and Handshake",
+        "https://www.pikespeak.edu/student-support/career-services/index.php"
+      ]
+    ]
+  },
+  "127884": {
+    "name": "Pueblo Community College",
+    "route": "/colleges/colorado/pueblo-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Pueblo Community College’s broadcasting certificate and mass communications transfer degree, with tips on studio access and local production experience.",
+    "question": "Can I start with broadcasting at Pueblo Community College and still work toward a bachelor’s at CSU Pueblo?",
+    "answer": "Yes. The 27-credit Broadcasting and Production Technology certificate can count toward PCC’s Mass Communications associate degree. That degree has a transfer agreement with Colorado State University Pueblo. Ask for a course plan covering both awards before you register.",
+    "sections": {
+      "path": [
+        "Which credential should I finish first?",
+        "The two-semester certificate prepares you for entry-level production work. The Associate of General Studies adds general education and broader media coursework for transfer. If you like the idea of editing a game highlight but also want to shape how a team reaches fans, compare the production classes with the degree’s marketing work.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring both program pages to the Studio",
+        "Start in Student Center Room 251 on the Pueblo campus. The New Student Studio handles enrollment and placement questions in person or virtually. Ask an advisor to highlight which certificate classes apply to the degree and have CSU Pueblo confirm what you’ll still need in the major.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Check the spring bill before production starts",
+        "PCC lists January 13, 2027 as the spring tuition deadline. Look at the class bill for specific course costs. Eligible Colorado residents need to apply for the College Opportunity Fund stipend and authorize PCC to use it. Check that credit before deciding how many hours to work.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I do the editing from home?",
+        "The certificate lists daytime and online options at the Pueblo campus, 900 W. Orman Avenue. Check which assignments need a campus editing suite or time in the control room. A class you attend online could still leave you needing access to equipment between work shifts.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Find a story close to campus",
+        "Ask a student ambassador or Associated Student Government representative about a campus issue they’d like explained. With permission, record a short interview. Take the resulting clip to Career Services in Academic Building Room 160 and ask how to describe your role on a résumé.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Where could I practice live production?",
+        "PCC’s Center for New Media covers sports and community events. Ask about openings for interns and work-study students, how crews divide responsibilities and whether you may keep an excerpt for a reel. Check the event calendar against your job schedule before committing to live coverage.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to follow one piece of footage",
+        "Reserve about 45 minutes for the campus tour and request extra time with the broadcasting department. Can students see how a recording from the mobile production truck makes its way into an edited segment? Ask when beginners first handle part of that process.",
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "PCC broadcasting certificate and production facilities",
+        "https://pueblocc.edu/programs/bpt"
+      ],
+      [
+        "Mass Communications transfer agreement",
+        "https://pueblocc.edu/programs/mass-comm"
+      ],
+      [
+        "New Student Studio",
+        "https://pueblocc.edu/nss"
+      ],
+      [
+        "Spring 2027 tuition and fees",
+        "https://pueblocc.edu/tuition"
+      ],
+      [
+        "Colorado College Opportunity Fund authorization",
+        "https://pueblocc.edu/cof"
+      ],
+      [
+        "Pueblo campus map and directions",
+        "https://pueblocc.edu/pueblo"
+      ],
+      [
+        "Student Life programs",
+        "https://pueblocc.edu/student-life"
+      ],
+      [
+        "PCC Career Services",
+        "https://pueblocc.edu/career-services"
+      ],
+      [
+        "Prospective student tours",
+        "https://pueblocc.edu/tours"
+      ]
+    ]
+  },
+  "127909": {
+    "name": "Red Rocks Community College",
+    "route": "/colleges/colorado/red-rocks-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Red Rocks Community College’s drafting certificates and applied degrees in Lakewood, with tips on AutoCAD tuition, prior credit and internships.",
+    "question": "Can I try drafting at Red Rocks Community College without signing up for a two-year degree?",
+    "answer": "Yes. Red Rocks lists six-credit certificates in Intro to AutoCAD and Revit Skills at its Lakewood campus. If you have a specific field in mind, compare those software courses with the longer certificates in civil, architectural and mechanical drafting.",
+    "sections": {
+      "path": [
+        "Which kind of detail catches your eye?",
+        "Imagine drawing a door. Are you thinking about its position in a wall or how tightly a pin should fit inside the hinge? Compare the 60-credit architectural applied degree with the 61-credit mechanical degree. For site work, look at the 12-credit civil certificate and ask to see a set of plans.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Does drafting at work count for credit?",
+        "Apply to Red Rocks and get a student ID before requesting a prior learning assessment. The college evaluates what you learned on the job. Ask which courses qualify and what evidence faculty accept. Check with any future transfer school before relying on that credit outside the Colorado community college system.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price a six-credit start",
+        "At the standard resident campus rate with the Colorado Opportunity Fund stipend, six credits come to $1,102.50 in tuition from fall 2026 through summer 2027. Fees cost extra. Check aid eligibility for the particular short certificate and find out whether you’ll need your own computer or software license.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Make the trip with your project schedule in mind",
+        "Lakewood has bus and RTD light rail access. Try your return route at the hour you expect to finish editing drawings. Ask when a workstation with your required software is available outside class before you decide how many days to commute each week.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Have a classmate read your drawing",
+        "Meet in the Great Hall or reserve a study room through the Learning Commons in Lakewood Room 2290. Hand over a sketch without explaining it and see what dimensions your partner needs to ask about. Enrolled students can also check free tutoring availability for math.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "What might a first assignment look like?",
+        "In December 2026, Red Rocks described an engineering graphics intern preparing plan sheets for a sidewalk project. Ask the Career Success Center how to approach employers doing similar work. Save early and revised versions of a drawing so you can explain a change during an interview.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Request a program stop in advance",
+        "The weekday Lakewood tour takes about 45 minutes and covers the campus broadly. Arrange separate time with engineering graphics faculty if you want to compare student projects. Ask which parts of the AutoCAD certificate you could apply toward a mechanical or architectural degree.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Engineering Graphics Technology credentials",
+        "https://www.rrcc.edu/academic-programs/engineering-graphics-technology"
+      ],
+      [
+        "Prior learning, admissions and transfer credit",
+        "https://www.rrcc.edu/admissions/prior-learning-assessment-pla"
+      ],
+      [
+        "Tuition rates through summer 2027",
+        "https://www.rrcc.edu/costs-aid/tuition-rates"
+      ],
+      [
+        "Lakewood location and tour booking",
+        "https://www.rrcc.edu/about/campuses"
+      ],
+      [
+        "Learning Commons study rooms and tutoring",
+        "https://www.rrcc.edu/learning-commons"
+      ],
+      [
+        "Student Life and Great Hall",
+        "https://www.rrcc.edu/student-life"
+      ],
+      [
+        "Red Rocks report on an engineering graphics internship",
+        "https://www.rrcc.edu/news/120926/engineering-graphics-technology-student-internship"
+      ],
+      [
+        "Career Success Center",
+        "https://www.rrcc.edu/career-success-center"
+      ]
+    ]
+  },
+  "158088": {
+    "name": "Central Louisiana Technical Community College",
+    "route": "/colleges/louisiana/central-louisiana-technical-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare practical nursing and nurse assistant training at Central Louisiana Technical Community College in Alexandria, including costs and travel.",
+    "question": "How long does practical nursing take at Central Louisiana Technical Community College in Alexandria?",
+    "answer": "CLTCC describes an 18-month plan of roughly five semesters for full-time practical nursing students taking at least 15 credits per semester. The Alexandria campus also offers nurse assistant training. That’s a different career choice for someone hoping to start supervised patient care sooner.",
+    "sections": {
+      "path": [
+        "Compare the work you want to do",
+        "Nurse assistants help patients with daily activities under nursing supervision. CLTCC’s separate workforce course includes 54 classroom and lab hours, four hours of clinical orientation and 40 clinical hours. Practical Nursing combines theory, labs and supervised care to prepare students for the Louisiana practical nurse licensing exam.",
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "admission": [
+        "Ask about the exact credential on the application",
+        "The Practical Nursing page lists a technical diploma and an associate degree alongside a nursing assistant certificate. Gather transcripts and test scores for review. If you already trained as a nurse assistant, ask whether your coursework meets any requirements and which program application your Alexandria adviser recommends.",
+        [
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "What goes into the five-semester estimate?",
+        "As checked in December 2026, CLTCC estimates $12,475 for completing the highest practical nursing credential on schedule. Ask for a breakdown of included fees and supplies. The separate workforce CNA course lists $1,395 including scrubs, books, a stethoscope and a first exam attempt. Verify available scholarships for each route.",
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "Trace the trip beyond downtown Alexandria",
+        "The main campus is at Murray and Fifth streets, with the McCormick Building a few blocks away. Alexandria buses serve campus. Ask for the actual start times and addresses of clinical rotations at hospitals or nursing facilities before deciding whether the same transportation plan will work throughout the program.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Find classmates outside the clinical group",
+        "Alexandria has a Beta Chi Beta honor society chapter. Ask about membership and service activities that fit your rotation schedule. If classmates want to organize a new student group, the campus Student Success Coordinator can explain the petition, including the adviser and ten interested student signatures.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Read the dates on hospital partnerships",
+        "CLTCC describes a Practical Nursing partnership with CHRISTUS St. Frances Cabrini. The listed September 1, 2026 application deadline has passed. Ask whether another cohort is planned, which students can apply and what employment commitments would come with any assistance toward educational debt.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Build a sample week with the nursing team",
+        "Alexandria offers individual and group tours. Request a lab visit and bring a weekly calendar. When would you leave home for the earliest clinical day? Can you practice in the lab between classes, and when would you learn the following semester’s rotation schedule?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Alexandria campus and tours",
+        "https://www.cltcc.edu/about/alexandria-main-campus/index"
+      ],
+      [
+        "Practical Nursing credentials",
+        "https://www.cltcc.edu/programs-and-courses/practical-nursing"
+      ],
+      [
+        "CLTCC scholarships",
+        "https://www.cltcc.edu/financial-aid/scholarships"
+      ],
+      [
+        "College fees",
+        "https://www.cltcc.edu/financial-aid/tuition-fees"
+      ],
+      [
+        "Clubs and student organizations",
+        "https://www.cltcc.edu/students/clubs"
+      ],
+      [
+        "Workforce CNA training",
+        "https://www.cltcc.edu/workforce-development/cna-training-program"
+      ]
+    ]
+  },
+  "160667": {
+    "name": "Northshore Technical Community College",
+    "route": "/colleges/louisiana/northshore-technical-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Northshore Technical Community College’s 30-, 45- and 60-credit IT options in Lacombe, including lab trips, fees and internship planning.",
+    "question": "Can I earn an IT credential in Lacombe before finishing an associate degree?",
+    "answer": "Yes. Northshore Technical Community College offers Information Systems Technology at its Lacombe campus. The curriculum has a 30-credit foundations certificate, a 45-credit technical diploma and a 60-credit associate degree. The work you do at each stage counts toward the next one.",
+    "sections": {
+      "path": [
+        "Where would you want to stop?",
+        "The certificate takes you through a PC hardware and software lab, Linux, introductory programming and two networking courses. The diploma adds advanced networking and cloud computing alongside project and employment preparation. To earn the associate degree, you also complete 15 general education credits, including math and English composition.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Use your first advising appointment to check placement",
+        "New students meet with an adviser and present valid identification. If you took college classes elsewhere, bring a list and arrange official transcripts. Those records can establish prerequisites. Ask whether a previous math class fits the general education core even if you’re starting with the technical certificate.",
+        [
+          4,
+          1
+        ]
+      ],
+      "cost": [
+        "Allow for charges that stay the same with fewer classes",
+        "As of December 2026, the catalog lists a $50 access fee in fall and spring, $25 in summer and a separate $12 student government fee per semester. Ask Student Financial Assistance how your aid would change if you spread those 30 certificate credits across additional terms.",
+        [
+          5,
+          6
+        ]
+      ],
+      "daily": [
+        "Check each lab against the Lacombe address",
+        "The main campus sits at 65556 Centerpoint Boulevard in St. Tammany Parish. The same program also runs at Hammond Area, Livingston and Sullivan. Match your lab section to its campus before planning the commute, particularly if you want to take networking and cabling on the same day.",
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Get help crossing from certificate to diploma",
+        "Student Affairs and faculty advisers can check your progress toward a credential. Bring the catalog checklist when you finish the foundations courses. Ask how to have the certificate recorded and whether you can stay with your lab group as you move into advanced classes.",
+        [
+          7,
+          1
+        ]
+      ],
+      "career": [
+        "Turn a lab into a job interview example",
+        "Try the program’s Career Coach résumé builder and look for entry-level support postings in Handshake. Pick a computer problem you solved in class. Describe what the user noticed, what you tested and how you knew the issue was resolved. Compare that example with the duties employers list.",
+        [
+          2,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask what happens in the internship course",
+        "The diploma includes three credits titled Internship/Job Seeking Skills. Does your section involve an employer placement? Who arranges it, and what hours would you need outside class? Ask to see a recent special project while you’re in the department.",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Information Systems Technology campuses",
+        "https://catalog.northshorecollege.edu/programs/AAS-INSY"
+      ],
+      [
+        "IT curriculum and credentials",
+        "https://catalog.northshorecollege.edu/programs/AAS-INSY/curriculum-bRBa9"
+      ],
+      [
+        "Career Coach and Handshake",
+        "https://catalog.northshorecollege.edu/programs/AAS-INSY/careers-PogDQ"
+      ],
+      [
+        "Lacombe campus",
+        "https://catalog.northshorecollege.edu/pages/SaPRixlkJaG3fUMetker"
+      ],
+      [
+        "Admission and placement",
+        "https://catalog.northshorecollege.edu/pages/7XFjcAQ4VxENZkoY9ZSk"
+      ],
+      [
+        "Tuition and fees",
+        "https://catalog.northshorecollege.edu/pages/fGgGp2wn1dxErttLR6x1"
+      ],
+      [
+        "Student Financial Assistance",
+        "https://catalog.northshorecollege.edu/pages/ZjQecUbD16sjcX4gLum8"
+      ],
+      [
+        "Records and graduation",
+        "https://catalog.northshorecollege.edu/pages/vow9XcWNU7BdP8WIRKQH"
+      ]
+    ]
+  },
+  "436304": {
+    "name": "River Parishes Community College",
+    "route": "/colleges/louisiana/river-parishes-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan evening Process Technology study at River Parishes Community College, from the Donaldsonville courses to Gonzales training and scholarships.",
+    "question": "Can I start River Parishes Community College’s Process Technology degree in Donaldsonville at night?",
+    "answer": "RPCC announced evening classes at Donaldsonville High School for the first two semesters of its fall 2026 Process Technology cohort. That schedule covers the program’s opening year. Confirm the next entry date and where later classes meet before counting on evenings all the way to graduation.",
+    "sections": {
+      "path": [
+        "What can you earn in the first semester?",
+        "The Donaldsonville plan pairs Introduction to Process Technology with Plant Health, Safety & Environment. Passing both earns a Career and Technical Certificate. For spring 2027, RPCC lists Plant Equipment and Process Instrumentation as the next steps toward a longer certificate and ultimately an associate degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Joining after the fall start",
+        "If you’ve already studied plant operations elsewhere, ask whether your credits cover both opening classes and whether the spring group accepts additional students. RPCC’s enrollment checklist includes an online application, immunization documentation or a waiver, and orientation. Arrange official college transcripts if you want earlier work reviewed.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Check the six-hour rule before dropping a class",
+        "RPCC lists Process Technology among programs eligible for Foundation scholarships. Applicants must be pursuing a degree with at least six scheduled hours and a current FAFSA on file. Awards depend on funding and can reach $2,000 per semester. Verify how the evening courses count before reducing your schedule.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Add Gonzales to your travel plan",
+        "RPCC’s training plant is on the Gonzales campus at 925 West Edenborne Parkway. Ask when your group first needs to travel there from Donaldsonville. If you coordinate rides or child care, get the time each lab ends as well as its starting time.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Stay connected while studying off the main campus",
+        "Student Government represents students across River Parishes. Ask how Donaldsonville evening students can raise scheduling concerns or join campus activities. Career Success also brings employer sessions into classes. Check with your instructor about visits during evening hours if daytime events conflict with your job.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Get a practice interview with someone in the industry",
+        "RPCC rotates mock interviews among campuses each semester. Ask which location will host process technology students next. Bring a job description for an entry-level operator and practice describing a time you worked with a team, documented a change and explained it clearly to the next shift.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Compare two programs at the teaching plant",
+        "The Gonzales facility houses a distillation unit relocated from BASF’s Geismar site. Students in Process Technology and Instrumentation and Electrical Technology use the facility. Ask how the same lab assignment would differ for the two groups and which job each version prepares you to pursue.",
+        [
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Donaldsonville evening sequence",
+        "https://www.rpcc.edu/news/1827373/river-parishes-community-college-expands-process-technology-program-with-evening-classes-at-donaldsonville-high-school"
+      ],
+      [
+        "Enrollment steps",
+        "https://www.rpcc.edu/student-services/steps-to-enroll"
+      ],
+      [
+        "Foundation scholarships",
+        "https://www.rpcc.edu/financial-aid/rpcc-scholarships"
+      ],
+      [
+        "Gonzales campus",
+        "https://www.rpcc.edu/campuses/gonzales/index"
+      ],
+      [
+        "Process Equipment Technology Plant",
+        "https://www.rpcc.edu/rpcc-pet-plant"
+      ],
+      [
+        "Student Life",
+        "https://www.rpcc.edu/studentlife"
+      ],
+      [
+        "Career Success",
+        "https://www.rpcc.edu/career-success/index"
+      ]
+    ]
+  },
+  "437103": {
+    "name": "Baton Rouge Community College",
+    "route": "/colleges/louisiana/baton-rouge-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Baton Rouge Community College’s aviation maintenance diploma and degree, including FAA exam preparation, transfer credit and shop travel.",
+    "question": "What does the aviation maintenance associate degree add to the technical diploma at Baton Rouge Community College?",
+    "answer": "Baton Rouge Community College offers a technical diploma after the aviation technical courses. Its associate degree also includes general education such as math, composition and humanities. The degree prepares you for the FAA Airframe and Powerplant exams. Earning the degree and passing those exams are separate milestones.",
+    "sections": {
+      "path": [
+        "How is the practical work graded?",
+        "BRCC requires at least 70% on each practical project in the aviation course groups listed for the degree. It also specifies a cumulative 2.00 GPA for credits applied to the degree and at least a C in the required math and composition courses. Ask about feedback and repeat opportunities before committing.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Get a decision on previous math credits",
+        "If you’ve already completed college algebra or English composition, arrange for official transcripts to go directly to BRCC. Use its course equivalency resource, then review the results with a College Navigator. Prospective students who haven’t applied yet can schedule that conversation by phone or email.",
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "How much would three extra credits add?",
+        "The tuition schedule reviewed in December 2026 lists $138.96 per credit and removes the former 12-hour cap. Moving from 12 to 15 credits adds $416.88 in tuition before fees. Ask financial aid to price the complete term and check whether scholarship funds could cover any required supplies.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Find the shop before choosing a parking zone",
+        "BRCC publishes campus maps, parking zones and a shuttle schedule alongside its vehicle registration instructions. Get the meeting address for each aviation shop section first. If you have an English class immediately afterward, test the full trip between the two rooms before registration closes.",
+        [
+          6,
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Plan for a math question after lab",
+        "Registered students can get free in-person tutoring through the Digital Learning and Academic Support Center. After an evening of coursework, look in Canvas for Tutor.com. Ask a classmate to compare solutions before tutoring so you can bring the exact step where your approaches diverged.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Read the qualifications on two aviation postings",
+        "The Career and Transfer Center offers Labor Market Insights searches by job title or skill. Compare an aircraft maintenance opening with an inspection role. Which employers require an existing credential, and which describe further training? Take those requirements to the aviation department when discussing your exam timetable.",
+        [
+          8,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask for the full exam budget",
+        "BRCC describes preparation for written, oral and practical tests. Ask which assessments happen during class, where graduates arrange the licensing exams and how much to set aside for each. Can students schedule additional supervised practice after finishing the technical courses?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Aviation technical diploma",
+        "https://mybrcc.edu/academics/aviationmaintenance/"
+      ],
+      [
+        "Aviation associate degree",
+        "https://mybrcc.edu/academics/aviationmaintenance/aviationmaintenance.php"
+      ],
+      [
+        "Transfer records",
+        "https://mybrcc.edu/enrollment/transferstudent.php"
+      ],
+      [
+        "College Navigators",
+        "https://mybrcc.edu/advising/advising-new-transfer.php"
+      ],
+      [
+        "Tuition schedule",
+        "https://mybrcc.edu/tuition-fees/fees-brcc.php"
+      ],
+      [
+        "Scholarships",
+        "https://mybrcc.edu/financial-aid/typesofaid/scholarships.php"
+      ],
+      [
+        "Parking and transportation",
+        "https://mybrcc.edu/administration-and-finance/public-safety/parkingindex.php"
+      ],
+      [
+        "Academic support",
+        "https://mybrcc.edu/dlasc/tutoring/"
+      ],
+      [
+        "Career and Transfer Center",
+        "https://mybrcc.edu/career-center/"
+      ]
+    ]
+  },
+  "236382": {
+    "name": "Renton Technical College",
+    "route": "/colleges/washington/renton-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare baking and bakery ownership degrees in Renton, check spring financial aid timing and plan the trip to the kitchen in Building I.",
+    "question": "Which Renton Technical College baking program helps me open a bakery?",
+    "answer": "Choose the Bakery Entrepreneurship associate degree if you want to develop a business plan while learning production baking. Renton Technical College combines time in the kitchen with accounting, management and marketing. Its Professional Baking associate degree also covers retail work and may suit someone aiming for a production job first.",
+    "sections": {
+      "path": [
+        "Think through an order for six dozen pastries",
+        "Professional Baking students practice scaling ingredients, mixing dough, oven work and decorating. Would you also want to figure out whether a wholesale order would cover wages and leave money for rent? Take that question to the entrepreneurship program. For a more focused introduction, compare the certificate in baking basics and the science behind them.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Pick a start quarter with Entry Advising",
+        "Renton lists fall, winter and spring entry for all three options. Before applying, ask Entry Advising to compare the first two quarters side by side. If you start in the certificate and decide to pursue ownership, how many kitchen classes would count toward the entrepreneurship degree?",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Protect a spring seat while waiting on aid",
+        "Both associate paths use lower-division tuition rates. Ask for a separate list of supplies to buy before the first production day. For spring 2027, RTC sets March 8 as the priority date for completing the FAFSA or WASFA, submitting requested documents and enrolling in classes. Meeting those steps can protect registration while aid is under review.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Find the kitchen before your first shift",
+        "Look for Professional Baking and the bakery in the Robert C. Roberts Campus Center, Building I. Drivers register a license plate online for a virtual permit. Bus riders can apply separately for a free ORCA card through Raven’s Nest. Check eligibility before counting on that fare savings.",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Practice the math outside the kitchen",
+        "The Learning Resource & Career Center offers tutoring and online support. Bring a recipe you scaled up and an example where the cost per serving changed unexpectedly. Ask a tutor to check your units and your arithmetic.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Show how you handled production",
+        "Build a portfolio around a bake you can explain from start to finish. Pair a finished product photo with a timeline and yield calculation. RTC students and alumni can use Handshake to look for openings and internships.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask at the retail counter",
+        "How often would I switch between baking and customer service? Could I use actual costs from a production run in my business plan? Who decides how much bread to make for a typical morning, and how do students handle unsold loaves?",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Professional Baking and Bakery Entrepreneurship",
+        "https://www.rtc.edu/academics/areas-of-study/culinary/professional-baking.php"
+      ],
+      [
+        "Renton application and tours",
+        "https://www.rtc.edu/apply.php"
+      ],
+      [
+        "Tuition levels and fees",
+        "https://www.rtc.edu/paying-for-college/student-financials/tuition-fees.php"
+      ],
+      [
+        "Financial aid priority dates",
+        "https://www.rtc.edu/paying-for-college/financial-aid/index.php"
+      ],
+      [
+        "RTC building guide",
+        "https://www.rtc.edu/about-rtc/campus-resources/campus-map-and-directions.php"
+      ],
+      [
+        "Virtual parking permits",
+        "https://www.rtc.edu/about-rtc/campus-resources/campus-security/parking.php"
+      ],
+      [
+        "Raven’s Nest transportation assistance",
+        "https://www.rtc.edu/student-life/support-resources/ravens-nest/index.php"
+      ],
+      [
+        "Learning Resource & Career Center",
+        "https://www.rtc.edu/student-life/learning-resource-career-center/"
+      ]
+    ]
+  },
+  "236753": {
+    "name": "Tacoma Community College",
+    "route": "/colleges/washington/tacoma-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for eight straight quarters in Tacoma Community College’s sonography program, including both summers, clinical travel and program costs.",
+    "question": "Do Tacoma Community College ultrasound students have summers off?",
+    "answer": "No. Tacoma Community College schedules Diagnostic Medical Sonography full time across eight consecutive quarters, including two summers. Students split their training between classroom and lab work at TCC and assigned clinical placements. If you depend on summer income, sketch out two years of living expenses before accepting a seat.",
+    "sections": {
+      "path": [
+        "Compare two ways of creating an image",
+        "Tacoma offers separate associate degrees in sonography and radiologic science. One uses ultrasound and the other trains students on X-ray equipment. In sonography, the work includes taking a patient history, helping someone stay comfortable during an exam and recording findings for a physician to interpret. Consider how much you enjoy that combination of conversation and technical work.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Leave room for final grades",
+        "TCC runs one imaging application cycle each year. Its application page says to look for 2027–28 dates in January 2027. Prerequisites need final grades before submission. Use the Healthcare Pathways worksheet to check your record, then review the questionnaire before submitting. You can’t edit it afterward, and you still need to upload your documents. Ask your advisor to flag any transfer classes that still need a formal evaluation.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Budget for more than tuition",
+        "The department estimates $500 for books and at least $250 for immunizations. Its list also includes two background checks, a lab jacket and an exam fee. Ask which expenses come before aid arrives. TCC puts requested aid forms in the Financial Aid and Planning course in Canvas.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Test the trip to a clinical site",
+        "Any credit load qualifies an enrolled TCC student for an ORCA card. Register online and arrange pickup in Building 11. Once you receive a clinical assignment, check whether transit reaches that specific clinic or hospital before the shift begins. Allow time to walk from the stop.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "Work through a science prerequisite",
+        "The Science, Engineering & Math Tutoring Center offers free help by appointment or drop-in. Take a practice problem to a tutor and ask where your approach broke down. For help mapping classes, Healthcare Pathways advisors offer individual Zoom appointments.",
+        [
+          3,
+          7
+        ]
+      ],
+      "career": [
+        "Understand what graduation qualifies you to do",
+        "The 2026–27 catalog says graduates are eligible for the ARDMS specialty exams in abdomen and obstetrics and gynecology. Ask how lab assessments and clinical evaluations prepare students for each one.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Visit the practice lab",
+        "TCC recruits volunteers for supervised practice scans. How soon would I work with volunteers, and what feedback would I get before my first clinical assignment?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "2026–27 TCC catalog, page 155 (PDF)",
+        "https://www.tacomacc.edu/_attachments/academics-programs/2026_2027_Catalog.pdf"
+      ],
+      [
+        "Tacoma Imaging Sciences programs",
+        "https://www.tacomacc.edu/academics-programs/your-tcc-path/healthcare/imaging-sciences/index"
+      ],
+      [
+        "Imaging application requirements",
+        "https://www.tacomacc.edu/academics-programs/your-tcc-path/healthcare/imaging-sciences/dms_rs_app"
+      ],
+      [
+        "Healthcare Pathways advising and worksheets",
+        "https://www.tacomacc.edu/academics-programs/academic-support/advising/healthcare"
+      ],
+      [
+        "Sonography cost estimates",
+        "https://www.tacomacc.edu/academics-programs/your-tcc-path/healthcare/imaging-sciences/dms-costs"
+      ],
+      [
+        "TCC financial aid forms",
+        "https://www.tacomacc.edu/costs-admission/financial-aid/"
+      ],
+      [
+        "Student ORCA pass and pickup",
+        "https://www.tacomacc.edu/tcc-life/life-resources/orca_pass"
+      ],
+      [
+        "Student Learning Centers",
+        "https://www.tacomacc.edu/academics-programs/academic-support/tutoring_centers/index"
+      ]
+    ]
+  },
+  "377555": {
+    "name": "University of Washington-Bothell Campus",
+    "route": "/colleges/washington/university-of-washington-bothell-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check the spring grade deadline for UW Bothell mechanical engineering, compare transfer courses and see how a local employer shaped a capstone.",
+    "question": "Can I finish a mechanical engineering prerequisite over the summer before starting at UW Bothell in autumn?",
+    "answer": "UW Bothell won’t consider summer courses still in progress for admission to mechanical engineering. You can apply while finishing spring prerequisites. Submit updated transcripts within two weeks of spring grades posting. The major admits students for autumn entry, so a missed course can affect an entire year of planning.",
+    "sections": {
+      "path": [
+        "Build the course plan backward",
+        "Start with the introductory engineering series in statics, mechanics of materials and dynamics. Then check the mathematics behind it. Bothell requires a year of calculus plus differential equations and multivariable calculus. If you enjoy using those tools to explain why something moves, heats up or fails, look at the program’s hands-on work with mechanical and thermal fluid systems.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which application should you use?",
+        "Students coming from UW Seattle or UW Tacoma use the transfer application, just like students coming from a community college. Current Bothell students changing majors apply internally. Each prerequisite needs at least a 2.0. For a Washington college course listed only as general credit in Seattle’s equivalency guide, check Bothell’s guide next.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Price the autumn quarter",
+        "For autumn 2026, Bothell lists $4,636 in combined undergraduate tuition and fees for Washington residents taking 10 to 18 credits. Ask Financial Aid to model a year of living at home against moving closer to campus. Use the FAFSA or WASFA to apply for assistance each year.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Try a commute with a project meeting built in",
+        "Most Bothell students receive a U-PASS on their Husky Card for $45 a quarter. Check your tuition statement for the charge. Time your route home on King County Metro or Community Transit after an evening work session, as well as after a normal class day.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Match tutoring to the problem",
+        "The Quantitative Skills Center lists coverage by course. Look under mechanical engineering for help with statics and under math for a calculus question. Check the posted times before making a special trip, since individual tutors work different shifts.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What does a senior project look like?",
+        "In a March 2026 account, Bothell describes a mechanical engineering team investigating repeated failure of a component with mentors from Ventec Life Systems. Practice explaining how you would narrow down possible causes when a client can describe the failure but can’t yet explain it.",
+        [
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "Ask about team schedules",
+        "The school describes capstones lasting five to nine months. When do teams meet their partners, and which tests would require everyone to be on campus together?",
+        [
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Mechanical engineering application and requirements",
+        "https://www.uwb.edu/stem/undergraduate/majors/mechanical/admissions"
+      ],
+      [
+        "Bothell engineering curriculum",
+        "https://www.uwb.edu/stem/undergraduate/majors/mechanical"
+      ],
+      [
+        "STEM transfer course guidance",
+        "https://www.uwb.edu/stem/undergraduate/resources/stem-transfer-courses"
+      ],
+      [
+        "2026–27 Bothell costs and aid",
+        "https://www.uwb.edu/admissions/costs-aid"
+      ],
+      [
+        "Bothell financial aid application",
+        "https://www.uwb.edu/financial-aid/apply"
+      ],
+      [
+        "Bothell U-PASS and covered transit",
+        "https://www.uwb.edu/commuter-services/transportation/upass"
+      ],
+      [
+        "Quantitative Skills Center schedules",
+        "https://www.uwb.edu/learning-commons/tutoring/qsc-schedule-by-course/"
+      ],
+      [
+        "UW Bothell’s March 2026 engineering feature",
+        "https://www.uwb.edu/give/news/2026/03/04/classroom-to-capstone-projects-engineering"
+      ],
+      [
+        "School of STEM capstone partnerships",
+        "https://www.uwb.edu/stem/industry-partners/capstones-internships"
+      ]
+    ]
+  },
+  "377564": {
+    "name": "University of Washington-Tacoma Campus",
+    "route": "/colleges/washington/university-of-washington-tacoma-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore UW Tacoma’s Sustainable Urban Development degree, compare GIS with Community Engagement and plan a transfer or internship downtown.",
+    "question": "Can I transfer straight into Sustainable Urban Development at UW Tacoma?",
+    "answer": "Yes, if you meet the major’s requirements, you can apply directly as a transfer student. UW Tacoma lists a 2.0 cumulative college GPA, at least 40 college-level credits and five credits in English composition. The School of Urban Studies admits students to this major every quarter.",
+    "sections": {
+      "path": [
+        "Study one Tacoma street two ways",
+        "Since spring 2026, the bachelor’s degree has offered two options. Imagine a change to a bus stop on Pacific Avenue. In Geographic Information Systems, you might map which homes fall within a ten-minute walk. Community Engagement asks whose views count in that decision and how residents can take part. Both options include Urban Data Analysis and Introduction to Urban Research.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check the name on the transfer worksheet",
+        "UW Tacoma publishes separate worksheets for Sustainable Urban Development, Urban Studies and Urban Design. Choose the first and mark where your composition credits fit. Take that sheet to the school’s advisor to discuss the major declaration and which transferred classes could satisfy requirements outside the major. Map a route to 180 total credits, including the 70 or 71 credits in the major.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What could living with relatives save?",
+        "For nine months in 2026–27, UW Tacoma budgets $6,156 for housing and food with parents or relatives and $17,631 for students in its on-campus or off-campus category. Replace those estimates with what your household would actually spend. Apply through the FAFSA or WASFA before comparing your remaining costs.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Test the connection at Tacoma Dome Station",
+        "The T Line connects Tacoma Dome Station with the campus on Pacific Avenue. If you arrive by Sounder, try the transfer and walk to your classroom on a weekday. A U-PASS covers Sounder and Pierce Transit buses. Ferry passengers should budget for that fare separately.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Turn a map into an argument",
+        "Bring a draft of your research question to the Writing Center for a 30- or 60-minute appointment. If your map suggests a neighborhood has less access to transit, ask what evidence a reader would need to follow that conclusion.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Secure the placement before registering",
+        "For internship credit, the school requires selection for a placement before course registration. Work with the faculty and site supervisors on the internship contract. Pay and academic credit are separate decisions, so ask about both when you interview.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to compare student work",
+        "Could I see how a GIS student and a Community Engagement student each presented findings to a local organization? Which parts of the work required meeting people off campus?",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Sustainable Urban Development options and entry requirements",
+        "https://www.tacoma.uw.edu/urban-studies/ba-sustainable-urban-development"
+      ],
+      [
+        "Tacoma transfer planning worksheets",
+        "https://www.tacoma.uw.edu/admissions/planning-your-transfer"
+      ],
+      [
+        "UW Tacoma 2026–27 living expense estimates",
+        "https://www.tacoma.uw.edu/finaid/cost-attendance"
+      ],
+      [
+        "UW Tacoma student aid",
+        "https://www.tacoma.uw.edu/finaid"
+      ],
+      [
+        "Tacoma campus transit connections",
+        "https://www.tacoma.uw.edu/fa/safety/transportation/take-transit"
+      ],
+      [
+        "UW Tacoma U-PASS coverage",
+        "https://www.tacoma.uw.edu/fa/safety/transportation/u-pass-0"
+      ],
+      [
+        "Writing and quantitative tutoring",
+        "https://www.tacoma.uw.edu/tutoring/tutoring-uw-tacoma"
+      ],
+      [
+        "Urban Studies internship requirements",
+        "https://www.tacoma.uw.edu/urban-studies/internship-opportunities"
+      ]
+    ]
+  },
+  "166887": {
+    "name": "Middlesex Community College",
+    "route": "/colleges/massachusetts/middlesex-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Start biotechnology at Middlesex Community College in Massachusetts. Compare credentials, shuttle stops, lab schedules, aid and paid internship options.",
+    "question": "Can I try biotechnology at Middlesex before deciding on an associate degree?",
+    "answer": "Yes. Middlesex Community College in Massachusetts offers a biotechnology microcredential that can count toward its Biotechnology Technician certificate or an associate degree in biotechnology. Ask an adviser to map the credits into both plans so you know where you could pause for work.",
+    "sections": {
+      "path": [
+        "Which part of a lab experiment interests you?",
+        "The microcredential introduces equipment, safe lab practice, quality control and the interpretation of experimental data. Pay attention to whether you prefer setting up an experiment or checking that the results make sense. The college identifies both production support and quality control as possible directions for graduates of its biotechnology programs.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "Have earlier college science work evaluated",
+        "Middlesex directs transfer applicants to a Swoop Into MCC getting-started session. Submit high school and college records, including official college transcripts for transfer credit. Ask about placement if you still need college English or math. Bring a previous lab syllabus to discuss which requirements you’ve already met.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Would a small first term qualify for aid?",
+        "For spring 2027, the published Massachusetts resident rate is $263 per credit before possible course charges. Six credits would cost $1,578 at that rate. Free Community College requires at least six credits per semester in an approved program. Check whether a standalone microcredential qualifies before counting on aid, and file the FAFSA or MASFA as appropriate.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Leave time after lab cleanup",
+        "The intercampus shuttle runs directly between the Bedford Campus Center and Lowell’s Cowan Center. It skips weekends, holidays and days without daytime classes. Confirm the campus for each lab and identify a later departure you could still catch if recording results takes longer than expected.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Give the results and the writing separate attention",
+        "At Bedford, start in Library Room 3 for STEM tutoring and Room 7 for writing help. Lowell’s tutoring center is in LC406B. Join a study group at the Academic Centers for Enrichment to practice explaining what a graph shows before turning it into a written conclusion.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Ask about paid experience alongside the degree",
+        "MCC’s Learn and Earn internships combine paid work with associate study. Ask the Office of Career Integrated Learning whether a current placement involves manufacturing or lab work. Bring your full weekly schedule so the coordinator can see when you could cover a shift.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Follow a sample through a class",
+        "What equipment can beginners use themselves? Where do students record observations, and how do instructors respond when two groups interpret the same data differently? Ask to see an example of the feedback you would receive on a lab report.",
+        [
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Biotechnology technician pathways",
+        "https://www.middlesex.edu/academics/stem/stemprograms/biotechnology.html"
+      ],
+      [
+        "Transfer enrollment steps",
+        "https://www.middlesex.edu/admissions/nextsteps.html"
+      ],
+      [
+        "Spring 2027 tuition and fees",
+        "https://www.middlesex.edu/studentpayments/tuitionrates.html"
+      ],
+      [
+        "Free Community College criteria",
+        "https://www.middlesex.edu/admissions/freecollege/index.html"
+      ],
+      [
+        "Bedford and Lowell shuttle",
+        "https://www.middlesex.edu/campus/transportation.html"
+      ],
+      [
+        "Academic Centers for Enrichment",
+        "https://www.middlesex.edu/students/ace.html"
+      ],
+      [
+        "Learn and Earn internships",
+        "https://www.middlesex.edu/ocil/learnandearn.html"
+      ],
+      [
+        "Biotechnology microcredential",
+        "https://www.middlesex.edu/academics/micro/offerings/programs/BiotechnologyMicroCredential.html"
+      ]
+    ]
+  },
+  "167376": {
+    "name": "Northern Essex Community College",
+    "route": "/colleges/massachusetts/northern-essex-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare ASL Studies and interpreter training at Northern Essex, including degree requirements, aid, Haverhill and Lawrence travel, and career planning.",
+    "question": "Can I enter Northern Essex’s interpreting certificate straight from high school?",
+    "answer": "You need an associate degree or higher for Northern Essex Community College’s interpreting certificate. If high school is your most recent credential, begin by exploring the American Sign Language Studies associate degree. Already hold a degree? Check both the certificate’s entry requirements and how your earlier degree affects financial aid.",
+    "sections": {
+      "path": [
+        "Decide how you want to use ASL",
+        "The associate degree offers three concentrations and introduces possibilities in education, human services and interpreting. The intensive certificate focuses on interpreting and the culture of Deaf and hard of hearing communities. Ask faculty how a student interested in teaching would spend a semester compared with a future interpreter.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Document your education and ask about signing experience",
+        "NECC requires official proof of high school completion. Have your school send the record directly to Enrollment Services in Haverhill. The college requires academic assessment unless you qualify for a waiver. Separately, ask the ASL coordinator how to demonstrate language skills gained at home or through previous coursework.",
+        [
+          7,
+          0
+        ]
+      ],
+      "cost": [
+        "How does an earlier degree affect the bill?",
+        "For 2026–27, six standard credits cost a Massachusetts resident $1,650 before registration and facilities fees. A prior bachelor’s degree rules out Free Community College support for ASL study. With an associate degree, check residency and program eligibility. Applicants need at least six credits each semester and a FAFSA or qualifying MASFA.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Check the Haverhill stop before boarding",
+        "The free 2026–27 shuttle connects Haverhill and Lawrence. The fall schedule added Haverhill Heights at 160 Merrimack Street downtown and runs Monday through Thursday. Confirm which building hosts each class, especially before planning a Friday practice session that would require a separate ride.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find time for both signed and written work",
+        "Ask classmates about forming a regular conversation group. For written assignments, NECC provides ThinkingStorm at no additional cost. Upload a draft early because writing feedback arrives by email. Keep a separate list of questions about signing for your instructor or practice group.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Plan for the step after the certificate",
+        "Northern Essex prepares certificate students for the Massachusetts interpreter screening exam. Ask the program coordinator what follows that screening. Then take two job postings from Handshake to Career Services and compare the qualifications an employer requests for school and community interpreting work.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask how students get feedback while signing",
+        "How do students review an interpretation with an instructor? Which activities involve Deaf community members, and how are learners expected to participate? Ask what a student should practice independently before returning to the next class.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "ASL Studies associate degree",
+        "https://necc.edu/academics/credit-programs/american-sign-language-studies/american-sign-language-studies-associate-degree/"
+      ],
+      [
+        "Interpreting certificate and screening",
+        "https://necc.edu/academics/credit-programs/american-sign-language-studies/american-sign-language-interpreting-certificate/"
+      ],
+      [
+        "NECC tuition and fees",
+        "https://necc.edu/admissions/tuition/costs/"
+      ],
+      [
+        "Free Community College eligibility",
+        "https://necc.edu/admissions/tuition/free-community-college-is-here/"
+      ],
+      [
+        "Haverhill and Lawrence shuttle",
+        "https://necc.edu/contact-us/directions-maps/inter-campus-public-transportation/"
+      ],
+      [
+        "ThinkingStorm writing support",
+        "https://necc.edu/academics/academic-support-services/tutoring-center/online-tutoring/"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://necc.edu/workforce/career-services/"
+      ],
+      [
+        "NECC enrollment checklist",
+        "https://necc.edu/admissions/new-student-roadmap/"
+      ]
+    ]
+  },
+  "211307": {
+    "name": "Bucks County Community College",
+    "route": "/colleges/pennsylvania/bucks-county-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore furniture and cabinetmaking at Bucks in Newtown. Compare studio electives, woodshop access, transfer plans, tuition and portfolio preparation.",
+    "question": "Can I study furniture making at Bucks County Community College without signing up for a full degree?",
+    "answer": "Yes. Bucks offers a 31-credit Furniture and Cabinetmaking certificate over two to three semesters. You’ll design and build finished pieces and prepare a portfolio. If your goal is a bachelor’s in fine arts, compare the certificate with the transfer associate degree before choosing studios.",
+    "sections": {
+      "path": [
+        "Decide what you want to build next",
+        "The certificate combines drawing and digital design with cabinetmaking and table construction. You have nine credits for wood studio electives or a co-op. Someone drawn to curved furniture might ask when Bending and Veneering and Chair Construction run. Someone hoping to sell their work could choose Business Skills for Artists in place of History of American Furniture.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "Which studio work will a university accept?",
+        "Bucks lists Fine Arts among its transfer degrees. Schedule a virtual transfer appointment or head to Rollins Center 60 with the studio requirements from your intended art school. Have an adviser mark each course that could count toward the major, then confirm portfolio review requirements with the receiving department.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Make a materials budget before buying lumber",
+        "At the 2026–27 Bucks County resident rate of $170 per credit, tuition alone for a three-credit studio is $510. The catalog flags possible lab charges. Request an estimate for materials, complete the FAFSA with school code 003239 and check certificate eligibility with Financial Aid in Linksz Pavilion.",
+        [
+          2,
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "Can a project stay on campus overnight?",
+        "Use 275 Swamp Road in Newtown for the main campus beside Tyler State Park. Find the Hicks Art Center woodshop and time the walk from parking. Ask about storage for partially assembled furniture, evening access and where you can load a completed piece for the drive home.",
+        [
+          4,
+          8
+        ]
+      ],
+      "support": [
+        "Get a second reader for your design notes",
+        "In Newtown, the Academic Success Center in Library 210 offers tutoring and peer mentoring at no extra cost. Bring a written description of a piece and ask a reader to sketch what they imagine from your words. Compare that sketch with the actual object.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Present the choices behind a finished table",
+        "Take progress photographs to Portfolio Studio. Ask a Bucks career coach to help you practice explaining one decision about material, cost or finish in an interview. Use Handshake to compare the work samples that different employers request.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Look for the path from sketch to shop",
+        "Which classes use the CNC machine at Hicks? Can a student take a drawing through fabrication in the same semester? Ask to see an example that started as a hand sketch and ended in a portfolio.",
+        [
+          7,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Transfer degrees and arts certificates",
+        "https://www.bucks.edu/academics/schools/arts/"
+      ],
+      [
+        "Transfer appointments at Bucks",
+        "https://www.bucks.edu/academics/transferplanning/planning/"
+      ],
+      [
+        "Tuition and student charges",
+        "https://www.bucks.edu/payment/tuition/"
+      ],
+      [
+        "Bucks financial aid steps",
+        "https://www.bucks.edu/payment/aid/"
+      ],
+      [
+        "Newtown campus and directions",
+        "https://www.bucks.edu/campus/newtown/"
+      ],
+      [
+        "Academic Success Center",
+        "https://www.bucks.edu/catalog/info/services/tutoring/"
+      ],
+      [
+        "Career coaching and Handshake",
+        "https://www.bucks.edu/resources/career/"
+      ],
+      [
+        "Furniture and Cabinetmaking curriculum",
+        "https://www.bucks.edu/catalog/majors/arts/furniture/"
+      ],
+      [
+        "Hicks Art Center facilities",
+        "https://www.bucks.edu/academics/schools/arts/facilities/"
+      ]
+    ]
+  },
+  "211343": {
+    "name": "Butler County Community College",
+    "route": "/colleges/pennsylvania/butler-county-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore BC3’s park and recreation degree in Butler, Pennsylvania. Check field placement, transfer credit, commuter parking and online course costs.",
+    "question": "Does Butler County Community College’s park program include work in the field?",
+    "answer": "Yes. The general option in Park and Recreation Management at BC3 in Pennsylvania includes a practicum or co-op in a park or recreation setting. The applied associate degree takes 61 credits, typically over four semesters. Ask about placement hours before committing to a summer camp job.",
+    "sections": {
+      "path": [
+        "Which part of a trail day appeals to you?",
+        "Would you rather explain changes in a stand of trees to visitors or organize the group’s outing? BC3 combines forestry and wildlife management with outdoor programming, leadership and visitor safety. Ask which assignments let you practice teaching outdoors and which give you responsibility for planning an entire activity.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Find out where previous science courses fit",
+        "BC3 asks transfer students for high school records or equivalency scores and transcripts from every college attended. Courses need a C or higher to transfer. If you already completed a natural science lab, bring the syllabus and ask how it affects the order of your field courses.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Compare a hybrid class with another drive",
+        "In 2026–27 a Butler County resident pays $211 per credit for in-person tuition and fees. Online and hybrid courses add $25 per credit. On a three-credit class that’s $75 to weigh against travel savings. Complete the FAFSA and use the single BC3 scholarship application when the next cycle opens.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan for two different commutes",
+        "General parking on the main campus requires no permit. Choose an open, marked space outside reserved areas. Your practicum could follow a different schedule from class days. Ask the department how students reach their sites and whether an early start is typical for the placements you’re considering.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "What if field days make tutoring hard to schedule?",
+        "Credit students can request free tutoring. Watch your BC3 email for a match and arrange the first meeting with your tutor. The main campus has tutoring in the Student Success Center, and Brainfuse offers round-the-clock online help. Try rehearsing a natural history presentation with classmates afterward.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Read a seasonal posting like a hiring manager",
+        "Use BC3’s College Central Network to look for internships or part-time work. Take a camp or outdoor education posting to Career Services. Which requested certifications could you earn through your coursework? How would you describe a time you adjusted an outdoor activity for different visitors?",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask who chooses the placement",
+        "Can you propose a site near home? Who supervises the practicum and evaluates your work? If you prefer environmental education to facility operations, ask how a recent student shaped a placement around leading programs for visitors.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Park and Recreation Management general option",
+        "https://www.bc3.edu/programs/park-recreation-management-general.html"
+      ],
+      [
+        "Transfer admission at BC3",
+        "https://www.bc3.edu/admission-aid/apply-to-bc3/transfer-in.html"
+      ],
+      [
+        "2026–27 rates by class format",
+        "https://bc3.edu/admission-aid/tuition-fees/index.html"
+      ],
+      [
+        "BC3 scholarship process",
+        "https://bc3.edu/admission-aid/financial-aid/types-of-aid/scholarships.html"
+      ],
+      [
+        "General parking at BC3",
+        "https://bc3.edu/parking/index.html"
+      ],
+      [
+        "Tutoring and Brainfuse",
+        "https://www.bc3.edu/pioneer-life/student-success/academic-support/tutoring.html"
+      ],
+      [
+        "Career Services and job search",
+        "https://bc3.edu/pioneer-life/career-services.html"
+      ]
+    ]
   }
 }
