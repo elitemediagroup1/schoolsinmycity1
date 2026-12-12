@@ -1136,6 +1136,13 @@ footer .footer-logo{
 .school-entry-grades summary {cursor:pointer;padding:.75rem 0;font-weight:700}
 .school-entry-grades summary:focus-visible {outline:3px solid var(--purple);outline-offset:2px}
 
+/* Keep focused college actions clear of the sticky header and Ask Rori launcher. */
+.college-row .row-actions a, .college-row .row-actions button,
+.campus-guide a, .guide-hero a { scroll-margin-block: 6rem; }
+@media (prefers-reduced-motion: reduce) {
+  html:has(.college-row), html:has(.campus-guide) { scroll-behavior: auto; }
+}
+
 /* Keep college profile and planning actions together without squeezing the copy. */
 .college-row .row-actions {
   display: grid;
@@ -1182,11 +1189,4 @@ footer .footer-logo{
   }
   .state-college-hero .rori-decision-card img { width: 60px; height: 60px; border-radius: 18px; }
   .state-college-hero .rori-decision-card :is(h2, p) { grid-column: 1 / -1; }
-}
-
-/* Keep focused college actions clear of the sticky header and Ask Rori launcher. */
-.college-row .row-actions a, .college-row .row-actions button,
-.campus-guide a, .guide-hero a { scroll-margin-block: 6rem; }
-@media (prefers-reduced-motion: reduce) {
-  html:has(.college-row), html:has(.campus-guide) { scroll-behavior: auto; }
 }
