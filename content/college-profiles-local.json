@@ -9028,5 +9028,861 @@
         "https://www.riverland.edu/student-services/tutoring-services/"
       ]
     ]
+  },
+  "405872": {
+    "name": "Carroll Community College",
+    "route": "/colleges/maryland/carroll-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a visual art degree at Carroll Community College in Westminster. Compare studio electives, gallery internships, tuition and transfer portfolio needs.",
+    "question": "Can I get gallery experience while studying visual art at Carroll Community College?",
+    "answer": "Yes. Carroll’s Art Internship lets up to two students a semester shadow the curator and develop a portfolio of independent work. If you want to learn how exhibitions come together, visit a student show early in your degree and ask when the curator selects the next interns.",
+    "sections": {
+      "path": [
+        "Choose a medium to stretch your portfolio",
+        "The Visual Art A.A. in Westminster gives you room to try printmaking and ceramics alongside drawing and painting. Think about a piece you already like. What would you have to change to print a whole edition of it, or to make a sculpture that someone could walk around? Those differences can help you choose between two studio electives.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Work back from the transfer review",
+        "Carroll leaves elective choices open for students headed to a four-year visual arts program. Bring the receiving department’s portfolio guidelines to advising. Separate the courses that will count toward the next degree from the work you’ll need to show at review. A required drawing class might serve both purposes if you save the early studies as well as the final piece.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What does one studio class add to the bill?",
+        "Under the in-county rates effective summer 2026, three billable hours cost $549.75 including the college service and activity fees. Get the materials list before budgeting for clay, paper or tools. Carroll asks students seeking federal aid to submit a FAFSA each year. Ask when that aid will be available relative to the first supply purchase.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the trip with a portfolio case",
+        "Start at the main campus at 1601 Washington Road. Find the Scott Center on the map and walk to the gallery on the main level of the T Building. If you’ll be carrying large work, check which entrance is easiest to use and where you can leave a project between classes.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Use an exhibition as a study session",
+        "Carroll hosts free exhibitions between September and May. Take a classmate and compare which piece each of you noticed first. If you’re turning that conversation into a paper, check Academic Center tutoring options for your course. Campus and online sessions can fit around long studio blocks.",
+        [
+          1,
+          6
+        ]
+      ],
+      "career": [
+        "Look at the work behind a show",
+        "The internship includes art handling and curation. Ask what decisions an intern helps make when work arrives, from arranging pieces to preparing them for display. If you want a gallery job, ask which parts of that process you can document for a future employer.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Questions to take into the gallery",
+        "How do students submit work for an exhibit? Can an intern follow one piece from delivery to installation? If both internship spots are taken, which course would let me develop a comparable independent project before transfer deadlines?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Visual Art A.A.",
+        "https://www.carrollcc.edu/programs/degrees-credit-certificates/arts-sciences-visual-art-concentration-a-a/"
+      ],
+      [
+        "Visual Art electives and internship FAQ",
+        "https://www.carrollcc.edu/visual-art-program-frequently-asked-questions/"
+      ],
+      [
+        "Carroll tuition and fee tables",
+        "https://www.carrollcc.edu/admissions-aid/costs-scholarships-aid/academic-programs-tuition-fees/tuition-fees/"
+      ],
+      [
+        "Applying for aid",
+        "https://www.carrollcc.edu/admissions-aid/costs-scholarships-aid/academic-programs-tuition-fees/financial-aid/apply-for-aid/"
+      ],
+      [
+        "Campus locations and maps",
+        "https://www.carrollcc.edu/about/campus-map-directions/"
+      ],
+      [
+        "Scott Center floor plan (PDF)",
+        "https://www.carrollcc.edu/wp-content/uploads/T-Main.pdf"
+      ],
+      [
+        "Academic Center tutoring",
+        "https://www.carrollcc.edu/resources/advising-class-support/tutoring/"
+      ]
+    ]
+  },
+  "153922": {
+    "name": "Marshalltown Community College",
+    "route": "/colleges/iowa/marshalltown-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan three terms of powerline training at Marshalltown Community College, from CDL coursework to scholarship limits, housing and utility job options.",
+    "question": "How long does powerline training take at Marshalltown Community College?",
+    "answer": "MCC’s Powerline Technician diploma takes three terms and includes 46.5 credits. Two field courses give you a chance to practice the work. Before arranging a job around classes, find out which months the third term covers and when you’ll need to be at the training site.",
+    "sections": {
+      "path": [
+        "What happens between field courses?",
+        "The plan combines electrical theory with motors and controls, utility safety and a course on commercial driving and tools. If you’re deciding between utility work and electrical work inside buildings, ask an instructor to compare a typical field assignment with a typical indoor job. Which workday would you choose in February?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose Marshalltown when you apply",
+        "Iowa Valley serves several locations. Apply free through PawPass and have your high school send the official transcript to MCC. If you already have a commercial driver’s license, send a question to the Marshalltown admissions office about the driving and tools class before assuming you can skip it.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What the scholarship leaves on your list",
+        "For fall 2026 and spring 2027, an Iowa resident pays $217 in tuition and a $26 institutional fee per credit. Eligible Iowa residents can use the Last-Dollar Scholarship for remaining tuition and institution-wide fees after other qualifying aid. File the FAFSA and ask for a separate quote for books, tools, course fees and exams. Those expenses fall outside the scholarship.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "daily": [
+        "Line up housing for all three terms",
+        "After admission, request your MCC housing login and budget for the $120 application fee. Before committing to an apartment, check the contract dates against field training. Ask where each session starts and how you’ll get there from the residence hall.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Use a break on campus",
+        "The Student Success Center in B.J. Harrison Library, room 412 E, has space for group study and offers tutoring. Bring an electrical theory problem to work through. For time outside the program, check when the Ecology Club has its next conservation talk.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Decide how far you want to travel",
+        "A rural cooperative, a municipal utility and a traveling construction crew can offer very different routines. Ask career services to help you compare two openings for callouts, time away from home and travel reimbursement. MCC identifies storm response as one reason technicians travel.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Tour with a gear list",
+        "Which tools do I need on the first day? What can I borrow? When do students take the driving exam, and which costs would I pay again if I needed a second attempt?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "MCC Powerline Technician diploma",
+        "https://www.iavalley.edu/programs/powerline-technician.html"
+      ],
+      [
+        "Iowa Valley admissions steps",
+        "https://www.iavalley.edu/admissions/index.html"
+      ],
+      [
+        "Tuition and institutional fees",
+        "https://www.iavalley.edu/financial-aid/tuition-and-fees.html"
+      ],
+      [
+        "Marshalltown residence halls",
+        "https://www.iavalley.edu/mcc/living-options.html"
+      ],
+      [
+        "Student Success Center",
+        "https://www.iavalley.edu/mcc/academic-support/success-center.html"
+      ],
+      [
+        "MCC clubs and organizations",
+        "https://www.iavalley.edu/mcc/student-life/clubs-organizations.html"
+      ]
+    ]
+  },
+  "154059": {
+    "name": "North Iowa Area Community College",
+    "route": "/colleges/iowa/north-iowa-area-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Map a NIACC business transfer to the University of Iowa, compare associate degrees and check Mason City housing rules, scholarship dates and job shadowing.",
+    "question": "Which NIACC associate degree should I consider for business at the University of Iowa?",
+    "answer": "Start with the Associate of Arts. North Iowa Area Community College lists the AA under its University of Iowa business administration agreement. Check the business school’s admission requirements separately and ask which NIACC courses would satisfy prerequisites for your intended major.",
+    "sections": {
+      "path": [
+        "Three degrees can lead to different places",
+        "Iowa’s Bachelor of Applied Studies appears on NIACC’s list for AA, AS and AAS graduates. The business administration entry lists only the AA. A student who already has technical credits should compare how many of those credits count toward each destination before changing programs in Mason City.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Test a first-semester schedule",
+        "NIACC asks students to complete a reading, writing and math assessment before registering. Send existing scores or ask the testing center about placement options. Then take the math course you can start with to a counselor and map the sequence to the requirement at Iowa. A course that transfers could still leave a prerequisite unfinished.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Keep two financial aid calendars",
+        "NIACC gives March 1 as the priority date for both the FAFSA and its Foundation scholarship application. If you live in Minnesota, check the scholarship that can offset the difference between resident and nonresident tuition. When you’re ready to transfer, add the receiving school’s code to the FAFSA and check its own deadlines.",
+        [
+          2,
+          3,
+          8
+        ]
+      ],
+      "daily": [
+        "Can I keep living at home?",
+        "Campus View’s policy calls for two semesters in housing for first-year students, with exemptions. One covers daily commuters from their parents’ permanent legal residence within 60 miles of campus. Check your situation with housing before signing a lease with friends. A nearby apartment is a different arrangement.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Make a leadership role fit",
+        "NIACC offers Student Government as a one-credit course. Eligible degree or diploma students need at least six other credits that semester. If a difficult class makes you consider a lighter load, stop by the Student Learning Center in Beem Center 109 for tutoring before changing your registration.",
+        [
+          6,
+          5
+        ]
+      ],
+      "career": [
+        "Look inside a North Iowa business",
+        "Career Central offers job shadowing. Ask about spending time with someone who tracks inventory or prepares a budget. Bring back one example of a decision that depended on numbers and ask your advisor where you’d learn to make it.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask for a transfer example",
+        "Can we take a recent graduate’s course sequence and mark which classes met business requirements? Where could I fit Student Government, and which math course would I need to finish before applying to Iowa?",
+        [
+          0,
+          1,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "NIACC transfer agreements by degree",
+        "https://www.niacc.edu/academics/articulation-agreements/general-aaas-articulations/"
+      ],
+      [
+        "Planning a transfer",
+        "https://www.niacc.edu/academics/transfer-information/"
+      ],
+      [
+        "Enrollment and scholarship checklist",
+        "https://www.niacc.edu/admissions/enrollment-checklist/"
+      ],
+      [
+        "Tuition and neighboring-state scholarship",
+        "https://www.niacc.edu/admissions/tuition-and-aid/tuition-and-expenses/"
+      ],
+      [
+        "Campus View housing exemptions",
+        "https://www.niacc.edu/student-life/housing/new-student-housing/"
+      ],
+      [
+        "Student Learning Center",
+        "https://www.niacc.edu/learning-support/tutoring/"
+      ],
+      [
+        "Student Government eligibility",
+        "https://www.niacc.edu/student-life/clubs-organizations/student-senate/"
+      ],
+      [
+        "Career Central",
+        "https://www.niacc.edu/business-and-workforce-solutions/career-central/"
+      ],
+      [
+        "Moving financial aid to another school",
+        "https://www.niacc.edu/admissions/tuition-and-aid/financial-aid/transferring-financial-aid/"
+      ]
+    ]
+  },
+  "154110": {
+    "name": "Northeast Iowa Community College",
+    "route": "/colleges/iowa/northeast-iowa-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare dairy science and agriculture education at Northeast Iowa Community College in Calmar. Check herd experience, costs and housing in Decorah.",
+    "question": "Can I work with a dairy herd while studying at Northeast Iowa Community College?",
+    "answer": "Yes. The Dairy Science Technology AAS at Calmar uses Iowa’s Dairy Center on campus. NICC lists 69 credits over 24 months. If you’re interested in teaching agriculture, compare the 60-credit Agriculture Education transfer major before settling on the dairy degree.",
+    "sections": {
+      "path": [
+        "Would you enjoy managing a farm business?",
+        "Imagine a farm has to replace equipment while the price it receives for milk is falling. Which records would you want to see first? The dairy program covers milk marketing, feed purchases, facility design and the cost of production. That mix matters if you hope to take on more responsibility in a family operation.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match the starting term to your plans",
+        "The dairy degree lists fall, spring and summer entry. Apply online for free and request transcripts from each high school and college you’ve attended. At your registration meeting, ask how a spring start affects the sequence of herd work and internships. If a bachelor’s degree is the goal, have the intended department review both associate plans.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Include supplies and a separate paycheck",
+        "In December 2026 the program page estimated $18,009 in tuition and fees, with $379 listed separately for supplies. Confirm your residency rate with the Calmar aid team. If you plan to apply for a campus job, file the FAFSA. NICC pays student workers every two weeks, so leave room for expenses due before the first paycheck.",
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "Living in Decorah for classes in Calmar",
+        "NICC students can apply to live at Larsen Hall on the Luther College campus in Decorah. Allow for a 12-mile drive to Calmar and a required meal plan. Check when breakfast starts against the first time you’d need to be at the Dairy Center.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Two campuses to get to know",
+        "Luther residents can explore clubs and intramurals in Decorah. Back in Calmar, the Learning Center offers free academic help. If you have a written farm analysis coming up, reserve a writing appointment around the days you’re already on campus.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Choose a question for an internship",
+        "NICC describes both dairy judging and internships at area operations. If you already know one farm well, ask about a placement with a different herd size. Pick a decision to trace from start to finish, such as how a manager compares two equipment purchases.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What to ask at Iowa’s Dairy Center",
+        "Which parts of a farm budget do students prepare themselves? Can I see an example from a past class? How often would I travel to another farm, and who arranges the ride?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Dairy Science Technology AAS",
+        "https://www.nicc.edu/academics/programs/dairy-science-technology/"
+      ],
+      [
+        "Agriculture Education transfer major",
+        "https://www.nicc.edu/academics/programs/agriculture-education/"
+      ],
+      [
+        "NICC admissions and registration",
+        "https://www.nicc.edu/admissions/"
+      ],
+      [
+        "Calmar financial aid contacts",
+        "https://www.nicc.edu/financial-aid/staff/"
+      ],
+      [
+        "Luther housing and meal plans",
+        "https://www.nicc.edu/campus-life/housing/"
+      ],
+      [
+        "Learning Center appointments",
+        "https://www.nicc.edu/academic-support/learning-center/"
+      ],
+      [
+        "Student employment and pay",
+        "https://www.nicc.edu/financial-aid/student-employment/"
+      ]
+    ]
+  },
+  "154378": {
+    "name": "Southeastern Community College",
+    "route": "/colleges/iowa/southeastern-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Southeastern Community College’s animation degree in West Burlington. Plan for computer lab time, tuition, campus housing and a first demo reel.",
+    "question": "Where should I tour Southeastern Community College if I want to study animation?",
+    "answer": "Visit West Burlington. That’s where Southeastern Community College houses the animation lab for its two-year Animation for Television, Film, and New Media AAS. Plan to see how students move from a sketch to a finished shot, especially if you’ll rely on campus computers.",
+    "sections": {
+      "path": [
+        "Which part of a scene holds your attention?",
+        "Take a few seconds of a character stumbling over a curb. Would you sketch the action, build the character in 3D or work out how the figure bends? SCC’s courses cover story development, modeling, rigging and team animation. If drawing is your main interest, compare the Fine Arts transfer option before committing to a production schedule.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Coming back after high school classes",
+        "Students who took SCC courses during high school still apply as new students when starting college. Send final high school and college records to the registrar and complete the pre-enrollment session and placement steps. Ask an advisor to show where your earlier classes fit around the first animation courses.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for time at a workstation",
+        "For 2026–27 SCC lists $234 per credit for Iowa residents and $244 for online credits. Ask financial aid to price the mix on your actual schedule after you file the FAFSA. Before buying a computer, find out which projects you can finish in the lab and whether you’ll need software at home.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "How late can you stay in West Burlington?",
+        "Use the walking map for 1500 West Agency Road to test the route from the lab to your ride home. If you’re comparing that commute with living on campus, include meals. SCC requires a dining plan for West Burlington residents and lists 19 meals a week at $1,959 per semester for 2026–27.",
+        [
+          6,
+          3
+        ]
+      ],
+      "support": [
+        "Try a story on a new audience",
+        "The Academic Achievement Center offers free tutoring, including writing help. Ask whether you can bring a story treatment for feedback. The Student Board plans campus events, so it’s also worth asking if an upcoming event needs a short animated introduction.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Give your reel a clear point of view",
+        "SCC teaches demo reel preparation. A storyboard artist might show how a sequence changed after feedback. A modeler could show the same character from several angles. For a team project, keep a record of your contribution and check what you have permission to share.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask for a lab demonstration",
+        "Can I see a student’s original boards beside the final scene? Which applications do first-year students use? If a render runs past closing time, what happens to my work?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "SCC animation curriculum and lab",
+        "https://www.scciowa.edu/programs/pathways/creative-arts-and-communication/animation.aspx"
+      ],
+      [
+        "New student application steps",
+        "https://www.scciowa.edu/start/admissions/new-student.aspx"
+      ],
+      [
+        "SCC credit rates and financial aid",
+        "https://www.scciowa.edu/start/admissions/orientation/pre-enroll-finances.aspx"
+      ],
+      [
+        "Residence hall and dining costs",
+        "https://www.scciowa.edu/meet/housing-dining/pricing.aspx"
+      ],
+      [
+        "Academic Achievement Center",
+        "https://www.scciowa.edu/meet/services/academic-achievement-center.aspx"
+      ],
+      [
+        "Student Board and campus activities",
+        "https://www.scciowa.edu/meet/student-life/get-involved/"
+      ],
+      [
+        "West Burlington maps",
+        "https://www.scciowa.edu/meet/locations/west-burlington-campus.aspx"
+      ]
+    ]
+  },
+  "154642": {
+    "name": "Allen County Community College",
+    "route": "/colleges/kansas/allen-county-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Allen’s farm management and transfer paths in Iola, check livestock judging travel, and budget for housing, class fees and scholarship rules.",
+    "question": "Can I study livestock management at Allen without committing to a four-year degree?",
+    "answer": "Yes. Allen Community College in Iola lists a livestock management certificate and a farm and ranch production pathway that can lead to a degree. If you might eventually study agricultural business at a university, compare the agribusiness route before you register.",
+    "sections": {
+      "path": [
+        "Put a real farm decision on the table",
+        "Consider how you would decide whether to keep a heifer. Are you more curious about interpreting the animal’s performance record or calculating what another year of feed will cost? Ask faculty to show you where each decision comes up in the livestock, farm management and agribusiness plans.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Check placement before choosing a science section",
+        "Allen accepts qualifying high school transcripts or GED results for placement. Approved test results include ACT, SAT or Accuplacer scores from the past three years. Bring your records to advising and mark the first science and math classes you can take toward your preferred agriculture credential.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What does one additional course cost?",
+        "Starting fall 2026, Allen lists $75 in tuition per credit for Allen County residents, plus $67 in fees. A three-credit course comes to $426 at those rates. Before dropping a class to make room for harvest, check the terms of your award. Allen generally requires institutional scholarship recipients to earn 12 credits each semester.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What goes in the moving truck?",
+        "If you’re considering the Red Devil Duplexes, Allen provides a kitchen with a full-size refrigerator but leaves the living room unfurnished. Find out which bedroom you would share, then work out with housemates who can bring seating and how you’ll handle groceries on competition weekends.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Practice your reasons out loud",
+        "Livestock judging calls for explaining a decision clearly. Take a practice presentation to Allen’s speaking tutors and see whether someone outside agriculture can follow your reasoning. For help with statistics, check the current tutoring schedule in the southeast corner of the Iola library.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Use a breeder visit well",
+        "The judging team visits livestock operations and meets breeders. Ask a breeder which records they check first when selecting animals and what they expect a new employee to document. Compare that answer with the skills you could demonstrate after the certificate.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Travel questions for the coach",
+        "Allen lists the American Royal in Kansas City among its contests. How many class days did the team miss for that trip last season? When do practice commitments begin, and which events could clash with work on your family’s farm?",
+        [
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Allen agriculture pathways",
+        "https://www.allencc.edu/academics/programs/agriculture"
+      ],
+      [
+        "Placement at Allen",
+        "https://www.allencc.edu/resources/students/advising/placement"
+      ],
+      [
+        "Fall 2026 tuition and fees",
+        "https://www.allencc.edu/tuition-fees"
+      ],
+      [
+        "Allen scholarship conditions",
+        "https://www.allencc.edu/paying-for-college/aid-types/allen-scholarships"
+      ],
+      [
+        "Red Devil housing options",
+        "https://www.allencc.edu/resources/students/living-on-campus"
+      ],
+      [
+        "Iola tutoring and presentation support",
+        "https://www.allencc.edu/resources/students/services/academic-support"
+      ],
+      [
+        "Livestock judging team",
+        "https://www.allencc.edu/activitiesathletics/student-activities/livestock-judging"
+      ]
+    ]
+  },
+  "154697": {
+    "name": "Barton County Community College",
+    "route": "/colleges/kansas/barton-county-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Barton’s natural gas technician certificate and associate degree in Great Bend, including Kansas Promise funding, campus travel and internships.",
+    "question": "Can I earn Barton’s natural gas technician certificate in one semester?",
+    "answer": "Yes. Barton Community College offers a 35-credit accelerated certificate in natural gas transmission and distribution. That much coursework in one term makes the daily schedule a bigger consideration than the graduation date if you also need to work.",
+    "sections": {
+      "path": [
+        "How much time can you devote to training?",
+        "Barton also lists a 64-credit applied associate degree. Ask for the two calendars side by side. Mark each week that requires hands-on attendance, then compare the remaining courses with the training requested in local job listings. Would another term give you access to a different kind of position?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get your math placement settled",
+        "Barton considers several measures for placement, including a domestic high school GPA and ACT, SAT or Accuplacer scores. Ask which classes in the accelerated schedule require placement. If you need a test, include your Barton student ID and those course names when contacting the testing coordinator.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Can Kansas Promise help pay for the certificate?",
+        "Barton includes this technician program on its Kansas Promise list. For spring 2027 it gives March 1 as the application deadline, with earlier closure possible if funds run out. Complete the 2026–27 FAFSA and check the promissory note requirements. Ask what remains for tuition and fees after other grants and which expenses you’ll still have to cover.",
+        [
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "Time the ride beyond Great Bend",
+        "The main campus sits on a hill three miles northeast of Great Bend. The Midwest Utility Pipeline Training Center is on the edge of campus. If you plan to use a ride service, call the transportation providers listed by Student Life to check the drop-off location and earliest arrival.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "Plan for the break between classes",
+        "Find room L-115 in the Learning Resource Center for tutoring. A short gap may be enough to go over one calculation before the next class. For a longer break, Student Life links to the pool schedule and offers a movie service for commuters and residents.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "Which kind of technician work appeals to you?",
+        "Barton describes careers ranging from gas measurement to electrical controls and mentions internship opportunities with natural gas companies. Ask which employers have hosted students near Great Bend and which roles would involve extended travel. An internship commute could change your housing plans.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Questions to take to the training center",
+        "Can I see a sample week from the busiest part of the certificate? How does someone who misses a practical session catch up? When should I decide whether to stay for the associate degree to avoid a gap between terms?",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Barton technician program and internship options",
+        "https://www.bartonccc.edu/programs/natural-gas"
+      ],
+      [
+        "Course placement at Barton",
+        "https://www.bartonccc.edu/academicadvising/testing"
+      ],
+      [
+        "Kansas Promise programs and deadlines",
+        "https://www.bartonccc.edu/promiseact"
+      ],
+      [
+        "Barton County campus locations",
+        "https://www.bartonccc.edu/campuses"
+      ],
+      [
+        "Learning Resource Center tutoring",
+        "https://bartonccc.edu/supportservices/tutoring"
+      ],
+      [
+        "State scholarship obligations",
+        "https://www.bartonccc.edu/financialaid/kansasscholarships"
+      ],
+      [
+        "Student Life and transportation contacts",
+        "https://bartonccc.edu/studentlife"
+      ]
+    ]
+  },
+  "154925": {
+    "name": "Coffeyville Community College",
+    "route": "/colleges/kansas/coffeyville-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how a Coffeyville theatre scholarship fits another major. Compare production hours, tuition and fees, commuting rules and backstage opportunities.",
+    "question": "Can I earn a theatre scholarship at Coffeyville while majoring in something else?",
+    "answer": "Yes. Coffeyville Community College offers both performance and technical theatre awards to students across majors. A student who prefers working backstage can qualify through technical work, provided they meet the department’s academic and production commitments.",
+    "sections": {
+      "path": [
+        "Fit two theatre classes into your degree",
+        "Recipients take Theatre Production and a three-credit theatre course of their choice each semester. They also participate in shows, work 30 hours a semester for the department and maintain a 2.5 GPA. Ask your major advisor which theatre courses could fill electives and which would add hours to your degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Plan enrollment and the theatre application together",
+        "First-time students apply for college admission and receive a student ID with their acceptance letter. Use the enrollment checklist to get your math and English placement settled. Then take the proposed schedule to the theatre director and ask how to apply for the technical or performance award.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What could still appear on a Kansas resident’s bill?",
+        "The theatre award lists tuition for up to 21 credits and a book loan. In June 2026, Coffeyville listed Kansas resident tuition at $40 per credit and mandatory fees at $75. At 15 credits that’s $1,125 in mandatory fees alone. Ask whether any other aid could cover those charges and when to return borrowed books.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Can you drive home after rehearsal?",
+        "Unmarried full-time students younger than 21 generally live on campus. Coffeyville allows a written exception for students living at a parent’s or legal guardian’s permanent home within 60 miles. Get the decision in writing, then price the drive for a week with several evening rehearsals.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Protect study time during a show",
+        "Before rehearsals get busy, compare the theatre calendar with your exam dates. Coffeyville’s Student Success Center offers test reviews and study skills workshops. You can arrange group study in advance, which may help classmates on the same crew find an hour that works.",
+        [
+          1,
+          5
+        ]
+      ],
+      "career": [
+        "Explain a backstage job to an employer",
+        "Keep a record of one production problem you helped solve. What changed at the last minute? Who needed to hear about it? Use the job search resources from Career Services to compare that example with the communication skills an employer in your major requests.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "At Spencer Rounds Theatre",
+        "Which jobs count toward the 30 department hours? Can a first-year student rotate between crew roles? How late do students stay during the final week before opening night, and how much notice will you have to rearrange paid shifts?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CCC theatre awards and requirements",
+        "https://www.coffeyville.edu/student-organizations-and-activities/theatre/scholarships"
+      ],
+      [
+        "Coffeyville theatre calendar and contacts",
+        "https://www.coffeyville.edu/student-organizations-and-activities/theatre"
+      ],
+      [
+        "Enrollment checklist",
+        "https://www.coffeyville.edu/student-services/enroll-for-classes"
+      ],
+      [
+        "Coffeyville tuition and mandatory fees",
+        "https://www.coffeyville.edu/student-services/costs-fees"
+      ],
+      [
+        "Full-time housing policy",
+        "https://www.coffeyville.edu/student-services/residence-halls/residential-policy"
+      ],
+      [
+        "Student Success Center services",
+        "https://www.coffeyville.edu/student-services/student-success-center/about-the-ssc"
+      ],
+      [
+        "Career Services resources",
+        "https://www.coffeyville.edu/student-services/academic-advising/career-services"
+      ]
+    ]
+  },
+  "154934": {
+    "name": "Colby Community College",
+    "route": "/colleges/kansas/colby-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Colby’s campus and distance veterinary nursing degrees, local veterinary hospital requirements, program deadlines and the cost of moving.",
+    "question": "Can I earn Colby’s veterinary nursing degree without moving to Kansas?",
+    "answer": "Yes. Colby Community College’s distance program lets you complete classroom work online and practice skills at veterinary hospitals. Starting in the second term you need access to a hospital for clinical and mentorship courses. Make that arrangement the first test of whether distance learning will work for you.",
+    "sections": {
+      "path": [
+        "What if the local practice sees only cats and dogs?",
+        "Colby expects distance students to work with a range of species. It offers optional weekend mentorships in Kansas for certain courses when local opportunities are scarce. Campus students work with college animals and use the farm east of Colby for large animal coursework. Compare the cost of occasional travel with a move for two years.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the right application calendar",
+        "Colby lists March 15 as the deadline for its on-campus veterinary nursing application, with later consideration as space allows. Distance applications run year-round for January, June and August starts. The program recommends completing the distance application at least two months ahead. Ask for the packet specific to your format.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Include equipment for recording skills",
+        "The distance program calls for a webcam, headset, reliable high-speed internet and equipment to record close-up work, including a tripod. Check your phone against the camera and age requirements before buying anything. Colby directs students to Award Spring through its ePortal for scholarship applications and sends aid updates to Trojan email.",
+        [
+          0,
+          6
+        ]
+      ],
+      "daily": [
+        "If you move, plan for two locations",
+        "After college acceptance, residence hall applicants complete the online application and pay a deposit, listed at $175 in December 2026. Ask how students get from campus to the agricultural center and which days require an early start at the farm before deciding whether to bring a car.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Meet other students before your first placement",
+        "Campus veterinary nursing students belong to the Student Veterinary Nursing Association, which organizes service projects and raises funds for an educational trip. Students who qualify for TRIO Student Support Services can also get individual tutoring and help sorting out financial aid.",
+        [
+          2,
+          5
+        ]
+      ],
+      "career": [
+        "Work backward from where you want to practice",
+        "Colby advises students to check credential requirements with the state where they expect to work. Ask the program how graduates prepare for the Veterinary Technician National Examination and which experiences would give you more time with the species you hope to work with.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Questions for a hospital or campus visit",
+        "Who will observe and sign off on each skill? Where could I record a demonstration with permission? If I need a weekend mentorship in Colby, when will I know the dates and how far ahead should I book lodging?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Colby veterinary nursing learning formats",
+        "https://www.colbycc.edu/academics/associate-of-applied-science/veterinary-technician/index.html"
+      ],
+      [
+        "Campus application instructions",
+        "https://www.colbycc.edu/academics/associate-of-applied-science/veterinary-technician/application/index.html"
+      ],
+      [
+        "Student Veterinary Nursing Association",
+        "https://www.colbycc.edu/academics/associate-of-applied-science/veterinary-technician/svta/index.html"
+      ],
+      [
+        "Distance program application calendar",
+        "https://www.colbycc.edu/colby-connect/dlvtp/application-procedure/index.html"
+      ],
+      [
+        "Colby residence hall application",
+        "https://www.colbycc.edu/student-life/housing/forms/index.html"
+      ],
+      [
+        "Colby TRIO support",
+        "https://www.colbycc.edu/student/student-support-services/index.html"
+      ],
+      [
+        "Scholarship and aid checklist",
+        "https://www.colbycc.edu/student/financial-aid/checklist.html"
+      ]
+    ]
   }
 }
