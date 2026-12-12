@@ -16,6 +16,7 @@ on:
       - 'content/*-status-review.json'
       - 'assets/commons/**'
       - 'content/*-local.json'
+      - 'content/city-college-topics.json'
 
 permissions:
   contents: read

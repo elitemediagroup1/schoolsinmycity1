@@ -82,6 +82,12 @@ def load_city_notes(content_dir, states):
                     raise ValueError(f"{path.name}: repeated city question for {route!r}")
                 headings.add(heading)
             notes[route], origins[route] = entry, path.name
+    topics = content_dir / 'city-college-topics.json'
+    if topics.exists():
+        for route in read_json(topics):
+            if route not in notes:
+                raise ValueError(f"College topic has no city note: {route}")
+            notes[route]['topic'] = 'college'
     return notes
 
 
@@ -258,7 +264,7 @@ class Directory:
                 introduction = ('<h2>' + escape(lead_note['heading']) + '</h2><p class="lede">'
                                 + escape(lead_note['text']) + '</p><p>'
                                 + link(lead_note['source_url'], lead_note['source_label']) + '</p>')
-                body = section('About the school listings', '<p>' + escape(answer) + '</p>') + body
+                body = section('About the directory listings', '<p>' + escape(answer) + '</p>') + body
                 answer = lead_note['text']
             else:
                 introduction = '<p class="lede">' + escape(answer) + '</p>'
@@ -416,11 +422,13 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
         school_answer = f'The K–12 directory records for {label} have operating-status updates. Read each update before making enrollment plans.'
     else:
         school_answer = school_opening(city, current_schools, nearby_schools)
-    additional_answers = editorial.get('additional_answers', []) if editorial else []
+    college_note = editorial if editorial and editorial.get('topic') == 'college' else None
+    school_note = editorial if not college_note else None
+    additional_answers = school_note.get('additional_answers', []) if school_note else []
     writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
                  [*(local_note(answer) for answer in additional_answers), school_list(schools, school_context),
                   nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial),
-                 lead_note=editorial)
+                 lead_note=school_note)
     ipeds_url = 'https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?gotoReportId=7&year=2024'
     ipeds_source = link(ipeds_url, 'NCES IPEDS 2024–25 directory information (HD2024)')
     if current_colleges:
@@ -449,8 +457,10 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
         evidence = f'The site matches institutions by their reported address in the {ipeds_source}. A college can teach classes at locations beyond its listed address.'
     college_source = section('Where do the college addresses come from?', '<p>' + evidence + '</p>')
     writer.write(route+'colleges/', f'Colleges in {label}', college_answer,
-                 [college_list(colleges), college_source, section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])),
-                  nearby_section(nearby_colleges,'colleges',city['name']), geography, related], crumbs, bool(colleges))
+                 [*(local_note(answer) for answer in (college_note or {}).get('additional_answers', [])),
+                  college_list(colleges), college_source, section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])),
+                  nearby_section(nearby_colleges,'colleges',city['name']), geography, related], crumbs,
+                 bool(colleges or college_note), lead_note=college_note)
     category_links = links((route + 'services/' + slug + '/', name) for slug, (name, _) in CATEGORIES.items())
     service_example = support_copy('after-school-enrichment', city, current_schools, current_colleges, nearby_schools)
     writer.write(route+'services/', f'Student services in {label}',

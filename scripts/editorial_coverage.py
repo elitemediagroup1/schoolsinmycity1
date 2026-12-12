@@ -134,7 +134,8 @@ def city_coverage(root, site, states):
     detail = {'registry_by_batch': batches, 'registry_cities': len(registry),
               'sourced_pilot_city_pages': len(pilot), 'pilot_registry_overlap': sorted(pilot.keys() & registry.keys()),
               'pilot_answer_blocks_without_source': unverified}
-    return notes, detail
+    college_topics = {key for key, note in registry.items() if note.get('topic') == 'college'}
+    return notes, detail, college_topics
 
 
 def write_line(stream, row):
@@ -184,7 +185,7 @@ def collect(root, site, cities, schools, colleges, checked, output):
     college_notes = read_json(college_file) if college_file.exists() else {}
     legacy = {row['path']: row for row in read_json(root/'content/college_inventory_three_state.json')}
     states, grouped, unmatched = make_localities(cities,schools,colleges)
-    notes, pilot_detail = city_coverage(root,site,states)
+    notes, pilot_detail, college_topics = city_coverage(root,site,states)
     totals = defaultdict(Counter)
     per_state = defaultdict(lambda: defaultdict(Counter))
     flags, years = Counter(), defaultdict(Counter)
@@ -255,7 +256,8 @@ def collect(root, site, cities, schools, colleges, checked, output):
                 if not authorities:
                     flags['cities_without_school_website_candidate']+=1
                 save('city',state,{
-                    'id':city_id,'name':place['name'],'route':base+'k12/', 'geography':kind,
+                    'id':city_id,'name':place['name'],
+                    'route':base+('colleges/' if city_id in college_topics else 'k12/'), 'geography':kind,
                     'geoid':place.get('geoid'), 'has_reference_coordinates':coordinates,
                     'geography_source_url':source,'school_website_candidates':authorities,
                     'local_k12_records':len(local_schools),'local_college_records':len(local_colleges),
@@ -376,7 +378,7 @@ def collect(root, site, cities, schools, colleges, checked, output):
             'k12_scope':'NCES public and private school survey records for the 50 states in the vintages shown. Private survey participation and address coverage limit completeness. Records do not establish current operating status.',
             'college_scope':'IPEDS HD2024 active, open-to-the-public, degree-granting institutions in the 50 states. Non-degree training schools, territories, DC, and sites without a separate IPEDS record are outside this denominator.',
             'census_download_configured':CENSUS_DOWNLOAD,
-            'city_editorial_destination':'The existing city K–12 guide. Coverage here does not claim individually reported copy for every city service category or college guide.',
+            'city_editorial_destination':'The city K–12 or college guide, based on the topic. Coverage does not imply editorial for every category.',
         },
         'artifact':{'workflow':'nationwide-directory.yml','name':'nationwide-editorial-coverage',
                     'selection':'Use the latest successful run for the target branch/commit; confirm commit and source vintages before starting a new batch.'},

@@ -171,6 +171,8 @@ def verify(site, cities, schools, colleges):
         if batch.exists():
             city_notes.update(read_json(batch))
     school_file = site / "content/school-local.json"
+    topics_file = site / "content/city-college-topics.json"
+    college_topics = set(read_json(topics_file)) if topics_file.exists() else set()
     school_notes = read_json(school_file) if school_file.exists() else {}
     checked_school_notes = {}
     if set(state_notes) != states:
@@ -225,11 +227,22 @@ def verify(site, cities, schools, colleges):
         check_canonical(page, route)
         parts = PurePosixPath(route).parts
         if len(parts) == 6 and parts[2] == "cities":
-            note = city_notes.get(f"{parts[1]}/{parts[3]}")
+            key = f"{parts[1]}/{parts[3]}"
+            note = city_notes.get(key)
             if note:
-                check_note(page, route, note)
+                destination = route
+                editorial_page = page
+                if key in college_topics:
+                    destination = str(PurePosixPath(route).parent.parent / "colleges/index.html")
+                    editorial_page = read_page(site, destination)
+                    check_canonical(editorial_page, destination)
+                    if editorial_page.noindex == (destination in sitemap):
+                        raise ValueError(f"Sitemap and robots metadata disagree: {destination}")
+                    if note["heading"] in page.headings:
+                        raise ValueError(f"College topic appears on K–12 page: {route}")
+                check_note(editorial_page, destination, note)
                 for answer in note.get("additional_answers", []):
-                    check_note(page, route, answer)
+                    check_note(editorial_page, destination, answer)
         check_school_cards(page, route, school_notes, checked_school_notes)
         if page.noindex == (route in sitemap):
             raise ValueError(f"Sitemap and robots metadata disagree: {route}")
