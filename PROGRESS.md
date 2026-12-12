@@ -1,5 +1,13 @@
 # Nationwide release checkpoint · 2026-12-11
 
+## Preview verification and editorial corrections
+
+At d9b2d25, [nationwide run 48913981572](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913981572), [mobile checks](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913981529) and the Netlify preview passed. The packaged sitemap matched the preview byte for byte. It retained all 415 live URLs in 3,916 destinations. Preview checks found production canonicals on the state index, K–12, college, New York college and Commons pages and an iframe on each of six activities. Embedded playback was not retested.
+
+The crawl covered 321,448 pages. This revision addresses the two duplicate Triangle Tech descriptions and 110 flagged openings across city college directories, service guides and five university profiles. Local checks found 110 distinct normalized openings after applying the template landmark transformations, with links, IDs, titles, canonicals and H1s preserved. Repeat the full crawl and preview comparison on the new head before release. Production remains separate.
+
+[Coverage queues](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913981572/artifacts/16590391872) confirm 4,677 sourced guides and 87 status exceptions. Continue with 33,519 city records, 121,784 schools and 2,562 colleges. These copy edits do not count as new guides.
+
 ## First production release preparation
 
 The indexing candidate at `1b1d4c1` rendered and reconciled 4,680 individually sourced guides. Newly generated city directories without sourced guidance and new college profiles without an authored answer or verified status get `noindex,follow` and stay available through directory links. Existing routes and 50 state hubs remain available. [Nationwide build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913011997) · [Coverage and research queues](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913011997/artifacts/16589089265) · [School Commons mobile and draft checks](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913012021)
