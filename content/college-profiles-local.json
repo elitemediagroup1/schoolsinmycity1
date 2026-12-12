@@ -25262,5 +25262,1578 @@
         "https://innovation.utahtech.edu/makerspace/"
       ]
     ]
+  },
+  "133526": {
+    "name": "Edward Waters University",
+    "route": "/colleges/florida/edward-waters-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check forensic science admission at Edward Waters University in Jacksonville. Plan for chemistry, transfer review, housing, aid and a practicum visit.",
+    "question": "Do I need high school chemistry for forensic science at Edward Waters University?",
+    "answer": "Yes. The forensic science major calls for three years of high school science including chemistry, three years of math and at least a 2.5 cumulative average. If your transcript falls short, ask about conditional admission to the major before you decide where to enroll.",
+    "sections": {
+      "path": [
+        "How much math comes with the lab work?",
+        "The Jacksonville program lists two calculus courses plus probability and statistics. Students also take biology, chemistry and physics. Compare the criminalistics and forensic biology coursework, then look at how much of the degree involves communicating results. Someone who enjoys explaining an uncertain finding on paper as much as interpreting it has a reason to look closer.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will the major accept my transfer record?",
+        "At 30 or more credits, the department looks for a 2.5 overall GPA and at least 2.5 in applicable math and science coursework, plus biology and chemistry appropriate to your year. With fewer credits, check the high school standards. Conditional students must maintain a 3.0 in first-year science courses and meet with an advisor twice during the semester.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Find out which expenses an award will cover",
+        "Edward Waters requires a financial aid application for institutional scholarship eligibility. Ask for an award breakdown with tuition and fees on one line and campus living costs on another. Residence Life lists a meal plan of $2,322 per semester, subject to change. Confirm your entering term’s price and whether a scholarship would still cover the same expenses if you commute.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Plan the first weekend on campus",
+        "The spring 2027 calendar lists January 8–9 for arrival, check-in, advising and registration, with classes beginning January 11. Full-time students considering campus housing should confirm their assigned arrival time with Residence Life. Rooms come with an extra-long twin bed and a desk. Find the nearest study room while you unpack.",
+        [
+          3,
+          2
+        ]
+      ],
+      "support": [
+        "A first-year seminar can help you plan ahead",
+        "University College coordinates freshman and sophomore seminars, advising and tutoring. Take the forensic science course list to an advising meeting and trace the prerequisites for molecular cell biology. Where could you find chemistry help before the first exam, and what happens to next year’s lab schedule if you need to repeat a course?",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Where might a six-credit practicum fit?",
+        "Forensic Science Practicum appears among the electives. Ask the department how placements work and how students present their findings. The Office of Career Exploration and Graduate Pathways at 1710 Pearce Street offers internship and graduate school support. Bring a job posting so you can compare its academic requirements with your planned electives.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Ask to see an example of scientific writing",
+        "Book an individual campus tour through Admissions and request time with someone from forensic science. Could a faculty member show you how a lab report is graded? Look for feedback on whether the writer explained the limits of the evidence clearly enough for someone outside the field.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Forensic science degree, entry standards and electives",
+        "https://www.ew.edu/academic-programs/for-science/"
+      ],
+      [
+        "Edward Waters institutional aid and scholarships",
+        "https://www.ew.edu/financial-aid/"
+      ],
+      [
+        "Residence hall and meal plan information",
+        "https://www.ew.edu/orlh/"
+      ],
+      [
+        "Jacksonville academic calendar",
+        "https://www.ew.edu/academic-calendar/"
+      ],
+      [
+        "University College seminars and advising",
+        "https://www.ew.edu/university-college-2/"
+      ],
+      [
+        "Career exploration and internship services",
+        "https://www.ew.edu/career-planning/"
+      ],
+      [
+        "EWU applications and campus tours",
+        "https://www.ew.edu/admissions/"
+      ]
+    ]
+  },
+  "137476": {
+    "name": "St. Thomas University",
+    "route": "/colleges/florida/st-thomas-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Transfer into sports administration at St. Thomas University in Miami Gardens. Check your AA credits, housing rules, fees and internship options.",
+    "question": "Will an AA cover half of the Sports Administration BA at St. Thomas University in Florida?",
+    "answer": "Yes by credit count. St. Thomas awards 60 transfer credits for an Associate in Arts degree, and the BA takes 120. The timing depends on what those credits cover. Ask for a semester plan showing when you can take the remaining major courses and fit in work experience.",
+    "sections": {
+      "path": [
+        "How much of the BA focuses on sports?",
+        "STU identifies 33 credits specific to the major. Economics, marketing, law and psychology all figure in the program. If you’d enjoy exploring why a team changes ticket prices or how a sponsor reaches fans, ask to see an assignment on that decision. Compare the BA with the university’s business administration option in the same field.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get a first reading of your transcript",
+        "After submitting the free transfer application, you can send an unofficial transcript for a preliminary evaluation. Ask the reviewer to flag courses that transfer only as electives. Follow through with transcripts from every college you attended, even if several of those classes already appear on the record from the school that awarded your AA.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What changes between 12 and 15 credits?",
+        "The 2026–27 bachelor’s tuition rate is $17,277 per semester for 12 through 18 credits. If an extra class fits alongside your internship, it could save a later term of tuition. Ask Financial Aid to include the applicable Bobcat Experience Fee and show how a transfer scholarship would change your balance each semester.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Does the housing rule apply to transfers?",
+        "Credit count matters in Miami Gardens. The general residence requirement covers full-time, unmarried undergraduates younger than 21 with fewer than 60 credits, subject to exemptions. Check your posted credits before signing a lease. For a commuter exception based on a parent’s home within 12 miles, gather a written statement and proof your parent lives there.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find another reader for your pitch",
+        "The Glenn Hubert Student Learning Center runs free tutoring on the main library’s second floor, including writing and math support. Bring a proposal for a game sponsor. Can a reader tell what the company would receive, and can you explain how you calculated the audience estimate? Check the subject schedule before heading over.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Use a real job description for practice",
+        "Search Handshake for a sports operations position, then take the posting to Career Services in Mimi Dooner Hall 107. Request a mock interview focused on a busy event day. Find out whether a role you’re considering meets STU’s experiential learning requirement and who needs to approve it before you start.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Spend a transfer visit mapping the last semester",
+        "STU offers a personal visit with faculty and financial aid staff. Ask faculty which sports courses must come before an internship and how often each runs. Then check the price of a final semester below 12 credits with Financial Aid, including any change to your award.",
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Sports Administration BA curriculum",
+        "https://www.stu.edu/program/ba/sports-administration/"
+      ],
+      [
+        "STU transfer credit, scholarships and visits",
+        "https://www.stu.edu/admissions/transfer-admissions/"
+      ],
+      [
+        "2026–27 bachelor’s tuition and student fees",
+        "https://www.stu.edu/tuition-and-fees/"
+      ],
+      [
+        "Miami Gardens residence rules and exemptions",
+        "https://www.stu.edu/housing/"
+      ],
+      [
+        "Glenn Hubert Student Learning Center",
+        "https://www.stu.edu/learning-center/"
+      ],
+      [
+        "Career Services and experiential learning",
+        "https://www.stu.edu/career-services/"
+      ]
+    ]
+  },
+  "173160": {
+    "name": "Bethel University",
+    "route": "/colleges/minnesota/bethel-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Bethel University’s Minnesota mechanical engineering BS with its dual-degree option. Check transfer expectations, housing, aid and the campus makerspace.",
+    "question": "Do mechanical engineering students have to transfer out of Bethel University in Minnesota?",
+    "answer": "No. You can complete the Mechanical Engineering BS at Bethel in as few as four years. The separate dual-degree program involves three years at Bethel and a move to a partner school. It typically takes about five years to earn both degrees.",
+    "sections": {
+      "path": [
+        "When does a second campus make sense?",
+        "Bethel’s mechanical engineering students study materials, mechanics and thermodynamics, then apply those ideas in design projects. If you’re drawn to designing bridges or municipal water systems, look at the dual-degree route into civil or environmental engineering. Ask which partner teaches your specialty and what you’ll need for admission there before committing to the first three years.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Moving into Bethel with college credit",
+        "Transfer applicants should read the Covenant for Life Together before starting the online application. Bethel asks you to affirm it and write about your relationship with Jesus Christ and your reasons for attending. Send official transcripts from each college and ask the department which math courses meet prerequisites for the next engineering lab.",
+        [
+          3,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget separately for each institution",
+        "Bethel’s 2026–27 full-time residential budget estimates $45,150 for fall and spring, including personal expenses and transportation. Incoming students living on campus may qualify for a need-based housing grant of up to $2,000 a year. For the dual degree, request a separate estimate from the partner school. Which awards would still be available after transferring?",
+        [
+          4,
+          7,
+          1
+        ]
+      ],
+      "daily": [
+        "Does junior standing let you live off campus?",
+        "Bethel bases its housing rule on age. Degree seekers younger than 21 on September 1 generally need university housing for that academic year. The policy exempts married students, students taking fewer than 12 credits and those living with a parent. For a commute, test the drive at the end of a lab day.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Try a small project with help nearby",
+        "In library room HC302, the Makerspace gives students across majors access to 3D printing. Staff and student advisors can help you get started. Take a model of a part you want to build and ask how to reserve equipment, check dimensions and revise a print that doesn’t fit.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Research lab or product team?",
+        "The physics and engineering department describes undergraduate research with faculty and lists past internships with organizations including Medtronic and 3M. Ask a professor to compare the work a student might do testing an idea in a campus lab with the documentation an industry mentor would expect from an intern.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Ask to see a design change",
+        "Bethel offers customized engineering lab tours. Ask to see a device students redesigned after testing it. Which measurements changed the design? If you’re comparing the two degree routes, ask when each group starts building projects and who would supervise your final design work after a transfer.",
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Mechanical Engineering BS at Bethel",
+        "https://www.bethel.edu/undergrad/academics/physics/majors-programs/mechanical-engineering"
+      ],
+      [
+        "Dual-degree engineering timeline",
+        "https://www.bethel.edu/undergrad/academics/physics/majors-programs/engineering-dual-degree"
+      ],
+      [
+        "Physics and engineering research and internships",
+        "https://www.bethel.edu/undergrad/academics/physics/opportunities/"
+      ],
+      [
+        "Undergraduate transfer admissions and faith expectations",
+        "https://www.bethel.edu/undergrad/admissions/apply/transfer/"
+      ],
+      [
+        "2026–27 undergraduate attendance budgets",
+        "https://www.bethel.edu/undergrad/financial-aid/tuition-costs/cost-of-attendance-26-27"
+      ],
+      [
+        "Residential requirement and exemptions",
+        "https://www.bethel.edu/undergrad/student-life/residence-life/housing-application/returning-students/on-campus-living-requirements"
+      ],
+      [
+        "Bethel Library Makerspace",
+        "https://www.bethel.edu/library/makerspace"
+      ],
+      [
+        "2026–27 grants for incoming students",
+        "https://www.bethel.edu/undergrad/financial-aid/aid-opportunities-26-27"
+      ],
+      [
+        "Engineering programs and laboratory tours",
+        "https://www.bethel.edu/undergrad/academics/engineering/"
+      ]
+    ]
+  },
+  "174020": {
+    "name": "Metropolitan State University",
+    "route": "/colleges/minnesota/metropolitan-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how technical credits can count toward Metropolitan State University’s Individualized Studies BA. Plan a Saint Paul commute, tuition and a work-based internship.",
+    "question": "Can I use technical college credits toward a bachelor’s degree at Metro State in Minnesota?",
+    "answer": "Yes. Metropolitan State University’s Individualized Studies BA can apply up to 80 technical program credits. Ask an advisor to mark which of yours would actually fit the degree. A transfer evaluation and a plan for finishing the BA answer two different questions.",
+    "sections": {
+      "path": [
+        "Put a goal above the course list",
+        "In PRSP 301, you work with faculty to design a degree around an educational goal. Metro State allows a focus within a single discipline or across several. Suppose you want to train new technicians. Which combination of technical knowledge and teaching skills would support that goal? Compare your plan with the requirements of a conventional major.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Do attempted credits count?",
+        "Use the transfer application if you’ve attempted at least 16 transferable college-level semester credits elsewhere. Developmental courses don’t count toward that threshold. List every previous college, including any where you earned no credit, and check that Metro State has received each required official transcript before the deadline. Ask about missing records while there’s still time to order replacements.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the remaining courses by subject",
+        "From fall 2026 through summer 2027, base undergraduate tuition is $322 per credit. A biology credit costs $334.28, so a schedule spanning departments can have more than one rate. Add fees and ask financial aid for an estimate using your actual course load if you expect to study part time. The annual budget assumes full-time attendance.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where will you park after a shift?",
+        "Check the location on each registration. Metro State lists the Saint Paul ramp at 400 Maria Avenue and separate parking arrangements for Minneapolis College. The Saint Paul ramp closes at 10 p.m. on regular weekdays. For an evening class, allow time to walk back after a group meeting.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Get a second reader for the degree plan",
+        "A writing tutor can review a draft on Zoom, in person or through written feedback. Start with your educational goal and two course descriptions. Can the reader see how those courses fit together? Bring any remaining questions about degree requirements to your assigned academic advisor.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Could an internship fit your current job?",
+        "Possibly. The department’s rules must allow it, and you need to learn something new. If you already maintain equipment, for instance, propose developing a training session and assessing what participants learned. Ask a faculty member about credit and supervision before promising the project to your manager.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Explain the degree in an interview",
+        "Request an appointment with the Career Center in room 150 of the Library and Learning Center. Bring a job posting and a draft résumé with Individualized Studies as the degree title. What would show an employer the technical depth of your coursework? Ask which project could supply that evidence.",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Individualized Studies BA and technical credit limit",
+        "https://www.metrostate.edu/academics/programs/individualized-studies-ba"
+      ],
+      [
+        "Transfer application requirements",
+        "https://www.metrostate.edu/apply/get-started/transfer"
+      ],
+      [
+        "Metro State 2026–27 tuition by subject",
+        "https://www.metrostate.edu/finances/tuition"
+      ],
+      [
+        "Cost of attendance and estimated aid",
+        "https://www.metrostate.edu/finances/aid/getting-started/cost"
+      ],
+      [
+        "Saint Paul campus parking hours",
+        "https://www.metrostate.edu/about/locations/parking-information"
+      ],
+      [
+        "Writing tutorials and feedback options",
+        "https://www.metrostate.edu/academics/success/tutoring"
+      ],
+      [
+        "Academic internships and current employment",
+        "https://www.metrostate.edu/academics/success/internships"
+      ],
+      [
+        "Career Center appointments",
+        "https://www.metrostate.edu/career"
+      ]
+    ]
+  },
+  "174358": {
+    "name": "Minnesota State University Moorhead",
+    "route": "/colleges/minnesota/minnesota-state-university-moorhead/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore film production at Minnesota State University Moorhead. See where to find a crew, try 16mm film, price campus living and build a reel in Fargo–Moorhead.",
+    "question": "Can I shoot on actual film at Minnesota State University Moorhead?",
+    "answer": "Yes. Film Production students work with 16mm film as well as HD video. Ask which course puts a film camera in your hands and whether you’ll get to handle exposure, loading and processing yourself. Those details matter if the format is the reason you’re choosing Moorhead.",
+    "sections": {
+      "path": [
+        "One story, several jobs on set",
+        "The major covers writing, directing, producing, cinematography and editing. Students explore documentary, fiction and experimental work. If all your experience is behind a camera, ask how quickly you might have to write and direct. If you mainly write, find out how much technical work you’ll need to do on a classmate’s shoot.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What if you missed Early Action?",
+        "Moorhead listed December 1 as its fall 2027 Early Action deadline for maximum scholarship consideration. If you’re applying later, ask admissions about remaining awards and housing priority. You can submit the application first and send your transcript separately. Check that the file is complete before counting the days to a decision.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much room is there for production supplies?",
+        "Moorhead’s domestic undergraduate estimate lists $4,972 in tuition per semester for 12 through 18 credits. Its $500 semester allowance covers books, supplies and equipment together. Ask about the cost of film stock, processing and file storage before adding a second production class. Confirm rates for your entry term with financial aid.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Live near potential collaborators",
+        "New freshmen generally live on campus, and housing applications are handled in order of arrival. Ask about the FAMED learning community if you want to meet musicians, animators or audio students who could help finish a film. Check the rules for recording sound in shared spaces before scheduling a scene in a residence hall.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Find a crew without waiting for class",
+        "Cinethusiasts brings filmmakers and movie fans together for screenings and events including the 48 Hour Film Project. Ask how newcomers join a team. A weekend helping track continuity could be a useful first test of whether you enjoy production under a deadline.",
+        [
+          1
+        ]
+      ],
+      "career": [
+        "Which clips can you keep?",
+        "The department recommends an internship but leaves it optional. Students have also worked on projects for community partners including Habitat for Humanity. Before taking on a client project, ask which clips you can show in a reel and how to credit the other students who worked on them. Who handles requests if you need permission again after graduation?",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Compare two versions of a scene",
+        "Request a personalized campus visit and ask if a faculty member can show a student project from rough cut to screening. Who critiques the first edit? How does a student reserve time to rework it, and what happens if the crew needs another shoot before the final screening?",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Moorhead Film Production major and formats",
+        "https://www.mnstate.edu/academics/majors/film-production"
+      ],
+      [
+        "FAMED, Cinethusiasts and professional experience",
+        "https://www.mnstate.edu/academics/majors/film-production/learning-opportunities"
+      ],
+      [
+        "Fall 2027 freshman application steps",
+        "https://www.mnstate.edu/admissions/freshman/apply"
+      ],
+      [
+        "Undergraduate expense estimates and aid",
+        "https://www.mnstate.edu/cost-aid/undergraduate"
+      ],
+      [
+        "First-year housing and room assignments",
+        "https://www.mnstate.edu/housing"
+      ],
+      [
+        "Individual campus visits",
+        "https://www.mnstate.edu/admissions/visit"
+      ]
+    ]
+  },
+  "199485": {
+    "name": "Rockingham Community College",
+    "route": "/colleges/north-carolina/rockingham-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Rockingham’s welding certificate and diploma in Wentworth, including shared courses, weekly travel, work-based learning and summer commitments.",
+    "question": "Can I start with Rockingham Community College’s welding certificate and apply those classes toward the diploma?",
+    "answer": "Yes. Rockingham says certificate courses can count toward the Welding Technology diploma. All four courses appear in both plans, but Symbols and Specifications changes semesters. Ask an advisor to map out what you’ll still need before you commit to a graduation date.",
+    "sections": {
+      "path": [
+        "Which fall schedule fits your work week?",
+        "The certificate starts with eight credits in the fall, split between stick welding and reading symbols and specifications. The diploma starts with 16, including cutting, safety and communication. The certificate might be easier to combine with a job. The tradeoff is finding time for the other fall courses later if you switch.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which application leads to C50420?",
+        "Take the new or returning student route for college credit and use C50420 to identify the certificate or D50420 for the diploma. Rockingham also has a separate workforce training registration process. If you’ve already taken a short class through that office, have an advisor check whether it changes your starting point.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare the bill at eight and 16 credits",
+        "Both programs require student accident insurance. Price that alongside tuition, equipment and fees. For spring 2027, the payment table shows January 6 for students registering in the December 1 to January 6 window. Check the deadline on your own registration and ask Financial Aid in Whitcomb whether the shorter program qualifies for your awards.",
+        [
+          0,
+          1,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Find the building code before driving to Wentworth",
+        "The two Industrial Technologies buildings share a road. IT1 is at 311 Wrenn Memorial Road and IT2 is at 351. Use the location on your actual section schedule, then time the trip to Whitcomb Student Center on County Home Road if you plan to handle aid paperwork between classes.",
+        [
+          5,
+          4
+        ]
+      ],
+      "support": [
+        "When can you meet people outside the shop?",
+        "Student Life at Whitcomb can help you find an interest group or start one. The office also runs a free food pantry. Check campus email for events on days you already have lab, particularly if you’re making the trip just twice a week.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Do you want a work placement in spring?",
+        "The diploma gives students a choice between World of Work and Work-Based Learning I. Ask who identifies a host and whether your current job could qualify. Career Development Services offers a College Central job board where you can compare local fabrication openings with your planned coursework.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Leave room for summer",
+        "Ask an instructor to show you an example of the work assessed in Certification Practices. That course and TIG plate and pipe make up the diploma’s five-credit summer term. Does the class include an outside test, who pays for it, and which dates should you protect from overtime? Ask for a sample class calendar to take home.",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Welding certificate C50420 course sequence",
+        "https://rockinghamcc.smartcatalogiq.com/en/current/catalog-and-student-handbook/programs-of-study/welding/welding-technology-certificate-c50420"
+      ],
+      [
+        "Welding diploma D50420 and work options",
+        "https://rockinghamcc.smartcatalogiq.com/en/current/catalog-and-student-handbook/programs-of-study/welding/welding-technology-diploma-d50420"
+      ],
+      [
+        "Rockingham admissions routes",
+        "https://rockinghamcc.edu/admissions-aid/apply/"
+      ],
+      [
+        "Tuition, fees and spring 2027 payment dates",
+        "https://rockinghamcc.edu/admissions-aid/tuition-and-fees/"
+      ],
+      [
+        "Financial aid office and scholarships",
+        "https://rockinghamcc.edu/admissions-aid/financial-aid/"
+      ],
+      [
+        "Wentworth building codes and addresses",
+        "https://rockinghamcc.edu/contact/campus-map/"
+      ],
+      [
+        "Clubs and student pantry",
+        "https://rockinghamcc.edu/student-services/clubs-organizations/"
+      ],
+      [
+        "Career Development Services and College Central",
+        "https://rockinghamcc.edu/career-development-services/"
+      ]
+    ]
+  },
+  "199625": {
+    "name": "Sampson Community College",
+    "route": "/colleges/north-carolina/sampson-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan an agriculture teaching path from Sampson Community College in Clinton. Compare degrees, check transfer requirements and budget for campus and field days.",
+    "question": "Will Sampson Community College’s Agriculture Education degree qualify me to teach high school agriculture?",
+    "answer": "The associate degree is a starting point. Sampson designed it for students who plan to continue at a four-year institution to pursue teacher licensure. Before choosing first-semester courses in Clinton, have the university you’re considering explain how the credits fit its agricultural teacher preparation program.",
+    "sections": {
+      "path": [
+        "Would you rather teach a class or run a farm?",
+        "Both paths can take you into the field. Agriculture Education pairs topics like soil and animal science with classroom management. Agribusiness Technology focuses on operating a farm or agricultural business and offers shorter credentials that build toward a degree. Think about whether you’d enjoy designing a lesson around a crop problem or working out the cost of solving it.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Get a transfer plan for the right degree",
+        "Complete North Carolina residency determination before submitting your application. Sampson’s July 2026 announcement names North Carolina A&T and the University of Mount Olive for Agriculture Education. Its transfer directory lists Agribusiness Technology separately. Ask both campuses for the Agriculture Education agreement in effect for your entry year and check which classes meet major requirements. Get the course matches in writing.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "cost": [
+        "What does one three-credit class cost?",
+        "Sampson’s 2026–27 table puts a three-credit semester at $275.15 for residents and $851.15 for nonresidents, including the listed fees. If you add a second course, use the row for the combined credits to avoid counting semester fees twice. Ask Financial Aid about scholarships for this degree and set aside money for field travel.",
+        [
+          5,
+          6,
+          0
+        ]
+      ],
+      "daily": [
+        "A hybrid section still needs a travel plan",
+        "The program offers hybrid and in-person study and describes visits to local farms and agricultural facilities. Check parking on the map for 1801 Sunset Avenue in Clinton. Ask which days start on campus and whether students meet at the farm or leave together for a field visit.",
+        [
+          0,
+          7
+        ]
+      ],
+      "support": [
+        "Test a lesson with someone outside agriculture",
+        "Take a one-page explanation of soil quality to a peer tutoring session. Ask which terms a reader new to farming might miss. Sampson also offers online tutoring through Upswing. Between classes, Student Life can point you toward clubs and the campus food pantry.",
+        [
+          8,
+          9
+        ]
+      ],
+      "career": [
+        "Who would you like to teach?",
+        "Sampson identifies community education and agritourism alongside school teaching. Use Career Services to explore internships where you could explain a production process to visitors. Ask what experience a site expects and whether a supervisor can observe a presentation and give feedback on how you handle questions.",
+        [
+          0,
+          8
+        ]
+      ],
+      "visit": [
+        "Bring a field trip back into the classroom",
+        "During a Clinton visit, ask faculty to describe a recent farm visit and show how students used it in class. Did they write a lesson, analyze observations or present to a group? Ask which assignments you could keep as examples for a university interview.",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Agriculture Education degree and field visits",
+        "https://sampsoncc.edu/program-details/agriculture-education/"
+      ],
+      [
+        "Agribusiness Technology credentials",
+        "https://sampsoncc.edu/program-details/agribusiness/"
+      ],
+      [
+        "New student residency and application steps",
+        "https://sampsoncc.edu/admissions-aid/admissions/apply-to-sampson/new-students/"
+      ],
+      [
+        "Sampson’s July 2026 degree announcement",
+        "https://sampsoncc.edu/news/2026/07/scc-creates-two-new-aas-degrees-agriculture-education-health-sciences/"
+      ],
+      [
+        "University agreements by program",
+        "https://sampsoncc.edu/academics/transfer-services/"
+      ],
+      [
+        "2026–27 tuition and fee table",
+        "https://sampsoncc.edu/admissions-aid/financial-aid/tuition-fees/"
+      ],
+      [
+        "Financial aid and net price estimates",
+        "https://sampsoncc.edu/admissions-aid/financial-aid/"
+      ],
+      [
+        "Clinton campus and parking map",
+        "https://sampsoncc.edu/about-us/campus-map/"
+      ],
+      [
+        "Peer tutoring, advising and career services",
+        "https://sampsoncc.edu/students/"
+      ],
+      [
+        "Sampson Student Life resources",
+        "https://sampsoncc.edu/students/student-life/"
+      ]
+    ]
+  },
+  "199740": {
+    "name": "Stanly Community College",
+    "route": "/colleges/north-carolina/stanly-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan when to start HEO 111 at Stanly Community College. Check the age cutoff, compare diploma schedules and map out trips to Albemarle.",
+    "question": "Can I take Heavy Equipment Operations I at Stanly Community College if I’m still 17 on the first day?",
+    "answer": "Possibly. You must turn 18 before HEO 111 reaches its 25% cutoff. Stanly says that’s typically around week four of a 16-week course. You also need to meet the program’s high school graduation and acceptance requirements or complete its specified high school pathway. Confirm the exact cutoff for your section.",
+    "sections": {
+      "path": [
+        "When does the first equipment course start?",
+        "The full-time diploma puts HEO 111 in a 21-credit fall semester. The four-term route moves it to term three, after safety, math and drawing courses. Both plans total 39 credits. The longer option could buy time to meet the age requirement, but the last two terms each include a single 12-credit equipment course.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring your birthday and course history to Eagle’s One Stop",
+        "High school graduates need acceptance into the heavy equipment program. Career and College Promise students should verify they’ve completed the specific Heavy Equipment Operator pathway. For the regular college application, get your North Carolina Residency Certification Number first. Staff in Patterson Room 105 can help you choose the application that fits.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Will the lighter term meet scholarship rules?",
+        "The second term in the part-time plan totals six credits. That’s precisely the minimum per semester in Stanly’s 2027–28 institutional scholarship criteria. Ask how changing a math class could affect eligibility. Scholarships require an annual application. To apply for federal aid, use Stanly’s school code 011194 on the FAFSA.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where should your ride drop you off?",
+        "Eagle’s One Stop is on the Albemarle campus at 141 College Drive. Get the actual meeting place and hours for each equipment session before arranging a carpool. If a class meets away from the main buildings, check whether the schedule leaves time to return for your next course. Check the return trip at dismissal time, too.",
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Make one trip to Patterson count",
+        "When you finish your application questions in Room 105, stop at the Student Life Center in Room 231. Ask how to join a student organization during a semester dominated by one course. Student government offers leadership workshops that might fit better than a regular weekly commitment.",
+        [
+          1,
+          5
+        ]
+      ],
+      "career": [
+        "Compare public road work with private construction",
+        "Stanly points to government agencies and private contractors as possible employers. Find an opening from each through SCC Career Connect or bring postings to a career coach. Ask for a practice interview focused on describing how you read a construction drawing and checked the finished grade against the plan.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "How much time does a 12-credit course take?",
+        "Ask to see the weekly schedule for HEO 111 and HEO 112. How much time does each student get on equipment, and what happens if weather interrupts a session? Bring your shift schedule and check whether you could accommodate a makeup day without losing a full week of work.",
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Stanly course catalog, age rules and term plans",
+        "https://catalog.stanly.edu/current/programs/heavy-equipment.html"
+      ],
+      [
+        "Application steps and Eagle’s One Stop",
+        "https://www.stanly.edu/online-learning/how-to-apply/how-to-apply.html"
+      ],
+      [
+        "Institutional scholarships for 2027–28",
+        "https://www.stanly.edu/financial-aid/scholarships.html"
+      ],
+      [
+        "FAFSA and school code",
+        "https://www.stanly.edu/financial-aid/fafsa-apply-now.html"
+      ],
+      [
+        "Stanly campus locations",
+        "https://www.stanly.edu/about/campus-location/index.html"
+      ],
+      [
+        "Student Life Center and organizations",
+        "https://www.stanly.edu/student-life/index.html"
+      ],
+      [
+        "Heavy equipment skills and employment options",
+        "https://www.stanly.edu/pathways/heavy_equipment_operations.html"
+      ],
+      [
+        "SCC Career Connect and interview help",
+        "https://www.stanly.edu/career-services/index.html"
+      ]
+    ]
+  },
+  "190628": {
+    "name": "CUNY LaGuardia Community College",
+    "route": "/colleges/new-york/cuny-laguardia-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for LaGuardia’s veterinary technology internship. Compare college credits with hours in practice, transfer review, aid and two different commutes.",
+    "question": "How much time does LaGuardia’s two-credit veterinary clinical internship take?",
+    "answer": "SCV 234 involves 250 hours in a small animal practice plus a seminar during the same period. The two credits tell you little about how much paid work you can keep. Ask for a sample placement calendar before promising an employer that you’ll be free on weekdays.",
+    "sections": {
+      "path": [
+        "Do you want to work in a clinic or a research setting?",
+        "At LaGuardia in Long Island City, the Veterinary Technology AAS introduces a wider range of work than a front desk at a neighborhood vet might suggest. SCV 101 looks at professional ethics and careers. In SCV 201, students help operate the college’s animal facility and consider the ethics of research involving animals.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Returning after studying something unrelated?",
+        "Use the transfer application if you attended another institution after high school. Include every school, even one abroad where you studied a different subject. LaGuardia says it cannot change freshman or transfer status after registration. Have an advisor check which science credits apply and what else you must do to enter the clinical sequence.",
+        [
+          3,
+          4
+        ]
+      ],
+      "cost": [
+        "How will a placement affect financial aid?",
+        "LaGuardia’s tuition schedule reviewed in December 2026 counts 12 to 18 units as full time for degree students at the resident rate. Review the entire internship term with Financial Aid, including any classes in a shorter session. Ask how your combined units affect TAP eligibility and when the balance comes due if you use a payment plan.",
+        [
+          5,
+          6
+        ]
+      ],
+      "daily": [
+        "Practice two different trips",
+        "For campus, try the 7 to 33rd Street and walk to the correct building along Thomson Avenue between Van Dam Street and Skillman Avenue. For SCV 234, map the trip to the assigned practice once you have its address. Check the return trip to a seminar as well as the morning commute.",
+        [
+          7,
+          8
+        ]
+      ],
+      "support": [
+        "Where can you get help after a shift?",
+        "The Student Government Association’s study hall in M165 offers day and evening tutoring. Ask which science subjects have appointments that week. If reduced work hours put groceries or transportation in doubt, LaGuardia CARES can connect you with community resources and referrals before a missed shift becomes a missed class.",
+        [
+          9,
+          10
+        ]
+      ],
+      "career": [
+        "Make a case for what you learned",
+        "The seminar running alongside the internship gives you a chance to analyze your work. Ask a supervisor for an example of feedback a student might receive early in the placement. How could you demonstrate improvement by the end without sharing any identifying information about a client or an animal?",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "How does a student’s responsibility change?",
+        "Bring the SCV 201 and SCV 234 descriptions to a department meeting. Ask which responsibilities at the college facility prepare students for a first day in practice. Who observes the work in each setting and how can someone get extra practice before moving to an outside site?",
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Veterinary Technology AAS",
+        "https://laguardia.catalog.cuny.edu/programs/VTCH-AAS"
+      ],
+      [
+        "Introduction to Veterinary Technology",
+        "https://laguardia.catalog.cuny.edu/courses/0770981"
+      ],
+      [
+        "Research Animal Technology",
+        "https://laguardia.catalog.cuny.edu/courses/0771011"
+      ],
+      [
+        "LaGuardia application instructions",
+        "https://laguardia.catalog.cuny.edu/admission-tuition-and-financial-aid/how-to-apply"
+      ],
+      [
+        "Transfer status and credits",
+        "https://laguardia.catalog.cuny.edu/admission-tuition-and-financial-aid/transferring-into-laguardia"
+      ],
+      [
+        "Tuition schedule and payment plans",
+        "https://laguardia.catalog.cuny.edu/admission-tuition-and-financial-aid/tuition-and-fees"
+      ],
+      [
+        "New York aid programs",
+        "https://laguardia.catalog.cuny.edu/admission-tuition-and-financial-aid/state-financial-aid-programs"
+      ],
+      [
+        "Long Island City campus directions",
+        "https://laguardia.catalog.cuny.edu/appendices-and-index/directions"
+      ],
+      [
+        "SCV 234 clinical hours and seminar",
+        "https://laguardia.catalog.cuny.edu/courses/1148461"
+      ],
+      [
+        "Campus Life tutoring",
+        "https://laguardia.catalog.cuny.edu/student-programs-and-services/student-services/office-of-campus-life"
+      ],
+      [
+        "LaGuardia CARES and student services",
+        "https://laguardia.catalog.cuny.edu/student-programs-and-services/student-services/overview"
+      ]
+    ]
+  },
+  "191612": {
+    "name": "Herkimer County Community College",
+    "route": "/colleges/new-york/herkimer-county-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Study video production at Herkimer. Compare the microcredential and Communication and Media AS, student broadcasting, housing and SUNY transfer options.",
+    "question": "Can I learn video production at Herkimer without starting a two-year degree?",
+    "answer": "Yes. Herkimer offers a Media Production microcredential covering the work from scripting through editing. The Communication and Media AS adds options in journalism, graphics and audio and follows three SUNY transfer paths. If you might continue, have an advisor show where each microcredential course would fit in the associate degree.",
+    "sections": {
+      "path": [
+        "Choose a project you would like to finish",
+        "If you want to take a short documentary from a script to a final cut, look closely at the microcredential’s field production, lighting and directing work. If you would also like to report the story in print or on air, compare the associate program. Its transfer paths include Media Production and both media and non-media communication.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How much of a degree can you bring with you?",
+        "Herkimer’s application is free. Send official college transcripts for evaluation if you have prior work. The college considers grades of C or higher for transfer and requires 30 credit hours at Herkimer for a degree. If you have already taken editing, bring the syllabus and ask which course it might replace.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "One document can change a semester’s tuition",
+        "In 2026–27, Herkimer lists $2,708 in full-time semester tuition for New York residents of at least a year with a valid Certificate of Residence and $4,250 without one. Fees are separate. Before choosing the shorter credential, ask which aid applies to that program and credit load. Follow up on any requests after filing FAFSA and TAP applications.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where could you work quietly on audio?",
+        "Reservoir Run offers four single bedrooms per apartment but primarily houses second-year students. Campus Meadows includes shared bedrooms. Ask which layouts are actually available to you before pricing a room. If you expect a roommate, find out where on campus you could record narration without taking over your shared space.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Read the script out loud",
+        "The Academic Support Center’s Writing Lab in LB 108 offers free help across majors from early organization to sentence clarity. Bring a draft introduction and see whether a listener can identify the speaker and the setting on the first pass. A reader can go back a sentence far more easily than a radio audience can.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Can one interview become two portfolio pieces?",
+        "Herkimer students can produce live or recorded shows for WVHC radio. The General is the student newspaper covering campus news. Ask the editors and station staff how to pitch the same story for different audiences, clear recording permissions and credit the people who helped edit each version.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "See the editing lab and the apartment",
+        "Select Saturday tours include housing. If you want to see the Avid Media Composer lab and Adobe graphics and photo lab too, check access with Admissions ahead of time. Ask whether a student working on a group project can reserve an editing station after the last class of the day.",
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Media Production microcredential",
+        "https://www.herkimer.edu/academics/programs-and-majors/program/73/media-production-microcredential"
+      ],
+      [
+        "Communication and Media AS, labs and student media",
+        "https://www.herkimer.edu/academics/programs-and-majors/program/61/communication-and-media-a-s"
+      ],
+      [
+        "Application and transfer checklist",
+        "https://www.herkimer.edu/admissions/apply/application-checklist/"
+      ],
+      [
+        "2026–27 full-time charges",
+        "https://www.herkimer.edu/admissions/student-accounts/college-costs/full-time-tuition-and-fees/"
+      ],
+      [
+        "Applying for aid at Herkimer",
+        "https://www.herkimer.edu/admissions/financial-aid/how-to-apply/"
+      ],
+      [
+        "Apartment layouts and eligibility",
+        "https://www.herkimer.edu/campus-life/residence-life-and-housing/housing-options/"
+      ],
+      [
+        "Writing Lab services",
+        "https://www.herkimer.edu/academics/academic-support-center/tutoring/writing-lab/"
+      ],
+      [
+        "Campus visits and Saturday tours",
+        "https://www.herkimer.edu/admissions/campus-visits/"
+      ]
+    ]
+  },
+  "224226": {
+    "name": "Dallas Baptist University",
+    "route": "/colleges/texas/dallas-baptist-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a transfer into Dallas Baptist University’s Sport Management BBA. Compare credit evaluation, tuition, residence halls and paid or unpaid internships in DFW.",
+    "question": "How do I find paid sports internships while studying at Dallas Baptist University?",
+    "answer": "Complete your Handshake profile to see DBU’s current internship listings. Check the compensation on each posting because DBU lists both paid and unpaid roles. For leads in Dallas–Fort Worth, ask the Carter School of Business which upcoming events connect Sport Management students with local employers.",
+    "sections": {
+      "path": [
+        "Would you rather run the event or sell the tickets?",
+        "DBU announced a fall 2026 relaunch of its Sport Management programs. The undergraduate BBA requires at least 120 credits and brings a Christian perspective to business decisions. Try one game-day problem two ways. How would you staff a second entrance to cut lines? How would you measure whether a ticket promotion brought in new fans?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which courses will count toward the BBA?",
+        "DBU wants transcripts from every college you attended, including those where you earned no credit. Submit them early enough for evaluation before advising. Bring the results to the business school and ask which classes satisfy major requirements. A semester’s worth of electives may still leave a full sequence of business courses to finish.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Price the last semester separately",
+        "In fall 2026 and spring 2027, undergraduate tuition for 12 to 18 credits costs $20,595 per semester. Below 12 credits, the rate is $1,373 per credit. If you’ll finish with a light course load, ask Financial Aid how part-time enrollment would affect your transfer scholarship and compare the two totals after aid.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the trip home after the crowd clears",
+        "For a game-day job in DFW, check the trip back to the residence hall after cleanup as well as the drive out. DBU requires a minimum 14-meal plan for fall and spring hall residents. Compare the dining schedule with the evenings you expect to spend at the venue.",
+        [
+          1,
+          5
+        ]
+      ],
+      "support": [
+        "Who helps a transfer get settled?",
+        "DBU’s residence halls include transfer students and returning upperclassmen. Each wing has a resident assistant. Ask how students who arrive midyear get involved and whether there’s a good place to work on a team presentation when your group can only meet after a late shift.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Read a posting like an event manager",
+        "Once you have Handshake access, compare a sponsorship internship with an operations role. Look for responsibility you can document, such as tracking sponsor commitments or preparing a volunteer schedule. Ask how often the supervisor will review your work and whether the hours include weekend events. If an internship is unpaid, work out what a month of travel would cost before accepting.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "Take a sample job description to Carter",
+        "Show an adviser a local sports posting you’d apply for. Which class would give you a project to show the hiring manager? How soon can a transfer join an employer event, and what did students do at the last one besides exchange contact details?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Sport Management BBA",
+        "https://www.dbu.edu/undergraduate-programs/bba-sport-management/"
+      ],
+      [
+        "DBU’s May 2026 program announcement",
+        "https://www.dbu.edu/news/2026/05/sport-management-program.html"
+      ],
+      [
+        "Transfer transcript checklist",
+        "https://www.dbu.edu/undergraduate/admissions/index.html"
+      ],
+      [
+        "Undergraduate block and part-time tuition",
+        "https://www.dbu.edu/cashier/cost-of-attendance/tuition.html"
+      ],
+      [
+        "Incoming transfer scholarships",
+        "https://www.dbu.edu/financial-aid/aid-types/scholarships/undergraduate/transfer.html"
+      ],
+      [
+        "Residence hall meal plans",
+        "https://www.dbu.edu/cashier/cost-of-attendance/first-year-housing-and-meal-plans.html"
+      ],
+      [
+        "Residence hall staff and community",
+        "https://www.dbu.edu/housing/residence-life/"
+      ],
+      [
+        "DBU internship search",
+        "https://www.dbu.edu/career-services/internships.html"
+      ]
+    ]
+  },
+  "224545": {
+    "name": "Texas A&M University-Texarkana",
+    "route": "/colleges/texas/texas-a-and-m-university-texarkana/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Academic Fresh Start affects Arkansas residents at Texas A&M University-Texarkana. Weigh older credits, BBA choices, commuting and local internships.",
+    "question": "Can Arkansas residents use Academic Fresh Start at Texas A&M University-Texarkana?",
+    "answer": "Yes. A&M-Texarkana’s 2026–27 catalog expressly includes Arkansas residents. The tradeoff matters if you have passing grades alongside weaker ones. All college coursework at least ten years old at the start of your entry semester drops out of the GPA calculation and can no longer count toward your degree here.",
+    "sections": {
+      "path": [
+        "Rebuild a business degree one requirement at a time",
+        "Put two BBA concentrations beside your old transcript. Business and Data Analytics includes Java programming. General Business covers areas such as budgeting, inventory management and forecasting. If you want to predict which shelves a store needs to restock, ask which classes teach you to write the software and which focus on purchasing decisions.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What disappears and what stays?",
+        "Older classes remain visible on your transcript under Academic Fresh Start. You can’t keep just the successful ones for degree credit. Submit the petition, admission application, proof of meeting Texas Success Initiative requirements and official transcripts from every college you attended. The catalog also rules out academic and graduation honors for students taking this option.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Calculate the price of repeating a class",
+        "The catalog identifies Arkansas residents as paying resident tuition rates here. Ask the university to confirm your classification and estimate charges both with and without any extra terms you’d need under Fresh Start. Include A&M-Texarkana on your FAFSA and ask Financial Aid how prior enrollment affects the assistance still available to you.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Would living across the state line change housing?",
+        "Residence Life uses a 60-mile radius for its local exemption from the one-year housing rule for new first-time college students. Ask how your prior attendance affects your status and document any exemption with Residence Life. Bringle Lake Village residents generally need a meal plan. Commuters can leave that purchase out of their budget.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find a study partner after work",
+        "The Eagle Learning Center accepts walk-ins and offers scheduled online or in-person tutoring. Look at the subject list alongside your work shifts. If the peer tutor you need finishes before you get off work, try the center’s round-the-clock Tutor.com option and ask whether it covers your course.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Could an internship fit around a current job?",
+        "The S.T.E.P. program connects the business internship course with local employers. Compensation varies by employer. Before cutting hours at work, ask to see a sample weekly schedule and find out whether you could tackle an inventory or forecasting project with a supervisor who can review the results.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Bring a transcript marked with dates",
+        "Have an adviser draw the ten-year cutoff for your proposed start term. Which requirements would reopen if you waited until spring? Could a course still document a Texas Success Initiative exemption even after its degree credit goes away? Get both answers before filing the petition.",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "BBA concentrations",
+        "https://www.tamut.edu/academic-programs/business-administration/"
+      ],
+      [
+        "2026–27 catalog and Academic Fresh Start",
+        "https://catalog.tamut.edu/admissions/undergraduate-admissions/"
+      ],
+      [
+        "Applying for financial aid",
+        "https://tamut.edu/enrollment-services/financial-aid/apply.html"
+      ],
+      [
+        "Bringle Lake Village housing and meals",
+        "https://www.tamut.edu/housing/requirements.html"
+      ],
+      [
+        "Eagle Learning Center",
+        "https://www.tamut.edu/learning-center/index.html"
+      ],
+      [
+        "Business internship course and S.T.E.P.",
+        "https://www.tamut.edu/academics/colleges-schools/business/step-program/index.html"
+      ]
+    ]
+  },
+  "225414": {
+    "name": "University of Houston-Clear Lake",
+    "route": "/colleges/texas/university-of-houston-clear-lake/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find fieldwork at UHCL’s Environmental Institute of Houston and compare environmental science transfer routes, scholarship rules and Clear Lake commuting.",
+    "question": "Can I volunteer at UHCL’s Environmental Institute of Houston if I only have a morning free?",
+    "answer": "Yes. The institute lists WaterSmart habitat work on Tuesdays from 9 to 11 a.m. and provides tools and gloves. You might help plant native species or maintain paths. For a research project, plan on setting aside a full day and confirm the date with the institute.",
+    "sections": {
+      "path": [
+        "What would you measure at a wetland?",
+        "Your answer can help you choose a specialization in the Environmental Science BS. Biology looks at living populations and conservation. Chemistry covers sampling and pollution. Geology includes groundwater and remote sensing. Before registering for another community college lab, open the transfer guide for the particular field you want to pursue.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Count the hours UHCL will use",
+        "From fall 2026, transfer applicants with at least 15 qualifying semester hours need a 2.00 cumulative GPA. Those with fewer must meet freshman criteria. UHCL excludes technical courses from the hours count and uses the last grade for a repeated course. Have a transfer counselor review your record if you’re close to the threshold.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much room is there to cut back on classes?",
+        "The $1,000-per-semester Automatic Transfer Scholarship uses the admissions application. New degree-seeking undergraduate transfers need a transfer GPA of at least 2.75 and enrollment in at least 12 credits. Freshmen arriving with high school early-college credits are excluded. Check renewal requirements before dropping a lab that would put you below 12 completed credits.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Leave time to find a space",
+        "UHCL lets you opt into parking alerts for closures and construction. A permit gives you access to designated lots without guaranteeing a space. Check the dates before buying because permit payments are nonrefundable. Try the walk to your meeting place before committing to a morning volunteer shift between classes.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Find the biology tutors in Bayou",
+        "The fall 2026 Student Success Center schedule puts biology tutoring in Bayou Building room B2127. Look up the specific Biology I or II session for science majors and check the chemistry schedule separately. If you travel in for one long lab day, see whether you can meet a tutor just before it.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "When can field hours count toward a degree?",
+        "The institute lists undergraduate research volunteers and environmental education interns. Science and Engineering students may earn credit, but fieldwork alone doesn’t establish that it will count. Contact the institute about independent study or internship requirements and ask your department who needs to approve the work and assess your field notes.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "Compare two ways into the field",
+        "Ask the WaterSmart coordinator what changed in the habitat after a recent planting. Then ask a researcher what measurements a new volunteer could collect to track that change over time. Where would you meet on a field day, and when could you expect to return to campus?",
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Environmental Science BS transfer guides",
+        "https://www.uhcl.edu/academics/degrees/environmental-science-bs"
+      ],
+      [
+        "Specialization coursework",
+        "https://www.uhcl.edu/science-engineering/departments/biological-and-environmental-sciences/environmental-science/academic-degrees"
+      ],
+      [
+        "Transfer criteria from fall 2026",
+        "https://www.uhcl.edu/admissions/apply/transfer/how-to-apply"
+      ],
+      [
+        "Automatic Transfer Scholarship and renewal",
+        "https://www.uhcl.edu/costs-aid/scholarships/new-student-scholarships/automatic-transfer"
+      ],
+      [
+        "Student permits and parking alerts",
+        "https://www.uhcl.edu/maps/parking/parking-on-campus/employees-and-students"
+      ],
+      [
+        "Institute research and WaterSmart volunteer hours",
+        "https://www.uhcl.edu/environmental-institute/outreach/get-involved"
+      ],
+      [
+        "Student Success Center tutoring schedule",
+        "https://www.uhcl.edu/student-success-center/tutoring"
+      ],
+      [
+        "Institute student and intern roles",
+        "https://www.uhcl.edu/environmental-institute/people/students/"
+      ]
+    ]
+  },
+  "230603": {
+    "name": "Southern Utah University",
+    "route": "/colleges/utah/southern-utah-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Southern Utah University’s outdoor recreation tracks in Cedar City, from teaching visitors to managing trails. Check tuition, gear and field commitments.",
+    "question": "Can I study how to protect busy trails at Southern Utah University?",
+    "answer": "Yes. The Natural Resource Recreation emphasis in SUU’s Outdoor Recreation in Parks and Tourism bachelor’s degree focuses on balancing access with conservation. If the part that interests you most is teaching hikers how to reduce their impact, compare Outdoor Education before choosing.",
+    "sections": {
+      "path": [
+        "Picture a crowded trailhead on a Saturday",
+        "Would you rather study how heavy foot traffic affects the area, lead a group learning about the ecosystem or work with tourism operators to spread visits across the season? These are useful questions for comparing Natural Resource Recreation, Outdoor Education and Tourism. All three sit in a degree that covers administration and risk management.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How early can a high school student apply?",
+        "SUU lets students apply midway through junior year for enrollment after graduation once midyear grades appear on the transcript. Upload the transcript or send it electronically or by mail. A complete application by the applicable deadline puts you in consideration for first-year academic scholarships. Check the separate timing for the resident President’s Scholarship.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare the price of credits with the time they take",
+        "In 2026–27, Utah residents on the main campus pay $3,633.50 in tuition and fees per semester for 10 through 18 credits. Before adding a field course in that range, check for equipment charges, trips that overlap with work shifts and the credit load your scholarship requires.",
+        [
+          3,
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Would you walk from an apartment in winter?",
+        "First-year students can live off campus. SUU suggests considering a car if the trip exceeds a mile, especially in winter. Walk from a prospective apartment to the Student Center, then see how you would collect and return rented camping equipment at 356 South Main Street in Cedar City.",
+        [
+          5,
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Try an outing before buying equipment",
+        "SUU Outdoors offers free weekly LEAP activities for students without advance registration. A climbing clinic could be a way to meet potential partners. Longer adventures have a different routine. Take your student ID to Basecamp in the Student Center and check the sign-up date and price for the trip you want.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "How would you document a field skill?",
+        "SUU offers classes leading to certifications in areas including interpretation and minimum impact practices. Ask which would fit your intended internship. For visitor education, try developing a short trailhead talk and ask a supervisor to observe whether people understand what to do when they reach a damaged section of trail.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see a field week on the calendar",
+        "Bring the program map for your preferred emphasis. Which courses take students away from Cedar City, where do groups meet and what happens when weather changes a trip? Take a sample packing list to the rental counter and compare the cost of a single outing with several weekends of use.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "SUU recreation emphases and certifications",
+        "https://www.suu.edu/degrees/bachelor/outdoor-recreation-parks-tourism.html"
+      ],
+      [
+        "First-year application timing",
+        "https://www.suu.edu/admissions/first-year/"
+      ],
+      [
+        "Academic scholarship consideration",
+        "https://www.suu.edu/finaid/scholarships.html"
+      ],
+      [
+        "Main campus tuition and fees for 2026–27",
+        "https://www.suu.edu/cashier/tuition-undergrad.html"
+      ],
+      [
+        "SUU Outdoors rental location and rates",
+        "https://www.suu.edu/outdoors/basecamp-rental.html"
+      ],
+      [
+        "Housing and transportation questions",
+        "https://www.suu.edu/parents/faq.html"
+      ],
+      [
+        "SUU Outdoors trips and LEAP",
+        "https://www.suu.edu/outdoors/trips.html"
+      ]
+    ]
+  },
+  "230737": {
+    "name": "Utah Valley University",
+    "route": "/colleges/utah/utah-valley-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Utah Valley University aviation degree around Provo flight selection, separate training fees, Orem classes and careers in airport operations.",
+    "question": "Does getting into Utah Valley University guarantee a place in flight training at Provo Airport?",
+    "answer": "No. UVU selects students separately for Private Pilot Ground. You need to be enrolled at UVU and have at least one full-time semester of college behind you. High school concurrent enrollment alone doesn’t meet that attendance requirement. Plan your first term with an aviation advisor before committing to a flight schedule.",
+    "sections": {
+      "path": [
+        "Do you want to fly or run an aviation operation?",
+        "The Professional Pilot bachelor’s degree requires flight training. If a flight delay makes you wonder how an airport coordinates staff and resources, investigate the 120-credit Aviation Management BS. It combines industry study with general management. Compare the two course plans with an advisor before buying flight training elsewhere.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Plan for two consecutive terms",
+        "For the Provo training program, review the English and math prerequisites, minimum 3.0 GPA and FAA medical certificate requirements before applying. UVU requires students selected for AVSC 1100 to take AVSC 1110 the following semester. If you already hold a private pilot certificate, ask about limited entry into instrument training.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Which expenses appear outside tuition?",
+        "Use the fall 2026 through summer 2027 flight fee schedule for students flying at UVU. Each level adds a course fee to regular tuition. UVU includes Provo training costs in the financial aid budget, but the aid offered can fall short. Ask how much you will owe before each flight course starts.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Test the trip from Orem at class time",
+        "A short break between classes can disappear on the way to the airport. Check each section’s building before registering. Time the trip from the door of an Orem classroom to your meeting point at the Provo hangars, including parking and the time your instructor expects you to arrive before a briefing.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Look upstairs in Hangar B",
+        "UVU’s Alpha Eta Rho chapter has a club wall near the stairs and organizes guest talks and service projects. Ask when the next speaker will visit and how new students can participate. The school also lists a Women in Aviation International chapter. Ask members how they found study partners across the two locations.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Look beyond the job title on an internship",
+        "UVU’s internship directory describes Delta flight operations work such as organizing training classes and an airport management option in Denver. Treat these as leads and confirm openings directly. Ask a career advisor which duties would give you practice making scheduling decisions and which would involve observing an experienced team.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What happens to a missed flight block?",
+        "On a visit to the Provo facility, ask to see where students prepare for a lesson and use simulators. If weather interrupts a week of training, who arranges the next available slot? Ask which skills you can practice in a simulator and how that time affects the bill.",
+        [
+          4,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "UVU flight selection and sequencing",
+        "https://www.uvu.edu/aviation/become-student/flight-training.html"
+      ],
+      [
+        "Aviation Management BS",
+        "https://www.uvu.edu/aviation/aviation-management/index.html"
+      ],
+      [
+        "Local and online flight fees",
+        "https://www.uvu.edu/aviation/become-student/tuition.html"
+      ],
+      [
+        "Financial aid for Provo training",
+        "https://www.uvu.edu/aviation/about/faq.html"
+      ],
+      [
+        "Provo Airport Campus and simulators",
+        "https://www.uvu.edu/aviation/about/fleet.html"
+      ],
+      [
+        "Aviation clubs and chapter activities",
+        "https://www.uvu.edu/aviation/student-resources/clubs.html"
+      ],
+      [
+        "UVU aviation internship directory",
+        "https://www.uvu.edu/scet/internships/aviation/index.html"
+      ]
+    ]
+  },
+  "230746": {
+    "name": "Salt Lake Community College",
+    "route": "/colleges/utah/salt-lake-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a psychology transfer from Salt Lake Community College to the University of Utah. Check the program year, tuition budget and next steps with both advisors.",
+    "question": "Which SLCC psychology transfer plan should I use if I started in fall 2026?",
+    "answer": "Ask both schools to check your courses against the requirements for your year. When reviewed in December 2026, SLCC’s University of Utah table listed two psychology routes under 2025–26 and neither under 2026–27. Use the earlier examples to prepare questions before you register for another term.",
+    "sections": {
+      "path": [
+        "Why are there two psychology rows?",
+        "The 2025–26 table sends both Psychology and the Psychology Track within Social & Behavioral Sciences to the same University of Utah major. Check the program name on your own record. SLCC offers a Psychology Associate of Science that combines general education with preparation for the major. Ask which remaining courses satisfy both schools’ requirements.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Send your transcript to the right destination",
+        "SLCC recommends meeting with a prospective advisor at the receiving school while you are still at the community college. Check application and program deadlines separately. Have SLCC send your official transcript directly to the university. The University of Utah psychology department also provides a declaration form for its general BA and BS.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "How much of the aid budget will SLCC bill you?",
+        "The full-time Utah resident estimate for fall 2026 and spring 2027 includes $4,648 in tuition and fees. Housing, books and transportation are separate estimates for aid purposes. If dependent care costs exceed the budget, ask a financial aid advisor about an adjustment and what records you should bring.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Try the commute to both schools",
+        "An active student OneCard covers regular UTA buses, TRAX, the S-Line and FrontRunner. Express buses are excluded. Check the campus for each SLCC section before choosing a route. While you still have a valid pass, try your potential University of Utah commute during the hours you expect to travel after transfer.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Bring one study to two different desks",
+        "Ask Library Services for help finding the original research behind a psychology headline. Then bring your draft to the Student Writing & Reading Center for free feedback online or in person. Can another reader tell who took part in the study and how the researchers measured the outcome?",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Try working with a community partner",
+        "SLCC gives after-school literacy work in an English or communications course as one example of community-engaged learning. Ask whether an eligible section fits your degree. If you find yourself more curious about how to evaluate the program, ask Utah’s psychology advisors about research assistantships and the preparation they require.",
+        [
+          7,
+          3
+        ]
+      ],
+      "visit": [
+        "Put a proposed schedule in front of both advisors",
+        "Bring a copy of your degree progress and flag a class you are considering for spring. Would it satisfy a prerequisite at Utah or transfer as an elective? Ask the receiving advisor to identify the first course it would let you take and when that course usually meets.",
+        [
+          0,
+          2,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "SLCC transfer plans by year for the University of Utah",
+        "https://www.slcc.edu/transfercenter/4-5-year-plans/uu.aspx"
+      ],
+      [
+        "SLCC Psychology AS",
+        "https://www.slcc.edu/psychology/degrees.aspx"
+      ],
+      [
+        "SLCC transfer application and transcript steps",
+        "https://www.slcc.edu/transfercenter/students/index.aspx"
+      ],
+      [
+        "University of Utah psychology advising",
+        "https://psych.utah.edu/undergraduate/advising.php"
+      ],
+      [
+        "SLCC full-time financial aid budgets",
+        "https://www.slcc.edu/financialaid/educational-expenses.aspx"
+      ],
+      [
+        "OneCard transit coverage",
+        "https://www.slcc.edu/onecard/utaedpass.aspx"
+      ],
+      [
+        "SLCC writing and research help",
+        "https://www.slcc.edu/tutoring/"
+      ],
+      [
+        "SLCC community-engaged coursework",
+        "https://www.slcc.edu/community-engaged-learning/student/index.aspx"
+      ]
+    ]
   }
 }
