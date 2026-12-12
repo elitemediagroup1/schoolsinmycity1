@@ -3,6 +3,7 @@ import argparse
 from collections import Counter, defaultdict
 from k12_directory import attach_school_notes, render_schools
 from cities_support import support_copy
+from render_college_guides import load_profiles
 from colleges import remove_medaille_recruitment_card, remove_recruitment_card
 from school_context import build_school_context
 from school_status import attach_status_reviews, status_label, verify_status_updates
@@ -513,7 +514,46 @@ def write_school_finder_data(output, places, grouped, unmatched):
     (directory / (code+'.json')).write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 
 
-def extend_college_search(html, colleges):
+def college_state_boxes(html, colleges, profiles):
+    """Build the summary cards from the records behind each state directory."""
+    start = html.index('<div class="college-state-summary-grid">')
+    end = html.index('<div class="college-discovery-strip">', start)
+    descriptions = dict(re.findall(r'<h3>([^<]+)</h3><p>([^<]+)</p>', html[start:end]))
+    groups = defaultdict(list)
+    for row in colleges:
+        groups[row['state']].append(row)
+    options, cards = [], []
+    for state, rows in sorted(groups.items()):
+        slug, code = rows[0]['stateSlug'], rows[0]['stateCode']
+        cities = Counter(r['city'] for r in rows if r['city'] and not r.get('status_review'))
+        top = sorted(cities, key=lambda city: (-cities[city], city))[:3]
+        names = [escape(city) for city in top]
+        places = (', '.join(names[:-1]) + ', or ' + names[-1]) if len(names) > 2 else ' or '.join(names)
+        summary = descriptions.get(state) or (
+            f'Explore colleges by city in {escape(state)}. Start with {places}.' if places
+            else f'Review campus locations and status updates in {escape(state)}.')
+        guides = sum(r['unitid'] in profiles for r in rows)
+        label = 'full guide' if guides == 1 else 'full guides'
+        detail = f' · {guides:,} {label}' if guides else ''
+        options.append(f'<option value="{escape(slug)}">{escape(state)}</option>')
+        cards.append(
+            f'<a class="college-state-summary-card" href="colleges/{escape(slug)}/">'
+            f'<strong>{len(rows):,}</strong><span>college listings{detail}</span>'
+            f'<h3>{escape(state)}</h3><p>{summary}</p><em>Browse {escape(code)} colleges →</em></a>')
+    boxes = ('<div id="collegeStateBrowser"><label for="collegeStateJump">Go to a state</label> '
+             '<select id="collegeStateJump"><option value="">Choose a state</option>'
+             + ''.join(options) + '</select> <a href="#allCollegeGrid">Skip to college listings ↓</a>'
+             '<div class="college-state-summary-grid">' + ''.join(cards) + '</div></div>')
+    markup = html[:start] + boxes + html[end:]
+    assets = ('<link rel="stylesheet" href="/assets/college-states.css">'
+              '<script defer src="/assets/college-states.js"></script>')
+    return markup.replace('</head>', assets + '</head>', 1)
+
+
+def extend_college_search(html, colleges, profiles):
+    html = college_state_boxes(html, colleges, profiles)
+    html = html.replace('Start by state, then use search and tags to narrow the list. Each card now carries personality: campus lens, fit score, tags, and an Ask Rori action.',
+                        'Choose a state to browse by city, or use the search above to find a college. Listings include campus status updates. Full guides cover academics, costs and student life.')
     html = remove_medaille_recruitment_card(html)
     for row in colleges:
         if row.get('status_review'):
@@ -670,7 +710,7 @@ def render(args):
         source = args.root / filename
         html = source.read_text()
         if filename == 'college.html':
-            html = extend_college_search(html, colleges)
+            html = extend_college_search(html, colleges, load_profiles(args.root, colleges))
         if filename == 'k12.html':
             options = [(state_name(places[0]['state_slug']), code) for code,places in states.items()]
             html, count = re.subn(r'<aside class="k12-search-card" data-school-directory=""[^>]*>.*?</aside>',

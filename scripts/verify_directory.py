@@ -5,6 +5,7 @@ from collections import Counter
 from html.parser import HTMLParser
 import json
 import os
+import re
 from pathlib import Path, PurePosixPath
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
@@ -158,7 +159,20 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def verify_college_boxes(site, colleges):
+    totals = Counter(row["stateSlug"] for row in colleges)
+    markup = (site / "college.html").read_text(encoding="utf-8")
+    cards = re.findall(r'<a class="college-state-summary-card" href="colleges/([^/]+)/">\s*<strong>([0-9,]+)</strong>', markup)
+    actual = {slug: int(count.replace(",", "")) for slug, count in cards}
+    if len(cards) != 50 or actual != totals:
+        raise ValueError("College state cards must match all 50 state inventory totals")
+    for slug in totals:
+        if not (site / "colleges" / slug / "index.html").is_file():
+            raise ValueError(f"Missing college state card destination for {slug}")
+
+
 def verify(site, cities, schools, colleges):
+    verify_college_boxes(site, colleges)
     sitemap = sitemap_pages(site)
     states = {city["state_slug"] for city in cities}
     if len(states) != 50:
