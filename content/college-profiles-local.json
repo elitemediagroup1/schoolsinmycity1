@@ -44978,5 +44978,863 @@
         "https://www.smccme.edu/academics/resources/career-development-and-partnerships/"
       ]
     ]
+  },
+  "127617": {
+    "name": "Morgan Community College",
+    "route": "/colleges/colorado/morgan-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Radiologic Technology AAS and selection criteria",
+        "https://catalog.morgancc.edu/radiologic-technology-program/associate-of-applied-science/radiologic-technology"
+      ],
+      [
+        "College admission policy",
+        "https://catalog.morgancc.edu/admissions-policy"
+      ],
+      [
+        "Colorado College Opportunity Fund",
+        "https://catalog.morgancc.edu/college-opportunity-fund-cof"
+      ],
+      [
+        "Applying for aid",
+        "https://catalog.morgancc.edu/how-to-apply-for-financial-aid"
+      ],
+      [
+        "Second clinical internship",
+        "https://catalog.morgancc.edu/rte-radiologic-technology/rte-1082"
+      ],
+      [
+        "Final clinical internship",
+        "https://catalog.morgancc.edu/rte-radiologic-technology/rte-2082"
+      ],
+      [
+        "Advising appointments",
+        "https://catalog.morgancc.edu/advising"
+      ],
+      [
+        "Student organizations",
+        "https://catalog.morgancc.edu/clubs-organizations"
+      ],
+      [
+        "2026–27 college catalog",
+        "https://catalog.morgancc.edu/"
+      ]
+    ],
+    "description": "Plan for selective entry into radiologic technology at Morgan Community College in Fort Morgan, including prerequisite timing, summer training and clinical hours.",
+    "question": "Does admission to Morgan Community College guarantee a place in radiologic technology?",
+    "answer": "No. Morgan has open college admission, but clinical space limits the radiologic technology class. The program scores a separate application in late spring. If you miss a place for fall, you have to apply again the following year.",
+    "sections": {
+      "path": [
+        "When would I start working with patients?",
+        "The 2026–27 catalog puts the first clinical internship in the fall after admission to the program. The 77-credit associate degree includes 18 prerequisite credits and five internships. If you enjoy anatomy but feel less sure about helping people through an unfamiliar exam, ask an instructor how students practice explaining a procedure before that first placement.",
+        [
+          8,
+          0
+        ]
+      ],
+      "admission": [
+        "Which class should I time carefully?",
+        "Check the date on Introduction to Radiography, RTE 1001. Morgan allows applications while you are enrolled, but sets an 80% minimum final grade and a one-year window relative to acceptance. If your course is older, ask about repeating it or using Conceptual Physics. Bring grades for both anatomy and physiology courses since those figure in selection too.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Can I use the state stipend if I applied at another college?",
+        "Eligible Colorado students apply for the College Opportunity Fund once and authorize its use separately at each school. Check MyMCC for the authorization at Morgan. When estimating your balance, include the required student liability coverage. Ask financial aid how a summer clinical term affects your award and check the college’s general scholarship application.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Will a Fort Morgan commute cover the whole schedule?",
+        "Budget travel time for clinical assignments separately from trips to class. The second internship alone calls for 225 hours. Summer brings a seven-credit internship, so check the dates before taking a seasonal job. Ask when you will learn the facility address and shift start time, then price the round trip for that specific site.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help me stay involved around shifts?",
+        "The Student Life Coordinator can share meeting dates for groups including the Health Club. If a clinical day takes you away from campus, try a phone or virtual advising appointment. Take your work calendar along so you can decide whether an extra class or a recurring club meeting is realistic.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "What changes in the last internship?",
+        "RTE 2082 includes 360 hours and introduces settings such as outpatient care and portable imaging as well as work with children and older adults. If you’re choosing between hospital and clinic jobs, ask how supervisors give feedback on adapting communication to different patients. Keep a list of skills to discuss in interviews without recording any patient details.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I take to an admissions meeting?",
+        "Bring a transcript and mark the courses you believe satisfy each prerequisite. Ask the health occupations advisor to check the 2.5 prerequisite GPA requirement against your record. Which recommended courses might improve your application? If you need another application cycle, which credits or documents would you have to renew?",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "188580": {
+    "name": "Albany Medical College",
+    "route": "/colleges/new-york/albany-medical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Introductory Longitudinal Clerkship",
+        "https://www.amc.edu/education/md-program/"
+      ],
+      [
+        "MD curriculum",
+        "https://www.amc.edu/education/md-program/curriculum-md/"
+      ],
+      [
+        "MD program admissions",
+        "https://www.amc.edu/admissions/md-program-admissions/"
+      ],
+      [
+        "Albany costs and financial aid",
+        "https://www.amc.edu/apply/cost-aid/"
+      ],
+      [
+        "Transportation around Albany",
+        "https://www.amc.edu/community/the-albany-area/"
+      ],
+      [
+        "Medical student clubs",
+        "https://www.amc.edu/community/student-life/"
+      ],
+      [
+        "Fourth-year electives and residency preparation",
+        "https://www.amc.edu/education/md-program/curriculum-md/year-four/"
+      ]
+    ],
+    "description": "Explore first-year community placements at Albany Medical College, CDTA travel, the MD application and how fourth-year electives fit around interviews.",
+    "question": "When do Albany Medical College students start seeing patients in the community?",
+    "answer": "The MD program places first-year students in the community through the Introductory Longitudinal Clerkship. If you want to see how a physician follows patients over time, ask how often you return to the same practice and what you can do on those early visits.",
+    "sections": {
+      "path": [
+        "Would I enjoy clinical work alongside basic science?",
+        "Albany builds clinical experience into both of the first two years. Think about whether a patient encounter would help you make sense of what you studied that week. Ask for an example of how a first-year class connects a community visit to a discussion of professional responsibilities or ethics.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What if my college has no premed committee?",
+        "Albany prefers a committee letter but allows three or four individual recommendations when your school lacks that service. Ask a professor who has seen you work through a difficult science problem to describe how you approached it. For the regular MD route, send the letters through the AMCAS letter service.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Which living expenses should I use?",
+        "Select the Doctor of Medicine estimate on the 2026–27 cost page. Albany lists several professional programs together, each with its own figures. Take a lease quote and your expected transportation expenses to a scheduled financial aid appointment. Ask what documentation you would need if your required travel exceeds the budget.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Can I get to a placement by bus?",
+        "Albany Medical College students can ride CDTA buses free by swiping a student badge. That helps with fares. Check the route from a prospective apartment to the actual practice, including the first bus of the day. Price an occasional alternative for mornings when the timetable leaves too little room for a transfer.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where could I explore policy outside class?",
+        "Albany lists both a Bioethics Club and a Lobbying & Advocacy Club. Ask each about a recent issue students took on and how a first-year member could contribute. A discussion of a patient’s options and a conversation about changing a law call for different kinds of preparation.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I try out a surgical interest?",
+        "A fourth-year anatomy elective offers dissection tailored to students pursuing surgical fields. If a particular specialty draws you in during clerkships, find out when to request the elective. Sketch out where it could fit among applications and residency interviews before you rule out another area you want to explore.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask a student host?",
+        "Ask your host to talk through the last day they spent away from campus. How much time went to travel, how soon did they hear feedback from the physician and what did they still need to prepare for class that night? Compare that routine with your own study habits.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "195049": {
+    "name": "The Rockefeller University",
+    "route": "/colleges/new-york/the-rockefeller-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Student housing and financial support",
+        "https://www.rockefeller.edu/education-and-training/graduate-program-in-bioscience/student-housing-stipends/"
+      ],
+      [
+        "David Rockefeller Graduate Program",
+        "https://www.rockefeller.edu/education-and-training/graduate-program-in-bioscience/"
+      ],
+      [
+        "Graduate curriculum",
+        "https://www.rockefeller.edu/education-and-training/graduate-program-in-bioscience/curriculum/"
+      ],
+      [
+        "Application and statement instructions",
+        "https://graduateapplication.rockefeller.edu/"
+      ],
+      [
+        "Career development resources",
+        "https://www.rockefeller.edu/education-and-training/graduate-program-in-bioscience/career-development/"
+      ],
+      [
+        "2024 introduction to graduate study",
+        "https://www.rockefeller.edu/news/36595-rockefeller-launches-new-introductory-curriculum-for-graduate-students/"
+      ]
+    ],
+    "description": "What Rockefeller’s PhD funding covers in Manhattan, how to plan coursework across disciplines and what to ask about first-year housing and mentoring.",
+    "question": "Does The Rockefeller University guarantee housing for PhD students in Manhattan?",
+    "answer": "Yes. The graduate program guarantees subsidized housing from arrival through graduation on the Upper East Side. Budget for rent even though tuition is free. A housing guarantee still leaves questions about the unit you’ll get, who will share it and when you can move in.",
+    "sections": {
+      "path": [
+        "Who decides what I study?",
+        "Laboratories anchor the doctoral program, and Rockefeller has no academic departments. You work with the dean of graduate studies to plan courses across subject areas. If you prefer a fixed class sequence, ask to see two students’ schedules. Compare the decisions you would have to make yourself with the guidance the dean provides.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "What goes into the statement of purpose?",
+        "Save up to 750 words for the research experience that mattered most to you. Two shorter responses, each capped at 250 words, address your interests and potential faculty connections, then your contribution to the Rockefeller community. Write the three outlines together so you can give each answer a different example.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "How far does the stipend go?",
+        "For 2026–27 the annual stipend is $55,620, with health, dental and vision coverage. Request the rent schedule before estimating what you can spend each month. If you have an outside fellowship, ask whether it qualifies for the additional $5,000 Rockefeller describes for competitive awards and when that payment would arrive.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "Which apartment would work for me?",
+        "Rockefeller lists studios with kitchenettes, shared suites for two or three students and one-bedroom apartments. Think through daily routines before ranking your preferences. How much space would you have to cook after a late day, and where could you take a private call if a roommate were sleeping?",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "How do new students find mentors?",
+        "When Rockefeller introduced its revised opening curriculum in 2024, students heard faculty research talks and attended sessions on graduate life. Ask what this year’s orientation includes and whether you can talk to current students after the presentations. Hearing how often they meet with an advisor can help you judge a potential fit.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "What if I’m curious about science writing?",
+        "Career development offers individual guidance and workshops for students considering paths including publishing and science policy. Take in a short explanation of your field written for someone outside it. Ask where you could get feedback from an editor and what kind of writing sample an employer would request.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "What if a course I want is missing?",
+        "Bring the name and syllabus of a class another institution offers. Rockefeller allows outside courses in some circumstances. Ask the dean how approval works, who handles registration and what happens if travel to the other campus conflicts with a regular meeting with your advisor.",
+        [
+          2
+        ]
+      ]
+    }
+  },
+  "185758": {
+    "name": "New Brunswick Theological Seminary",
+    "route": "/colleges/new-jersey/new-brunswick-theological-seminary/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "MDiv curriculum, admission and field education",
+        "https://nbts.edu/academics/master-of-divinity/"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://nbts.edu/admissions-financial-aid/tuition-form/"
+      ],
+      [
+        "Seminary scholarships",
+        "https://nbts.edu/admissions-financial-aid/scholarships/"
+      ],
+      [
+        "New Brunswick campus address",
+        "https://nbts.edu/contact-us/"
+      ],
+      [
+        "Hybrid and online courses",
+        "https://nbts.edu/student-life/student-logins/hybrid-online_reqs/"
+      ],
+      [
+        "Student organizations",
+        "https://nbts.edu/student-life/student-groups/"
+      ],
+      [
+        "Ministry openings and internships",
+        "https://nbts.edu/alumni/career-services-job-listings/"
+      ]
+    ],
+    "description": "Plan field education around work at New Brunswick Theological Seminary, from the first 30 MDiv credits through supervised ministry and the weekly reflection hour.",
+    "question": "When can I start field education in the New Brunswick Theological Seminary MDiv?",
+    "answer": "You become eligible in the second module after 30 academic credits. Complete the Boundaries for Ministry workshop before starting field education. Allow eight to twelve hours a week at the placement, including an hour of reflection with your supervisor, plus time for a companion class.",
+    "sections": {
+      "path": [
+        "Can I put off the workshop until I find a placement?",
+        "Take care of it in the first module. It carries no credit, so counting only the classes on your tuition bill can leave a requirement unfinished. The 81-credit degree moves through three modules in order. Ask how a lighter first year would affect your earliest placement date. Have the advisor mark the seminar that must precede or accompany your first field course.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How does a pastor fit into the application?",
+        "One of the three recommendations should come from your pastor. Give that person a copy of your statement of purpose and identify a ministry responsibility they have seen you handle. The usual academic route requires a bachelor’s degree and a GPA of at least 2.5. Ask admissions directly about the limited nontraditional route if you lack a bachelor’s.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Would taking fewer credits lower my semester bill proportionally?",
+        "The 2026–27 master’s rate is $700 per credit. Six credits come to $4,200 before the $350 fall or spring student support fee. Dropping to three credits halves tuition but leaves that semester fee in place. Check the enrollment conditions on any institutional scholarship before reducing your course load.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Which trips do I need to plan?",
+        "Hybrid classes combine work in Brightspace with scheduled face-to-face meetings. Mark those dates separately from the weekly trip to your field site. For a New Brunswick meeting, use 35 Seminary Place. Ask whether an online section fits your module if you can get away from work only on weekends.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Where can I meet classmates beyond my placement group?",
+        "The Student Society of Inquiry and Ministry connects several student organizations, including the Association of Black Seminarians and the Global Student Organization. If you study primarily online, ask a representative which gatherings you can join remotely and which would be worth combining with a campus day.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Which ministry setting should I try?",
+        "Browse the seminary’s job board under chaplaincy, internships and pulpit supply. Pick a responsibility that interests you and ask whether a field supervisor could observe you practicing it. Check any denominational requirements independently before counting a placement toward ordination.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What would a realistic placement week look like?",
+        "Bring your work shifts to the faculty meeting and ask for a sample field education calendar. Does the supervisor meet students on the same day they serve? Where does the companion class fall, and when do students usually make time for journals and reflection papers?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "455202": {
+    "name": "American Institute of Medical Sciences & Education",
+    "route": "/colleges/new-jersey/american-institute-of-medical-sciences-and-education/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "MRI Technology degree and clinical hours",
+        "https://aimseducation.edu/mri-technologist"
+      ],
+      [
+        "MRI clinical affiliations",
+        "https://aimseducation.edu/mri-technologist-clinical-affiliations"
+      ],
+      [
+        "Piscataway building locations",
+        "https://aimseducation.edu/contactus"
+      ],
+      [
+        "Selective application steps",
+        "https://aimseducation.edu/admission-process"
+      ],
+      [
+        "Transfer credit policy",
+        "https://aimseducation.edu/transfer-credit"
+      ],
+      [
+        "Financial aid and payment plans",
+        "https://aimseducation.edu/financial-aid"
+      ],
+      [
+        "Student library access",
+        "https://aimseducation.edu/student-library"
+      ],
+      [
+        "Career Services",
+        "https://aimseducation.edu/career-services"
+      ]
+    ],
+    "description": "See how AIMS Education schedules MRI labs, live online classes and 1,000 clinical hours, and how to plan travel from Piscataway to an assigned imaging center.",
+    "question": "Can I finish the AIMS Education MRI internship entirely on evenings or weekends?",
+    "answer": "Plan for weekdays during normal business hours. AIMS says most clinical sites cannot accommodate evening or weekend hours. The school assigns one or more sites and sets the schedule according to availability. The MRI Technology associate degree requires 1,000 clinical hours even if you take some lectures from home.",
+    "sections": {
+      "path": [
+        "How much of the MRI program is online?",
+        "The 66-credit Associate of Applied Science combines lectures, labs and clinical practice over 24 months. Online instruction is live, so you need time away from work even on days you can skip the commute. Most practical instruction takes place at school or at a clinical facility. Consider whether your employer can change shifts between semesters.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can prior coursework shorten the wait?",
+        "MRI Technology uses selective admission. Submit the courses you want reviewed to Admissions while preparing your application. Highlight the completion date for Anatomy and Physiology, which ordinarily falls under a five-year rule. Ask which semester a credit award would change, since a lighter course load might leave your assigned clinical semester exactly where it was.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "cost": [
+        "How should I budget for the internship?",
+        "Take a pay stub and your proposed weekday availability to the financial aid appointment. Work out how much income an unpaid absence from your regular job would cost. Ask the advisor to explain your FAFSA results and whether an institutional payment plan could spread installments across your higher earning months.",
+        [
+          5,
+          0
+        ]
+      ],
+      "daily": [
+        "How far might I travel from Piscataway?",
+        "The main and PE buildings share the address 4500 New Brunswick Avenue. The MRI affiliation list also includes sites in East Brunswick, Old Bridge and Camden. Test a trip to a closer location and one farther away at weekday rush hour. The list gives you examples, and your actual assignment depends on availability.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "support": [
+        "Can I use the library from a clinical site?",
+        "There is a physical library in Piscataway and an online collection accessible through Brightspace. Get login credentials from the academic department before your first rotation. Practice finding a reference from a class reading on your own computer so you know where to look when a mentor suggests more study.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "How can I translate clinical practice into interview examples?",
+        "During the internship, ask your mentor for feedback on how clearly you describe the scanning process to a patient. Bring an example without patient details to Career Services for interview practice. The office can also review your résumé and suggest ways to describe work across different imaging settings.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask at an MRI information session?",
+        "Ask to compare the busiest lab week with a typical clinical week. When are site assignments released? If your shift at work changes, whom should you contact before missing time? AIMS expects each internship course to finish within its scheduled semester.",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "136701": {
+    "name": "Saint Vincent de Paul Regional Seminary",
+    "route": "/colleges/florida/saint-vincent-de-paul-regional-seminary/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Theological Studies for lay and religious students",
+        "https://www.svdp.edu/mats-program"
+      ],
+      [
+        "Master of Divinity formation",
+        "https://www.svdp.edu/mdiv"
+      ],
+      [
+        "Application routes",
+        "https://www.svdp.edu/applications"
+      ],
+      [
+        "Student loans and enrollment",
+        "https://www.svdp.edu/financial-aid"
+      ],
+      [
+        "Seminary calendar",
+        "https://www.svdp.edu/academic-calendar"
+      ],
+      [
+        "Oscar C. Schorp Library",
+        "https://www.svdp.edu/library"
+      ]
+    ],
+    "description": "Explore graduate theology study as a lay student at St. Vincent de Paul in Boynton Beach, including application routes, weekend schedules and aid.",
+    "question": "Can I study theology at St. Vincent de Paul Regional Seminary without preparing for priesthood?",
+    "answer": "Yes. The Boynton Beach seminary offers a Master of Arts in Theological Studies (MATS) for lay and religious students. You can pursue personal study or prepare for ministry. Start with the nonresident inquiry for lay applicants if you are exploring the degree independently.",
+    "sections": {
+      "path": [
+        "Which degree matches my goal?",
+        "Choose the MATS if you want to research Catholic teaching and explain it to people in a parish setting. Coursework draws on Scripture, history, moral theology and systematic theology. The Master of Divinity serves candidates preparing for the Catholic priesthood and integrates their academic work with pastoral, spiritual and human formation.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Whose instructions should I follow?",
+        "A lay applicant can contact the Academic Office through the MATS page and request the current requirements for nonresident study. Candidates for the permanent diaconate in the Archdiocese of Miami or the Diocese of Palm Beach should follow their own formation director’s instructions. A degree application alone cannot settle a question about entering formation.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Will one class be enough for a loan?",
+        "Generally, no. The seminary lists the MATS among programs eligible for Direct Loans and describes half-time enrollment as two or more classes or a pastoral internship. Ask Financial Aid for the tuition and fees on both a one-course and a two-course plan before deciding how much study you can afford.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "How would I fit the commute around work?",
+        "The fall 2026 calendar listed Wednesday evening classes starting August 26 and a MATS weekend beginning August 28. Those are two different time commitments. Ask which dates apply to your courses, then try the drive to South Military Trail in Boynton Beach after a normal workday.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Can I take readings home after class?",
+        "Faculty reserves at the Oscar C. Schorp Library generally stay in the building and must go back on the reserve shelf within two hours. If your class ends late, find out when you can come in early enough to finish a reading before your next discussion.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I try out parish teaching?",
+        "One MATS goal is communicating theology to a lay audience. Bring a topic from your parish and ask how you might turn an academic argument into a short adult education session. Ask a faculty member how students get feedback on clarity as well as the quality of their research.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What would make a weekend visit useful?",
+        "Ask the Academic Office for a sample nonresident timetable. Could you visit the library, see a classroom and speak with another commuter during the same trip? If you serve at weekend liturgies, bring that schedule so you can identify specific dates when you might need someone to cover.",
+        [
+          2,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "161004": {
+    "name": "Bowdoin College",
+    "route": "/colleges/maine/bowdoin-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Bowdoin Coastal Studies Semester",
+        "https://www.bowdoin.edu/coastal-studies-center/coastal-studies-semester/index.html"
+      ],
+      [
+        "Fall 2026 courses and prerequisites",
+        "https://www.bowdoin.edu/coastal-studies-center/coastal-studies-semester/courses.html"
+      ],
+      [
+        "Test-optional admission",
+        "https://www.bowdoin.edu/admissions/apply/test-optional-policy/index.html"
+      ],
+      [
+        "Understanding the aid offer",
+        "https://www.bowdoin.edu/student-aid/understanding-your-aid/domestic.html"
+      ],
+      [
+        "First-year housing and roommates",
+        "https://www.bowdoin.edu/residential-life/housing/first-year-housing/first%20year%20living%20and%20roommates.html"
+      ],
+      [
+        "Visiting the Schiller center",
+        "https://www.bowdoin.edu/coastal-studies-center/visit/index.html"
+      ],
+      [
+        "Baldwin Center quantitative support",
+        "https://www.bowdoin.edu/baldwin-center/for-students/qr-resources/index.html"
+      ],
+      [
+        "Student research at Schiller",
+        "https://www.bowdoin.edu/coastal-studies-center/research/student-research/index.html"
+      ]
+    ],
+    "description": "Can a humanities major study the Gulf of Maine at Bowdoin? Plan around science prerequisites, the trip from Brunswick to Orr’s Island and summer research.",
+    "question": "Do I have to major in science to spend a semester at Bowdoin’s coastal center?",
+    "answer": "No. Bowdoin welcomes students from any discipline to its Coastal Studies Semester. Expect field sampling and lab work even if your main interest is writing about the Gulf of Maine. Check the science and math prerequisites early enough to fit them into your Brunswick schedule.",
+    "sections": {
+      "path": [
+        "Can I take just one coastal course?",
+        "Picture a semester built around four courses running together at the Schiller Coastal Studies Center in Harpswell. In fall 2026, for example, students could study communities living on the bottom of Casco Bay. If you need a specific course back in Brunswick that fall, ask your major advisor whether you can take it another term.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which decisions come before choosing a major?",
+        "Bowdoin lets applicants decide whether to submit SAT or ACT scores. Once admitted, look at your course placements separately. The coastal program’s fall 2026 list includes ways to qualify through placement as well as coursework. Bring your results to advising and identify which requirements you still have to meet.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What does summer work mean on an aid notice?",
+        "Bowdoin’s aid office explains that expected summer earnings help pay for items such as books, transportation and supplies. If a field project would replace your usual summer job, ask what you can realistically put toward those expenses. An outside scholarship may reduce the earnings expectation. Confirm the adjustment before accepting a position.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "How far apart are the two campuses?",
+        "First-year students live on campus in Brunswick. The Schiller center on Orr’s Island is about a twenty-minute drive away, according to Bowdoin. Before taking a job in town during your coastal semester, find out when students leave for fieldwork and how they get back from the island on long sampling days.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I practice the math?",
+        "Take an example from your introductory science class to the Baldwin Center. Its quantitative tutors offer individual help in subjects including biology and statistics. Try explaining the difference between the number of samples collected and the number of animals counted. That distinction matters when comparing two stretches of shore.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Can a summer project lead to a thesis?",
+        "Schiller supports faculty-mentored summer work that can develop into an independent study or honors thesis. Students outside science can propose coastal research too. Ask a potential mentor what you could finish in one summer and whether you would have permission to share the resulting maps, photographs or writing in a portfolio.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "What can we see on our own?",
+        "Allow time after the Brunswick tour for a separate stop at 240 Bayview Road. The grounds are open to visitors from sunrise to sunset and lack public restrooms. If the lab is your priority, contact the center before driving out. Ask which parts of a student research project a visitor could see.",
+        [
+          5,
+          7
+        ]
+      ]
+    }
+  },
+  "161484": {
+    "name": "Northern Maine Community College",
+    "route": "/colleges/maine/northern-maine-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Wind Power Technology certificate",
+        "https://www.nmcc.edu/academics/programs/academic-programs/wind-power-technology/"
+      ],
+      [
+        "Presque Isle admissions steps",
+        "https://www.nmcc.edu/admissions-financial-aid/admissions/overview/"
+      ],
+      [
+        "Tuition, supplies and required meals",
+        "https://www.nmcc.edu/admissions-financial-aid/paying-college/tuition-fees/"
+      ],
+      [
+        "Financial aid and enrollment",
+        "https://www.nmcc.edu/admissions-financial-aid/paying-college/financial-aid/"
+      ],
+      [
+        "Campus housing options",
+        "https://www.nmcc.edu/student-life/life-nmcc/housing/"
+      ],
+      [
+        "Academic Success Center",
+        "https://www.nmcc.edu/academics/support/library/academic-success-center/"
+      ]
+    ],
+    "description": "See how Northern Maine Community College’s wind certificate combines electrical training and offshore preparation, plus what to budget for in Presque Isle.",
+    "question": "Can I prepare for offshore wind work at Northern Maine Community College in nine months?",
+    "answer": "Yes. NMCC describes Wind Power Technology as a nine-month certificate with an offshore safety training partnership through Maine Maritime Academy. Students learn about turbine maintenance and power generation. Before enrolling, confirm when your class could take the offshore training and which qualifications an employer would still require.",
+    "sections": {
+      "path": [
+        "Would I enjoy the work away from the tower?",
+        "Climbing is one consideration. NMCC also expects students to spend time on electrical theory and the National Electrical Code alongside mechanical and electronic systems. If you like understanding why equipment stops working, ask to see an example of the classroom reasoning behind a maintenance task. Consider how comfortable you are working at heights.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which school records will I need?",
+        "The admissions office at 33 Edgemont Drive asks applicants for official high school records or equivalency scores and transcripts for any previous college work. Send SAT or Accuplacer results if available. Placement testing may still be needed. Ask whether your math placement affects your ability to start the nine-month sequence with the next class.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Do the published fees include my gear?",
+        "NMCC warns that trade programs can carry extra costs for tools or computers. Request an itemized wind program list before buying anything. Ask which equipment is loaned, what you keep and when payment comes due. Use school code 005760 on the FAFSA and check whether your offer covers supplies and travel.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I live near the labs?",
+        "Campus housing generally requires at least twelve credits, with individual exceptions considered. Compare a single room with a shared suite in Snow Hall. Residents must buy a meal plan. Before choosing how many meals you want each week, find out how many days you may be away for training.",
+        [
+          4,
+          2
+        ]
+      ],
+      "support": [
+        "What happens if electrical theory takes longer to click?",
+        "The Academic Success Center in the Academic Resource Center provides free tutoring across programs. Take a marked assignment and point to the first line where the explanation stopped making sense. Choose a regular weekday time between classes for follow-up so one difficult concept doesn’t carry into several more weeks of coursework.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Which employers should I compare?",
+        "NMCC identifies turbine manufacturers, wind farm operators and maintenance contractors as potential employers. Find an opening with each type of company and compare how often new hires travel, whether they report to a single site and which qualifications they need at the start. Those details can change where you’ll want to live after graduation.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Will I need to leave Presque Isle for training?",
+        "Ask the instructor to mark the Maine Maritime portion on a sample calendar. Where did the last group train, how did they get there and who paid for meals and overnight stays? Take the answers to financial aid before deciding how much to reserve for transportation during the certificate.",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "208646": {
+    "name": "Eastern Oregon University",
+    "route": "/colleges/oregon/eastern-oregon-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Outdoor Recreation and Leadership options",
+        "https://www.eou.edu/programs/outdoor-recreation-and-leadership/"
+      ],
+      [
+        "Minor and major combinations",
+        "https://www.eou.edu/outdoor/outdoor-recreation-and-leadership-minor/"
+      ],
+      [
+        "Transfer requirements for 2027–28",
+        "https://www.eou.edu/admissions/transfer-student-requirements/"
+      ],
+      [
+        "Financial aid and attendance estimates",
+        "https://www.eou.edu/financial-aid/review-award/cost-of-attendance/"
+      ],
+      [
+        "Campus housing and waiver petitions",
+        "https://www.eou.edu/reslife/eou-live-in-requirement/"
+      ],
+      [
+        "Outdoor Adventure Program and Fieldhouse directions",
+        "https://www.eou.edu/outdoor/"
+      ],
+      [
+        "Internship search support",
+        "https://www.eou.edu/career/internships-2/"
+      ]
+    ],
+    "question": "Can I study outdoor leadership at Eastern Oregon University without giving up my biology major?",
+    "answer": "Yes. Eastern Oregon University offers Outdoor Recreation and Leadership as a minor you can pair with biology. You can study in La Grande or online. If you want to guide groups as well as study ecosystems, ask how your lab schedule would fit around practical training.",
+    "description": "Pair biology with outdoor leadership at Eastern Oregon University. Check transfer requirements, Union County housing rules and ways to test the fit in La Grande.",
+    "sections": {
+      "path": [
+        "Would you rather interpret a habitat or run the trip?",
+        "An interest in the outdoors can take you in different directions. EOU’s minor covers expedition planning and wilderness management. Biology might help you explain what visitors see along a trail. Business administration, another suggested pairing, could make more sense if you want to budget for trips and manage an outfitting operation.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which courses count toward transfer admission?",
+        "For 2027–28, EOU lists a minimum 2.25 GPA and 30 transferable quarter credits or 20 semester credits from accredited institutions. Those credits must include at least two courses in science, social science or the humanities. Request the free credit review and ask separately how your previous lab courses apply to the biology degree.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What would a field term cost?",
+        "EOU uses an estimate for fall, winter and spring to determine financial aid eligibility. Put your likely transportation and equipment expenses alongside that estimate. Price a rental for the dates of a proposed outing before buying gear, then check whether any class trips already include equipment in their fees.",
+        [
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "Can a first-year student commute from a grandparent’s house?",
+        "Living with grandparents in Union County is a reason to petition for a waiver. The general rule covers first-year students who enroll for at least eight credits within one year of high school graduation. Wait for a decision on the petition before counting on a year of savings from living with family.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I meet people who like to climb?",
+        "Take G Avenue east past the stadium and use the northwest entrance of the Fieldhouse. The Outdoor Adventure Program offers different hours for bouldering and roped climbing. Ask when a beginner could join other students and whether there’s an introductory outing you could try before classes get busy.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How would I find an internship with a park?",
+        "Career Services can point you toward examples of government opportunities. Start by describing one job you would like to practice, such as developing an interpretive walk. Share that goal with your faculty mentor so you can compare openings for the amount of time spent with visitors and in the field.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask on a visit to La Grande?",
+        "Bring a biology lab timetable to advising. Which outdoor courses have fixed meeting times, and how would an online student demonstrate practical skills? Then visit the rental shop to find out whether its pickup and return hours would work around your last lab of the week.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
   }
 }
