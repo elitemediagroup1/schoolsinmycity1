@@ -12,7 +12,7 @@ import json
 import re
 import unicodedata
 import zipfile
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
 from render_college_guides import load_profiles, render_guide, verify_guide
@@ -339,6 +339,7 @@ def main():
         raise ValueError("Incomplete state coverage in IPEDS directory")
     groups = defaultdict(list)
     cities = defaultdict(list)
+    campus_names = Counter(r["name"].casefold() for r in records)
     for record in records:
         cities[(record["stateCode"],record["city"].casefold())].append(record)
     for r in records:
@@ -358,7 +359,8 @@ def main():
         if original_guide and r["unitid"] not in editorial:
             raise ValueError("Original college guides require a sourced lead answer")
         if profile and not original_guide:
-            output = render_guide(output, r, profile, original)
+            output = render_guide(output, r, profile, original,
+                                  namesake=campus_names[r["name"].casefold()] > 1)
         if r["unitid"] in editorial:
             note = editorial[r["unitid"]]
             if not all(isinstance(note.get(k),str) and note[k].strip()

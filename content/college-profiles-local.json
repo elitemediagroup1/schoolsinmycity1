@@ -31981,5 +31981,783 @@
         "https://www.aum.edu/clubs/national-student-speech-language-hearing-association-student-chapter/"
       ]
     ]
+  },
+  "217633": {
+    "name": "Anderson University",
+    "route": "/colleges/south-carolina/anderson-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare studio time with credit hours in Anderson University’s Interior Design BFA in South Carolina. Explore transfer planning, cost and internship locations.",
+    "question": "How many hours a week will I spend in Anderson University’s introductory architectural drawing class?",
+    "answer": "Plan for six hours of class each week for ID 151, Architectural Drawing and Graphics. At Anderson University in South Carolina, that studio course carries three credits. If you work shifts, get the meeting times before building your schedule around the credit total.",
+    "sections": {
+      "path": [
+        "Try drawing one space several ways",
+        "The 128-credit Interior Design BFA includes work on commercial and residential spaces. In ID 151, students use dimensioning, elevations and perspective drawing. Think about a school entrance you know. Would you enjoy figuring out how to show a builder where the door goes and helping a family picture the same room at eye level?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will a drawing course from another college count?",
+        "Anderson evaluates all prior colleges and looks at how coursework fits the major you intend to pursue. Submit every college transcript. If you’ve taken introductory drawing, ask the School of Interior Design whether the syllabus and examples of your measured drawings would help establish which studio you can start with.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Leave a line for project expenses",
+        "Anderson lists $37,790 for full-time undergraduate tuition and fees in 2026–27, with the tuition rate covering 12 to 18 credits per semester. Ask about software, printing and model materials separately. Subtract scholarships and grants from the estimate first so you can see how much you’d need to cover from savings, work or borrowing.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What happens to a model between classes?",
+        "Anderson takes both on-campus housing applications and off-campus commuter requests through its Housing Portal. If you plan to commute, confirm approval and find out where you could leave a project on campus between studio sessions. Try the route to your car carrying the largest board a first-year class typically uses.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Build a circle outside the studio",
+        "The design school has a student ASID chapter. Ask when newcomers can meet practicing designers. For academic help, use the Tutoring by Appointment course in Canvas to search by subject and time. If there’s no tutor for your course, the university recommends starting with your professor.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Which firms could you reach from home?",
+        "Anderson reports that summer 2026 interns worked in Anderson and Greenville as well as farther away in cities such as Denver. Ask how students approach local firms and what samples those employers expect. Compare the work you could do at each office before taking on a second rent payment.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Choose a senior portfolio before the tour",
+        "Pick one drawing from the school’s portfolio collection and bring it to the visit. Which part could a student tackle in ID 151? Ask to see an early draft alongside the finished image and find out how the instructor’s feedback changed the design. What would you need to bring to your first session?",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Interior Design BFA and ID 151",
+        "https://andersonuniversity.edu/academics/sid-interior-design/"
+      ],
+      [
+        "Transfer requirements",
+        "https://andersonuniversity.edu/admission-enrollment/undergraduate/transfer/"
+      ],
+      [
+        "2026–27 undergraduate tuition and fees",
+        "https://andersonuniversity.edu/admission/tuition-and-fees/"
+      ],
+      [
+        "Anderson scholarships and aid",
+        "https://andersonuniversity.edu/admission/financial-aid/"
+      ],
+      [
+        "Housing and commuter forms",
+        "https://andersonuniversity.edu/housing-forms/"
+      ],
+      [
+        "Peer tutoring appointments",
+        "https://andersonuniversity.edu/campus-life/center-for-student-success/tutoring-lab/"
+      ],
+      [
+        "Summer 2026 internship locations",
+        "https://andersonuniversity.edu/news/interior-design-students-complete-internships-across-the-country-over-summer/"
+      ],
+      [
+        "Senior design portfolios",
+        "https://andersonuniversity.edu/student-portfolios/"
+      ]
+    ]
+  },
+  "217688": {
+    "name": "Charleston Southern University",
+    "route": "/colleges/south-carolina/charleston-southern-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for Charleston Southern’s Professional Pilot flight lab fees, summer coursework and travel between campus, Summerville Airport and Berkeley County Airport.",
+    "question": "Do I need my own transportation to flight labs at Charleston Southern University?",
+    "answer": "Yes. Students arrange their own trips to and from Summerville Airport and Berkeley County Airport. Ask which airfield you’ll use and when to arrive before settling on a ride. CSU’s pilot program describes a schedule of at least two to three flights per week during a flight lab.",
+    "sections": {
+      "path": [
+        "Would you want to fly or manage the airport?",
+        "Charleston Southern offers multiple ways into aviation. Professional Pilot combines flying with subjects such as meteorology. Air Traffic Management focuses on coordinating aircraft movements. Aerospace Management includes airport operations and business decisions. If you’re drawn to keeping a busy airport on schedule, compare those last two curricula before committing to flight expenses.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which semester would flying begin?",
+        "First-year applicants send an official high school transcript. SAT, ACT or CLT scores are optional for undergraduate admission. Ask the aeronautics department to confirm your flight start term separately. CSU’s 2026 suggested plan for a spring flight start shows AERN 161L in spring and AERN 162L in summer of the first year.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Ask for a semester bill with the lab included",
+        "CSU charges flight labs through Student Accounts on top of regular tuition. Financial aid can apply, but your award might still leave a balance. Request the current fee for each lab and check when aid becomes available for summer. The sample spring-start schedule includes 11 credits in the first summer alone. If a grant only covers fall and spring, ask how much you’d need to set aside each month.",
+        [
+          4,
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "Try the drive at your reporting time",
+        "CSU estimates each airfield usually takes less than half an hour to reach from campus. Test your actual route in Charleston traffic and add the return trip before scheduling an afternoon class. Commuters can use The Cove in the Student Center or Rivers Library to study between commitments.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Bring a backup schedule to The Hub",
+        "Each CSU student has a Success Coach and a Faculty Mentor. Take a weekly calendar to the coach and identify which study sessions you can move if a lab changes. The university offers free tutoring online and in person, including help organizing a semester’s assignments.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "What does an airline visit mean for students?",
+        "CSU brings airline recruiters to career events and reports that some students have joined cadet or apprenticeship programs through interviews. These are competitive opportunities. Ask which programs accept students at your stage and how long a successful applicant typically has between the first interview and the start date.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Ask to see a flight student’s summer week",
+        "Use the spring-start plan to ask where students stay during the summer lab. What happens if a lab moves to a day you normally work? Could you visit the assigned airport as well as campus before deciding whether the commute fits?",
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CSU aeronautics degree choices",
+        "https://www.charlestonsouthern.edu/academics/colleges/college-of-science-and-mathematics/Aeronautics/"
+      ],
+      [
+        "Professional Pilot flight labs",
+        "https://www.charlestonsouthern.edu/programs/bachelor-of-science-bs-aeronautics-professional-pilot/"
+      ],
+      [
+        "Undergraduate admission steps",
+        "https://www.charlestonsouthern.edu/admissions/undergraduate/"
+      ],
+      [
+        "2026 spring flight start degree plan (PDF)",
+        "https://www.charlestonsouthern.edu/wp-content/uploads/pro-pilot-degree-plan-2026.pdf"
+      ],
+      [
+        "Pilot transportation, fees and recruiting",
+        "https://www.charlestonsouthern.edu/programs/bachelor-of-science-bs-aeronautics-professional-pilot/pilot-faqs/"
+      ],
+      [
+        "Charleston Southern financial aid types",
+        "https://www.charlestonsouthern.edu/admissions/financial-aid/types-of-aid/"
+      ],
+      [
+        "Commuter study spaces",
+        "https://www.charlestonsouthern.edu/student-life/commuter/"
+      ],
+      [
+        "The Hub and peer tutors",
+        "https://www.charlestonsouthern.edu/student-life/student-support/student-success/"
+      ]
+    ]
+  },
+  "217776": {
+    "name": "Southern Wesleyan University",
+    "route": "/colleges/south-carolina/southern-wesleyan-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore special education at Southern Wesleyan in Central, SC. Compare classroom settings, fees for field experience and student teaching, and on-campus support.",
+    "question": "What kinds of classrooms will I learn about as a special education major at Southern Wesleyan University?",
+    "answer": "SWU uses K–12 field experiences to introduce students to inclusion, resource and self-contained classrooms. The university offers its Multi-Categorical Special Education BS on campus in Central and online. Ask the School of Education which settings you’ll observe and where you’ll have a chance to teach a lesson.",
+    "sections": {
+      "path": [
+        "Which parts of a school day interest you?",
+        "Imagine a student who understands a story but has trouble explaining it in writing. Do you want to plan the whole class reading lesson or explore different ways for that student to demonstrate understanding? Compare Elementary Education with Multi-Categorical Special Education. SWU grounds both pathways in a Christian approach to caring for students.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Start with your high school record",
+        "For the on-campus freshman application, send your official transcript. SAT, ACT and CLT scores are optional. SWU lists a 2.3 GPA or a place in the top half of your class and considers lower GPAs individually. Ask the education department what additional milestones students must meet before entering schools for fieldwork.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for the terms you’ll spend in schools",
+        "On-campus tuition for 2027–28 is $30,540 for the year at the full-time block rate. The fee schedule separately lists $176 for education practica and $279 for the student teaching clinical. Verify which fees apply each term and whether your scholarship package leaves enough for travel to school sites.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Where will your mornings start?",
+        "Southern Wesleyan expects undergraduates to live on campus unless they qualify to commute. If you plan to stay in Central, ask how far field placements can be from the residence halls and what time you’ll need to arrive. A ride that works for a campus lecture may be too late for a school’s first bell.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Find a place to work through a lesson",
+        "Joiner-Hilson residents have access to study rooms and quiet prayer spaces. The Student Success Center offers peer tutoring, and Brainfuse provides writing help through Canvas around the clock. Try explaining a lesson in plain language and ask a reader to identify the first instruction they find confusing.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Listen for the difference between help and independence",
+        "During an observation, pay attention to when a teacher offers a prompt and when they give a student more time to respond. Ask your supervisor how to reflect on that choice without using identifying details. These examples can help you explain your teaching decisions in an interview.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask for a fieldwork calendar",
+        "Bring a typical work schedule and ask when the first classroom experience falls. Who arranges the placement? How much notice will you have before a school visit, and what happens when the district has a break during a regular university week? Find out who schedules a replacement day if a school closes unexpectedly.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Special education field experiences",
+        "https://www.swu.edu/academics/school-of-education/special-education-multi-categorical-bs/"
+      ],
+      [
+        "School of Education degree choices",
+        "https://www.swu.edu/academics/school-of-education/"
+      ],
+      [
+        "On-campus freshman admissions",
+        "https://www.swu.edu/on-campus/freshmen-students/"
+      ],
+      [
+        "2027–28 tuition and education fees",
+        "https://www.swu.edu/on-campus/tuition-costs/"
+      ],
+      [
+        "Residence Life and Joiner-Hilson",
+        "https://www.swu.edu/student-life/residence-life-housing/"
+      ],
+      [
+        "Student Success Center services",
+        "https://www.swu.edu/academics/academic-resources/student-success-center-services/"
+      ]
+    ]
+  },
+  "217907": {
+    "name": "Coker University",
+    "route": "/colleges/south-carolina/coker-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how to audition for dance concerts at Coker University in Hartsville, compare choreography with dance education and plan for tuition and rehearsal days.",
+    "question": "Can I audition for a dance concert at Coker University without majoring in dance?",
+    "answer": "Yes. Coker opens dance concert auditions to students across campus. Contact the dance program for the next audition and ask for the rehearsal schedule before signing up. The Coker Repertory Dance Company has its own audition opportunity for dancers interested in regional performances.",
+    "sections": {
+      "path": [
+        "Do you want to create a piece or teach one?",
+        "Coker’s Choreography BFA brings together composition, performance and technique. Dance Education prepares students to teach in prekindergarten through grade 12. Compare the two by imagining the same routine. Would you prefer to refine the staging for an audience or break down a difficult passage for a class of beginners?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When should I send scores?",
+        "Coker lets students apply without SAT or ACT scores. The admissions office asks South Carolina applicants eligible for LIFE or Palmetto Fellows scholarships to send them for award consideration. If you earned dual enrollment credit, arrange official college transcripts before enrollment and check how those courses fit around first-year dance requirements.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What changes if you live at home?",
+        "The 2027–28 undergraduate budget lists tuition of $34,048 for both commuters and residents. Compare housing and meals against the cost of extra trips to Hartsville for rehearsals. Complete the FAFSA and ask the aid office to show you the balance under both living arrangements after grants and scholarships.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Can you eat between class and rehearsal?",
+        "Belk, Memorial, Coker and Grannis share a building with the dining hall. For 2026–27, Coker requires a meal plan for campus residents and also lists a commuter option. Walk from the dining hall to the rehearsal space and check the dinner hours on a day when you’d have an evening call.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Try the Student Choreography Showcase",
+        "Coker offers students opportunities to perform and choreograph in campus productions, including the Student Choreography Showcase. Ask how first-time choreographers find dancers and get feedback before the concert. Working on a short piece with other students can tell you whether you enjoy directing rehearsals as much as performing.",
+        [
+          8
+        ]
+      ],
+      "career": [
+        "What would touring add?",
+        "The preprofessional repertory company performs around the region. Ask how dancers learn material from guest artists, how much rehearsal time a tour requires and how students handle missed classes. If you’d rather teach, ask an education adviser how school placements differ from the performance calendar.",
+        [
+          8,
+          1
+        ]
+      ],
+      "visit": [
+        "Request a working rehearsal in Hartsville",
+        "See whether a rehearsal is open during your visit. Watch a dancer take a correction and try the phrase again. Ask who gives feedback on student choreography, which spaces are available for independent practice and how far in advance a nonmajor can reserve one. Check whether students can get a recording of a performance to review with an instructor afterward.",
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Choreography BFA",
+        "https://www.coker.edu/dance-choreography/"
+      ],
+      [
+        "Dance Education",
+        "https://www.coker.edu/dance-education/"
+      ],
+      [
+        "Coker application and scholarship guidance",
+        "https://www.coker.edu/apply/"
+      ],
+      [
+        "Undergraduate enrollment materials",
+        "https://www.coker.edu/undergraduate-landing/"
+      ],
+      [
+        "2027–28 tuition and budgets",
+        "https://www.coker.edu/tuition-aid/tuition-fees/"
+      ],
+      [
+        "Financial aid and FAFSA",
+        "https://www.coker.edu/tuition-aid/"
+      ],
+      [
+        "Residence hall locations",
+        "https://www.coker.edu/student-experience/residence-life-housing/halls/"
+      ],
+      [
+        "2026–27 residential and commuter meal plans",
+        "https://www.coker.edu/student-experience/residence-life-housing/housing-rates/"
+      ],
+      [
+        "Dance concerts, showcases and auditions",
+        "https://www.coker.edu/svpa-clubs/"
+      ]
+    ]
+  },
+  "163462": {
+    "name": "Mount St. Mary's University",
+    "route": "/colleges/maryland/mount-st-mary-s-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore environmental science in Emmitsburg at Mount St. Mary’s University. Compare field interests, internship credit, campus housing and Maryland tuition aid.",
+    "question": "Can an environmental science internship count toward my degree at Mount St. Mary’s in Maryland?",
+    "answer": "Yes, with approval before you start. The Mount uses the Experiences section of Handshake to register an internship. Line up a faculty sponsor, your site supervisor and the department chair for approval. Ask the department to identify the exact requirement or elective those credits would fill.",
+    "sections": {
+      "path": [
+        "Start with a question about water",
+        "The Emmitsburg environmental science major combines research labs with topics ranging from biodiversity to resource management. If you’d like to investigate why a stream changes after heavy rain, ask how watershed ecology and biostatistics fit together. If you care more about how pollutants affect living things, compare toxicology and invertebrate zoology.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Visit before submitting the application",
+        "First-year applicants can use the Mount application or Common App. An official visit before applying waives the $25 fee, and the school says waiver details should arrive within 24 hours of your visit. Arrange an official high school transcript. Test scores, a recommendation and a personal statement are optional.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "The Maryland Tuition Promise has its own deadline",
+        "For fall 2027 first-year entrants, the Mount announced tuition of $12,500 or less for eligible Maryland residents living on campus. Requirements include a 3.0 high school GPA, family income up to $125,000 including untaxed income, a completed application and the 2027–28 FAFSA by December 1. If you missed that date, ask about other aid. Price housing and meals separately.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "A housing request can leave several possibilities",
+        "New first-year residents apply for general housing and can also request an Integrated Learning Living Community. General assignments include Sheridan, Pangborn, Bradley and sections of the Terrace Complex. The Mount doesn’t promise a specific community. Try the walk from more than one hall to your likely first class.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Get to know the mountain with other students",
+        "Outdoor Adventures welcomes beginners, supplies equipment and provides instruction. Check its calendar if you want company on a first outing. There are also five campus hiking trails, including a flat option. Ask which paths fit a short break between classes and which deserve a separate afternoon.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Field monitoring or restoration?",
+        "The department lists water quality monitoring and stream restoration among past internship or job experiences. Compare how often you would sample at a site with how much time you’d spend preparing recommendations. The Career Center can help you explore placements. Ask about pay and travel before taking on a summer commitment.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Ask to see a field notebook",
+        "While arranging your admissions visit, request time with environmental science faculty. Could they show how a student turned observations from a local stream into a research question? Find out who supplies field equipment and how students travel to off-campus sites when they don’t have a car.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Environmental science electives and career examples",
+        "https://msmary.edu/academics/majors-minors/environmental-science.html"
+      ],
+      [
+        "First-year applications and visit fee waiver",
+        "https://msmary.edu/undergraduate-applications.html"
+      ],
+      [
+        "Fall 2027 Maryland Tuition Promise criteria",
+        "https://news.msmary.edu/2026/09/mount-st-marys-university-launches-maryland-tuition-promise.html"
+      ],
+      [
+        "Emmitsburg first-year housing assignments",
+        "https://msmary.edu/student-life/living-on-campus/new-student-housing.html"
+      ],
+      [
+        "Outdoor Adventures and campus trails",
+        "https://msmary.edu/recreation-and-wellness/outdoor-adventures.html"
+      ],
+      [
+        "Career Center internship registration",
+        "https://msmary.edu/academics/career-center/internships.html"
+      ]
+    ]
+  },
+  "163578": {
+    "name": "Notre Dame of Maryland University",
+    "route": "/colleges/maryland/notre-dame-of-maryland-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Notre Dame of Maryland University’s 2+4 and 3+4 pharmacy pathways. Check interview eligibility, professional tuition, housing and rotations in Baltimore.",
+    "question": "Does Notre Dame of Maryland University’s 2+4 pathway guarantee a place in pharmacy school?",
+    "answer": "Qualified students get a guaranteed interview. The School of Pharmacy still reviews applicants for admission. Notre Dame lists its own undergraduate program and the College of Southern Maryland as 2+4 partners. Ask each advisor to check your prerequisite schedule against the same application cycle.",
+    "sections": {
+      "path": [
+        "When would you earn a bachelor’s degree?",
+        "The 3+4 agreements specifically pair a bachelor’s from a participating undergraduate institution with a PharmD after four professional years. They have a different partner list from the 2+4 option. If you start in Baltimore, ask what credential you would hold after two years and how your courses could fit a bachelor’s if your plans change.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Prepare for a second application",
+        "The professional school asks PharmD applicants to use PharmCAS, submit official transcripts and provide a personal statement and at least two recommendations. Work backward from the interview cycle. Ask when your references need to submit letters and how to document a prerequisite that will still be in progress during review.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Separate the two tuition schedules",
+        "Notre Dame’s 2026–27 catalog lists $45,450 in full-time traditional undergraduate tuition and $42,230 a year for the pharmacy doctorate, with a separate $2,250 pharmacy student fee. These figures describe one academic year. Before projecting six years, ask financial aid when undergraduate grants end and what professional students can apply for.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can a student living nearby commute?",
+        "Full-time undergraduates generally live on campus during their first two years. Starting in fall 2027, students living with a parent or guardian within 15 miles of campus may request an exemption on that basis. Housing sends decisions by email. Wait for approval before counting on a commuting budget. Ask about graduate housing separately if you later enter the PharmD program.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Look ahead to the first professional term",
+        "The pharmacy resource page separates textbook lists by professional year and includes forms for student organization activities and community outreach. Ask a current first-year pharmacy student how they found a group and worked meetings into the class schedule. Which events can an undergraduate attend before applying?",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Try out the work before the interview",
+        "The professional program includes clinical rotations. For earlier experience, ask the Career Center about a supervised internship that fits a pre-pharmacy schedule. What could you learn about teamwork and communication in a community organization? Keep an example of how you responded to a supervisor’s feedback for your interview.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "Compare the two calendars in person",
+        "Bring the 2+4 prerequisite list to a meeting with undergraduate advising and ask for a pharmacy admissions contact. Could you review a first professional year timetable together? Mark when the first rotation occurs, where students travel and what transportation costs an undergraduate budget might miss.",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Pre-pharmacy agreements and partner institutions",
+        "https://ndm.edu/academics/pre-professional/pre-pharmacy-pathways/"
+      ],
+      [
+        "Professional programs and PharmCAS materials",
+        "https://ndm.edu/academics/school-of-pharmacy-health-professions/"
+      ],
+      [
+        "Notre Dame’s 2026–27 tuition and fees",
+        "https://catalog.ndm.edu/tuition-and-fees-for-2026-2027"
+      ],
+      [
+        "Financial aid and cost estimates",
+        "https://ndm.edu/financial-aid/"
+      ],
+      [
+        "Baltimore housing exemptions",
+        "https://ndm.edu/student-experience/housing-residence-life/housing-exemption/"
+      ],
+      [
+        "Pharmacy schedules and student organizations",
+        "https://ndm.edu/academics/school-of-pharmacy-health-professions/pharmacy-resources/"
+      ],
+      [
+        "Career Center internships",
+        "https://ndm.edu/academics/career-center/jobs-internships/"
+      ]
+    ]
+  },
+  "164076": {
+    "name": "Towson University",
+    "route": "/colleges/maryland/towson-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Transfer into Deaf Studies at Towson University. Check ASL placement rules, scholarship deadlines, off-campus travel and internships with Deaf community partners.",
+    "question": "Do I need Towson’s ASL placement test if I studied American Sign Language at another college?",
+    "answer": "Yes, if you want to start above ASL I. Towson requires placement testing before incoming students can register for DFST 105, American Sign Language II, or any higher level. Ask the program separately how prior coursework might count toward your degree.",
+    "sections": {
+      "path": [
+        "Where will you use the language?",
+        "Towson’s Deaf Studies major puts language learning alongside the history and experiences of diverse Deaf communities. You’ll participate in off-campus service learning and attend Deaf events. If you’re interested in interpreting, ask how the major could prepare you for further interpreter training and which courses a graduate program expects you to complete.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Two dates matter for a fall transfer",
+        "For fall 2027, Towson lists March 1 for Early Action and June 1 for Regular Decision. To be considered for transfer scholarships, make sure the admissions office has your application, fee and transcripts by March 1. Request official transcripts from every previous institution early enough to check for missing documents.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare the same number of units",
+        "For 12 to 15 units per term, Towson’s 2026–27 annual tuition and fee estimates are $12,690 for Maryland residents and $32,948 for out-of-state students. Housing and meals are separate. Ask about rates for your actual entry year and use Towson’s FAFSA code 002099 by the March 1 fall priority date.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Plan the return trip from an evening event",
+        "Towson’s shuttle list includes Kenilworth–Armory and Goucher–Loch Raven routes, plus separate Gold schedules for weekdays, evenings and weekends. Before committing to regular service hours, compare the address with an actual stop and check the last return. The published academic-year timetable runs through May 18, 2027, with closures on selected dates.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Practice outside a scheduled class",
+        "The ASL Club and ASL Living Learning Community offer different ways to meet students who sign. Ask about upcoming club events if you commute. If you want to live with other signers, find out how transfer applicants request the housing community and whether spaces remain for your term.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Which kind of internship matches your goal?",
+        "Every student in the major completes an internship with an organization serving the Deaf community. Ask the department’s internship coordinator to compare a school placement with a community agency. What would you learn about supporting a student in class versus helping an adult find work? Who would give feedback on your communication?",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Map a semester at Gallaudet",
+        "Towson describes a visiting semester at Gallaudet University as an option. Make an appointment with the Deaf Studies coordinator and bring a draft schedule. Which courses could you take there, what ASL level would you need first and how would the semester affect the timing of your internship?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Deaf Studies curriculum, ASL placement and community",
+        "https://www.towson.edu/cla/departments/languages-literatures-cultures/undergrad/deaf-studies-major/"
+      ],
+      [
+        "Transfer admissions for fall 2027",
+        "https://www.towson.edu/admissions/undergrad/transfer/admissions/"
+      ],
+      [
+        "Scholarship and FAFSA deadlines for transfers",
+        "https://www.towson.edu/admissions/undergrad/transfer/admissions/deadlines.html"
+      ],
+      [
+        "Towson annual tuition and expenses",
+        "https://www.towson.edu/admissions/tuition/"
+      ],
+      [
+        "Campus and local shuttle schedules",
+        "https://www.towson.edu/transportation/shuttle/"
+      ],
+      [
+        "Deaf Studies internships and careers",
+        "https://www.towson.edu/careercenter/planning-resources/major/deafstudies.html"
+      ]
+    ]
+  },
+  "164173": {
+    "name": "Stevenson University",
+    "route": "/colleges/maryland/stevenson-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Fashion Design application at Stevenson University in Owings Mills. Compare portfolio scholarships, Fashion Merchandising, internships and shuttle options.",
+    "question": "Do I need a portfolio for Fashion Design admission at Stevenson University?",
+    "answer": "Stevenson uses the portfolio for talent scholarship consideration. You can apply for admission without one. If you want the Visual Arts Scholarship, prepare ten examples of original work and an essay of up to 300 words. Fashion Design finalists also bring two sample garments to an interview.",
+    "sections": {
+      "path": [
+        "Do you want to cut the pattern or buy the line?",
+        "Both fashion majors lead to a BS. Design students focus on studio work, apparel construction and developing a collection. Merchandising students study retail math, marketing and consumer behavior. Pick one jacket and imagine two assignments. Would you rather change the fit of a sleeve or decide how many sizes a store should stock?",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "admission": [
+        "Give the application and portfolio separate dates",
+        "First-year applicants can use the Common Application and need an official high school transcript. Stevenson lists January 15 for first-year Visual Arts Scholarship materials and March 31 for transfers. Put the portfolio deadline on your calendar even if your admissions application is already in. Set aside time to photograph the garments in good light.",
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "Which awards can you combine?",
+        "Stevenson says the $2,000 Visual Arts Scholarship can accompany an admissions merit award. Fashion Design is eligible, and Fashion Merchandising is absent from the published list. Compare your own offer with the university’s 2026–27 residential example of $57,824 including tuition, fees, room and board. Ask financial aid how to budget for fabric and supplies.",
+        [
+          1,
+          6,
+          8
+        ]
+      ],
+      "daily": [
+        "Getting to a morning studio by Metro",
+        "The university shuttle connects Owings Mills Metro to Ratcliffe Community Center on South Campus. A separate campus route connects Ratcliffe and Manning Academic Center on North Campus. Confirm the building for each class and check the SU Portal schedule. Seats go in order of arrival, so allow extra time if you need both rides.",
+        [
+          7
+        ]
+      ],
+      "support": [
+        "Who can help with a difficult sample?",
+        "Stevenson lists a full-time studio manager for Fashion Design. Ask about help outside class when a sample doesn’t drape the way you expected. The school’s Internship Showcase is another place to meet older students. Find out which studio habits they relied on when working to a client deadline.",
+        [
+          2,
+          4
+        ]
+      ],
+      "career": [
+        "Look at the work behind the placement",
+        "Both majors require internships. Design lists Christopher Schafer Clothier among previous placements, while Merchandising lists Ulta Beauty and Renewal Upscale Resale. Ask which responsibilities students handled and how supervisors evaluated them. Could you share a finished sample, a display plan or a sales analysis with a future employer?",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "visit": [
+        "Take a garment to the interview",
+        "Scholarship finalists need a résumé along with the two garments. Choose pieces that show different decisions about material and construction. Ask faculty how they’d take one of those pieces from a single sample to a collection and which techniques you’d learn in the first year.",
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Visual arts portfolio policy",
+        "https://www.stevenson.edu/academics/schools/school-design/visual-arts-design-portfolios/"
+      ],
+      [
+        "Scholarship materials, deadlines and awards",
+        "https://www.stevenson.edu/admissions-aid/scholarships-financial-aid/types-of-aid/visual-arts-scholarship/"
+      ],
+      [
+        "Stevenson Fashion Design BS",
+        "https://www.stevenson.edu/academics/undergraduate-programs/fashion-design/"
+      ],
+      [
+        "Fashion Merchandising BS",
+        "https://www.stevenson.edu/academics/undergraduate-programs/fashion-merchandising/"
+      ],
+      [
+        "Fashion program comparison",
+        "https://www.stevenson.edu/academics/undergraduate-programs/fashion-design/comparison/"
+      ],
+      [
+        "First-year and transfer applications",
+        "https://www.stevenson.edu/admissions-aid/how-apply/"
+      ],
+      [
+        "2026–27 published cost",
+        "https://www.stevenson.edu/admissions-aid/tuition-fees/"
+      ],
+      [
+        "Owings Mills Metro and campus shuttles",
+        "https://www.stevenson.edu/about/campus-services/campus-security/transportation/"
+      ],
+      [
+        "Scholarships and financial aid",
+        "https://www.stevenson.edu/admissions-aid/scholarships-financial-aid/"
+      ]
+    ]
   }
 }

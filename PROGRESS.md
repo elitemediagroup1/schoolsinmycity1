@@ -1,3 +1,28 @@
+# 336 verified college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Full profiles](content/college-profiles-local.json) · [Status reviews](content/college-status-review.json) · [Successful 259-profile export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48980665517/artifacts/16618634035) · [Baseline crawl](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48980665517/artifacts/16620175799)
+
+This checkpoint adds **86 verified campus guides across 21 states** since 91c6b47. Of those, 74 add first coverage and 12 expand short answers. It also adds five New Jersey city answers and eight public school answers. No deployment or merge.
+
+| Staged coverage | Authored | Outstanding | Held separately |
+| --- | ---: | ---: | ---: |
+| Full college guides | 336 | 3,537 | 74 |
+| Colleges with any original guidance | 1,582 | 2,291 | 74 |
+| States | 50 | 0 | 0 |
+| Cities | 1,735 | 33,501 | 0 |
+| K–12 | 1,623 | 121,754 | 19 |
+
+The 3,537 colleges needing full guides include 1,246 short answers. The [first nine](https://github.com/elitemediagroup1/schoolsinmycity1/commit/d17e96ccf89f6d73dde32950048a62b0ef9967d8), [next sixteen](https://github.com/elitemediagroup1/schoolsinmycity1/commit/863b7bab4d8c0d835995b9a3f1f2ace0cb3ddd05), [next 25](https://github.com/elitemediagroup1/schoolsinmycity1/commit/20c3544722f4e435f12e63a0c84f29a008685853), [next 28](https://github.com/elitemediagroup1/schoolsinmycity1/commit/b4b607a4e11736f8d30f56c6a1bee9a7c51f1290) and eight South Carolina and Maryland profiles are counted once per UNITID.
+
+## Checks and remaining work
+
+- The crawl on d17e96c reached all 321,448 rendered pages, with 4,096 static indexable pages and 4,096 sitemap destinations. It recognized sources on 3,869 of those pages. Inspect the remaining 227 for source relevance and detection. This is a baseline for the first nine additions. Check the source SHA before applying a newer export to later changes.
+- Medium severity, fixed locally. Indiana and South Carolina used identical Anderson University titles. Qualifying namesake guide titles with city and state cleared the duplicate on rerun. The six affected guides retained original headings, names and canonicals. All 336 passed focused search, schema and menu checks. All 86 new guides passed directory journeys at 375 and 1,280 pixels, including Blueprint and Rori. The first 78 also passed at 320 and 390. State cards exposed 94 internal links and 58 distinct full guides on mobile and desktop. Six approved Commons sources passed the pilot fixtures at six widths. External video playback remains unconfirmed.
+- Of 646 new source references, 637 returned HTTP 200 directly or after following redirects. Nine at Alabama and Auburn Montgomery were readable via web research but timed out or challenged automated clients. Retest ordinary browser access. Keep 173799, 199023, 199494, 169798 and 156356 pending after blocked or empty responses. These are access issues, not closure evidence.
+- The queue helper now separates additional HD2025 research links for exact campus matches and identifies existing HTML for manual review. No reported URL grants coverage. Recheck the next groups from 220215, 220473, 220613, 221485, 210304, 210401, 210429 and 210438 against the registry. The full editorial audit, field performance and Search Console review remain outstanding.
+
+[Review the Cumberland certificate timeline](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-jersey/rowan-college-of-south-jersey-cumberland-campus/) or [Jefferson’s program hold](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-york/jefferson-community-college/). Preview builds may lag commits.
+
 # 250 verified college guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Latest 24 guides and status corrections](https://github.com/elitemediagroup1/schoolsinmycity1/commit/c4e7fdde0294383e37ea35de274e5f94610ebbdb) · [Full registry](content/college-profiles-local.json) · [226-profile coverage export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48972624242/artifacts/16615693099)

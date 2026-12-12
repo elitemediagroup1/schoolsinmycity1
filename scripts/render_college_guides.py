@@ -89,7 +89,7 @@ def guide_html(uid, p):
             f'<div class="guide-grid">{"".join(sections)}</div></section>')
 
 
-def render_guide(output, row, profile, original):
+def render_guide(output, row, profile, original, *, namesake=False):
     uid = row['unitid']
     guide = guide_html(uid, profile)
     if profile.get('template_sha256'):
@@ -121,6 +121,10 @@ def render_guide(output, row, profile, original):
                   '<a class="btn alt" href="/rori.html">Ask Rori</a></div>')
         output = re.sub(r'</h1>', lambda _: '</h1>' + guide, output, count=1)
     name = re.search(r'<h1[^>]*>(.*?)</h1>', output, re.S)[1]
+    # Identical school and city names can occur in different states.
+    # Qualify metadata only, preserving the authored heading and canonical.
+    if namesake:
+        name += ' in ' + esc(row['city'] + ', ' + row['stateCode'])
     title = name + ' | Admissions, costs and campus life | Schools In My City'
     description = esc(profile['description'])
     output = re.sub(r'<title>.*?</title>', lambda _: '<title>'+title+'</title>', output, count=1)
