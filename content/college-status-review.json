@@ -615,5 +615,24 @@
       "https://www.miller-motte.edu/about-miller-motte-college/",
       "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
     ]
+  },
+  "486433": {
+    "name": "Presidio Graduate School",
+    "status": "merged",
+    "checked": "2026-12-12",
+    "reason": "The University of Redlands announced the completed merger with Presidio Graduate School on April 22, 2025. If you’re comparing sustainability programs, start with Redlands and its Presidio Center for Sustainable Solutions. The historical Presidio listing predates the merger.",
+    "source_urls": [
+      "https://www.redlands.edu/about/office-of-the-president/presidents-messages/2025/university-of-redlands-completes-merger-with-presidio-graduate-school-launches-presidio-center-for-sustainable-solutions",
+      "https://www.wscuc.org/institutions/university-of-redlands/"
+    ]
+  },
+  "486488": {
+    "name": "California Jazz Conservatory",
+    "status": "degree_programs_ended",
+    "checked": "2026-12-12",
+    "reason": "The conservatory announced that its Bachelor of Music and Associate of Arts programs would end after the fall 2024 semester. The announcement distinguishes those degrees from the Jazzschool’s community music classes. If you’re looking for a degree, check what credential a course leads to before registering.",
+    "source_urls": [
+      "https://jazzschool.org/news/an-important-message-to-our-cjc-community/"
+    ]
   }
 }

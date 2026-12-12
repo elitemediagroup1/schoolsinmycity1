@@ -22044,5 +22044,2372 @@
         "https://our.ric.edu/department-directory/zvart-onanian-school-nursing/peer-tutor-and-mentor-programs-nursing-students"
       ]
     ]
+  },
+  "209409": {
+    "name": "Bushnell University",
+    "route": "/colleges/oregon/bushnell-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore music production at Bushnell University in Eugene. Compare audition options, talent scholarships, campus housing and supervised internships.",
+    "question": "Can I audition for music production at Bushnell without performing a song?",
+    "answer": "Yes. Bushnell lets students interested in technical, production or support roles submit a portfolio, résumé or work samples in place of a performance. Start with the audition request form. For a team recording, identify the parts you mixed and explain what you changed.",
+    "sections": {
+      "path": [
+        "Which side of a live event draws you in?",
+        "The Music BA in Eugene offers Production and Worship Arts. Production includes audio, lighting, video and studio work. Worship Arts focuses on musicianship and leading worship. Both sit within a Christian program that combines biblical study and practical experience. Ask how often a production student also performs in an ensemble.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Leave time for the interview",
+        "First-year applicants can use Bushnell’s free application or the Common App and send an official high school transcript. The music audition process includes a personal interview, available virtually or on campus. Prepare to discuss your musical background and one technical skill you hope to develop during college.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Can a nonmajor earn a talent scholarship?",
+        "Yes. Students who participate in Bushnell music programs can audition for talent awards even with another major. The 2026–27 residential budget totals $50,700 for tuition at 12–18 credits per semester, a double room, full meals and the student support and technology fee. Ask how a music award combines with other aid.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where will you practice after rehearsal?",
+        "Full-time traditional undergraduates younger than 21 generally live on campus. If you intend to commute from home, review the housing exemption form before planning around that arrangement. When visiting a shared room, discuss quiet hours and ask where you could edit a recording late without disturbing a roommate.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Bring the words that go with the music",
+        "Current students can request free peer writing help through MyBushnell or submit a paper for electronic review. Try taking a draft about a live production to a tutor unfamiliar with the equipment. Can the reader understand what went wrong, what you tried and how the audience heard the difference?",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "A touring group or a recording studio?",
+        "Bushnell describes supervised internships with touring groups, churches, recording studios and event producers. Ask how responsibilities differ between setting up a show in a new room each night and refining a recording over several sessions. Which placement would give you a supervisor who can assess your strongest work?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Combine a tour with an audition",
+        "Select the performing arts audition option when scheduling an individual visit. Confirm how to share files ahead of time and ask to see where students work on audio. Could you hear an example of a first project and find out who gave the student feedback?",
+        [
+          2,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Bushnell Music BA concentrations and internships",
+        "https://bushnell.edu/programs/music/"
+      ],
+      [
+        "Undergraduate admission requirements",
+        "https://bushnell.edu/admissions/undergraduate-admissions/admission-requirements/"
+      ],
+      [
+        "Music talent scholarships and technical auditions",
+        "https://bushnell.edu/schools-colleges/college-of-theology-arts-sciences/school-of-bible-theology-ministry/music-performing-arts-audition/"
+      ],
+      [
+        "Bushnell 2026–27 undergraduate charges",
+        "https://bushnell.edu/financial-aid/undergraduate-financial-aid/undergraduate-tuition-fees/"
+      ],
+      [
+        "Undergraduate scholarships and financial aid",
+        "https://bushnell.edu/financial-aid/undergraduate-financial-aid/"
+      ],
+      [
+        "Residence Life and housing exemptions",
+        "https://bushnell.edu/student-life/residence-life/"
+      ],
+      [
+        "Bushnell peer and online tutoring",
+        "https://bushnell.edu/academics/academic-support/tutoring/"
+      ],
+      [
+        "Eugene campus visit options",
+        "https://bushnell.edu/admissions/undergraduate-admissions/visit-bushnell-university/"
+      ]
+    ]
+  },
+  "209807": {
+    "name": "Portland State University",
+    "route": "/colleges/oregon/portland-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find Portland State’s current urban planning degree, transfer writing requirements, student transit options and questions to ask about community fieldwork.",
+    "question": "Can new Portland State students still major in Community Development?",
+    "answer": "Look for Community, Urban Studies, and Planning, often shortened to CUSP. Portland State stopped admitting new students to the former Community Development major in fall 2024. Students enrolled in it before the change can finish under that program and should consult an adviser before switching.",
+    "sections": {
+      "path": [
+        "A degree or a minor for neighborhood work?",
+        "Portland State lists in-person BA and BS routes of 180 credits each and a 27-credit minor. Students work with organizations around the metro area on field research. If housing interests you, ask how a student might combine interviews with residents and an analysis of neighborhood data in one project.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Get a writing course checked early",
+        "PSU reviews applicants with at least 30 transferable quarter credits or 20 semester credits through its transfer process, with a separate rule for high school college credit. Admissions checks WR121 or an equivalent completed with at least a C−. Ask separately how that course fits the degree after admission.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Account for a fee outside the annual estimate",
+        "PSU’s 2026–27 undergraduate estimate lists $13,593 in tuition and fees for Oregon residents and $36,249 for nonresidents. New students also pay a $475 matriculation fee outside those figures. Check the assumptions behind your financial aid offer and use the university estimator if another program adds differential tuition.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Does your field site change the transit pass you need?",
+        "PSU lists a $150 term pass for TriMet buses and MAX. The $165 option adds C-TRAN Express. Compare the routes from home to campus and from campus to any field site. Pell Grant recipients should also compare TriMet’s reduced fare before buying a nonrefundable student pass.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Work through a neighborhood comparison",
+        "Use Penji to check the Learning Center schedule for remote math and statistics help. Bring an example with two neighborhoods of different sizes. Ask how the conclusion changes when you compare totals with rates per resident, then practice explaining that difference to someone reading your report.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Find out who will use the research",
+        "PSU points to government agencies and nonprofits among the places graduates work. Ask an instructor how a community partner sets a research question and reviews the results. Preparing a short public briefing could help you test whether you enjoy translating findings into recommendations for local decision makers.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Bring an older course plan if you have one",
+        "Meet with an urban studies adviser and compare any Community Development checklist you’ve saved with current CUSP requirements. Which field courses are open to minors? Where did recent teams meet their partners, and how much travel did that add to a school week?",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Community Development transition and advising",
+        "https://www.pdx.edu/urban-studies-planning/community-development"
+      ],
+      [
+        "CUSP degree and minor options",
+        "https://www.pdx.edu/academics/programs/undergraduate/community-development"
+      ],
+      [
+        "Portland State transfer admission rules",
+        "https://www.pdx.edu/admissions/transfer"
+      ],
+      [
+        "2026–27 undergraduate tuition and fees",
+        "https://www.pdx.edu/student-finance/tuition/undergraduate"
+      ],
+      [
+        "Financial aid offers and disbursement",
+        "https://www.pdx.edu/student-finance/financial-aid"
+      ],
+      [
+        "PSU student transit fares",
+        "https://www.pdx.edu/transportation/student-transit"
+      ],
+      [
+        "Learning Center tutoring appointments",
+        "https://www.pdx.edu/student-academic-support-services/tutoring"
+      ]
+    ]
+  },
+  "209825": {
+    "name": "University of Portland",
+    "route": "/colleges/oregon/university-of-portland/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore University of Portland civil engineering co-ops, the final-year capstone, per-credit engineering charges, housing and group project support.",
+    "question": "Can civil engineering students get a year of paid work experience at the University of Portland?",
+    "answer": "Yes. The Shiley School offers a Civil Engineering Co-op Program with two six-month paid internships and mentoring. Ask how selection works and where both placements would fit in your degree plan, especially if you’re transferring into a sequence of upper-level engineering courses.",
+    "sections": {
+      "path": [
+        "What would you investigate before building a bridge?",
+        "Start with the ground beneath it and the water flowing past it. UP’s civil engineering BS moves from introductory math and science into geotechnical engineering, water resources and mechanics. Ask which courses let you compare different foundation designs and how students test an assumption before presenting a recommendation.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Translate quarter credits before requesting records",
+        "UP evaluates transfer applicants in good standing at their most recent college on college coursework once they’ve completed 30 semester hours or 45 quarter hours. Below that threshold, you can still apply for transfer and should expect a high school transcript request. Ask Shiley to check earlier math and science courses for sequencing.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget separately for engineering credits",
+        "For fall 2027 and spring 2028, UP lists full-time tuition of $31,700 per semester and professional tuition of $115 for each engineering credit. Nine engineering credits would add $1,035 before any lab fees. Compare your planned course mix with the estimate from Financial Aid and submit the FAFSA.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How close would you be to your project team?",
+        "UP expects full-time first- and second-year students to live on campus. Walk from a residence hall to the Shiley-Marcos Center for Design & Innovation. If you expect to leave Portland for a co-op, ask Residence Life how a six-month placement would affect your contract and your return to campus.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Resolve a workload problem before the deadline",
+        "The Learning Commons offers Group Work Co-Pilots who help teams negotiate responsibilities. Bring the project brief and a list of unfinished tasks. Ask how to divide analysis, drawings and presentation work so everyone can explain the design when a reviewer asks a question.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Compare a sponsored project with your own proposal",
+        "Shiley’s final-year capstones include industry and nonprofit projects as well as student proposals. Ask what happens if the sponsor changes a requirement between the December poster showcase and April presentations. A clear account of how you handled a revision could become a useful interview example.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Use a transfer appointment to map the final year",
+        "UP offers weekday transfer meetings by phone or in person. Bring a tentative graduation date and ask to work backward from the capstone. Which courses must come first, when could both internships happen and what would change if you missed one prerequisite?",
+        [
+          7,
+          0,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Civil engineering BS and co-op options",
+        "https://www.up.edu/academics/degrees-programs/civil-engineering-bsce.html"
+      ],
+      [
+        "University of Portland transfer review",
+        "https://www.up.edu/admissions-aid/transfer-students.html"
+      ],
+      [
+        "2027–28 undergraduate and professional tuition",
+        "https://www.up.edu/admissions-aid/office-of-financial-aid/costs/undergraduate-cost-of-attendance.html"
+      ],
+      [
+        "UP Office of Financial Aid",
+        "https://www.up.edu/admissions-aid/office-of-financial-aid/index.html"
+      ],
+      [
+        "Residence life and campus expectations",
+        "https://www.up.edu/student-life/living-on-campus/index.html"
+      ],
+      [
+        "Learning Commons Group Work Lab",
+        "https://ww1.up.edu/learningcommons/tutoring-services/group-work-lab/index.html"
+      ],
+      [
+        "Shiley capstone projects and presentations",
+        "https://www.up.edu/academics/colleges-schools-and-departments/engineering/student-opportunities/capstone-projects.html"
+      ],
+      [
+        "Transfer admissions appointments",
+        "https://admissions.up.edu/portal/transfer_visits"
+      ]
+    ]
+  },
+  "210331": {
+    "name": "Corban University",
+    "route": "/colleges/oregon/corban-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Corban’s agriculture science concentrations in Salem, including farm visits, internships, transfer requirements, housing and first-year charges.",
+    "question": "Can I study agricultural marketing at Corban while still getting experience on a farm?",
+    "answer": "Yes. Corban’s on-campus Agriculture Science major offers Communication and Ag Business alongside Ag Science. Its animal science course includes farm visits, and the program incorporates an internship. Ask which field courses fit your concentration and whether you can pursue a marketing placement with a Willamette Valley producer.",
+    "sections": {
+      "path": [
+        "Follow one crop from soil to sale",
+        "The four-year, 120-credit program approaches agriculture through a biblical view of stewardship. Crop Science examines soil health and production. Natural Resource Economics asks how to weigh environmental costs and benefits. Try explaining a harvest decision to a grower, a buyer and a neighbor to see which part of the work interests you most.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Who can provide the character reference?",
+        "Transfer applicants submit a personal faith statement and a Christian character reference from someone outside the family, typically a church leader who has known them for at least a year. Corban can review unofficial transcripts initially. With fewer than 31 semester or 47 quarter credits to transfer, include your high school record.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Why are there two 2026–27 totals?",
+        "Corban’s tuition page estimates $54,090 with average housing and the largest meal plan. Financial Aid shows $54,385 with first-year fees. That $295 difference warrants an itemized estimate. Ask where the $195 new student fee and any parking charges appear, then compare the balance after scholarships and FAFSA-based aid.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Check both parts of the housing rule",
+        "Living with a parent or legal guardian at their primary residence is one exception to campus housing. Another requires both age 21 and junior standing with at least 60 credits before the semester begins. If you live on campus, check how you’ll get to any early farm visits from your hall.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Turn field notes into a readable report",
+        "Student Support Services offers peer tutoring and editing assistance. Take a draft built from a farm visit and ask a reader to identify what you observed directly and what you concluded afterward. Ask your adviser which upcoming courses will give you more practice writing for people outside agriculture.",
+        [
+          5,
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Decide what to bring back from an internship",
+        "Corban lists agricultural management and marketing among possible directions. Ask a prospective supervisor whether you could compare customer questions across a season or prepare a product guide. Find out how your work would be evaluated and what examples the business would let you share with future employers.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask how the season shapes a semester",
+        "Request an agriculture faculty meeting during a weekday visit to Salem. Which crops can students observe from planting through harvest within the academic calendar? Ask where students go for fieldwork and how the department arranges travel when class meets away from campus.",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Agriculture Science degree, courses and concentrations",
+        "https://www.corban.edu/academics/majors-programs/agriculture-science/"
+      ],
+      [
+        "Corban transfer application requirements",
+        "https://www.corban.edu/admissions-aid/apply/transfer-students/"
+      ],
+      [
+        "Traditional undergraduate tuition and fees",
+        "https://www.corban.edu/admissions-aid/tuition-fees/"
+      ],
+      [
+        "First-year budget and financial aid steps",
+        "https://www.corban.edu/admissions-aid/financial-aid/"
+      ],
+      [
+        "Residence Life and commuter exceptions",
+        "https://www.corban.edu/campus-life/residence-life/"
+      ],
+      [
+        "Student Support Services tutoring and writing help",
+        "https://www.corban.edu/students/student-support-services/"
+      ],
+      [
+        "Corban academic advising",
+        "https://www.corban.edu/registrar/academic-advising/"
+      ],
+      [
+        "Salem campus visits and faculty meetings",
+        "https://www.corban.edu/admissions-aid/campus-visit/"
+      ]
+    ]
+  },
+  "210739": {
+    "name": "DeSales University",
+    "route": "/colleges/pennsylvania/desales-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Prepare for the DeSales University theatre design interview in Center Valley, from work samples and talent aid to production schedules and housing.",
+    "question": "Do I need a monologue to apply for theatre design at DeSales University?",
+    "answer": "DeSales asks design and technical candidates to discuss their artistic or technical experience. Its instructions encourage work samples such as drawings, photos or sound clips. The two memorized monologues are for acting candidates. For design, bring a current picture, résumé and recommendation letter to check-in.",
+    "sections": {
+      "path": [
+        "Which backstage role interests you?",
+        "DeSales offers five theatre tracks. Compare design and technology with arts administration if you love putting on a show but prefer working behind the scenes. Think about whether you’d rather develop the sound of a scene or organize the people and resources for an entire run. Both interests belong in a conversation about Act 1, the campus production company.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Start the application before booking an interview",
+        "Theatre candidates can register for their artistic review after starting the university application. Submit your official high school transcript for academic review. DeSales typically responds to completed applications within two to four weeks, so check the timing of your theatre decision separately.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Put the talent award on a separate line",
+        "DeSales lists 2026–27 undergraduate tuition of $48,000, activity and technology fees of $1,800 and a one-time $250 orientation charge for first-year and transfer students. Theatre faculty review is required for talent scholarship eligibility. Ask when you’ll receive the award decision and what it takes to renew funding.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Plan for late returns to the suite",
+        "First-year residents live in groups of four with two double rooms connected by a bathroom. Before picking a roommate, talk through evening rehearsals, early classes and where to work on drawings after lights out. Ask current theatre students about the walk back from Act 1 after a performance.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Bring a production calendar to coaching",
+        "The Academic Success Center offers individual time-management coaching and writing help. Put your project deadlines and show dates on the same calendar. A writing appointment can help you turn a collection of portfolio images into concise explanations of the design decisions you made.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Test a theatre job through shadowing",
+        "DeSales offers short job shadows and internships for credit. Ask Career Success about shadowing a production manager or designer before pursuing a longer placement. Seniors can interview or audition with industry professionals, so start collecting permission to show your work early.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to follow a design from draft to stage",
+        "Could you see a student’s initial sketch alongside a production photo? Who gave feedback along the way? Ask when first-year students can take responsibility for a specific part of an Act 1 production and how that work is evaluated.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Theatre tracks and Act 1",
+        "https://www.desales.edu/programs/undergrad/theatre"
+      ],
+      [
+        "Artistic reviews and talent awards",
+        "https://www.desales.edu/academics/schools/performing-arts-scholarships-and-auditions"
+      ],
+      [
+        "Undergraduate admission",
+        "https://www.desales.edu/admissions/undergrad-admission"
+      ],
+      [
+        "Undergraduate costs",
+        "https://desales.edu/cost-aid-scholarships/undergrad"
+      ],
+      [
+        "First-year suites",
+        "https://desales.edu/student-life/housing"
+      ],
+      [
+        "Academic Success Center",
+        "https://desales.edu/about/offices/academic-success-center"
+      ],
+      [
+        "Career Success",
+        "https://desales.edu/student-life/career/for-current-students"
+      ]
+    ]
+  },
+  "210775": {
+    "name": "Alvernia University",
+    "route": "/colleges/pennsylvania/alvernia-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Alvernia University engineering students split time between 401 Penn Street and the hill campus in Reading, from shuttles to design projects.",
+    "question": "Where do Alvernia engineering students go for labs in Reading?",
+    "answer": "The John R. Post School of Engineering has undergraduate labs in the Post Center at 401 Penn Street in downtown Reading. A shuttle connects the building with the Student Center on Alvernia’s hill campus. Check both locations on your schedule when choosing back-to-back classes.",
+    "sections": {
+      "path": [
+        "How long can you explore engineering fields?",
+        "Alvernia engineering students share a first year of courses and choose their major in the second year. Mechanical engineering includes annual team design challenges and extensive lab work. Use the first project to see whether you enjoy turning an idea into a prototype or prefer analyzing why a design behaves as it does.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Ask about math preparation during application review",
+        "Alvernia’s undergraduate application instructions call for an official high school transcript or GED. The university lists the SAT or ACT reporting requirement as waived for 2027–28. Ask how your math background affects the first engineering schedule and which courses you should review before the shared first year.",
+        [
+          4,
+          0
+        ]
+      ],
+      "cost": [
+        "Add the day-student charges to tuition",
+        "Alvernia lists 2026–27 full-time undergraduate day tuition of $46,700 a year. The comprehensive fee adds $2,050 annually, and transportation is $145 per semester for day students. Include the health fee and any project expenses in your estimate. File the FAFSA and compare your award with the full bill.",
+        [
+          5
+        ]
+      ],
+      "daily": [
+        "Try a lab-to-class trip before registration",
+        "The shuttle loops between the Post Center and the half circle outside the hill campus Student Center. Alvernia posts weekday hours of 7:30 a.m. to 9:30 p.m., subject to change. Check the return trip for late project nights. Downtown apartments also put classrooms in the same building.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "Where can your project group meet?",
+        "The downtown residential area has a study space on each floor. Ask about guest access before inviting teammates. For individual help after a meeting, open Tutor.com in Canvas. Alvernia also offers free tutoring in person, including support for writing up the results of a design test.",
+        [
+          7,
+          6
+        ]
+      ],
+      "career": [
+        "Compare the first project with senior year",
+        "Alvernia tells sponsors to expect about 20 hours per student for an early semester project and about 150 across the senior capstone year. Ask how students document individual contributions and what a sponsor allows you to show at a job interview.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Follow one project through the Post Center",
+        "Ask to see where a team develops, tests and revises a prototype. How often do students meet the sponsor? What happens if the team needs more materials than planned, and which workspaces can students use outside their assigned lab hours?",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Mechanical engineering curriculum",
+        "https://www.alvernia.edu/academics/undergraduate-major/bachelor-science-mechanical-engineering"
+      ],
+      [
+        "Sponsored design projects",
+        "https://www.alvernia.edu/academics/college-innovation-discovery-and-enterprise/john-r-post-school-engineering/partner-alvernia-engineering-sponsored-student-projects-capstones"
+      ],
+      [
+        "John R. Post Center",
+        "https://www.alvernia.edu/PostCenter"
+      ],
+      [
+        "Shuttle hours",
+        "https://www.alvernia.edu/alvernia-shuttle-services"
+      ],
+      [
+        "Undergraduate application",
+        "https://www.alvernia.edu/admissions-aid/undergraduate-admissions/undergraduate-application-process"
+      ],
+      [
+        "Tuition and financial aid",
+        "https://www.alvernia.edu/tuition-residential-costs"
+      ],
+      [
+        "Academic Success Center",
+        "https://www.alvernia.edu/current-students/academic-success-center"
+      ],
+      [
+        "Downtown residences and shuttle loop",
+        "https://www.alvernia.edu/student-life/residence-life-dining/residence-halls/residences-401-penn"
+      ]
+    ]
+  },
+  "211088": {
+    "name": "Arcadia University",
+    "route": "/colleges/pennsylvania/arcadia-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Arcadia University’s spring-break Preview course in Glenside with a semester in London, including eligibility, travel fees and housing.",
+    "question": "Can I study abroad at Arcadia University without spending a whole semester away?",
+    "answer": "Yes. Preview the World is a two-credit spring course for first-year and new transfer students. You study with your class in Glenside and travel internationally over spring break. Arcadia also offers selected first-year students a full spring semester in London through a separate program.",
+    "sections": {
+      "path": [
+        "Which spring fits your major?",
+        "Preview keeps your other spring courses on the Glenside calendar. London means a semester of classes with Arcadia faculty while living in university-supported apartments. If your major has a spring lab that leads directly to fall coursework, ask whether you could complete an equivalent class overseas before choosing London.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Apply to the university and watch for Preview separately",
+        "First-year applicants can use the Common App and self-report grades initially. Transfer applicants need official records from each college attended. Preview applications open after the September study abroad fair. The travel paperwork includes a passport or proof of a completed passport application and a wellness form.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What does the travel fee cover?",
+        "As of December 2026, Arcadia lists a $995 Preview fee covering flights, lodging, program activities, local transportation and some meals. Pell-eligible students receive an automatic fee waiver. Arcadia suggests allowing $250 to $500 for the week’s additional spending. Keep passport and predeparture purchases separate in your estimate.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Make a plan for both ends of the trip",
+        "The Preview fee includes travel between campus and the airport. Commuters should check the Glenside meeting time and how they’ll get home after the return flight. If you’re considering moving onto campus for the year, Arcadia’s 2026–27 budget lists a traditional double room at $8,920.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Bring a course list to advising",
+        "Find your adviser at the bottom of the Schedule page in Self-Service. Take two possible Preview courses to your appointment and see where the credits fit. Ask what happens to your degree plan if your preferred course fills and whether another choice would serve the same purpose.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Make the project the focus of your résumé",
+        "After returning, book a 15-minute meeting with a Career Peer Mentor through Handshake. Bring one piece of coursework and explain how an observation abroad changed your thinking. Ask which details would help an employer understand the work you did with your group.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask about a typical week back in Glenside",
+        "What work is due after spring break? Ask to see a past assignment that connects a site visit with the classroom discussion. Find out how classmates meet before departure and when you’ll receive a detailed spending estimate for your destination.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Preview the World",
+        "https://www.arcadia.edu/study-abroad/preview-world/"
+      ],
+      [
+        "First-year semester in London",
+        "https://www.arcadia.edu/study-abroad/first-year-experience/"
+      ],
+      [
+        "Undergraduate applications",
+        "https://www.arcadia.edu/admissions/undergraduate/apply/"
+      ],
+      [
+        "Preview eligibility and travel budget",
+        "https://www.arcadia.edu/study-abroad/preview-world/details/"
+      ],
+      [
+        "Undergraduate tuition and housing",
+        "https://www.arcadia.edu/admissions/tuition-financing/undergraduate/"
+      ],
+      [
+        "Academic advising",
+        "https://www.arcadia.edu/academics/advising/"
+      ],
+      [
+        "Career Peer Mentors",
+        "https://careerlaunchpad.arcadia.edu/career-peer-advisors-and-express-advising/"
+      ]
+    ]
+  },
+  "211291": {
+    "name": "Bucknell University",
+    "route": "/colleges/pennsylvania/bucknell-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Apply to Bucknell engineering without choosing a major and explore summer design work, first-year labs, Lewisburg housing and financial aid.",
+    "question": "Can I apply to Bucknell University for engineering without choosing a specialty?",
+    "answer": "Yes. Choose Undecided Engineering within the College of Engineering on your application. Bucknell cautions that opportunities to switch into engineering from Arts & Sciences or the Freeman College of Management are limited. Apply directly to engineering if you’re deciding between specialties in that college.",
+    "sections": {
+      "path": [
+        "Try one question from two engineering perspectives",
+        "How does a stream carry sediment past a new structure? At Bucknell, mechanical and civil and environmental engineering share the Environmental Fluid Mechanics and Hydraulics Laboratory. Students use it for classes and independent research. Ask how two majors would approach that question and what each would measure in the lab’s flumes.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check your math and science record",
+        "Bucknell requires a year of precalculus and a year of either chemistry or physics for engineering. It recommends a minimum of three years of science including both chemistry and physics. If you’re still picking senior classes, review those subjects with your counselor and discuss whether calculus fits your schedule.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Separate summer support from the academic-year budget",
+        "Bucknell’s 2026–27 attendance budget is $95,648 before aid, including allowances for personal expenses and travel. Get a separate aid estimate for your entry year. Students accepted to the summer Engineering EXCELerator attend free with campus housing, a limited meal plan and a stipend. Ask which meals you’ll cover.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Would you commute from family housing?",
+        "Bucknell generally expects students to live on campus all four years. Students living with family and commuting may qualify for an exception. Contact Housing for documentation requirements before deciding. If you’ll drive into Lewisburg, account for evening team meetings as well as scheduled classes and labs.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Get acquainted with calculus before fall",
+        "Bucknell lists June 27 through July 23 for its 2027 Engineering EXCELerator. Incoming engineering students interested in the program can contact the team about applying. The experience includes design work with mentors and preparation in calculus and physics. During the year, the Teaching and Learning Center offers peer tutoring and study groups.",
+        [
+          3,
+          5
+        ]
+      ],
+      "career": [
+        "Compare internship duties while exploring majors",
+        "Use Handshake to find a mechanical internship and a civil engineering opening. Highlight what each employer wants a student to design, calculate or document. Book a conversation with the Center for Career Advancement about which first-year projects might demonstrate those skills.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to see both flumes",
+        "The shared lab lists 20-foot and 32-foot channels. Ask what a first-year student could investigate in each one. How does someone who’s still exploring majors find a faculty adviser for an independent project, and when can students start working there?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Engineering application requirements",
+        "https://www.bucknell.edu/admissions-aid/apply-bucknell/undergraduate-admission-requirements"
+      ],
+      [
+        "Mechanical engineering labs",
+        "https://www.bucknell.edu/academics/college-engineering/majors-departments/mechanical-engineering/labs-learning-spaces"
+      ],
+      [
+        "Undergraduate costs",
+        "https://www.bucknell.edu/admissions-aid/tuition-fees-financial-aid/information-about-tuition-fees"
+      ],
+      [
+        "Engineering EXCELerator",
+        "https://www.bucknell.edu/academics/undergraduate-research-opportunities/engineering-excelerator-program"
+      ],
+      [
+        "Residential policy",
+        "https://www.bucknell.edu/life-bucknell/housing-dining/housing-services/campus-living"
+      ],
+      [
+        "Teaching and Learning Center",
+        "https://www.bucknell.edu/academics/current-students/academic-support/teaching-learning-center/students"
+      ],
+      [
+        "Center for Career Advancement",
+        "https://www.bucknell.edu/azdirectory/center-career-advancement/students-get-started"
+      ]
+    ]
+  },
+  "203447": {
+    "name": "Kent State University at Ashtabula",
+    "route": "/colleges/ohio/kent-state-university-at-ashtabula/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a viticulture certificate at Kent State Ashtabula. Check seasonal vineyard fieldwork, prior botany credit, financial aid and travel from Lake Road West.",
+    "question": "Can I finish the viticulture certificate at Kent State Ashtabula while working a seasonal job?",
+    "answer": "You can complete the certificate through Ashtabula, but you’ll need time for vineyard work in winter, spring and summer or fall. Ask for actual field dates before accepting a job that could keep you away during harvest.",
+    "sections": {
+      "path": [
+        "What will I study beyond growing grapes?",
+        "The four-semester plan pairs an introduction to establishing a vineyard with an introduction to winemaking. Later courses cover soils and regional vineyard management. Imagine comparing two slopes near Lake Erie. Would you enjoy weighing the effects of soil, climate and topography on which grapes to plant?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Could a botany course shorten the plan?",
+        "Kent State lists a minimum of 22 credits and allows either Horticultural Botany or Botanical Viticulture. If you’ve already taken plant science, bring the syllabus to an admissions appointment and ask how the transfer evaluation works. Map the seasonal field courses separately before assuming you can finish earlier.",
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "Check the aid year for summer work",
+        "Ashtabula includes summer 2027 in the 2027–28 FAFSA year and gives February 1, 2027 as the priority filing date. Confirm that your certificate and planned credit load qualify for the aid you’re considering. Two semesters in the sample plan carry just five credits apiece.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Campus parking is only part of the commute",
+        "Parking at 3300 Lake Road West is free. The program also uses Ohio vineyards and wineries for practical experience. Ask who arranges transportation and whether you’ll return to campus between assignments. Add those miles to your budget before choosing where to live.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Find help with the science",
+        "Use KSU Navigate to look for peer tutoring before a plant science exam. Ask whether anyone covers the botany course you’re taking. If you have a regular gap between classes, check meeting times for the Book Club or Craft Club to meet people outside the vineyard program.",
+        [
+          5,
+          4
+        ]
+      ],
+      "career": [
+        "Build a work sample from a season",
+        "Ask a supervisor if you may document how observations in the vineyard informed a harvest decision. Include what changed from one visit to the next. Ashtabula Career Services can help turn that experience into a résumé entry for an assistant position with a grower.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What happens if weather moves a field day?",
+        "Allow about 90 minutes for the campus presentation and tour. Request a separate conversation about the three field courses. Ask how far ahead students get site assignments, how missed hours are handled and whether a current employer could host an internship. Bring your work calendar so you can flag conflicts during the conversation.",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Ashtabula viticulture requirements and semester plan",
+        "https://www.kent.edu/ashtabula/viticulture-undergraduate-certificate"
+      ],
+      [
+        "Applying to Kent State Ashtabula",
+        "https://www.kent.edu/ashtabula/admissions"
+      ],
+      [
+        "Ashtabula FAFSA dates and financial aid",
+        "https://www.kent.edu/ashtabula/aid"
+      ],
+      [
+        "Lake Road West directions and parking",
+        "https://www.kent.edu/ashtabula/directions-parking-campus-building-maps"
+      ],
+      [
+        "Student organizations at Ashtabula",
+        "https://www.kent.edu/ashtabula/student-life"
+      ],
+      [
+        "Peer tutoring and scheduling",
+        "https://www.kent.edu/ashtabula/tutoring-testing"
+      ],
+      [
+        "Ashtabula career preparation",
+        "https://www.kent.edu/ashtabula/career-services"
+      ],
+      [
+        "Ashtabula campus visits and transfer questions",
+        "https://www.kent.edu/ashtabula/visit"
+      ]
+    ]
+  },
+  "203456": {
+    "name": "Kent State University at East Liverpool",
+    "route": "/colleges/ohio/kent-state-university-at-east-liverpool/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Applying for occupational therapy assistant training at Kent State East Liverpool? Plan for the 2027 application, anatomy requirement and fieldwork travel.",
+    "question": "If Kent State East Liverpool accepts me, do I have a spot in occupational therapy assistant training?",
+    "answer": "You still need a separate application for the technical part of the Occupational Therapy Assistant program. Kent State lists February 15 through April 30, 2027 for the next application window. Select East Liverpool and check your anatomy coursework before summer registration.",
+    "sections": {
+      "path": [
+        "What would I help someone do?",
+        "Think about the steps involved in getting dressed for school or preparing lunch independently. Which part of that routine might someone want help with? The applied associate degree combines labs and supervised field experience. Kent State says the program can take as few as five semesters after acceptance.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Could a summer anatomy class work?",
+        "The program allows provisional acceptance for applicants on track to pass Anatomy and Physiology I with a C or better over summer. If you studied elsewhere, ask the East Liverpool advisor to verify equivalency to BSCI 11010. Review the 2.7 GPA requirement for your most recent academic work of at least six credits.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Use both school codes",
+        "The financial aid office lists 003056 and 003051 for East Liverpool on the FAFSA. Check local scholarships each year because most require another application. Include clinical uniforms, travel, meals and eventual exam and licensing application costs when comparing your offer with your savings.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Start at Purinton Hall, then map the placements",
+        "Admissions lists 400 East Fourth Street in East Liverpool. That trip tells you only part of the transportation story. Ask the fieldwork coordinator when students learn their placement addresses and whether classmates ever share a ride. Compare the earliest reporting time with your family’s morning schedule.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Find people a semester ahead",
+        "For help with coursework, check the Lang Learning Loft in East Liverpool. The campus also has a Student Occupational Therapy Assistant Club involved in community service and professional development. Ask members which anatomy topics they use most often in their labs.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "What comes between classes and certification?",
+        "Students must complete two Level II fieldwork experiences within 18 months of classroom coursework. Ask how the department schedules both. Before applying for jobs through Handshake, review the national certification exam and the licensing process in the state where you expect to work.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Make the information session count",
+        "Bring a weekly calendar to an OTA information session. The program advertises three formats across two campuses. Which ones will East Liverpool actually offer for your start term? Ask for lab days and fieldwork blocks before deciding how many paid shifts to keep.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Kent State OTA application, fieldwork and program costs",
+        "https://www.kent.edu/cats/occupational-therapy-assistant-aas"
+      ],
+      [
+        "Columbiana County financial aid codes",
+        "https://www.kent.edu/columbiana/financial-aid"
+      ],
+      [
+        "East Liverpool and Salem scholarship criteria",
+        "https://www.kent.edu/columbiana/scholarships"
+      ],
+      [
+        "East Liverpool admissions location and visits",
+        "https://www.kent.edu/columbiana/tours-and-events"
+      ],
+      [
+        "Lang Learning Loft and writing support",
+        "https://www.kent.edu/columbiana/learning-centers"
+      ],
+      [
+        "East Liverpool Student Occupational Therapy Assistant Club",
+        "https://www.kent.edu/columbiana/student-occupational-therapy-assistant-club"
+      ],
+      [
+        "Career services for Columbiana County students",
+        "https://www.kent.edu/columbiana/career-exploration-and-development"
+      ]
+    ]
+  },
+  "203465": {
+    "name": "Kent State University at Stark",
+    "route": "/colleges/ohio/kent-state-university-at-stark/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Study Music Technology at Kent State Stark in North Canton. Compare three concentrations and plan your scholarship audition, parking and studio tour.",
+    "question": "Do I need an audition to start Music Technology at Kent State Stark?",
+    "answer": "Stark lists a performance audition for students seeking a music scholarship. Its instructions for other Music Technology applicants start with applying to Stark, submitting the interest form and meeting with the program. Check separately for placement requirements in the classes you want.",
+    "sections": {
+      "path": [
+        "Which side of the studio suits you?",
+        "You can complete the entire bachelor’s degree in North Canton. Imagine working on one song. If you want to capture a live performance, explore Audio Recording. If you’d rearrange the song and build new parts, look at Music Production. The Performance concentration emphasizes using technology as a performing musician.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Before you schedule classes",
+        "Complete Stark’s application and the separate music interest form. Contact Michelle Bagwell to discuss your plans. If you’re pursuing a scholarship, ask how to submit a recording or arrange an audition date. Read the guidelines for your own instrument or voice before choosing material to prepare.",
+        [
+          0,
+          5
+        ]
+      ],
+      "cost": [
+        "Where does the scholarship fit in my budget?",
+        "As of December 2026, Stark lists a $2,000 Betty J. Clementz Music Scholarship for incoming music majors. Confirm that your entering class can apply and ask when decisions arrive. Take your aid offer to a Stark drop-in session to see how much you’d still owe without the award.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "What do I need for parking?",
+        "Parking is free. Once you’ve registered for fall or spring classes, visit Parking Services in Main Hall 117A in person. Take your Kent State ID number, photo ID, class schedule and vehicle details, including the plate number. Check where to park when carrying instruments to rehearsal.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find an ensemble and a place between classes",
+        "Ask which choir or band fits your experience and how its rehearsal hours line up with Audio Recording I. If there’s a long gap before an evening session, check the campus events calendar or find out when the Recreation and Wellness Center opens.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Build a sample for an internship",
+        "The degree includes a two-credit Music Technology internship. If sound design interests you, try creating two different soundtracks for a short video you own. Ask faculty how to document editing decisions and individual contributions when a potential employer wants to hear work you made with classmates.",
+        [
+          1,
+          2
+        ]
+      ],
+      "visit": [
+        "Take the music tour",
+        "Reserve 90 minutes and check in at Main Hall 132. The program tour includes time with a current Music Technology student. Ask how beginners reserve studio time, what software they can access outside class and when they first record another musician.",
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Stark music placement and scholarship audition instructions",
+        "https://www.kent.edu/stark/music-placement-audition-scholarships"
+      ],
+      [
+        "Music Technology at the Stark campus",
+        "https://www.kent.edu/stark/music-technology"
+      ],
+      [
+        "BS concentrations and internship requirement",
+        "https://www.kent.edu/music/music-technology-bs"
+      ],
+      [
+        "Stark financial aid appointments",
+        "https://www.kent.edu/stark/financial-aid"
+      ],
+      [
+        "Parking Services at Stark",
+        "https://www.kent.edu/stark/parking-services"
+      ],
+      [
+        "Music course and ensemble questions",
+        "https://www.kent.edu/stark/frequently-asked-music-questions"
+      ],
+      [
+        "Student involvement and campus resources",
+        "https://www.kent.edu/stark/campus-life"
+      ],
+      [
+        "Music Technology tour registration",
+        "https://apply.kent.edu/portal/stark_campus_must_tours"
+      ]
+    ]
+  },
+  "203474": {
+    "name": "Kent State University at Trumbull",
+    "route": "/colleges/ohio/kent-state-university-at-trumbull/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Veterinary Technology application at Kent State Trumbull. Check field hours, signed forms, Warren campus travel and the veterinary hospital practicum.",
+    "question": "How much time should I spend shadowing before applying to Veterinary Technology at Kent State Trumbull?",
+    "answer": "You need at least 15 hours of field experience at a veterinary practice. Kent State says 40 or more hours can earn admission points. Volunteering and observing also count. Have your supervisor sign the field experience form before you submit it.",
+    "sections": {
+      "path": [
+        "What should I watch for at the practice?",
+        "Follow how a technician fits patient care, recordkeeping and conversations with owners into a shift. Ask which responsibilities come as a surprise to new hires. The applied associate degree ranges from veterinary nursing to imaging and office applications, with a five-credit practicum in a veterinary hospital.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Declaring the major is only one step",
+        "Choose Trumbull on the university application. Seeing VTEC in your record still leaves a competitive program application. The checklist sets minimum GPAs of 3.0 for high school applicants and 2.7 for college applicants. It lists March 15 as the annual deadline and recommends sending transcripts two months ahead.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Put the aid date ahead of the application deadline",
+        "For fall 2027, Trumbull gives February 1, 2027 as the priority FAFSA date and lists 003064 as its campus code. Start a separate budget for the days you’ll be away from your regular job to complete the hospital practicum. Ask when you’ll know those hours.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Where will I need to travel?",
+        "The Warren campus is at 4314 Mahoning Avenue NW near the Route 5 bypass. Trumbull also partners with the Animal Welfare League of Trumbull County. Ask which activities meet off campus and whether students go directly to those sites or gather in Warren first.",
+        [
+          4,
+          2
+        ]
+      ],
+      "support": [
+        "Meet other veterinary students",
+        "Ask about the Veterinary Technology Student Club and whether prospective applicants can attend a meeting. Bring a question about finding a practice that welcomes observers. The student life coordinator can point you toward other groups or activities, including ways to stay active between classes.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Prepare for the conversation with an employer",
+        "Schedule a Career Services appointment through KSU Navigate and practice explaining what you observed during a busy shift. Keep that distinct from duties you performed under supervision. Ask program faculty how graduates prepare for the Veterinary Technician National Exam and when employers typically start interviewing.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Request time with the director",
+        "When registering for a Trumbull tour, ask to include the veterinary facilities. Bring your field experience form. If you observed at more than one practice, ask which signatures and dates the director needs from each site before you upload the paperwork.",
+        [
+          7,
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Trumbull Veterinary Technology curriculum and field hours",
+        "https://www.kent.edu/trumbull/veterinary-technology"
+      ],
+      [
+        "Trumbull application checklist and annual deadline",
+        "https://www.kent.edu/trumbull/veterinary-technology-application-checklist"
+      ],
+      [
+        "Kent State veterinary training by campus",
+        "https://www.kent.edu/cats/veterinary-technology"
+      ],
+      [
+        "Trumbull FAFSA dates and school code",
+        "https://www.kent.edu/trumbull/financial-aid"
+      ],
+      [
+        "Warren campus directions and building maps",
+        "https://www.kent.edu/trumbull/directions-maps-trumbull-campus"
+      ],
+      [
+        "Trumbull student life and organizations",
+        "https://www.kent.edu/trumbull/student-life"
+      ],
+      [
+        "Kent State Trumbull career appointments",
+        "https://www.kent.edu/trumbull/career-services"
+      ],
+      [
+        "Trumbull tour registration",
+        "https://www.kent.edu/trumbull/visit-trumbull"
+      ]
+    ]
+  },
+  "183910": {
+    "name": "Caldwell University",
+    "route": "/colleges/new-jersey/caldwell-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan the art and psychology double major at Caldwell University, including the junior critique, graduate study, residence deadlines and studio expenses.",
+    "question": "Does Caldwell University’s art therapy concentration prepare me to practice after my bachelor’s degree?",
+    "answer": "You’ll need graduate study. Caldwell’s double major in art and psychology with an art therapy concentration covers the academic preparation for entry to its graduate counseling program. The university explains that practicing as an art therapist requires master’s-level preparation. Qualified students can explore the combined BA and MA route.",
+    "sections": {
+      "path": [
+        "What happens before the senior exhibition?",
+        "Art faculty review a series of independent works during the junior comprehensive. If they ask for revisions or additional coursework, you’ll need to finish that work before moving on to the senior exhibition. A painter should also plan time for both Painting I and II before showing paintings in the thesis exhibit.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose someone who knows your work",
+        "Use the Common Application or Caldwell’s Cougar Application. Send official transcripts from all high schools attended and get a recommendation from a teacher or school counselor. The personal essay is optional. You might use it to explain what a critique taught you about listening to another person’s interpretation of a piece.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Leave space in the budget for studio materials",
+        "For traditional undergraduates, Caldwell lists full-time tuition of $20,600 per semester in 2026–27 before fees, covering 12 to 18 credits. Price out canvas, printing and mounting separately. Use 002598 on the FAFSA and request a second estimate for the graduate portion of the combined program.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Watch your Caldwell inbox after admission",
+        "New first-year students who indicated residential status have a $450 confirmation deposit, including $200 for housing, due by May 1. Watch for the separate housing application and license in your university email. Caldwell lists June 1 for priority filing. Ask where residents can store large pieces between classes.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Turn an idea into an exhibition proposal",
+        "Senior Seminar in the fall requires a written proposal for the spring show. Book a free writing appointment through Cougar Navigate. Bring a sketch and your draft and ask where the reader loses track of how the pieces relate.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Compare two kinds of graduate preparation",
+        "Ask an advisor to mark where your studio portfolio and psychology coursework each come into play during graduate review. If you’re considering another university as well, take its prerequisites to the meeting and flag any additional classes before senior registration.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Stop at Mueller Art Gallery",
+        "Check exhibition dates before your visit. Who helps students install their first show? Could I see how a junior project changed after faculty critique and what eventually appeared in the senior exhibition?",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Art and psychology double major",
+        "https://www.caldwell.edu/programs/art-therapy-double-major-in-art-and-psychology/"
+      ],
+      [
+        "Undergraduate admission requirements",
+        "https://www.caldwell.edu/admissions/requirements/"
+      ],
+      [
+        "Tuition and semester fees",
+        "https://www.caldwell.edu/tuition-and-fees/"
+      ],
+      [
+        "Caldwell financial aid application",
+        "https://www.caldwell.edu/cost-aid/financial-aid/how-to-apply/"
+      ],
+      [
+        "First-year housing process",
+        "https://www.caldwell.edu/residence-life/how-to-resident-student/"
+      ],
+      [
+        "Academic Success Center",
+        "https://www.caldwell.edu/academics/academic-services/academic-success-center/"
+      ],
+      [
+        "Mueller Art Gallery",
+        "https://www.caldwell.edu/academics/academic-departments/art/gallery/"
+      ]
+    ],
+    "template_sha256": "2097330df5d2a820008eae8e708e5315ddefc8c626671a09a7b0724d2f9310b4"
+  },
+  "183974": {
+    "name": "Centenary University",
+    "route": "/colleges/new-jersey/centenary-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan an Equine Studies week at Centenary University in Hackettstown, from the shuttle to the barn to program fees, tutoring and internship choices.",
+    "question": "Can I get from Centenary University’s main campus to equine classes without a car?",
+    "answer": "Yes. Centenary lists an Equine Center shuttle from Ferry. The center is about seven miles from the Hackettstown campus and hosts both academic classes and riding instruction. Put the return ride on your timetable before adding another class back on campus, especially if you’ll need time to change.",
+    "sections": {
+      "path": [
+        "Compare two ways to start in the barn",
+        "The Equine Studies associate degree covers horse care and stable operations. The bachelor’s program also explores managing a facility and supporting training. Ask to compare an assignment on caring for one horse with an assignment on planning staffing or space for an entire barn. Which would you want to take on after graduation?",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Talk to the department while applying",
+        "Centenary’s undergraduate application is free and requires neither standardized scores nor a personal essay. The department posts recorded discussions for prospective students. After watching one, send admissions a question about how your riding background affects course selection and when you’ll need to choose between the two degree paths.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What does the annual price leave out?",
+        "For 2027–28, Centenary lists $43,396 for commuters and $58,576 for residents in a double, before aid. The residential price includes dining. Equine Studies carries a separate barn fee. Get the amount in writing for your entry year and put school code 002599 on your FAFSA.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Allow for a midday break in service",
+        "Monday through Thursday, the posted shuttle schedule has a morning block ending at 12:30 p.m. and an afternoon block beginning at 1 p.m. Friday service ends earlier. Check the last pickup from the center if you have a late riding lesson or stay for an activity.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Use a gap on the main campus",
+        "Most tutoring takes place at Taylor Memorial Library. Reserve a session through Centenary’s online tutoring system after you’ve confirmed the shuttle trip home. Bring a calendar if you want help finding study time around a long block at the center.",
+        [
+          6,
+          5
+        ]
+      ],
+      "career": [
+        "Where could an internship take you?",
+        "Centenary lists opportunities at training stables, veterinary practices and equine publications. Search Handshake and bring two very different descriptions to Career Services. Ask how to show the same skills, such as keeping accurate records, to a barn manager and an editor.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Visit both stops",
+        "Can I ride the shuttle during a visit? Where would I keep boots and other gear between classes? Which center activities run outside shuttle hours, and how do students usually get back?",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Bachelor’s in Equine Studies",
+        "https://www.centenaryuniversity.edu/degrees-and-programs/bs-equine-studies/"
+      ],
+      [
+        "Associate degree in Equine Studies",
+        "https://www.centenaryuniversity.edu/degrees-and-programs/as-equine-studies/"
+      ],
+      [
+        "First-year admission",
+        "https://www.centenaryuniversity.edu/admissions/freshmen-admissions/"
+      ],
+      [
+        "2027–28 One Price Plan and exclusions",
+        "https://www.centenaryuniversity.edu/costs-and-aid/one-price-model/"
+      ],
+      [
+        "Centenary FAFSA instructions",
+        "https://www.centenaryuniversity.edu/costs-and-aid/fafsa/"
+      ],
+      [
+        "Equine Center shuttle schedule",
+        "https://www.centenaryuniversity.edu/student-services/resources-for-cyclones-in-need/"
+      ],
+      [
+        "Taylor Memorial Library tutoring",
+        "https://www.centenaryuniversity.edu/student-services/tutoring/"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://www.centenaryuniversity.edu/student-services/career-services/"
+      ]
+    ],
+    "template_sha256": "eae904e7389cacf60f1e7424325d70054d044aa5ee6fbcc5b23d6fccfe89125b"
+  },
+  "184603": {
+    "name": "Fairleigh Dickinson University-Metropolitan Campus",
+    "route": "/colleges/new-jersey/fairleigh-dickinson-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Choose between computer science and IT at FDU’s Metropolitan Campus in Teaneck, including transfer credits, commuting costs and project experience.",
+    "question": "Which Fairleigh Dickinson campus offers the computer science concentration in games and mobile apps?",
+    "answer": "Look at the Computer Science BS for the Metropolitan Campus in Teaneck. Game and Mobile Application Development is one of its 15-credit concentrations. Students study mobile apps and game programming alongside web programming, artificial intelligence and machine learning. Use the Metro course plan when checking prerequisites.",
+    "sections": {
+      "path": [
+        "Would information technology suit you better?",
+        "Imagine building an app for a campus club. Do you want to write the software behind it or figure out what the members need and how to keep the service running? Compare the computer science senior project with the Metro IT major’s web development and network administration options before choosing. The IT program offers a cooperative education option. Find out when a work term would fit around the classes you need.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Run transfer credits through both majors",
+        "FDU lets you estimate transfer credit for a particular degree. Run the same previous courses against both Metro plans and mark which ones cover required classes. Apply through the Common App for Transfer or FDU’s own transfer application and have official transcripts sent from every college you attended.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How much does the commute change the budget?",
+        "For 2026–27 the Metropolitan Campus estimates $3,658 for commuter transportation and $732 for residents. Replace those estimates with your own fares or driving costs. Full-time tuition is $38,600 for the academic year before aid. Use 002607 on your FAFSA.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Try the trip after a team meeting",
+        "The Hackensack River runs through the Metropolitan Campus. Locate your classroom and the Greg Olsen Student Union on the campus map before deciding where to park or which transit stop to use. Test the return trip at the hour you expect to finish group work.",
+        [
+          5,
+          6,
+          9
+        ]
+      ],
+      "support": [
+        "Find a place to meet between classes",
+        "The student union houses The Dish, Student Wellness Services and the Knight Club game room. If you’re curious about independent study, ask a professor how Metro students develop a question into a research project and what previous programming experience would help.",
+        [
+          9,
+          7
+        ]
+      ],
+      "career": [
+        "Show how you handled a design choice",
+        "Use individual career advising to practice walking through a project. A mobile developer might show how an interface changed after testing. Someone aiming for an IT role could explain a service interruption and what they learned from helping users get back to work.",
+        [
+          8,
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to see the senior project",
+        "How early do students form teams? When do the five concentration courses run? Could a student with a long commute contribute to the project between campus days?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Metropolitan Computer Science BS",
+        "https://www.fdu.edu/program/bs-computer-science-metro/"
+      ],
+      [
+        "Metropolitan Information Technology BS",
+        "https://www.fdu.edu/program/bs-information-technology/"
+      ],
+      [
+        "Transfer credit and application",
+        "https://www.fdu.edu/admissions/transfer/"
+      ],
+      [
+        "Metropolitan tuition and cost estimates",
+        "https://www.fdu.edu/admissions/tuition-fees/metropolitan-campus-tuition-fees/"
+      ],
+      [
+        "FDU aid application",
+        "https://www.fdu.edu/admissions/financial-aid/undergraduate/applying/"
+      ],
+      [
+        "Teaneck campus and maps",
+        "https://www.fdu.edu/campuses/metropolitan-campus/"
+      ],
+      [
+        "Metropolitan commuter information",
+        "https://www.fdu.edu/campuses/metropolitan-campus/about-metropolitan-campus/"
+      ],
+      [
+        "Independent study at Metro",
+        "https://www.fdu.edu/campuses/metropolitan-campus/campus-life/studying/"
+      ],
+      [
+        "FDU career advising",
+        "https://www.fdu.edu/student-life/career-support/"
+      ],
+      [
+        "Greg Olsen Student Union and Metro campus life",
+        "https://www.fdu.edu/campuses/metropolitan-campus/campus-life/"
+      ]
+    ],
+    "template_sha256": "f8819139db22b8713f1dbe2010d040b0f485220a25f54e1407af216dead16dd3"
+  },
+  "184694": {
+    "name": "Fairleigh Dickinson University-Florham Campus",
+    "route": "/colleges/new-jersey/fairleigh-dickinson-university-florham-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore first-semester filmmaking on FDU’s Florham Campus in Madison, from studio access to residence costs, production classes and career preparation.",
+    "question": "How soon can I start making films at Fairleigh Dickinson’s Florham Campus?",
+    "answer": "FDU Film says freshmen start using cameras in their first semester at Florham in Madison. You can explore directing, editing, producing and cinematography. For a closer look at how assignments work, ask to visit the Twombly sound stage and see a finished project made in the space.",
+    "sections": {
+      "path": [
+        "What kind of set do you want to work on?",
+        "The Twombly television studio has a prelit talk show set with three cameras. The Dreyfuss cinema stage has a green screen and a camera dolly. Compare the planning behind a live conversation with the work of staging a moving shot. The recording room lets you explore how sound changes a scene afterward.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check the campus and any creative requirements",
+        "First-year applicants use the Common Application and submit official high school transcripts. FDU generally treats essays, recommendations and résumés as optional. Confirm with the Florham film department whether it wants a creative sample. If you submit a group project, specify which decisions and shots were yours.",
+        [
+          6,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for a semester of production",
+        "Florham lists a Twombly Halls double at $4,500 per semester on its 2026–27 fee page. Add meals and ask what students typically spend on storage, travel and supplies for shoots. FDU recommends filing the FAFSA by April 15 for maximum aid consideration.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "Walk the route with equipment in mind",
+        "First-year residents usually live in the Twomblies, with double rooms and a shared bathroom. Walk from the halls to the studios and then out to the mansion and gardens. FDU identifies the grounds as a filming location. Ask where crews can unload and what permission a student shoot needs.",
+        [
+          3,
+          1
+        ]
+      ],
+      "support": [
+        "Protect time for writing and editing",
+        "The Academic Support Center on the second floor of the Monninger Center offers free individual help and time management workshops. Take a project calendar with a script deadline, crew call and first cut. Identify which tasks you can move if weather costs you a day outside.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Try work with a client",
+        "In the corporate video production class, students have created videos for nonprofits, including the Morris County Parks Commission. Ask who handles revisions after the first screening. FDU also describes coursework on finding freelance work and invoicing, useful topics to explore before your first paid assignment.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Questions for a Madison visit",
+        "Can a first-year crew reserve a stage after class? How long can I borrow equipment? If a shoot runs late, what transportation is available back from Madison or Morristown?",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "FDU Film at Florham",
+        "https://www.fdu.edu/academics/colleges-schools/becton/arts/film/"
+      ],
+      [
+        "Film production spaces and equipment",
+        "https://www.fdu.edu/academics/colleges-schools/becton/arts/film/facilities/"
+      ],
+      [
+        "Florham Campus tuition and room rates",
+        "https://www.fdu.edu/admissions/tuition-fees/florham-campus-tuition-fees/"
+      ],
+      [
+        "First-year housing at Florham",
+        "https://www.fdu.edu/campuses/florham-campus/about-florham-campus/"
+      ],
+      [
+        "Florham Academic Support Center",
+        "https://www.fdu.edu/campuses/florham-campus/student-services/florham-campus-student-support-center/"
+      ],
+      [
+        "Madison and Morristown",
+        "https://www.fdu.edu/campuses/florham-campus/campus-life/madison-morristown-new-york/"
+      ],
+      [
+        "First-year admissions",
+        "https://www.fdu.edu/admissions/freshman/"
+      ],
+      [
+        "FDU financial aid deadlines",
+        "https://www.fdu.edu/admissions/financial-aid/undergraduate/applying/"
+      ]
+    ]
+  },
+  "132602": {
+    "name": "Bethune-Cookman University",
+    "route": "/colleges/florida/bethune-cookman-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for Bethune-Cookman’s Music Recording Technology audition in Daytona Beach, including ensemble tryouts, merit aid, residence halls and career prep.",
+    "question": "Do I have to audition for Bethune-Cookman’s Music Recording Technology degree if I want to work behind the console?",
+    "answer": "Yes. Bethune-Cookman University requires an audition on an instrument or voice for Music Recording Technology. The Daytona Beach program combines audio production and music business with musicianship and performance. A recording portfolio can help you explain your interests, but you still need to prepare to perform.",
+    "sections": {
+      "path": [
+        "Listen to a session from both sides of the glass",
+        "Think about the last track you wanted to improve. Could the singer change the phrasing, or would you change the mix? If both questions appeal to you, ask how the recording degree divides time between performance classes and production projects. Compare that balance with the general music degree.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Separate the department audition from the band tryout",
+        "Secure university admission, complete the department’s music application or inquiry and arrange your audition. Vocalists should prepare contrasting styles. Instrumentalists should have a solo ready. Both groups should expect sight-reading. Concert Chorale and Marching Band hold separate auditions, so ask about both dates before making travel plans.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Read the bill before counting on an award",
+        "B-CU lists 2026–27 tuition of $7,268 per semester for 12 to 18 credits. Its annual on-campus total of $27,604 includes housing, board, Book Smart and fees. Admission brings merit scholarship consideration. Use school code 001467 on the FAFSA and ask what an academic award would leave for equipment expenses.",
+        [
+          3,
+          4,
+          7
+        ]
+      ],
+      "daily": [
+        "Where can you practice after dinner?",
+        "B-CU requires freshmen and sophomores to live on campus. Housing layouts vary even within the Bronson complex. Ask to see a shared room, then walk to your likely rehearsal space. Find out when you can practice there and where students store larger instruments overnight.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Plan for the week of a performance",
+        "Check the Student Hub for Upswing’s round-the-clock tutoring link. Before a week of rehearsals, look up which subjects are covered and set aside a block to review a written assignment. Keep questions about a particular recording or score for your music instructor.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Explain your contribution to a track",
+        "Take a project description to an individual Career Services appointment. If several students worked on a recording, practice describing which decisions you made and how they affected the performance. Ask which local internship opportunities would let you observe both production work and the business of running a session.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "Ask to hear an early take",
+        "Can faculty share a student project at two stages of production? Which changes came from coaching the performer, and which came during editing? When could a new recording major first take responsibility for a session?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "B-CU music degree programs",
+        "https://www.cookman.edu/arts-humanities/music/degree-programs.html"
+      ],
+      [
+        "Music and ensemble audition requirements",
+        "https://www.cookman.edu/arts-humanities/music/audition-requirements.html"
+      ],
+      [
+        "B-CU Career Services",
+        "https://www.cookman.edu/currentstudents/career-services/index.html"
+      ],
+      [
+        "2026–27 undergraduate charges",
+        "https://www.cookman.edu/osas/tuition.html"
+      ],
+      [
+        "FAFSA information and school code",
+        "https://www.cookman.edu/aid/index.html"
+      ],
+      [
+        "Student Hub tutoring",
+        "https://www.cookman.edu/distance/student-hub.html"
+      ],
+      [
+        "Residence Life and Bronson halls",
+        "https://www.cookman.edu/studentexperience/residence-life.html"
+      ],
+      [
+        "Merit scholarship consideration",
+        "https://www.cookman.edu/aid/scholarships/academic-scholarships.html"
+      ]
+    ],
+    "template_sha256": "0d2c5960c7421802ee84cd63913fedbd02033afa24cf302e82688b107b3c2322"
+  },
+  "132657": {
+    "name": "Lynn University",
+    "route": "/colleges/florida/lynn-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Lynn’s aviation AA and professional pilot BS in Boca Raton, from flight lab charges to prior ratings, airport travel and residency rules.",
+    "question": "Will I fly as part of Lynn University’s aviation associate degree?",
+    "answer": "No. Lynn’s 2026–27 catalog says the two-year Aviation AA includes no flight courses. If you want flight training within your degree, look at the Professional Pilot BS. Its ground classes meet on campus and flight training takes place at Boca Raton Airport.",
+    "sections": {
+      "path": [
+        "Which kind of aviation work interests you?",
+        "The associate program introduces aviation operations, regulation and technical subjects. It could suit someone exploring how aviation works before choosing a bachelor’s program. The professional pilot degree combines flight training with business and management. Compare the weekly calendar for each and decide whether you can protect time for flight labs.",
+        [
+          0,
+          8
+        ]
+      ],
+      "admission": [
+        "Bring your logbook and your transcripts",
+        "Transfer applicants should request official transcripts from all previous schools. If you already hold a pilot certificate or ratings, ask for a separate flight credit evaluation. Lynn’s chief flight instructor conducts a diagnostic assessment, and the flight school director makes the final credit decision. Wait for that review before estimating how many labs remain.",
+        [
+          2,
+          5
+        ]
+      ],
+      "cost": [
+        "Price the two private pilot labs separately",
+        "Lynn lists $46,950 in undergraduate tuition for 2026–27. Its private pilot example adds two $9,500 lab fees for aircraft and instructor costs. Keep the Academic Achievement Scholarship out of a first-semester budget. Full-time applicants need at least two full semesters at Lynn, a cumulative 3.5 GPA and good social standing.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Trace the trip from a residence hall to the airport",
+        "Lynn expects full-time undergraduate day students with fewer than 90 completed credits to live and eat on campus unless approved for an exception. If you live with a parent in Palm Beach County, check the notarized letter requirement. Time the airport trip at the hour of your first lab.",
+        [
+          1,
+          7
+        ]
+      ],
+      "support": [
+        "Build a calendar around changing lab times",
+        "Lynn offers coaching and tutoring through its Institute for Achievement and Learning. The institute also has a specialized program for students with learning differences that carries a fee. Ask which services your tuition covers and bring a sample flight schedule to a coaching conversation.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Compare instructing with flying cargo",
+        "Lynn identifies flight instruction and cargo flying as career possibilities. Ask faculty to trace the steps from the degree to each role. Which qualifications could you earn during college, and what further experience would an employer typically want to see in your logbook?",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Make the airport a separate tour stop",
+        "Ask to see the Frasca training device at Boca Raton Airport. How do students split practice between the device and an aircraft? When weather changes a booking, how does the school help students keep flight and ground classes aligned?",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "2026–27 Aviation AA catalog",
+        "https://www.lynn.edu/academics/catalog/academics/programs/undergraduate-day/aeronautics/aviation"
+      ],
+      [
+        "College of Aeronautics at Boca Raton Airport",
+        "https://www.lynn.edu/campus-directory/locations/aeronautics"
+      ],
+      [
+        "Flight labs and prior training credit",
+        "https://www.lynn.edu/admission/tuition-aid/flight-training-expenses"
+      ],
+      [
+        "Lynn undergraduate tuition",
+        "https://www.lynn.edu/admission/tuition-aid/undergraduate/tuition-rates"
+      ],
+      [
+        "Academic Achievement Scholarship",
+        "https://www.lynn.edu/admission/tuition-aid/financial-aid/academic-achievement-scholarship"
+      ],
+      [
+        "Transfer application checklist",
+        "https://www.lynn.edu/admission/transfer"
+      ],
+      [
+        "Institute for Achievement and Learning",
+        "https://www.lynn.edu/academics/individualized-learning/institute-for-achievement-and-learning"
+      ],
+      [
+        "Undergraduate residency rules",
+        "https://www.lynn.edu/university-policies/student-policies/residency-policy"
+      ],
+      [
+        "Professional Pilot BS and careers",
+        "https://www.lynn.edu/academics/areas-of-study/professional-pilot-bs"
+      ]
+    ],
+    "template_sha256": "4745f540a67538efc86d87b490642ea7bb8a500cc7947726f56015d73564cb01"
+  },
+  "132842": {
+    "name": "Albizu University-Miami",
+    "route": "/colleges/florida/albizu-university-miami/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Albizu Miami’s psychology minors in Doral, including transferred credits, tuition, course formats, student coaching and fieldwork questions.",
+    "question": "How do the behavior analysis and speech-language minors differ at Albizu Miami?",
+    "answer": "At Albizu University’s Miami campus, the psychology bachelor’s program offers an 18-credit minor in applied behavior analysis and a 27-credit minor in speech-language pathology. The first points toward work in behavior analysis. The second is designed for students exploring speech-language pathology assistant roles.",
+    "sections": {
+      "path": [
+        "What would you like to observe?",
+        "Think about a student learning to participate in class. Are you more interested in tracking how often the student joins a discussion or in the communication skills involved? Ask advisers for a sample assignment from each minor. Compare what you would measure and who would supervise you in a workplace.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Find out which credits shorten your program",
+        "Albizu asks for official transcripts from every college attended. Undergraduate transfer limits are 60 credits from a two-year institution and 90 from a four-year school. The program director evaluates the courses. Request a written breakdown showing which credits meet psychology requirements and which count only toward electives.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Does a longer minor mean a larger bill?",
+        "The Miami catalog covering spring 2026 through summer 2027 lists undergraduate tuition of $360 per credit. The nine-credit difference would cost $3,240 only if all nine credits were additional at that rate. Have Finance confirm your remaining credits and fees. Florida high school students should also review Bright Futures eligibility.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Check the address and the meeting format",
+        "The Miami campus is in Doral at 2173 NW 99th Avenue. The psychology program offers classroom study and online formats that include live and asynchronous learning. Compare section times with your work schedule. Test the drive to Doral before pairing an in-person class with a live online session.",
+        [
+          0,
+          2
+        ]
+      ],
+      "support": [
+        "Take a first draft to the Student Success Center",
+        "Miami offers academic coaching and tutoring both on campus and online. Use the Student Success Portal to look for writing resources and book a session. Ask a coach to help you separate a description of what you observed from your interpretation of that behavior.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Check what happens after coursework",
+        "Albizu identifies supervised fieldwork as an additional requirement for the assistant behavior analyst exam route. Ask the department how students find supervisors. A Career Services specialist can help you search Handshake and rehearse interview questions about duties, supervision and the experience an internship would provide.",
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "visit": [
+        "Compare the two paths in one conversation",
+        "Arrange a Miami visit through admissions. Can an adviser show where the six behavior analysis classes or nine speech-language classes fit around the psychology core? Which upcoming sections meet in Doral, and which require logging in at a fixed time?",
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Psychology BS and Miami minors",
+        "https://www.albizu.edu/academics/programs/bachelor-science/psychology/"
+      ],
+      [
+        "Undergraduate transfer limits",
+        "https://www.albizu.edu/admissions/transfer-students/"
+      ],
+      [
+        "Miami catalog, career services and tuition",
+        "https://www.albizu.edu/wp-content/uploads/dlm_uploads/2026/04/Miami-Campus-Catalog-Final-April-8-2026-FINAL.pdf"
+      ],
+      [
+        "Miami undergraduate scholarships",
+        "https://www.albizu.edu/admissions/financial-aid/scholarships/"
+      ],
+      [
+        "Miami Student Success Center",
+        "https://www.albizu.edu/miami/student-success-center/"
+      ],
+      [
+        "Coaching and Career Services contacts",
+        "https://infocentral.albizu.edu/miami/student-academic-and-support-services/"
+      ],
+      [
+        "Miami admissions and visits",
+        "https://www.albizu.edu/miami/admissions/"
+      ]
+    ]
+  },
+  "133508": {
+    "name": "Florida SouthWestern State College",
+    "route": "/colleges/florida/florida-southwestern-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan an FSW Dental Hygiene degree at the Lee Campus in Fort Myers, including the application window, transfer courses, clinic costs and housing.",
+    "question": "Can I complete Florida SouthWestern’s Dental Hygiene degree without traveling to Fort Myers?",
+    "answer": "You’ll need to get to the Lee Campus in Fort Myers for the dental hygiene core and clinical practice. Florida SouthWestern State College accepts general education work from accredited colleges, so you may be able to complete part of the degree closer to home before starting the clinical sequence.",
+    "sections": {
+      "path": [
+        "How much flexibility is there after admission?",
+        "The associate degree requires at least 88 credits. Core courses follow a set order, and progression requires a C or higher in general education, program-specific and dental hygiene classes. Ask for a sample calendar covering both patient care and class meetings before agreeing to a regular shift at work.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Track the dental application separately",
+        "FSW admits a limited group each fall. For the August 2027 start, the program lists September 1 through December 15, 2026, as its application window. Transfer students should send high school records for college admission and official college transcripts for advising. Bring questions about earlier coursework to the program director’s virtual information session.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What should you add to the college estimate?",
+        "FSW estimates $3,461 for tuition and fees in its 2026–27 full-time Florida resident associate budget. Request separate prices for the instrument kit, uniforms, liability coverage and clinic charges. Submit the FSW scholarship application each academic year and complete the FAFSA for need-based scholarship consideration.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try a clinic-day commute",
+        "LightHouse Commons offers suite-style housing on the Lee Campus, with limited availability. Compare the cost with driving from home on every scheduled clinical day. Ask where you need to report, how early you can enter the building and whether community partner activities require travel elsewhere in Southwest Florida.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "Build a study routine around the library",
+        "The Lee Campus library houses writing, math and peer tutoring centers. Ask about speech tutoring for a practice presentation or ask about support for a specific course. FSW also offers ten free hours through BrainFuse for times when campus tutoring is unavailable.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Plan beyond graduation",
+        "FSW describes the national dental hygiene board followed by a state board as part of the licensing path. Ask faculty about exam timing and budget for application fees. At the Career Connection Center, discuss how to explain your clinical experience to an employer while keeping patient details private.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Ask who schedules the patients",
+        "How does the program arrange experience with different age groups? What happens if an appointment falls through? Ask a clinical instructor how students get feedback and make up any missed practice before moving to the next course.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Dental Hygiene admissions and clinical sequence",
+        "https://www.fsw.edu/academics/programs/asdentalhygiene"
+      ],
+      [
+        "FSW transfer admission",
+        "https://www.fsw.edu/admissions/transfer"
+      ],
+      [
+        "Associate degree cost estimates",
+        "https://www.fsw.edu/cashier/tuition"
+      ],
+      [
+        "FSW scholarship steps",
+        "https://www.fsw.edu/financialaid/scholarships"
+      ],
+      [
+        "Lee Campus and online tutoring",
+        "https://researchguides.fsw.edu/tutoring"
+      ],
+      [
+        "Career Connection Center",
+        "https://www.fsw.edu/careers"
+      ],
+      [
+        "LightHouse Commons housing",
+        "https://www.fsw.edu/housing"
+      ]
+    ],
+    "template_sha256": "31c2c163d08d2d9e2434870d6d0e53f24ead8c1b4608a6a70bd030080825b740"
+  },
+  "231554": {
+    "name": "Bluefield University",
+    "route": "/colleges/virginia/bluefield-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan your sports medicine degree at Bluefield University in Virginia, from lab and internship scheduling to commuter rules for scholarship athletes.",
+    "question": "Can I study sports medicine at Bluefield University and live at home?",
+    "answer": "You may qualify to commute to Bluefield’s Virginia campus if you live with a parent or legal guardian within 45 miles. Check any scholarship conditions first. Bluefield has separate housing rules for students receiving athletic or other talent awards, so a short drive alone may not settle the question.",
+    "sections": {
+      "path": [
+        "Look inside the exercise science degree",
+        "Sports Medicine is a concentration in Bluefield’s 120-credit Exercise & Sport Science bachelor’s program. Kinesiology, exercise physiology and exercise testing all include labs. Picture measuring how someone moves and then explaining what you observed. The program also includes speech and sport psychology. Bluefield’s Christian liberal arts curriculum includes Biblical Perspectives alongside the science and activity courses.",
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "admission": [
+        "Account for dual enrollment",
+        "Bluefield asks for official college transcripts even when you earned the credits in high school. Request them separately from your school record. Transfer applicants receive a credit evaluation after acceptance. Check whether previous science work covers the lab as well as the lecture before building an internship timeline.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What does the tuition freeze cover?",
+        "In November 2026 Bluefield announced it would hold on-campus undergraduate tuition steady for 2027–28. Its traditional undergraduate budget lists $25,600 a year in tuition and a separate materials fee. Ask Financial Aid to prepare two estimates using your actual award, one with campus housing and one for an approved commute.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Resolve housing before making a team commitment",
+        "Campus residents must purchase a meal plan. Bluefield says students receiving talent funds generally must live on campus through graduation. It also describes limited off-campus approvals for athletes through their coaches. Ask Residence Life and your coach to confirm your own status before counting on savings at home.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Make a study plan near Rish Hall",
+        "The Academic Center for Excellence is on the ground floor of Rish Hall. Its fall 2026 schedule included study sessions in human biology and general chemistry. Check the next schedule and try individual coaching if labs and team travel leave uneven blocks of study time.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Give the sports medicine internship a purpose",
+        "Use a placement to compare day-to-day work in exercise testing with your interest in graduate study. If physical therapy is the goal, bring a prospective graduate program’s prerequisites to advising and mark any gaps in the Bluefield plan.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask about the last lab of the day",
+        "Could I see a week that includes exercise testing and a team practice? Where do interns normally report, and would a placement require a second trip away from campus?",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Exercise & Sport Science sports medicine concentration",
+        "https://www.bluefield.edu/academics/programs-of-study/exercise-sport-science-sports-medicine/"
+      ],
+      [
+        "On-campus admission and transfer evaluation",
+        "https://www.bluefield.edu/admissions/on-campus-admissions/on-campus-admissions-process/"
+      ],
+      [
+        "November 2026 tuition announcement",
+        "https://www.bluefield.edu/bluefield-university-continues-tuition-freeze-for-2027-2028/"
+      ],
+      [
+        "Bluefield traditional undergraduate budget",
+        "https://www.bluefield.edu/admissions/financial-aid/tuition-fees/cost-of-attendance/"
+      ],
+      [
+        "Bluefield Financial Aid",
+        "https://www.bluefield.edu/admissions/financial-aid/"
+      ],
+      [
+        "Campus housing rules and exemptions",
+        "https://www.bluefield.edu/experience-bluefield-university/campus-living/"
+      ],
+      [
+        "Academic Center for Excellence tutoring",
+        "https://mybu.bluefield.edu/ICS/Student/ACE/Academic_Center_for_Excellence.jnz"
+      ]
+    ]
+  },
+  "231651": {
+    "name": "Regent University",
+    "route": "/colleges/virginia/regent-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Regent’s Virginia Beach film degree and minor, check production prerequisites and plan for housing, scholarship rules and time on set.",
+    "question": "Can I study filmmaking at Regent University while majoring in something else?",
+    "answer": "Yes. Regent offers an 18-credit Film & Television minor. For a larger commitment, compare the on-campus Bachelor of Fine Arts in Virginia Beach. The BFA takes at least 120 credits overall and covers the process from writing a script to recording sound and editing footage.",
+    "sections": {
+      "path": [
+        "How far do you want to take a story?",
+        "The minor introduces visual storytelling and planning a shoot. On the BFA course list, FILM 458 takes a feature idea through the first half of a script draft. FILM 471 centers on a complete narrative film made collaboratively. Ask how Regent’s Christian approach to storytelling shapes the scripts students choose and the feedback they receive.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check eligibility for the class you want most",
+        "Regent’s application instructions start with unofficial transcripts and also call for government-issued identification. Bring college coursework to advising early. Fiction Filmmaking lists FILM 120, 140 and 280 as prerequisites. If you plan to minor, check whether you could fit those classes and the production itself alongside your main degree.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How many film credits fit your tuition rate?",
+        "For 2026–27 Regent lists $10,995 per semester for on-campus undergraduates taking 12 to 18 credits in fall or spring. Ask for a revised estimate before adding a production course above that range. Regent considers incoming freshmen for academic merit awards using admission information. Check renewal conditions if you might change formats.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Work backward from a late shoot",
+        "First-year freshmen in the Traditional Campus Program generally live on campus, with an exception for those living within 25 miles. If you plan to drive home, walk from the Regent Center for Performing Arts to your parking area and ask when crews finish returning equipment after evening shoots.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Find a reader for your proposal",
+        "Writing coaches meet online and in room 218 on the library’s second floor. Bring a one-page project description. Ask where a reader loses track of the main character’s goal and which details could come through in images instead.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Show the planning behind a finished film",
+        "Funding Your Film covers financing and budgeting. Ask a career coach how to show a prospective producer the decisions behind your reel. A sample budget and an explanation of a difficult tradeoff could make your contribution clearer.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask about your first crew assignment",
+        "Can students in the minor join BFA productions? How does a beginner get time recording sound, and who reviews that work before the final edit? Could I see a call sheet from a recent student project to understand the hours involved?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Film & Television minor courses",
+        "https://www.regent.edu/program/minor-film-television/"
+      ],
+      [
+        "BFA courses and admissions steps",
+        "https://www.regent.edu/program/bfa-film-television/"
+      ],
+      [
+        "On-campus undergraduate tuition",
+        "https://www.regent.edu/incoming-freshman/tuition-aid/"
+      ],
+      [
+        "Regent merit scholarship criteria",
+        "https://www.regent.edu/college-of-arts-and-sciences/admissions/scholarships-for-on-campus-students/"
+      ],
+      [
+        "First-year residential policy",
+        "https://www.regent.edu/incoming-freshman/student-life-housing/"
+      ],
+      [
+        "Regent library writing help",
+        "https://libguides.regent.edu/writinghelp/home"
+      ],
+      [
+        "Academic and career coaching",
+        "https://www.regent.edu/resources/center-for-student-happiness/"
+      ]
+    ]
+  },
+  "232557": {
+    "name": "Liberty University",
+    "route": "/colleges/virginia/liberty-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare internship and wildlife research options at Liberty University in Lynchburg, check residential tuition and plan for early field sessions.",
+    "question": "Do I need a zoo internship to complete Liberty University’s Zoo & Wildlife Biology degree?",
+    "answer": "No. Liberty’s 2026–27 catalog describes either an internship or participation in a research project. The residential program also offers fieldwork and lab experience. If your goal is a job caring for animals, compare the daily responsibilities of a possible placement with the skills you would practice on a research team.",
+    "sections": {
+      "path": [
+        "Decide what you want to learn about animals",
+        "Liberty’s 120-credit degree combines animal husbandry and vertebrate research. Take a question like why an animal changes its activity pattern. Animal Behavior and Ecology could help you think about surroundings, while Comparative Animal Physiology would give you a different way to investigate the same observation. The program also examines ethical questions through a Christian perspective.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Prepare two short responses for admission",
+        "Liberty requires its Champion Story before admission. The residential instructions ask for about 75 to 100 words per answer. One prompt concerns how you would contribute to the university’s Christian mission. The other asks how faith shapes your college search. Allow time to order high school and any applicable college transcripts separately.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Price a year in Lynchburg",
+        "For 2026–27, Liberty lists $25,390 in annual full-time undergraduate tuition, covering 12 to 18 credits a semester. Housing, dining and other charges come separately. For eligible Virginia residents, the university lists a $5,250 residential undergraduate Virginia Tuition Assistance Grant for that year. Check the next award and deadline before carrying the amount into a future budget.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Think through an early field morning",
+        "East Campus apartments have three bedrooms, each shared by two or three students. A kitchen and laundry machines are in the apartment. If you expect to leave early for fieldwork, ask potential roommates about quiet hours and find out where your class meets before choosing a housing area.",
+        [
+          6,
+          2
+        ]
+      ],
+      "support": [
+        "Review a field notebook with a classmate",
+        "Residential undergraduates can use individual or group peer tutoring at no extra charge in fall and spring. Check the current course list first. Bring an observation and a possible explanation, then practice separating what you saw from what you inferred.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Compare experience for two different jobs",
+        "For a zoo position, ask whether an intern helps with daily care records. For a wildlife research role, ask whether a student can take part in analyzing the observations and writing up results. Find out how each supervisor evaluates the work.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "visit": [
+        "Visit the biology department",
+        "Could I see a recent undergraduate research question and the field schedule behind it? How would I get to a site away from campus without a car?",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "2026–27 Zoo & Wildlife Biology catalog",
+        "https://catalog.liberty.edu/undergraduate/colleges-schools/health-sciences/zoo-wildlife-biology-major-bs/"
+      ],
+      [
+        "School of Health Sciences featured courses",
+        "https://www.liberty.edu/health-sciences/bachelors/zoo-wildlife-biology/"
+      ],
+      [
+        "Fieldwork and internship options",
+        "https://www.liberty.edu/residential/health-sciences/bachelors/zoo-and-wildlife-biology/"
+      ],
+      [
+        "Liberty residential admissions and Champion Story",
+        "https://www.liberty.edu/residential/undergraduate/"
+      ],
+      [
+        "Residential tuition and fees",
+        "https://catalog.liberty.edu/undergraduate/admission/expenses-financial-policy-resident-program/"
+      ],
+      [
+        "Virginia Tuition Assistance Grant",
+        "https://www.liberty.edu/student-financial-services/vtag/"
+      ],
+      [
+        "East Campus apartments",
+        "https://www.liberty.edu/residence-life/housing/east-campus/"
+      ],
+      [
+        "Academic Success Center peer tutoring",
+        "https://www.liberty.edu/casas/academic-success-center/tutoring/"
+      ]
+    ]
+  },
+  "232937": {
+    "name": "Norfolk State University",
+    "route": "/colleges/virginia/norfolk-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See when optical engineering labs begin at Norfolk State, how to plan a commute on Hampton Roads Transit and where to ask about cleanroom research.",
+    "question": "When do Norfolk State optical engineering students start working in an optics lab?",
+    "answer": "Norfolk State’s published 2025–26 degree plan places the first dedicated optics lab in the second year, alongside Geometric and Instrumental Optics. The first year builds a foundation in calculus, computing and materials science. Ask an engineering advisor to confirm the sequence for your entering class, particularly if you bring college credit.",
+    "sections": {
+      "path": [
+        "Where does the math go?",
+        "Think about the difference between forming a sharp image and carrying information through light. Norfolk State’s plan moves from geometric optics into systems analysis and a lab in lasers and photonics. The fourth year includes optical communications and a two-part senior project. Ask to see examples from both imaging and communications before deciding which topics most interest you.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check your preparation before picking first-semester classes",
+        "The university’s first-year checklist calls for three high school math units and recommends Algebra I, geometry and Algebra II. Compare that preparation with the degree plan’s first-year calculus course. Ask where you would start and what that means for second-year physics. Order official transcripts for any completed college coursework.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "What changes if you live at home?",
+        "Norfolk State’s 2026–27 budget puts in-state undergraduate tuition and fees at $10,842 for the year. Its estimate for housing and food with a parent is $7,240. Replace that allowance with your own family’s costs. Ask Financial Aid how moving home would affect your package and compare grants separately from loans.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Check the pass end date",
+        "The Student Center lists an HRT GoPass365 for $225 covering Hampton Roads Transit buses, ferries and light rail. The pass year runs July 1 through June 30. A January starter should compare the remaining months of trips with individual fares. Bring a Spartan ID to buy a pass.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Look into help before upper-level math",
+        "First-year and sophomore students with academic need who meet federal eligibility criteria can explore TRIO Student Support Services. Ask about peer mentoring and tutoring before the sequence reaches Calculus II and III. Find out which subjects have tutors this term.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "Try a research question in a cleanroom",
+        "Norfolk State describes a seven-week summer training experience pairing cleanroom instruction with an applied project. Ask whether a new cohort is accepting applications, which participation category fits you and whether you could work on an optical device.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to see a senior project",
+        "What did the team set out to measure? Could I see how a result from the first project course changed the design the team tested in the second?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Norfolk State 2025–26 optical engineering plan",
+        "https://catalog.nsu.edu/undergraduate/science-engineering-technology/engineering/optical-bs/"
+      ],
+      [
+        "Optical engineering facilities and research",
+        "https://www.nsu.edu/Academics/Faculty-and-Academic-Divisions/Schools-and-Colleges/College-of-Science-Engineering-and-Technology/Departments/Engineering/Programs/B-S-Optical-Engineering"
+      ],
+      [
+        "NSU first-year admissions checklist",
+        "https://www.nsu.edu/admissions/first-year-students"
+      ],
+      [
+        "2026–27 undergraduate cost of attendance",
+        "https://www.nsu.edu/financial-aid/cost-of-attendance"
+      ],
+      [
+        "NSU aid options",
+        "https://www.nsu.edu/financial-aid"
+      ],
+      [
+        "Student Center HRT pass details",
+        "https://www.nsu.edu/Campus-Life/Student-Organizations-and-Activities/Student-Center/HRT-GoPass"
+      ],
+      [
+        "TRIO Student Support Services",
+        "https://www.nsu.edu/ssstrio"
+      ],
+      [
+        "Undergraduate cleanroom training",
+        "https://www.nsu.edu/Academics/Research/NSU-Clean-Room/About/Undergraduate-Training"
+      ]
+    ]
   }
 }
