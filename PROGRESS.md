@@ -1,5 +1,13 @@
 # Nationwide release checkpoint · 2026-12-11
 
+## Verified 4,340-guide checkpoint and next 340 guides
+
+Commit `66a837f` passed the nationwide build and School Commons mobile workflow. It reconciled 1,711 city, 1,362 K–12, 1,217 college and all 50 state guides: 4,340 individually sourced entries, with 63 evidence-backed exceptions and 158,226 records remaining. [Coverage and queues](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48908781780/artifacts/16588250714) · [Mobile and draft visibility](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48908781810)
+
+The complete crawl again reached all 321,448 staged pages, aligned all 25,616 indexable pages with the sitemap and found no error- or warning-level issue. Moving authored city answers to the top of K–12 directories reduced review-only repeated openings from 266 to 202. The remaining groups are predominantly city templates that still await original editorial. [Crawl report](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48908781780/artifacts/16587644117)
+
+This checkpoint adds 340 verified guides: 50 Midwest and 50 Southeast cities; 40 campus-specific LAUSD, 50 San Diego Unified and 50 Montgomery County schools; 50 Georgia colleges; and 50 colleges across Alabama, Mississippi and Tennessee. Every ID remained in the latest queues. The three school batches use 140 distinct official campus pages rather than a shared district announcement. Expected next totals are 1,811 city, 1,502 school, 1,317 college and 50 state guides, leaving 157,886 records for individual research.
+
 ## Verified 4,140-guide checkpoint and exact-ID research tools
 
 Commit `1c80f8e` passed the nationwide build and mobile School Commons workflow. Its artifact reconciled 4,140 individually sourced guides: all 50 states, 1,631 cities, 1,322 K–12 schools and 1,137 colleges. It records 63 evidence-backed historical or administrative exceptions separately and leaves 158,426 in-scope records for individual research. [Coverage and remaining IDs](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48907113247/artifacts/16586789255) · [Mobile and draft-visibility verification](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48907113245)

@@ -11,6 +11,12 @@
     "source_url": "https://www.uab.edu/service-research/expo",
     "text": "Yes. UAB’s Expo accepts undergraduate creative work alongside research and other scholarship. Check the presentation formats for the next expo, then work backward from the abstract deadline. Submitting the abstract also registers the student, so a finished poster or performance alone won’t put a name on the program."
   },
+  "100690": {
+    "heading": "Where should an Amridge applicant begin before sending records?",
+    "text": "Start on Amridge University’s official admissions page and identify the application route that matches your intended program. Use that page’s contact path to confirm which transcripts or other records are required before paying for delivery.",
+    "source_label": "Amridge University admissions",
+    "source_url": "https://www.amridgeuniversity.edu/admissions/"
+  },
   "100706": {
     "heading": "Which UAH student project studies balloons that rise using heat from the sun?",
     "text": "SHARC, part of UAH’s Space Hardware Club, studies solar-heated high-altitude balloons. Students can look into the materials side of the project or the payloads that collect scientific data. The club also describes flight prediction as part of the project, an option for someone more interested in software.",
@@ -35,6 +41,12 @@
     "source_label": "Central Alabama Community College Marine Technology",
     "source_url": "https://www.cacc.edu/programs/marine-tech"
   },
+  "100812": {
+    "heading": "How does an Athens State student begin an accessibility-services request?",
+    "text": "Use Athens State’s Accessibility Services page to contact the responsible office and review its request process. Begin before registration questions become urgent so there is time to discuss documentation and how approved accommodations reach instructors.",
+    "source_label": "Athens State University accessibility services",
+    "source_url": "https://www.athens.edu/resources/accessibility-services"
+  },
   "100830": {
     "heading": "How do I reach Auburn Montgomery’s Speech and Hearing Clinic?",
     "text": "For clinic inquiries, call 334-244-3408 during the listed weekday office hours of 8 a.m. to 5 p.m. The clinic gives its Montgomery address as 7145 Halcyon Summit Drive. Use that address when planning your visit to the clinic.",
@@ -46,6 +58,18 @@
     "source_label": "Auburn Engineering co-op work-term guide",
     "source_url": "https://www.eng.auburn.edu/cdcr/co-op/co-op-additional.html",
     "text": "Auburn Engineering has students register for a COOP course while they are working. The work term carries surveys and an evaluation, and the college directs scholarship recipients to confirm how their awards will be held. Ask the engineering career coach to map the return to classes before agreeing to an employer’s dates."
+  },
+  "101028": {
+    "heading": "What can a Chattahoochee Valley applicant learn from the net price calculator?",
+    "text": "Use the college’s official calculator for an early planning estimate, then compare the result with the financial-aid page and your eventual award. Keep the estimate separate from the final bill because personal aid details can change it.",
+    "source_label": "Chattahoochee Valley Community College net price calculator",
+    "source_url": "https://www.cv.edu/npcalc"
+  },
+  "101116": {
+    "heading": "Which cost estimator should a South University–Montgomery applicant use?",
+    "text": "Use the net price calculator published specifically for South University’s Montgomery location. Save the assumptions you enter, then ask financial aid which program costs or personal circumstances the estimate does not capture before comparing schools.",
+    "source_label": "South University–Montgomery net price calculator",
+    "source_url": "https://www.southuniversity.edu/montgomery/net-price-calculator"
   },
   "101143": {
     "heading": "Can high school students start aircraft maintenance training through Enterprise State?",
@@ -59,17 +83,53 @@
     "source_label": "Coastal Alabama Community College Academy at the Fairhope Airport",
     "source_url": "https://www.coastalalabama.edu/about/locations/academy-at-the-fairhope-airport/"
   },
+  "101189": {
+    "heading": "Where does a Faulkner student request disability support?",
+    "text": "Begin with Faulkner’s Center for Disability Services rather than asking an instructor to create an informal arrangement. Review the center’s process, gather current documentation and contact it early enough to discuss access before classes begin.",
+    "source_label": "Faulkner University Center for Disability Services",
+    "source_url": "https://www.faulkner.edu/undergrad/student-life/living-on-campus/student-services/center-for-disability-services/"
+  },
   "101240": {
     "heading": "When can an English learner start at Gadsden State’s Alabama Language Institute?",
     "text": "The institute has regular sessions starting in August, January and May. Students study full time on the Wallace Drive campus and can take additional sessions while making progress. To move up from the level where you are placed, you need at least a C average in each class.",
     "source_label": "Gadsden State catalog, Alabama Language Institute",
     "source_url": "https://catalog.gadsdenstate.edu/alabama-language-institute-english-as-a-second-language"
   },
+  "101286": {
+    "heading": "Where should a first-time Wallace Community College–Dothan student start?",
+    "text": "Use Wallace’s official admissions page as the starting point for the application and enrollment sequence. Before submitting documents, confirm your student type and intended program so the admissions office can identify the correct requirements.",
+    "source_label": "Wallace Community College–Dothan admissions",
+    "source_url": "https://www.wallace.edu/admissions/"
+  },
   "101295": {
     "heading": "How long is sonography training at Wallace State in Hanceville once I finish the prerequisites?",
     "text": "The obstetrics and gynecology pathway takes three semesters. Cardiovascular and general/vascular each take four. Wallace State admits a cohort in fall and counts classroom, lab and clinical training in those figures, so allow separate time for the general education prerequisites.",
     "source_label": "Wallace State diagnostic medical sonography FAQ",
     "source_url": "https://www.wallacestate.edu/programs/health-division/diagnostic-medical-sonography/2026-2027%20FAQ_DMS.pdf#page=1"
+  },
+  "101301": {
+    "heading": "How should a Wallace State–Selma applicant use the net price calculator?",
+    "text": "Run the college’s official net price calculator with current household information, save the result and compare it with the separate financial-aid guidance. Treat the number as an estimate, not a promise of a particular award.",
+    "source_label": "Wallace State Community College–Selma net price calculator",
+    "source_url": "https://www.wccs.edu/financial-aid/netprice-calculator"
+  },
+  "101365": {
+    "heading": "Can a Herzing Birmingham applicant estimate net price before applying?",
+    "text": "Yes. Herzing provides an official net price calculator for early planning. Record the program and household assumptions used, then ask the Birmingham financial-aid contact which tuition, fees or personal expenses require a separate estimate.",
+    "source_label": "Herzing University net price calculator",
+    "source_url": "https://www.herzing.edu/tuition-financial-aid/net-price-calculator"
+  },
+  "101435": {
+    "heading": "Where should a Huntingdon student ask questions about the bill and aid?",
+    "text": "Start with Huntingdon’s Student Financial Services page, which is the college’s official hub for financial planning. Bring the student account and award questions together so staff can explain which office handles each next step.",
+    "source_label": "Huntingdon College Student Financial Services",
+    "source_url": "https://www.huntingdon.edu/admission-aid/student-financial-services/"
+  },
+  "101453": {
+    "heading": "What is the official starting point for a Heritage Christian University application?",
+    "text": "Use Heritage Christian University’s admissions page rather than a third-party application directory. Review the published path for your program, then confirm required records and deadlines with admissions before ordering transcripts or references.",
+    "source_label": "Heritage Christian University admissions",
+    "source_url": "https://www.hcu.edu/admissions/"
   },
   "101462": {
     "heading": "How is a week divided between school and work in Drake State’s Huntsville FAME program?",
@@ -107,17 +167,41 @@
     "source_label": "University of West Alabama Black Belt Museum",
     "source_url": "https://www.uwa.edu/university-departments/black-belt-museum/"
   },
+  "101602": {
+    "heading": "How does an LBW Community College student request disability accommodations?",
+    "text": "Begin on LBW’s disability-accommodations page and follow the college’s process for contacting the responsible office. Prepare documentation describing the current educational barrier, and ask how approved accommodations are communicated each term.",
+    "source_label": "Lurleen B. Wallace Community College disability accommodations",
+    "source_url": "https://www.lbwcc.edu/current-students/disability-accommodations"
+  },
   "101648": {
     "heading": "Who advises a Marion cadet aiming for a particular service academy?",
     "text": "Marion’s Service Academy Program assigns an academic adviser for the academy you intend to enter. Coursework varies with that destination. For example, Marion lists American history in place of physics for West Point candidates. Its Academic Success Center offers individual or group tutoring in the prep-program subjects.",
     "source_label": "Marion Military Institute Service Academy Program",
     "source_url": "https://marionmilitary.edu/admissions/service-academy-program/"
   },
+  "101675": {
+    "heading": "Where should a Miles College applicant start the enrollment process?",
+    "text": "Use Miles College’s Admissions and Enrollment page to identify the correct application route and official contacts. Confirm your applicant type before sending records so transcripts and other materials are attached to the right review.",
+    "source_label": "Miles College admissions and enrollment",
+    "source_url": "https://www.miles.edu/we-are-miles/admissions-and-enrollment"
+  },
+  "101693": {
+    "heading": "How can a University of Mobile applicant build an early cost estimate?",
+    "text": "Use the university’s official cost calculator, save the assumptions and compare the estimate with its financial-aid guidance. Ask which housing, program or personal expenses need separate planning before treating the estimate as a workable budget.",
+    "source_label": "University of Mobile cost calculator",
+    "source_url": "https://umobile.edu/financial-aid/cost-calculator/"
+  },
   "101709": {
     "heading": "Where do University of Montevallo students study a wetland close to campus?",
     "text": "Ebenezer Swamp Ecological Preserve is about six miles from campus and hosts biology and environmental science classes. The wetland includes tupelo gum and sycamore trees and habitat for beavers. On a campus visit, look for the preserve separately from the main university grounds.",
     "source_label": "University of Montevallo Ebenezer Swamp",
     "source_url": "https://www.montevallo.edu/campus-life/around-campus/ebenezer-swamp/"
+  },
+  "101736": {
+    "heading": "Where can a Northwest Shoals student compare current tuition and fees?",
+    "text": "Use Northwest Shoals’ official tuition-and-fees page for the current published charges. Match the information to your program and course load, then ask whether books, equipment, testing or commuting require a separate budget.",
+    "source_label": "Northwest Shoals Community College tuition and fees",
+    "source_url": "https://nwscc.edu/admissions/tuition-fees/"
   },
   "101879": {
     "heading": "What would a University of North Alabama nursing student practice in the Assessment Lab?",
@@ -131,6 +215,18 @@
     "source_label": "Northeast Alabama Community College theatre catalog",
     "source_url": "https://catalog.nacc.edu/dramatheatre"
   },
+  "101912": {
+    "heading": "Where should an Oakwood student begin financial-aid planning?",
+    "text": "Start on Oakwood University’s official financial-aid page and use its current instructions rather than an outside checklist. Keep a dated list of forms and follow-ups, then confirm which deadlines apply to your entry term.",
+    "source_label": "Oakwood University financial aid",
+    "source_url": "https://www2.oakwood.edu/financial-aid/"
+  },
+  "101994": {
+    "heading": "How does a Reid State student raise an ADA access need?",
+    "text": "Use Reid State’s ADA compliance page to locate the college’s official process and contact. Describe the specific campus or classroom barrier, gather relevant documentation and ask what must happen before an accommodation can be implemented.",
+    "source_label": "Reid State Technical College ADA compliance",
+    "source_url": "https://www.rstc.edu/adacompliance"
+  },
   "102030": {
     "heading": "Which Bishop State program teaches the skills used to assemble aircraft structures?",
     "text": "Aviation Manufacturing Technology covers precision measurement, reading blueprints and working with structural sheet metal. Bishop State lists a short-term certificate, a certificate and an applied associate degree in the field. Those options let a prospective Mobile student compare the length of training for assembly or fabrication work.",
@@ -143,11 +239,23 @@
     "source_label": "Samford University Christenberry Planetarium",
     "source_url": "https://cascp-web1.samford.edu/departments/planetarium/default"
   },
+  "102058": {
+    "heading": "Where can a Selma University student review financial-aid information?",
+    "text": "Use Selma University’s own financial-aid page as the starting point for cost planning. Note the aid questions that depend on your enrollment status, then ask the university to confirm deadlines and any additional documents.",
+    "source_label": "Selma University financial aid",
+    "source_url": "https://selmau.edu/financialaid"
+  },
   "102067": {
     "heading": "Can Shelton State students get backstage experience with a local theatre company?",
     "text": "Shelton State’s theatre department works with Theatre Tuscaloosa in the 430-seat Bean-Brown Theatre. Department productions and the partnership give students opportunities to work backstage as well as perform. A student interested in technical theatre can ask which upcoming productions have crew openings.",
     "source_label": "Shelton State Community College Theatre",
     "source_url": "https://www.sheltonstate.edu/about-us/community-college-of-the-fine-arts/fine-arts/theatre/"
+  },
+  "102076": {
+    "heading": "What is the first step for accessibility support at Snead State?",
+    "text": "Begin with Snead State’s Accessibility Services page and contact that office before relying on an informal classroom arrangement. Bring documentation that explains the present barrier and ask how approved supports are renewed or shared.",
+    "source_label": "Snead State Community College accessibility services",
+    "source_url": "https://snead.edu/student-life/accessibility-services/"
   },
   "102094": {
     "heading": "Which University of South Alabama archaeology activity connects pottery with elementary history?",
@@ -160,6 +268,18 @@
     "text": "The Albert S. Foley Community Service Center arranges placements with community programs. A student interested in teaching can ask about tutoring elementary or middle school pupils or helping others learn English. The center also lists health and community-center settings for students exploring other kinds of service.",
     "source_label": "Spring Hill College service learning",
     "source_url": "https://www.shc.edu/about-spring-hill-jesuit-college/jesuit-education-mission-service-values/service-learning/"
+  },
+  "102270": {
+    "heading": "Where should a prospective Stillman student begin an application?",
+    "text": "Start on Stillman College’s official admissions page and follow the route for your applicant type. Confirm the required records and the intended entry term before sending transcripts so the file can be reviewed without avoidable delays.",
+    "source_label": "Stillman College admissions",
+    "source_url": "https://stillman.edu/admissions/"
+  },
+  "102298": {
+    "heading": "How should a Talladega applicant organize financial-aid steps?",
+    "text": "Use Talladega College’s official financial-aid page to build the checklist, not a generic aid timeline. Record each required action and date, then ask the office which items are still missing from your file.",
+    "source_label": "Talladega College financial aid",
+    "source_url": "https://www.talladega.edu/financial-aid/"
   },
   "102313": {
     "heading": "Where is Trenholm State’s culinary arts department in Montgomery?",
@@ -178,6 +298,18 @@
     "text": "The George Washington Carver Museum and The Oaks, Booker T. Washington’s home, are part of the National Park Service site on campus. Tuskegee also points visitors to its Archives and Legacy Museum for African and African American history and art. Use the university’s tours page to plan those stops alongside a prospective-student visit.",
     "source_label": "Tuskegee University Tours",
     "source_url": "https://www.tuskegee.edu/tours/index.html"
+  },
+  "102395": {
+    "heading": "Can a United States Sports University applicant estimate costs before enrolling?",
+    "text": "Yes. Use the university’s official cost estimator and keep the assumptions used for the calculation. Compare the estimate with the financial-aid page, then ask which program-specific or personal expenses must be budgeted separately.",
+    "source_label": "United States Sports University cost estimator",
+    "source_url": "https://ussa.edu/admissions/costs-aid/cost-estimator/"
+  },
+  "102429": {
+    "heading": "Where does a Bevill State student request ADA accommodations?",
+    "text": "Begin with Bevill State’s student ADA accommodations page and use the college’s named process instead of negotiating separately with instructors. Gather current documentation and ask how approved adjustments are activated for each course.",
+    "source_label": "Bevill State Community College ADA accommodations",
+    "source_url": "https://www.bscc.edu/students/current-students/student-ada-accommodations"
   },
   "102553": {
     "heading": "How can I compare the flight-training costs of UAA’s two piloting degrees?",
@@ -1199,6 +1331,12 @@
     "source_label": "Lake-Sumter State College Lineworker Boot Camp",
     "source_url": "https://www.lssc.edu/lineworker-bootcamp/"
   },
+  "135364": {
+    "heading": "Where should a Luther Rice student begin a disability-accommodation request?",
+    "text": "Start with the college’s Disability Services page rather than asking an instructor to invent an arrangement. Review the published process, gather documentation that explains the current barrier, and contact the office early enough for an approved plan to be discussed before class demands build.",
+    "source_label": "Luther Rice College and Seminary disability services",
+    "source_url": "https://www.lutherrice.edu/students/disability-accommodations"
+  },
   "136950": {
     "heading": "Where can I see Rollins Museum of Art works outside the campus galleries?",
     "text": "The Alfond Inn displays a substantial part of the museum’s Alfond Collection of Contemporary Art. The hotel functions as a second exhibition setting in Winter Park. Use the museum’s visitor information to compare what is on view there with the permanent collection and special exhibitions on campus.",
@@ -1235,11 +1373,29 @@
     "source_label": "Agnes Scott College Global Journeys",
     "source_url": "https://www.agnesscott.edu/summit/global-learning/global-journeys.html"
   },
+  "138655": {
+    "heading": "Can a Chamblee applicant compare ICT programs before starting an application?",
+    "text": "Yes. ICT’s admissions site links prospective students to its program list, application process, start dates and North Atlanta/Chamblee campus information. Compare the available business, technology and skilled-trade options first, then ask admissions which format and start date apply at Chamblee.",
+    "source_label": "Interactive College of Technology admissions",
+    "source_url": "https://www.ict.edu/admissions/"
+  },
   "138682": {
     "heading": "Could I get field experience in Albany Tech’s fire and emergency services program?",
     "text": "Albany Tech lists live-fire training and emergency medical ride-alongs among the experiences students may be able to pursue. Ask the program which placements are available for your term before planning work shifts around a ride-along.",
     "source_label": "Fire & Emergency Services | Albany Technical College",
     "source_url": "https://www.albanytech.edu/video-blog/fire-emergency-services"
+  },
+  "138716": {
+    "heading": "Where does an Albany State applicant choose the right admissions path?",
+    "text": "Use Albany State’s official undergraduate admissions page and follow the route for your applicant type. Before uploading records, confirm whether you are applying as a first-year, transfer, returning or other student so the university receives the documents required for the correct review.",
+    "source_label": "Albany State University undergraduate admissions",
+    "source_url": "https://www.asurams.edu/enrollment-management/admissions/index.php"
+  },
+  "138761": {
+    "heading": "How can a prospective Andrew College student plan a first campus visit?",
+    "text": "Andrew’s admissions page links directly to its visit option, admissions requirements and enrollment journey. Schedule the visit through that official route, then make a short list covering your intended program, housing and financial-aid questions so the Cuthbert trip answers practical decisions.",
+    "source_label": "Andrew College admission and campus visits",
+    "source_url": "https://www.andrewcollege.edu/admission/"
   },
   "138840": {
     "heading": "Can I complete Atlanta Tech’s airframe certificate around a daytime job?",
@@ -1247,11 +1403,29 @@
     "source_label": "Aviation Maintenance Program FAQs - Atlanta Technical College",
     "source_url": "https://www.atlantatech.edu/aviation-maintenance-airframe-technical-certificate-faqs/"
   },
+  "138868": {
+    "heading": "Does Point University separate West Point campus admission from online admission?",
+    "text": "Yes. Point presents distinct starting routes for students attending the West Point campus and those studying online or through a subscription program. Choose the correct path before applying, then confirm delivery format, visit options and aid steps for the program you actually want.",
+    "source_label": "Point University admissions and aid",
+    "source_url": "https://point.edu/admissions/"
+  },
   "138901": {
     "heading": "Where can an Atlanta Metro student look for a film production craft internship?",
     "text": "Start with Atlanta Metropolitan State College’s Georgia Film Academy page. The statewide academy supports opportunities for production craft internships on union-covered film and television projects. Ask the academy which courses you would need before applying for an internship.",
     "source_label": "Georgia Film Academy - Academics - Atlanta Metro College",
     "source_url": "https://www.atlm.edu/academics/georgia-film-academy.aspx"
+  },
+  "138929": {
+    "heading": "Where can an Atlanta’s John Marshall applicant compare J.D. options?",
+    "text": "Begin on the law school’s admissions page, which links to J.D. admissions, a programs overview, tuition, scholarships and required disclosures. Compare program flexibility and scheduling there before deciding which application questions to bring to the admissions team.",
+    "source_label": "Atlanta's John Marshall Law School admissions",
+    "source_url": "https://www.johnmarshall.edu/futurestudent/admissions-aid/"
+  },
+  "138947": {
+    "heading": "Can Clark Atlanta applicants find undergraduate and graduate steps in one place?",
+    "text": "Yes. Clark Atlanta’s admissions hub separates undergraduate and graduate information and also links veterans, tuition and aid, visits, and new-student family programs. Start with the applicant category that matches you, then use the same hub to plan the next conversation.",
+    "source_label": "Clark Atlanta University admissions",
+    "source_url": "https://www.cau.edu/admissions"
   },
   "138956": {
     "heading": "How can I preview Augusta Tech’s locations before arranging a campus visit?",
@@ -1264,6 +1438,24 @@
     "text": "Complete the online assessment and work interest form. Berry matches your preferences, previous experience and goals against available campus jobs. First-year students can work up to ten hours a week, and students who prefer to start in spring can explore jobs after arriving in fall.",
     "source_label": "Berry College LifeWorks incoming student FAQ",
     "source_url": "https://berry.edu/ppd/lifeworks/incoming-student-faq"
+  },
+  "139153": {
+    "heading": "Where should a Beulah Heights applicant look for scholarships and financial aid?",
+    "text": "Use the university’s official financial-aid and scholarships page, not a third-party award list. Read the current institutional instructions, note which items require a separate action, and ask the aid office how each deadline fits the term when you expect to enroll.",
+    "source_label": "Beulah Heights University financial aid and scholarships",
+    "source_url": "https://www.beulah.edu/admissions/financial-aid-scholarships/"
+  },
+  "139199": {
+    "heading": "What should a prospective Brenau student do before starting an application?",
+    "text": "Brenau’s admissions page offers separate actions to request information, schedule a visit and begin the application. Use the visit to test the small-class and hands-on environment described by the university, then apply only after confirming the program and campus format you want.",
+    "source_label": "Brenau University admissions",
+    "source_url": "https://www.brenau.edu/admissions/"
+  },
+  "139205": {
+    "heading": "Does Brewton-Parker use different applications for undergraduate and graduate students?",
+    "text": "Yes. Its admissions process page provides separate undergraduate and graduate application links, along with visits and admitted-student information. Choose the correct level before submitting anything, and use the admissions-team link if your prior coursework makes your category unclear.",
+    "source_label": "Brewton-Parker College admissions process",
+    "source_url": "https://www.bpc.edu/admissions-aid/information/admissions-process/"
   },
   "139250": {
     "heading": "Can I move from chef training into a hospitality bachelor’s degree at Coastal Georgia?",
@@ -1283,6 +1475,12 @@
     "source_label": "Clayton State University Spivey Hall",
     "source_url": "https://catalog.clayton.edu/student-handbook/student-resources-services/campus-centers-activities/spivey-hall/"
   },
+  "139348": {
+    "heading": "Where can a Columbia Theological Seminary applicant review aid before applying?",
+    "text": "Start with the seminary’s official financial-aid page, which sits within its admissions resources. Compare the published aid information with the cost of your intended program, write down any eligibility questions, and resolve those questions before treating an estimate as a final budget.",
+    "source_label": "Columbia Theological Seminary financial aid",
+    "source_url": "https://www.ctsnet.edu/admissions/financial-aid/"
+  },
   "139357": {
     "heading": "Can someone walk into Columbus Tech’s dental hygiene teaching clinic for a cleaning?",
     "text": "Call ahead for an appointment. The clinic uses the first visit to assess the patient’s preventive dental needs. If you are choosing the clinic for a particular service, tell the scheduler what you need and ask what the teaching clinic can provide.",
@@ -1301,11 +1499,41 @@
     "source_label": "Aviation Training Center | GNTC",
     "source_url": "https://www.gntc.edu/aviation-training-center/"
   },
+  "139393": {
+    "heading": "How should a Covenant College student request disability support?",
+    "text": "Use Covenant’s disability-resources page within the student-success office. Follow its current request and documentation directions, describe the specific access barrier rather than only naming a diagnosis, and leave time for the college to review an individualized plan before accommodations are needed.",
+    "source_label": "Covenant College disability resources",
+    "source_url": "https://www.covenant.edu/students/resources/success/disabilities"
+  },
   "139463": {
     "heading": "Can I see conservation research in the biology department at Dalton State?",
     "text": "Dalton State’s Department of Life Sciences houses the Turtle Assurance Colony, which works to preserve endangered turtle species. The department links separately to undergraduate research and to the colony. Contact Life Sciences about current student research projects or opportunities to visit.",
     "source_label": "Department of Life Sciences - Dalton State",
     "source_url": "https://www.daltonstate.edu/academics/schools-and-departments/school-of-arts-and-sciences/school-of-science-technology-mathematics/department-of-life-sciences/"
+  },
+  "139579": {
+    "heading": "Where can a South University–Savannah applicant verify campus-specific details?",
+    "text": "Use the university’s Savannah location page and select the Savannah campus when reviewing programs, contacts and visit information. Confirm that the program and delivery format you want are offered at this location before relying on a general South University admissions page.",
+    "source_label": "South University Savannah campus",
+    "source_url": "https://www.southuniversity.edu/savannah#location=Savannah,%20GA"
+  },
+  "139630": {
+    "heading": "Can an Emmanuel University applicant estimate cost before receiving an aid offer?",
+    "text": "Yes. Emmanuel provides an official net price calculator for an early estimate. Enter household and student information as accurately as possible, save the result for planning, and remember that the calculator is not the university’s final bill or an individual financial-aid award.",
+    "source_label": "Emmanuel University net price calculator",
+    "source_url": "https://www.ec.edu/admissions/net-price-calculator"
+  },
+  "139658": {
+    "heading": "Where should an Emory applicant start when comparing application paths?",
+    "text": "Begin at Emory’s official application site, which organizes the current undergraduate process and links the required application resources. Identify the campus and applicant type you intend to pursue, then confirm deadlines and materials there rather than relying on an older checklist.",
+    "source_label": "Emory University undergraduate application",
+    "source_url": "https://apply.emory.edu/"
+  },
+  "139700": {
+    "heading": "How does a Georgia Highlands student begin a disability-assistance request?",
+    "text": "Start with Georgia Highlands’ Disability Access office page. Follow the college’s current intake and documentation directions, identify the campus or course format involved, and ask how approved support will be communicated before assuming a high-school plan automatically transfers to college.",
+    "source_label": "Georgia Highlands College disability access",
+    "source_url": "https://sites.highlands.edu/student-support-services/disability-assistance/"
   },
   "139719": {
     "heading": "Where can a Georgia producer learn about using goats or sheep to manage vegetation?",
@@ -1319,11 +1547,29 @@
     "source_url": "https://inventionstudio.gatech.edu/",
     "text": "No. Georgia Tech opens its student-run Invention Studio to students across majors and experience levels, with no charge to use the space. A first-time maker can bring an idea to a volunteer Prototyping Instructor and ask which tool and training fit it. Check the posted hours for the current term."
   },
+  "139764": {
+    "heading": "Where can a Georgia Southwestern student request academic accommodations?",
+    "text": "Use Georgia Southwestern’s official accommodations page to contact the responsible office and review the request process. Submit current documentation that connects the condition to a campus barrier, then confirm how an approved plan is shared for the particular classes involved.",
+    "source_label": "Georgia Southwestern State University accommodations",
+    "source_url": "https://gsw.edu/accommodations/"
+  },
   "139861": {
     "heading": "Can I bring a literature class to Flannery O’Connor’s Andalusia in Milledgeville?",
     "text": "Reserve in advance for a group of ten or more. Georgia College limits each hourly group to 15, so a larger class needs to discuss timing before traveling. Tickets are sold at the interpretive center, and the university flags access limitations at the historic house for visitors planning accommodations.",
     "source_label": "Georgia College & State University Andalusia visitor information",
     "source_url": "https://www.gcsu.edu/andalusia"
+  },
+  "139931": {
+    "heading": "How can a Georgia Southern applicant compare campus and student-type options?",
+    "text": "Use the university’s admissions hub to choose the route that matches your level and background, then confirm the campus tied to the program. Georgia Southern serves more than one location, so verify where classes and required in-person experiences occur before planning housing.",
+    "source_label": "Georgia Southern University admissions",
+    "source_url": "https://admissions.georgiasouthern.edu/"
+  },
+  "139940": {
+    "heading": "Can a Georgia State applicant estimate college cost before an aid offer?",
+    "text": "Yes. Georgia State provides an admissions cost calculator for planning. Use figures that match your residency, program and living plan, keep the estimate separate from a final bill, and ask Student Financial Services which charges or aid items the tool cannot predict.",
+    "source_label": "Georgia State University cost calculator",
+    "source_url": "https://admissions.gsu.edu/cost-calculator/"
   },
   "139959": {
     "heading": "Can a school stay overnight at UGA’s marine education center on Skidaway Island?",
@@ -1343,11 +1589,29 @@
     "source_label": "Microsoft Word - GF21-Georgia-Film-Academy-On-Set-Production-Assistant-Technical-Certificate-of-Credit",
     "source_url": "https://www.sctech.edu/wp-content/uploads/Catalog/Film%20Technology/GF21-Georgia-Film-Academy-On-Set-Production-Assistant-Technical-Certificate-of-Credit.pdf#page=1"
   },
+  "139995": {
+    "heading": "Where can a Gupton Jones applicant review admissions and cost information?",
+    "text": "Use the funeral-service college’s official admissions general-information page. Check the current entry requirements, program expectations and cost disclosures together, then ask admissions whether any prerequisite, background or scheduling item must be completed before your intended start.",
+    "source_label": "Gupton Jones College of Funeral Service admissions information",
+    "source_url": "https://www.gupton-jones.edu/admissions/general-info"
+  },
   "140012": {
     "heading": "Which Gwinnett Tech program focuses on servicing Ford vehicles?",
     "text": "Look for Ford ASSET in Gwinnett Tech’s automotive division. The partnership with Ford Motor Company provides factory training, and the program director is listed at the Lawrenceville Campus. Contact the director about the next cohort and how to arrange the work component.",
     "source_label": "Ford ASSET Program - Gwinnett Tech",
     "source_url": "https://gwinnetttech.edu/ecmd-division/ford-asset-program/"
+  },
+  "140146": {
+    "heading": "Where should an Interdenominational Theological Center applicant begin financial-aid planning?",
+    "text": "Use ITC’s official financial-aid page within admissions. Review the current steps and cost information for your program, note any form or deadline that requires action outside the admission application, and ask the aid office before assuming institutional support renews automatically.",
+    "source_label": "Interdenominational Theological Center financial aid",
+    "source_url": "https://www.itc.edu/admissions/financial-aid/"
+  },
+  "140234": {
+    "heading": "How does a LaGrange College student start an accessibility request?",
+    "text": "Begin with LaGrange’s Accessibility Services page in PACE. Follow its current request and documentation process, explain how the disability affects the learning or campus environment now, and confirm the next step before asking a professor to make an informal adjustment.",
+    "source_label": "LaGrange College accessibility services",
+    "source_url": "https://www.lagrange.edu/academics/undergraduate/academic-resources/pace/accessibility-services.html"
   },
   "140243": {
     "heading": "Would Lanier Tech’s motorsports program fit a student interested in custom cars?",
@@ -1355,11 +1619,23 @@
     "source_label": "Motorsports Vehicle Technology – Lanier Technical College",
     "source_url": "https://www.laniertech.edu/programs/automotive-transportation-technologies/motorsports-vehicle-technology/"
   },
+  "140252": {
+    "heading": "Where can a Life University applicant build a realistic cost estimate?",
+    "text": "Use Life University’s official cost-of-attendance page and match the figures to your intended program and living arrangement. Separate direct university charges from personal estimates, then bring unresolved clinical, equipment or transportation costs to financial aid before setting a budget.",
+    "source_label": "Life University cost of attendance",
+    "source_url": "https://www.life.edu/admissions-pages/cost-of-attendance/"
+  },
   "140331": {
     "heading": "Where would I study aircraft interiors at Chattahoochee Tech?",
     "text": "The college lists its Aviation Training Academy at Paulding Northwest Airport. Its aviation offerings include upholstery and trim alongside aircraft structures and avionics, and it identifies an introductory aircraft interiors course. Use the academy location when mapping your commute.",
     "source_label": "Aviation – Chattahoochee Technical College",
     "source_url": "https://www.chattahoocheetech.edu/technical-studies/aviation-training-academy.html"
+  },
+  "140340": {
+    "heading": "Can a Herzing University–Atlanta applicant estimate net price online?",
+    "text": "Yes. Herzing provides an official net price calculator for early planning. Choose information that reflects the Atlanta student’s circumstances, save the estimate as a comparison tool, and verify current tuition, program fees and aid directly because the result is not a bill.",
+    "source_label": "Herzing University net price calculator",
+    "source_url": "https://www.herzing.edu/tuition-financial-aid/net-price-calculator"
   },
   "140447": {
     "heading": "How have Mercer engineering students used prosthetics work outside a campus laboratory?",
@@ -1367,11 +1643,53 @@
     "source_label": "Mercer University School of Engineering prosthetic limbs program",
     "source_url": "https://engineering.mercer.edu/research-and-innovation/prosthetic-limbs/"
   },
+  "140553": {
+    "heading": "Where should a Morehouse applicant compare scholarships and financial aid?",
+    "text": "Use Morehouse’s official financial-aid and scholarships page, then connect each opportunity to its current eligibility and deadline. Keep institutional scholarship requirements separate from the admission checklist, and ask the aid office which materials must be submitted after applying.",
+    "source_label": "Morehouse College financial aid and scholarships",
+    "source_url": "https://morehouse.edu/admissions/financial-aid-and-scholarships/"
+  },
+  "140562": {
+    "heading": "How can a Morehouse School of Medicine applicant plan for financial aid?",
+    "text": "Begin with the medical school’s official Financial Aid office page and review information for the specific program. Build a budget that includes more than tuition, note each required aid action, and ask how the school handles program-specific costs before accepting borrowing.",
+    "source_label": "Morehouse School of Medicine financial aid",
+    "source_url": "https://www.msm.edu/FinancialAid/index.php"
+  },
+  "140571": {
+    "heading": "Where does a prospective Morris Brown student find current admission steps?",
+    "text": "Use Morris Brown’s official admissions page rather than an older third-party profile. Choose the applicant category that fits your academic history, confirm the current materials and deadlines, and contact admissions if prior college work changes whether you should apply as a transfer.",
+    "source_label": "Morris Brown College admissions",
+    "source_url": "https://morrisbrown.edu/admissions/"
+  },
   "140678": {
     "heading": "Can a photography student build a portfolio at North Georgia Technical College?",
     "text": "Yes. Photography students at the Clarkesville campus produce a professional portfolio and develop a business plan. The campus has studio space, a computer lab and a print room, so ask to see where students shoot, edit and prepare final prints when you visit.",
     "source_label": "Photography - North Georgia Technical College",
     "source_url": "https://northgatech.edu/academic-programs/industrial-technology/photography/"
+  },
+  "140696": {
+    "heading": "Can an Oglethorpe applicant estimate cost before an award letter arrives?",
+    "text": "Yes. Oglethorpe’s official cost calculator can create an early planning estimate. Use accurate household and student information, retain the result for comparison, and verify scholarships, fees and housing separately because the calculator does not become a binding aid offer.",
+    "source_label": "Oglethorpe University cost calculator",
+    "source_url": "https://oglethorpe.edu/costcalculator/"
+  },
+  "140720": {
+    "heading": "Where should a prospective Paine College student verify admission requirements?",
+    "text": "Start on Paine’s official admissions page and use its current application route. Check the requirements for your applicant type, list any records that must come from another school, and ask admissions to resolve missing items before assuming the file is complete.",
+    "source_label": "Paine College admissions",
+    "source_url": "https://www.paine.edu/web/admission/admissions"
+  },
+  "140818": {
+    "heading": "How should a Piedmont University student request disability support?",
+    "text": "Use Piedmont’s Disability Support page in Student Resources. Follow its current intake and documentation instructions, explain the present academic or campus barrier, and confirm how approved support is communicated each term instead of relying on a previous school’s plan.",
+    "source_label": "Piedmont University disability support",
+    "source_url": "https://www.piedmont.edu/student-resources/disabilities-support"
+  },
+  "140872": {
+    "heading": "How can a prospective Reinhardt student organize admissions and aid steps?",
+    "text": "Reinhardt’s Admissions and Aid hub brings the application, financial aid, tuition and visit information together. Start with the correct applicant type, schedule a visit if possible, and keep a separate checklist for admission materials and financial-aid actions.",
+    "source_label": "Reinhardt University admissions and aid",
+    "source_url": "https://www.reinhardt.edu/admissions-aid/"
   },
   "140942": {
     "heading": "What is an example of the preservation work Savannah Tech plans for its students?",
@@ -1391,17 +1709,65 @@
     "source_label": "Savannah State University Marine Sciences research",
     "source_url": "https://savannahstate.edu/colleges/sciences-and-humanities/marine-sciences/funded-programs/"
   },
+  "140988": {
+    "heading": "Where does a Shorter University student begin a disability-services request?",
+    "text": "Start with Shorter’s official Disability Services page. Review the college’s current process, prepare documentation that explains functional limitations, and contact the office before accommodations are needed so an instructor receives an approved plan rather than an informal request.",
+    "source_label": "Shorter University disability services",
+    "source_url": "https://www.shorter.edu/disability-services/"
+  },
   "141006": {
     "heading": "Do I need a dealer sponsor for South Georgia Tech’s John Deere program?",
     "text": "Yes. South Georgia Tech requires dealer sponsorship for John Deere TECH. Students rotate between classroom and laboratory training and paid supervised work. If you are approaching a dealership, bring the program information and ask whom to contact about sponsorship.",
     "source_label": "John Deere | South Georgia Technical College",
     "source_url": "https://www.southgatech.edu/economic-development/partnerships/john-deere/"
   },
+  "141060": {
+    "heading": "How can a Spelman student connect with the Student Access Center?",
+    "text": "Use Spelman’s Student Access Center page to find the current registration and contact process. Describe the specific barrier, provide the documentation the center requests, and confirm how approved access arrangements are renewed or communicated for the classes involved.",
+    "source_label": "Spelman College Student Access Center",
+    "source_url": "https://www.spelman.edu/student-access-center/index.html"
+  },
+  "141167": {
+    "heading": "When can a prospective Thomas University student tour the Thomasville campus?",
+    "text": "Thomas lists standard campus tours Monday through Thursday at 10 a.m. and 1 p.m., with other times or group visits arranged through Admissions. Tours leave from Building H on the Forbes Campus, so confirm the appointment before traveling.",
+    "source_label": "Thomas University admissions visits",
+    "source_url": "https://www.thomasu.edu/contact-admissions/"
+  },
+  "141185": {
+    "heading": "Where can a Toccoa Falls student find tutoring and disability support?",
+    "text": "The college’s Center for Academic Success coordinates tutoring, advising and services for students with documented disabilities. It is located on the first floor of Earl Hall; use the center’s current process to request support before scheduling accommodated tests.",
+    "source_label": "Toccoa Falls College Student Handbook",
+    "source_url": "https://tfc.edu/wp-content/uploads/2025/08/Student-Handbook-2025-2026.pdf#page=17"
+  },
+  "141237": {
+    "heading": "Where should a Truett McConnell student ask about specialized academic support?",
+    "text": "Begin with the university’s official Special Support Services page. Review the available assistance and contact route, explain the academic barrier you are trying to solve, and ask which service or documentation process applies before choosing an informal workaround.",
+    "source_label": "Truett McConnell University special support services",
+    "source_url": "https://truett.edu/academics/special-support-services/"
+  },
   "141255": {
     "heading": "Which Wiregrass campus teaches Aircraft Assembly Technician I?",
     "source_label": "Wiregrass Georgia Technical College Aircraft Assembly Technician I catalog",
     "source_url": "https://www.wiregrass.edu/course-catalog/wiregrass-student-handboo-2024-2025/programs/aircraft-assembly-technic",
     "text": "Look at the Coffee Campus in Douglas for Aircraft Assembly Technician I. Wiregrass lists Coffee as a location for the certificate, which teaches skills such as reading aircraft drawings and riveting components. Confirm the next class location before planning a commute from Valdosta."
+  },
+  "141264": {
+    "heading": "How does a Valdosta State student start a disability-services request?",
+    "text": "Use Valdosta State’s Access Office page to begin the university’s formal process. Follow the current intake and documentation instructions, identify the learning or campus barrier involved, and confirm how approved accommodations are delivered before the relevant term begins.",
+    "source_label": "Valdosta State University Access Office",
+    "source_url": "https://www.valdosta.edu/student/disability/welcome.php"
+  },
+  "141325": {
+    "heading": "Where can a Wesleyan College student request disability resources?",
+    "text": "Start with Wesleyan’s official Disability Resources page. Review the current eligibility, documentation and contact steps, explain how the condition affects access now, and ask how approved arrangements reach instructors rather than assuming a high-school plan carries over.",
+    "source_label": "Wesleyan College disability resources",
+    "source_url": "https://www.wesleyancollege.edu/academics/resources/disabilityresources.cfm"
+  },
+  "141334": {
+    "heading": "Can a University of West Georgia student arrange both accessibility and testing support?",
+    "text": "West Georgia’s Accessibility and Testing Services office is the starting point for both areas. Use its official page to identify the correct request, submit the required information, and ask how testing arrangements should be scheduled after an accommodation is approved.",
+    "source_label": "University of West Georgia accessibility and testing",
+    "source_url": "https://www.westga.edu/student-services/accessibility-testing/"
   },
   "141361": {
     "heading": "Do I need the same ticket for the Young Harris planetarium and observatory?",
@@ -3221,6 +3587,12 @@
     "source_label": "Belhaven University dance video audition instructions",
     "source_url": "https://www.belhaven.edu/pdfs/arts/dance-video-audition-requirements.pdf#page=1"
   },
+  "175430": {
+    "heading": "Where can a Blue Mountain Christian student find academic support?",
+    "text": "Begin with the university’s Academic Support Services page and identify the service that fits the current barrier. Contact the listed office early, then ask what preparation or appointment steps will make the first meeting useful.",
+    "source_label": "Blue Mountain Christian University academic support services",
+    "source_url": "https://bmc.edu/academic-support-services"
+  },
   "175519": {
     "heading": "Where are Coahoma’s health programs based in Clarksdale?",
     "text": "Coahoma’s two health sciences buildings are neighbors on Ohio Street. The Robert G. Mason center is at 901 and the Rena Butler annex at 917. The department’s page links each program’s application packet, including options for students comparing a short phlebotomy course with a longer nursing program.",
@@ -3311,6 +3683,18 @@
     "source_label": "Mississippi University for Women Culinary Arts Institute",
     "source_url": "https://www.muw.edu/culinary/majors/culinaryarts/culinarymanagement/"
   },
+  "176044": {
+    "heading": "How should a Mississippi Valley State applicant choose an admissions route?",
+    "text": "Use the university’s admissions page and select the student type that actually matches your history. Confirm that classification before sending records because first-year, transfer and other applicants may need different materials and review steps.",
+    "source_label": "Mississippi Valley State University admissions",
+    "source_url": "https://www.mvsu.edu/prospective-students/admissions"
+  },
+  "176053": {
+    "heading": "Where does a Mississippi College student request disability support?",
+    "text": "Start with Mississippi College’s Student Disabilities page within its counseling office. Review the published process, gather current documentation and ask how approved accommodations are communicated before relying on an instructor-level arrangement.",
+    "source_label": "Mississippi College student disabilities",
+    "source_url": "https://www.mc.edu/offices/counseling/student-disabilities"
+  },
   "176071": {
     "heading": "Can a shipbuilding apprenticeship in Pascagoula count toward an MGCCC degree?",
     "text": "Completion of an approved apprenticeship in one of the academy’s 15 craft areas may earn 30 semester hours toward an applied science associate degree. The Haley Reeves Barbour Maritime Training Academy is outside the main Ingalls Shipbuilding gate on Jerry Saint Pe’ Highway. Ask the academy how your specific craft applies.",
@@ -3322,6 +3706,12 @@
     "source_label": "Mississippi State Career Center offer-reporting instructions",
     "source_url": "https://www.career.msstate.edu/accepting-an-offer/",
     "text": "Upload the offer letter in Connections under the option to report and manage a co-op or internship. After the Career Center approves the paperwork, its confirmation email spells out registration, housing and scholarship steps. Keep that checklist with the employer’s start date so nothing on campus waits until the first workday."
+  },
+  "176169": {
+    "heading": "How can a Northeast Mississippi student estimate net price?",
+    "text": "Use the community college’s official net price calculator for an early estimate, save the inputs and compare the result with its financial-aid information. Ask which books, program supplies or travel costs need separate planning.",
+    "source_label": "Northeast Mississippi Community College net price calculator",
+    "source_url": "https://www.nemcc.edu/about/student-consumer-info/netprice/index.html"
   },
   "176178": {
     "heading": "What can I handle locally at Northwest Mississippi’s Oxford center?",
@@ -3335,6 +3725,24 @@
     "source_label": "Pearl River Community College Film and Video Technology",
     "source_url": "https://prcc.edu/film-and-video-technology/"
   },
+  "176318": {
+    "heading": "Where should a prospective Rust College student begin?",
+    "text": "Start on Rust College’s official admissions page and review the current application path before sending records. Confirm your applicant type and entry term so transcripts, references or other materials reach the correct review.",
+    "source_label": "Rust College admissions",
+    "source_url": "https://www.rustcollege.edu/prospective-students/apply-to-rust/admissions/"
+  },
+  "176336": {
+    "heading": "How does a Southeastern Baptist student request disability accommodations?",
+    "text": "Use the college’s official disability-accommodations page and contact the responsible office before classes become difficult. Prepare documentation that explains the current functional barrier, then ask how approved supports are activated each term.",
+    "source_label": "Southeastern Baptist College disability accommodations",
+    "source_url": "https://southeasternbaptist.edu/disability-accommodations-wordpress-elementor/#disability"
+  },
+  "176354": {
+    "heading": "Where should a Southwest Mississippi applicant ask about admission records?",
+    "text": "Use the college’s Admissions and Registrar page so application and academic-record questions begin in the right place. Confirm the student type, intended term and transcript requirements before ordering documents from previous schools.",
+    "source_label": "Southwest Mississippi Community College admissions and registrar",
+    "source_url": "https://www.smcc.edu/admissionsregistrar/"
+  },
   "176372": {
     "heading": "Can a teacher design a field trip around a particular coastal topic in Ocean Springs?",
     "text": "Southern Miss’s Coastal Explorer is a three-hour field trip that lets teachers choose among eight topics. The Marine Education Center sits on Davis Bayou and has trails, laboratories and floating classrooms. Check the topic options before deciding how a class will use its time on the coast.",
@@ -3346,6 +3754,18 @@
     "text": "The Bennie G. Thompson Academic and Civil Rights Research Center includes a 120-seat lecture hall, seminar rooms and gallery or reception areas. Its teaching spaces support audiovisual presentations and hybrid meetings. Use the center’s room descriptions when considering space for a campus program.",
     "source_label": "Tougaloo College Bennie G. Thompson Academic and Civil Rights Research Center",
     "source_url": "https://www.tougaloo.edu/bennie-g-thompson-academic-and-civil-rights-research-center"
+  },
+  "176451": {
+    "heading": "Where can a Wesley Biblical Seminary applicant compare tuition information?",
+    "text": "Use the seminary’s official tuition page to build the first cost plan. Match the published information to the intended program and course load, then ask admissions which fees or personal expenses require separate budgeting.",
+    "source_label": "Wesley Biblical Seminary tuition",
+    "source_url": "https://wbs.edu/admissions/tuition/"
+  },
+  "176479": {
+    "heading": "How should a William Carey applicant begin the admissions process?",
+    "text": "Start with William Carey University’s official admissions page and choose the route that matches your student type and program. Confirm the start term before sending transcripts so the university can apply the correct requirements.",
+    "source_label": "William Carey University admissions",
+    "source_url": "https://www.wmcarey.edu/admissions"
   },
   "176965": {
     "heading": "Where do University of Central Missouri aviation students train?",
@@ -5855,17 +6275,41 @@
     "source_label": "Western Dakota Technical College EMT specialty course",
     "source_url": "https://www.wdt.edu/specialty-courses/emergency-medical-technician-emt/"
   },
+  "219505": {
+    "heading": "Can an American Baptist College applicant estimate net price online?",
+    "text": "Yes. Use the college’s official net price calculator for an early planning estimate. Save the assumptions and compare the result with current aid information before treating it as the amount the student will actually pay.",
+    "source_label": "American Baptist College net price calculator",
+    "source_url": "https://www.abcnash.edu/ABCNash/calc/npcalc.htm"
+  },
   "219602": {
     "heading": "Which Austin Peay center works with counties on mapping projects?",
     "text": "The GIS Center provides maps, spatial data and software for counties and small businesses. For a field-biology question, Austin Peay lists a different center that investigates biodiversity through fieldwork, lab studies and bioinformatics. Use the College of STEM’s center directory to reach the group that handles your project.",
     "source_label": "Austin Peay State University STEM centers",
     "source_url": "https://www.apsu.edu/costem/centers/"
   },
+  "219639": {
+    "heading": "Where does a Baptist Health Sciences student request disability support?",
+    "text": "Start with the university’s Disability Services page within Student Services. Review the current process, prepare documentation explaining the educational barrier and ask how approved accommodations apply in classroom and clinical settings.",
+    "source_label": "Baptist Health Sciences University disability services",
+    "source_url": "https://www.baptistu.edu/campus-life/student-services/disability-services"
+  },
   "219709": {
     "heading": "How do I fit two original songs into Belmont’s songwriting portfolio?",
     "text": "Keep the whole video within seven minutes, including a short introduction and why you want to join the songwriting community. Belmont allows a shortened performance that preserves a song’s structure, such as a verse, chorus, bridge and return to the chorus. Time both songs and the introduction together before submitting.",
     "source_label": "Belmont University songwriting portfolio FAQs",
     "source_url": "https://www.belmont.edu/academics/majors-programs/songwriting/"
+  },
+  "219718": {
+    "heading": "Where should a prospective Bethel University student begin?",
+    "text": "Use Bethel University’s official admissions page and select the path that matches the intended program and student type. Confirm the start term and required records before sending transcripts or completing additional forms.",
+    "source_label": "Bethel University admissions",
+    "source_url": "https://www.bethelu.edu/admissions"
+  },
+  "219790": {
+    "heading": "How can a Bryan College applicant estimate aid before enrolling?",
+    "text": "Use Bryan College’s official financial-aid estimator and keep the household and enrollment assumptions used. Compare that estimate with current aid guidance, then ask which costs or awards need an individual review.",
+    "source_label": "Bryan College financial-aid estimator",
+    "source_url": "https://www.bryan.edu/admissions/undergraduate/financial-aid/estimator/"
   },
   "219806": {
     "heading": "Are Carson-Newman’s Appalachian Cultural Center programs open to people outside the university?",
@@ -5879,6 +6323,18 @@
     "source_label": "WACKER FAQs | Chattanooga State Community College",
     "source_url": "https://www.chattanoogastate.edu/wacker-institute/faqs"
   },
+  "219833": {
+    "heading": "Where can a Christian Brothers applicant compare admissions and aid?",
+    "text": "Begin on Christian Brothers University’s Admissions and Aid hub so application and affordability questions stay connected. Choose the correct applicant route, then use the linked financial-aid information to build a dated next-step list.",
+    "source_label": "Christian Brothers University admissions and aid",
+    "source_url": "https://www.cbu.edu/admissions-aid/"
+  },
+  "219842": {
+    "heading": "What is the official application starting point for Pentecostal Theological Seminary?",
+    "text": "Use the seminary’s official admissions page to review the current process and contact information. Confirm the intended program and entry term before requesting transcripts or references so the correct requirements guide the file.",
+    "source_label": "Pentecostal Theological Seminary admissions",
+    "source_url": "https://www.ptseminary.edu/pt-seminary-admissions.php"
+  },
   "219879": {
     "heading": "How often would I be at work in Cleveland State’s Advanced Technologies Institute?",
     "text": "The institute pairs two days of college classes with at least three days a week in a paid industry position. Mechatronics is one of several options, alongside fields such as surveying, drafting and precision manufacturing. Ask how the employer schedule fits your chosen degree before making other weekly commitments.",
@@ -5890,6 +6346,24 @@
     "text": "The Williamson campus hosts the 12-month Film Crew Technology certificate. Students follow a production from script breakdown and scheduling through lighting, camera and sound work, then editing and color correction. The program page links a separate film crew application and the selection criteria.",
     "source_label": "Columbia State Community College Film Crew Technology",
     "source_url": "https://calendar.columbiastate.edu/academics/written-oral-and-digital-communications/film-crew-technology/index.html"
+  },
+  "219903": {
+    "heading": "Where can a Concorde Memphis applicant review financial aid?",
+    "text": "Start with Concorde’s official financial-aid page, then confirm that program and campus details apply to Memphis. Ask which forms, deadlines and costs are specific to the expected start date before building a budget.",
+    "source_label": "Concorde Career College financial aid",
+    "source_url": "https://www.concorde.edu/admissions/financial-aid"
+  },
+  "219949": {
+    "heading": "How does a Cumberland University student begin an accessibility request?",
+    "text": "Use Cumberland’s official accessibility page to find the current process and responsible contact. Gather documentation describing the present barrier and ask how approved accommodations are communicated before the relevant course or activity.",
+    "source_label": "Cumberland University accessibility",
+    "source_url": "https://www.cumberland.edu/accessibility/"
+  },
+  "219976": {
+    "heading": "How should a Lipscomb applicant use the net price calculator?",
+    "text": "Run Lipscomb’s official calculator with current information, save the assumptions and compare the estimate with the university’s tuition-and-aid guidance. Ask which housing, program or personal costs need separate planning before deciding affordability.",
+    "source_label": "Lipscomb University net price calculator",
+    "source_url": "https://www.lipscomb.edu/admissions/cost-financial-aid/resources/net-price-calculator"
   },
   "220075": {
     "heading": "What should a first-time ETSU bluegrass band student prepare for placement?",
@@ -7025,17 +7499,35 @@
     "source_label": "Collin College online proctored exams",
     "source_url": "https://www.collin.edu/academics/elearning/online-proctored-exam"
   },
+  "251260": {
+    "heading": "How can a Southern Union student start an accessibility request?",
+    "text": "Use Southern Union’s Accessibility Services page to identify the process and responsible contact. Explain the current learning or access barrier, submit the requested documentation and confirm how long review normally takes before classes start.",
+    "source_label": "Southern Union State Community College accessibility services",
+    "source_url": "https://www.suscc.edu/students/accessibility-services"
+  },
   "366465": {
     "heading": "Does Ogeechee Tech’s funeral service degree include working with bereaved families?",
     "text": "Yes. The associate degree covers grief counseling alongside embalming, restorative art and funeral home management. If you are comparing funeral service programs, ask where counseling and business coursework fall in the sequence alongside the technical training.",
     "source_label": "Funeral Service Education - Academic Programs - Ogeechee Technical College",
     "source_url": "https://www.ogeecheetech.edu/academics/funeral-service-education"
   },
+  "366535": {
+    "heading": "Where can a Remington Mobile applicant get official financial guidance?",
+    "text": "Start with Remington College’s Financial Guidance page rather than relying only on a monthly-payment estimate. Bring questions about tuition, aid and the Mobile program together, then ask which costs are outside the award calculation.",
+    "source_label": "Remington College financial guidance",
+    "source_url": "https://www.remingtoncollege.edu/financial-guidance/"
+  },
   "368911": {
     "heading": "Can I start Southeastern Tech’s commercial truck driving program before earning my learner’s permit?",
     "text": "Southeastern Tech says applicants need a Class A Commercial Learner’s Permit for acceptance. Its Vidalia preparation session helps students study, but students arrange the actual permit exam separately. Check the college’s next program dates when planning that sequence.",
     "source_label": "Events for November 2026 – Southeastern Technical College",
     "source_url": "https://www.southeasterntech.edu/event/learners-permit-prep-2/"
+  },
+  "372921": {
+    "heading": "Where can a Fortis College–Smyrna applicant verify program policies?",
+    "text": "Use the official Smyrna catalog linked from Fortis consumer information before enrolling. Confirm the program version, admissions requirements, schedule and student policies that apply to this campus, and save the catalog you relied on because later editions may change.",
+    "source_label": "Fortis College Smyrna catalog",
+    "source_url": "https://www.fortis.edu/content/dam/fortis/compliance/catalogs/Fortis_Smryna_Catalog.pdf"
   },
   "380368": {
     "heading": "Where can I learn about Fond du Lac Tribal and Community College’s Ojibwe immersion work?",
@@ -7067,6 +7559,12 @@
     "source_label": "Pennsylvania Highlands Community College Associate in High School",
     "source_url": "https://www.pennhighlands.edu/academics/high-school-pathways/associate-in-high-school/"
   },
+  "419244": {
+    "heading": "Which AIMM applicants need an entrance exam or audition?",
+    "text": "AIMM says Music Production and Audio for Media applicants take an entrance exam, while Music and Technology performance programs require the exam plus a video or in-person audition. Check the current program checklist before sending transcripts or audition files.",
+    "source_label": "Atlanta Institute of Music and Media admissions",
+    "source_url": "https://aimm.edu/admissions/"
+  },
   "420431": {
     "heading": "Which Oconee Fall Line adult education location should a Sandersville learner use?",
     "text": "The Washington County schedule lists the Sandersville campus at 1189 Deepstep Road, with morning, afternoon and evening class options. The same page includes a separate listing for the sheriff’s office on Kaolin Road. Check the campus listing for the orientation schedule and contact before your first visit.",
@@ -7097,6 +7595,12 @@
     "source_label": "Oregon Coast Community College Aquarium Science tours",
     "source_url": "https://oregoncoast.edu/aqs-tours/"
   },
+  "425250": {
+    "heading": "Where should a Gwinnett College–Sandy Springs applicant start?",
+    "text": "Use Gwinnett College’s official admissions page and confirm that Sandy Springs is the campus attached to your program and start. Review the current application and appointment options there, then ask which records must arrive before the file can be evaluated.",
+    "source_label": "Gwinnett College admissions",
+    "source_url": "https://www.gwinnettcollege.edu/admissions/"
+  },
   "433660": {
     "heading": "What costs can a visiting scientist award cover at Florida Gulf Coast University’s Vester station?",
     "text": "The award supports researchers from other institutions with laboratory and boat use, instruments and on-site housing. The station lists research areas including seagrass ecology, shellfish restoration and southwest Florida hurricane history. Scientists can use the field station’s award information to plan a short or longer stay.",
@@ -7108,6 +7612,12 @@
     "text": "Little Priest’s free tuition page lists associate programs such as teacher education, Native American studies and diversified agriculture. Use the Winnebago admissions contact to ask how the initiative applies to your program and which costs you should still budget for.",
     "source_label": "Little Priest Tribal College free tuition information",
     "source_url": "https://www.littlepriest.edu/free-tuition/"
+  },
+  "434159": {
+    "heading": "Where can a Lincoln Tech–Marietta student review campus consumer information?",
+    "text": "Use Lincoln Tech’s official Marietta consumer-information page for campus disclosures and student policies. Check that each document names the correct location and reporting period, save the version you reviewed, and direct unresolved program questions to the Marietta campus.",
+    "source_label": "Lincoln Tech Marietta consumer information",
+    "source_url": "https://www.lincolntech.edu/campus/marietta-ga/consumer-info"
   },
   "434432": {
     "heading": "Can a prospective massage therapy student visit Myotherapy Institute as a clinic client?",
@@ -7145,11 +7655,29 @@
     "source_label": "Official college program or campus information",
     "source_url": "https://stamford.uconn.edu/academics/undergraduate/digital-media-design/"
   },
+  "438586": {
+    "heading": "How does an AIU–Atlanta student request a reasonable accommodation?",
+    "text": "Start with American InterContinental University’s catalog procedure for students with disabilities. Follow the formal request and documentation route, identify whether the barrier involves the Atlanta campus or course delivery, and wait for an approved arrangement before expecting changes.",
+    "source_label": "American InterContinental University accommodations procedure",
+    "source_url": "https://aiuniv.smartcatalogiq.com/current/Catalog/Procedures-and-Information/Reasonable-Accommodations-Individuals-with-Disabilities"
+  },
+  "440059": {
+    "heading": "Where should an Aviation Institute of Maintenance–Atlanta applicant begin?",
+    "text": "Use AIM’s official admissions page to start the process and connect with an admissions representative. Confirm that the Atlanta-area campus offers the aviation program and start date you want, then ask which education records and financing steps must be completed.",
+    "source_label": "Aviation Institute of Maintenance admissions",
+    "source_url": "https://aviationmaintenance.edu/admissions/"
+  },
   "440828": {
     "heading": "Where do Bend students turn outdoor product designs into prototypes?",
     "text": "OSU-Cascades’ OP:EN studio supports outdoor product and engineering students working on class assignments and senior capstones. Capstone teams can design and build solutions to a problem supplied by an industry client. The studio gives them a place to refine a prototype during that process.",
     "source_label": "OSU-Cascades OP:EN prototyping studio",
     "source_url": "https://osucascades.edu/news/osu-cascades-launches-open-prototyping-studio-support-outdoor-product-engineering-students"
+  },
+  "441502": {
+    "heading": "Where can a Blue Cliff Gulfport student begin financial-aid questions?",
+    "text": "Use Blue Cliff College’s official financial-aid page as the starting point. Bring the Gulfport program and expected start date into the conversation, then ask which costs, forms and eligibility decisions require individual review.",
+    "source_label": "Blue Cliff College financial aid",
+    "source_url": "https://www.bluecliffcollege.edu/financial-aid/"
   },
   "441900": {
     "heading": "Which building houses Nevada State’s on-campus speech-language training clinic?",
@@ -7175,17 +7703,47 @@
     "source_label": "Universal College of Healing Arts program information",
     "source_url": "https://www.ucha.edu/programinformation"
   },
+  "447689": {
+    "heading": "How can a Georgia Gwinnett College student request disability services?",
+    "text": "Begin with GGC’s official Disability Services page. Follow the current intake and documentation directions, describe the specific academic or campus barrier, and ask how approved arrangements are communicated before assuming an earlier school’s accommodations continue automatically.",
+    "source_label": "Georgia Gwinnett College disability services",
+    "source_url": "https://www.ggc.edu/student-life/student-services/disability-services/"
+  },
+  "449348": {
+    "heading": "Where should a Huntsville Bible College applicant start?",
+    "text": "Use Huntsville Bible College’s official admissions page to review the application path and contact information. Confirm the program and entry term before ordering transcripts so admissions can identify the correct records and deadlines.",
+    "source_label": "Huntsville Bible College admissions",
+    "source_url": "https://www.huntsvillebiblecollege.org/admissions/"
+  },
   "450298": {
     "heading": "Can a Strayer student in Wilmington plan on taking every course in person?",
     "text": "Check with the Wilmington campus about each course before you plan your commute. Strayer says selected courses may meet there and gives international students priority for on-ground registration. Local advisers accept walk-ins and appointments for help choosing a program and checking what is available.",
     "source_label": "Strayer University Wilmington campus",
     "source_url": "https://www.strayer.edu/about-strayer/campus-locations/delaware/wilmington/"
   },
+  "450377": {
+    "heading": "How does a Strayer Alabama applicant find the correct application steps?",
+    "text": "Use Strayer’s official how-to-apply page and select the route that matches your intended study format. Before submitting, confirm the Alabama location or online option, entry term and any prior-credit records you need reviewed.",
+    "source_label": "Strayer University application steps",
+    "source_url": "https://www.strayer.edu/admissions/how-to-apply"
+  },
+  "450933": {
+    "heading": "Where should a Columbia Southern student begin federal-aid planning?",
+    "text": "Start with Columbia Southern University’s federal student-aid page and follow its current instructions. Match each step to your intended term and enrollment status, then ask the aid office which documents remain outstanding.",
+    "source_label": "Columbia Southern University federal student aid",
+    "source_url": "https://www.columbiasouthern.edu/tuition-financing/federal-student-aid"
+  },
   "455114": {
     "heading": "Who can help me plan which College of Western Idaho courses to take before Boise State?",
     "text": "Start with your CWI advisor and ask about BroncoConnect, the college’s Boise State transfer partnership. Bring your intended major and a list of courses you’ve already taken. CWI also recommends speaking with your destination school, so confirm which courses fit that major before you register for the next term.",
     "source_label": "College of Western Idaho transfer partnerships",
     "source_url": "https://cwi.edu/students/registration-records/transferring-cwi"
+  },
+  "455628": {
+    "heading": "Where can a Fortis Birmingham applicant review financial-aid options?",
+    "text": "Use Fortis’s official financial-aid page as the starting point for questions about available assistance. Keep the Birmingham program and expected start date in view, then ask which costs and eligibility details require individual review.",
+    "source_label": "Fortis financial aid",
+    "source_url": "https://www.fortis.edu/admissions/financial-aid.html"
   },
   "455992": {
     "heading": "Where does Vermont College of Fine Arts hold its MFA residencies?",
@@ -7198,6 +7756,24 @@
     "text": "The Northwest School of Wooden Boatbuilding lists a 12-month boatbuilding degree and a nine-month marine systems diploma. The systems program has a dedicated shop beside the Hammond Shop. Five-day systems intensives offer a shorter option for someone interested in a specific topic.",
     "source_label": "Northwest School of Wooden Boatbuilding Port Hadlock campus",
     "source_url": "https://nwswb.edu/our-campus/"
+  },
+  "458441": {
+    "heading": "Can a Miller-Motte College–Columbus applicant estimate net price online?",
+    "text": "Yes. Miller-Motte provides a Columbus-specific net price calculator. Use information that reflects the student’s situation, keep the result as an estimate rather than a bill, and verify current tuition, fees, aid and program length with the Columbus campus.",
+    "source_label": "Miller-Motte College Columbus net price calculator",
+    "source_url": "https://www.miller-motte.edu/NetPrice/Columbus/"
+  },
+  "458919": {
+    "heading": "How does a Strayer University–Georgia student request disability services?",
+    "text": "Use Strayer’s official disability-services page to follow the formal request process. Identify the course format and access barrier involved, provide the requested documentation, and confirm how an approved adjustment applies to Georgia campus or online coursework.",
+    "source_label": "Strayer University disability services",
+    "source_url": "https://www.strayer.edu/student-consumer-information/disability-services"
+  },
+  "458955": {
+    "heading": "How does a Strayer Mississippi student request disability services?",
+    "text": "Begin on Strayer’s official Disability Services page and use its stated process rather than arranging support separately with each instructor. Prepare current documentation and ask how approved accommodations are implemented in your study format.",
+    "source_label": "Strayer University disability services",
+    "source_url": "https://www.strayer.edu/student-consumer-information/disability-services"
   },
   "460349": {
     "heading": "Can Johnson & Wales online students log in around their work schedule?",
@@ -7216,6 +7792,18 @@
     "text": "UConn lists paid visitor parking at the Front Street North and South garages, the Convention Center garage and the Science Center garage. Check the campus map for the garage closest to your Hartford destination.",
     "source_label": "Official college program or campus information",
     "source_url": "https://hartford.uconn.edu/about/directions-and-parking/"
+  },
+  "475121": {
+    "heading": "Where can a South University online applicant estimate net price?",
+    "text": "Use South University’s online-program net price calculator rather than the Savannah campus calculator. Enter information for the online student’s situation, save the estimate for comparison, and confirm current tuition, fees and aid because the result is not a final bill.",
+    "source_label": "South University Online net price calculator",
+    "source_url": "https://www.southuniversity.edu/online/net-price-calculator"
+  },
+  "482149": {
+    "heading": "Where should a prospective Augusta University student begin the application process?",
+    "text": "Start with Augusta University’s official admissions hub and choose the applicant route that matches your level and history. Confirm the campus and program requirements there, then build separate checklists for admission materials, financial aid and any program-specific prerequisites.",
+    "source_label": "Augusta University admissions",
+    "source_url": "https://www.augusta.edu/admissions"
   },
   "482158": {
     "heading": "Which Middle Georgia State campus should I visit to compare flight and airport management programs?",
@@ -7240,6 +7828,12 @@
     "text": "CGTC moved its aviation and aircraft maintenance programs to the Aerospace Training and Sustainment Center near Middle Georgia Regional Airport. The college identifies the Avondale Mill Road facility as ATSC 1. Confirm the building on your schedule before the first laboratory session.",
     "source_label": "Aerospace Training and Sustainment Center | Central Georgia Technical College",
     "source_url": "https://www.centralgatech.edu/about-cgtc/campuses-and-centers/aerospace-training-and-sustainment-center"
+  },
+  "483975": {
+    "heading": "Where can an ACOM applicant see the published cost of attendance?",
+    "text": "Use Alabama College of Osteopathic Medicine’s official cost-of-attendance page when building the first budget. Separate published school costs from personal living assumptions, then compare the result with the financial-aid guidance before borrowing.",
+    "source_label": "Alabama College of Osteopathic Medicine cost of attendance",
+    "source_url": "https://www.acom.edu/cost-of-attendance"
   },
   "485458": {
     "heading": "Does Coastal Pines teach surveying as part of its forestry diploma?",
@@ -7270,6 +7864,12 @@
     "text": "Start with the School of Pharmacy’s Office of Experiential Education. Ask how the practice experiences fit with your coursework and which placement details you should confirm before planning your schedule in Bangor.",
     "source_label": "Official college program or campus information",
     "source_url": "https://www.husson.edu/pharmacy/office-of-experiential-education/"
+  },
+  "487588": {
+    "heading": "Where should a Concorde Southaven applicant start?",
+    "text": "Use Concorde’s official admissions page, then make sure the program and campus details apply to Southaven. Confirm start dates, admissions steps and required records before assuming information for another Concorde location is identical.",
+    "source_label": "Concorde Career College admissions",
+    "source_url": "https://www.concorde.edu/admissions"
   },
   "490753": {
     "heading": "Where does Maine Media College hold its Book Artist in Residence program?",
