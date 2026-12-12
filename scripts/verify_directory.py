@@ -166,6 +166,21 @@ def verify_college_boxes(site, colleges):
     actual = {slug: int(count.replace(",", "")) for slug, count in cards}
     if len(cards) != 50 or actual != totals:
         raise ValueError("College state cards must match all 50 state inventory totals")
+    # A short answer or a status notice must never inflate full-guide counts.
+    profiles = read_json(site / "content/college-profiles-local.json")
+    guides = Counter(row["stateSlug"] for row in colleges if row["unitid"] in profiles)
+    if sum(guides.values()) != len(profiles):
+        raise ValueError("Unmatched full college profile in the campus inventory")
+    labels = re.findall(r'<a class="college-state-summary-card" href="colleges/([^/]+)/">\s*'
+                        r'<strong>[0-9,]+</strong><span>([^<]+)</span>', markup)
+    if len(labels) != 50 or {slug for slug, _ in labels} != set(totals):
+        raise ValueError("Missing state listing or full-guide labels")
+    for slug, label in labels:
+        count = guides[slug]
+        suffix = "guide" if count == 1 else "guides"
+        expected = "college listings" + (f" · {count:,} full {suffix}" if count else "")
+        if label != expected:
+            raise ValueError(f"Check full college guide count for {slug}: {label}")
     for slug in totals:
         if not (site / "colleges" / slug / "index.html").is_file():
             raise ValueError(f"Missing college state card destination for {slug}")

@@ -1,3 +1,29 @@
+# 514 full profiles · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [First nine](https://github.com/elitemediagroup1/schoolsinmycity1/commit/484de2b195c5dba41f7b5c0fe4671d367533321e) · [Next 15 and four local answers](https://github.com/elitemediagroup1/schoolsinmycity1/commit/737def16e08b1a533ee479f0354fc5e706581224) · [Full registry](content/college-profiles-local.json)
+
+**54 full guides across eight states since 4636cbd.** The groups of 9, 15, 10, 16 and 4 include 33 first guides and 21 upgrades. No short answer counts toward that total. The latest 30 included 16 first guides and 14 upgrades. Brush, Colorado gained one city answer and three school answers matched by NCES ID. All changes remain on the review branch.
+
+| Scope | Authored | Remaining | Separate status review |
+| --- | ---: | ---: | ---: |
+| Full college profiles | 514 | 3,358 | 75 |
+| States | 50 | 0 | 0 |
+| Cities | 1,743 | 33,493 | 0 |
+| K–12 | 1,637 | 121,740 | 19 |
+
+Of 3,947 college records, 1,174 have short answers alone and 2,184 lack both a full guide and a short answer outside the status list. These totals reconcile the local registry to [coverage artifact 16623700675](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48989480266/artifacts/16623700675).
+
+## Checks and corrections
+
+- All 54 rendered pages passed directory journeys at 320, 375, 390 and 1,280 pixels. All 1,395 internal links resolved. At phone and desktop widths, 94 internal priority card links opened 58 distinct full guides. The new 50-state selector passed focus and search checks at 320, 390 and 1,280 pixels. The build now verifies full-guide counts separately from listing totals. A deliberately inflated count failed the test.
+- Local inspection of 3,947 college pages returned zero flagged items, with 1,851 statically indexable pages, including status records. Verified rendered headings and sources for all 1,318 short notes. Full individual historical fact review remains open. All six approved School Commons sources passed layout checks at six widths. Draft visibility checks passed at three. Embedded playback still requires third-party confirmation.
+- Of 390 source links, 382 resolved to HTTP 200 including redirects. Eight OSU–OKC pages returned automated challenges. All eight were accessible separately for source review. Corrected the [Husson PharmD transition](https://www.husson.edu/pharmacy/pharmacy-transition-faqs), [Miramar application fee](https://miramar-catalogs.concorde.edu/program-costs-miramar) and Colorado College block break URL. NUNM’s nutrition credit discrepancy is explained on its page.
+- The [previous nationwide build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48989480266) passed with 321,448 reachable pages, 4,245 indexable and 4,245 sitemap destinations. The earlier 249 repeated openings no longer appeared. There were still 227 indexable pages without a recognized source. Final editorial, SEO, AEO, accessibility, performance and production verification remain open.
+
+## Outstanding research
+
+Keep Strayer New Jersey 453215 in the backlog. The [state record](https://www.nj.gov/highereducation/colleges/closed_renamed.shtml) lists Strayer in 2026 while the [university directory](https://coursecatalog.strayer.edu/campus-directory) still lists Piscataway. Confirm the campus status before writing. Source access or depth also held back 188854, 189282, 197142, 482556, 212911 and 161086. Next candidates include 188340, 188535, 189015, 497718 and 499370. Continue to review 126 original HTML pages separately.
+
 # College opening audit and editorial coverage · December 12, 2026
 
 [Review draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Coverage checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/32efdad30330cc7fd296b7d1a16026d1173f79db) · [Earlier crawl artifact](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48985446695/artifacts/16622755322)

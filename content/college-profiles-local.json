@@ -46280,7 +46280,7 @@
       ],
       "cost": [
         "How much should I budget beyond tuition?",
-        "Miramar’s December 10, 2026 schedule lists $50,312 for tuition, $2,895 for estimated books and digital content and $1,050 for technology. That brings the program total to $54,257 before travel and living expenses. File the FAFSA for grant consideration and ask which expenses come due before the first disbursement.",
+        "Miramar’s December 10, 2026 schedule lists $50,312 for tuition, $2,895 for estimated books and digital content and $1,050 for technology. That brings the program total to $54,257 before travel and living expenses. Budget another $100 for the required application fee. File the FAFSA for grant consideration and ask which expenses come due before the first disbursement.",
         [
           2,
           3
@@ -47257,6 +47257,2890 @@
         "On a tour of the Peggy V. Helmerich Media Arts Center, ask to follow a live broadcast from camera setup to replay. Who assigns first-year roles? Which equipment can a BS student reserve independently, and when can students use footage from chapel or athletics in a personal reel?",
         [
           0
+        ]
+      ]
+    }
+  },
+  "161299": {
+    "name": "Maine Maritime Academy",
+    "route": "/colleges/maine/maine-maritime-academy/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "International Business and Logistics degree sequence",
+        "https://mainemaritime.edu/undergraduate-catalog/curricula/international-business-logistics/"
+      ],
+      [
+        "High school subject requirements by major",
+        "https://mainemaritime.edu/admissions/general-admissions/applicant-information/academic-requirements/"
+      ],
+      [
+        "Financial aid at Maine Maritime",
+        "https://mainemaritime.edu/admissions/undergraduate-admissions/financial-aid/"
+      ],
+      [
+        "Campus housing and Curtis Hall",
+        "https://mainemaritime.edu/student-life/residential-life/on-campus-housing-information/"
+      ],
+      [
+        "Center for Student Success",
+        "https://mainemaritime.edu/support-services/academic-support/"
+      ],
+      [
+        "Cooperative education and employer settings",
+        "https://mainemaritime.edu/academics/hands-on-education/"
+      ]
+    ],
+    "description": "Plan for Maine Maritime Academy’s required logistics co-op, advanced math admission rule, Castine housing and limits on transferring business credits.",
+    "question": "Can I skip the internship in Maine Maritime Academy’s logistics degree?",
+    "answer": "You can skip the optional sophomore internship. You still need the cooperative education experience. The fall 2026 International Business and Logistics plan lists LO 200 as optional and puts the four-credit LO 400 co-op after the first two terms of junior year.",
+    "sections": {
+      "path": [
+        "What does logistics look like in class?",
+        "Follow an order from a supplier to a customer. Where would you hold extra inventory, and what happens to shipping costs if the customer moves the deadline? Maine Maritime’s sequence includes freight transportation, warehousing and procurement before the co-op. Expect to use financial accounting and statistics to explain the choices you make.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Does high school statistics meet the advanced math requirement?",
+        "No. For International Business and Logistics, the academy lists trigonometry, functions with trigonometry, precalculus or calculus. Check how your school names those classes before submitting a transcript. Transfer applicants should also know that at least half the required business and logistics credit hours must come from Maine Maritime.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How should I budget for the work term?",
+        "Bring the LO 400 course number to your financial aid appointment. Ask when its credits appear on the bill and which aid period covers them. File the FAFSA and look at grants and scholarships separately from borrowing. Leave room for travel or temporary housing until you know your placement location and pay arrangements.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Where do students live in Castine?",
+        "Expect to live on campus unless you meet the academy’s off-campus requirements. Most residents of Curtis Hall share a double. Ask to see a typical room, the study lounge and the shared kitchen in the Bilge. Then ask how room arrangements work when a student leaves town for a co-op.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help with the first business courses?",
+        "The Center for Student Success in Platz Hall offers free support including math sessions and a writing center. Bring a business calculus problem to math help. When you move on to management communication, try explaining a freight delay in a memo and ask a reader where your proposed solution becomes clear.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Would the optional internship add anything?",
+        "If you’re undecided about working for a logistics provider or managing shipments inside another business, the earlier internship could give you a comparison. Ask Career Services about the responsibilities offered to sophomores. Look for a role where you could follow one shipment through several departments before choosing your required co-op setting.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask a senior?",
+        "Ask how a problem from the work term changed the way they approached strategic supply chain management or the senior capstone. Could they use an employer’s example in class? Find out how much time they needed to locate a host and what support was available when their first choice fell through.",
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "208512": {
+    "name": "Sumner College",
+    "route": "/colleges/oregon/sumner-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "BSN structure and credit transfer",
+        "https://sumnercollege.edu/bachelor-of-science-in-nursing/"
+      ],
+      [
+        "Practical nursing and RN to BSN comparison",
+        "https://sumnercollege.edu/programs/"
+      ],
+      [
+        "Portland nursing application requirements",
+        "https://sumnercollege.edu/admissions/"
+      ],
+      [
+        "Sumner financial aid and employer funding",
+        "https://sumnercollege.edu/financial-aid/"
+      ],
+      [
+        "Cascade Station campus location",
+        "https://sumnercollege.edu/portland-campus/"
+      ],
+      [
+        "Career Services and mentoring",
+        "https://sumnercollege.edu/career-services/"
+      ]
+    ],
+    "question": "Can I apply for Sumner College’s Portland BSN before finishing my prerequisites?",
+    "answer": "Yes. Sumner builds prerequisite courses into its 12-term Bachelor of Science in Nursing. If you have already taken college classes, ask which ones can transfer under the program’s 25% cap. The Portland BSN combines online learning with campus attendance and assigned clinical work.",
+    "description": "Compare Sumner College’s Portland nursing paths, TEAS and application requirements, transfer savings and how to plan trips beyond Cascade Station.",
+    "sections": {
+      "path": [
+        "Which nursing application matches my starting point?",
+        "The direct BSN is an option if you are starting nursing school. Someone looking for a shorter route into practical nursing can compare the 50-week diploma, which prepares graduates for a different licensing exam. The online RN to BSN path is designed for people who are already registered nurses.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Should I book the TEAS or the Accuplacer?",
+        "Use the Portland TEAS booking option for the BSN. The admissions page lists the Accuplacer for Practical Nursing. For the BSN, set aside enough time for four essays and a recommendation letter. Ask the admissions representative how the initial conversation differs from the panel interview used in selection. Confirm when your test scores need to arrive for your preferred start date.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Will transfer credit save time as well as money?",
+        "At the $510 per credit displayed in December 2026, three accepted credits could reduce tuition by $1,530. Ask for a revised course sequence before assuming an earlier graduation date. Compare your aid offer with any employer reimbursement rules, especially if you need to pay first and submit grades later.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Will I always drive to Cascade Station?",
+        "Campus days take you to 8338 NE Alderwood Road, Suite 100, near the shopping center. Clinical days can take you elsewhere. If you are commuting from Vancouver, ask for examples of recent clinical reporting times and locations before deciding whether crossing the river around a work shift is realistic.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I find help balancing work and school?",
+        "Career Services offers resources for tutoring and mentoring as well as help finding part-time employment. Take a sample week to the office. Highlight the blocks you can consistently offer an employer and mark the ones you may have to change when a new clinical assignment begins.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "How could I practice for a first nursing interview?",
+        "Try a professional development workshop on interviewing. Prepare a brief example of responding to feedback in a skills lab and explain how your approach changed the next time you practiced. Ask for feedback on how clearly you describe your own contribution without sharing any private patient details.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask to see in Portland?",
+        "Request a calendar from a term that combines skills practice, classroom work and a clinical assignment. Which sessions have fixed hours? How far ahead will you know your site, and who helps you resolve a conflict if a transferred class still appears on the schedule? Ask whether the department can show you an example of an adjusted bill.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "207458": {
+    "name": "Oklahoma City University",
+    "route": "/colleges/oklahoma/oklahoma-city-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "School of Theatre audition requirements",
+        "https://www.okcu.edu/academics/schools-colleges/school-of-theatre/admissions-auditions"
+      ],
+      [
+        "BFA Acting track comparison",
+        "https://www.okcu.edu/programs/acting"
+      ],
+      [
+        "Undergraduate expense estimates",
+        "https://www.okcu.edu/paying-for-ocu/cost-of-attendance/undergraduate-costs"
+      ],
+      [
+        "March 2026 first-year scholarship guide",
+        "https://www.okcu.edu/news/first-year-college-scholarships-explained"
+      ],
+      [
+        "Campus residency and exemptions",
+        "https://www.okcu.edu/campus-life/housing-residence-life/about-us/residency-requirement"
+      ],
+      [
+        "Dulaney-Browne Library peer educators",
+        "https://libguides.okcu.edu/LEC/jobs"
+      ],
+      [
+        "Career help by academic unit",
+        "https://www.okcu.edu/campus-life/support-services-for-students/career-services"
+      ],
+      [
+        "TheatreOCU production program",
+        "https://www.okcu.edu/academics/schools-colleges/school-of-theatre"
+      ]
+    ],
+    "description": "Prepare for an Oklahoma City University acting audition, compare Stage and Screen with On-Camera, and check theatre merit aid and campus living requirements.",
+    "question": "Does Oklahoma City University allow three minutes per monologue for BFA Acting?",
+    "answer": "Three minutes is the combined limit for both memorized monologues. For fall 2027, the School of Theatre asks for contrasting pieces from published plays and recommends contemporary work. Avoid selections from musicals. Time the pair together before you decide which cuts to keep.",
+    "sections": {
+      "path": [
+        "Do I have to choose between stage and film right away?",
+        "OCU offers Stage and Screen and On-Camera tracks with similar coursework for the first two years. Stage and Screen incorporates classical work and three semesters of acting for the camera. On-Camera lists seven semesters of camera acting and 29 hours in film, including editing and directing. Ask when your track choice starts affecting registration.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "What else happens at the campus audition?",
+        "You can submit theatre materials alongside your OCU application. For an on-campus acting audition, pack clothes that allow free movement. A voice and movement improvisation session is mandatory. Put your name on your recent headshot and theatre résumé, and bring both even if your production history is short.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Which merit figures apply to theatre students?",
+        "OCU’s March 2026 guide listed a separate automatic merit range of $3,000 to $6,000 annually for first-year dance, music and theatre students, with a 3.0 GPA renewal condition. Verify your entering class’s award before subtracting it from the 2027–28 budget. Separate university charges from estimated personal expenses when comparing offers.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Should I budget for a third year in housing?",
+        "OCU requires undergraduate campus residence for three academic years or until senior standing. Residents also participate in a meal plan. If you expect to qualify for an exemption, ask for the decision before signing a lease. Check how dining hours overlap evening rehearsals and when you can pick up dinner.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How can I find time for writing support?",
+        "Dulaney-Browne Library’s Learning Enhancement Center connects students with peer educators. Check for writing appointments before a busy production week. Bring an outline of your argument about a scene and ask where a reader needs more evidence from the play. Leave time to revise before technical rehearsals begin.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Who helps an actor prepare for work?",
+        "Career guidance at OCU now runs through academic units. Ask the School of Theatre who reviews audition materials and when a student can bring in a reel. On-Camera students can also ask how the Audition Techniques and Professional Preparation capstone connects their film work to casting submissions.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask to see at TheatreOCU?",
+        "Request a production calendar and follow a week in one student’s role. Who gets to audition for stage work while assigned to a camera project? When a film shoot and rehearsal conflict, who handles scheduling? Ask for a recent example before deciding how much outside work to take on.",
+        [
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  "207971": {
+    "name": "University of Tulsa",
+    "route": "/colleges/oklahoma/university-of-tulsa/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Civic engagement and public service internships",
+        "https://utulsa.edu/student-life/civic-engagement/public-service-internships/"
+      ],
+      [
+        "Department of Political Science",
+        "https://utulsa.edu/academics/arts/academics/departments/political-science/"
+      ],
+      [
+        "Domestic first-year application",
+        "https://utulsa.edu/admissions/apply/first-year-domestic-students/"
+      ],
+      [
+        "Undergraduate costs for 2027–28",
+        "https://utulsa.edu/tuition-aid/tuition-costs/cost-undergraduate/"
+      ],
+      [
+        "Financial aid process",
+        "https://utulsa.edu/tuition-aid/financial-aid/financial-aid-process/"
+      ],
+      [
+        "Campus housing requirements",
+        "https://utulsa.edu/student-life/campus-living/housing/policies-resources/"
+      ],
+      [
+        "Tutoring appointments",
+        "https://utulsa.edu/academics/tutoring-services/"
+      ],
+      [
+        "Finding an internship",
+        "https://utulsa.edu/student-life/canecareers/students-alumni/finding-job-internship/"
+      ]
+    ],
+    "description": "Plan a University of Tulsa public service internship, check eligibility for academic credit and compare first-year campus and commuter expenses.",
+    "question": "Can I earn University of Tulsa credit for an internship with the City of Tulsa?",
+    "answer": "Yes, potentially. UTulsa lists the city among its recent partners for the Public Service Internship course. Juniors and seniors can earn up to three credits. Check which assignments are open for your semester and get course approval before committing to a position.",
+    "sections": {
+      "path": [
+        "Would political science help me work in city government?",
+        "Political science at Tulsa examines how people interact with government and how institutions operate at home and abroad. If a question about your neighborhood brought you to the major, write it down. Ask a professor how you might investigate that question in class and test your assumptions through a local placement.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "I took college classes in high school. How do I apply?",
+        "For a domestic applicant whose only college work was concurrent or dual enrollment, Tulsa uses the first-year application. For fall 2027, check the date on the transcript before uploading it. The university calls for a high school transcript dated within 90 days of submission and later requires a final official copy.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much does the new tuition figure leave out?",
+        "The 2027–28 budget lists $23,400 for tuition at 12 to 18 hours and a $1,600 university fee. The example with a double room and the specified dining plan comes to $42,820. Admission triggers scholarship consideration. Complete the FAFSA and use the award notice to see how much of the larger figure remains.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Does junior standing let me move off campus?",
+        "Course credits alone won’t settle this. The housing policy looks at years after high school, so a student with advanced standing could qualify for the internship course while still facing a residency requirement. An exemption for living with a parent or guardian within 20 miles requires formal approval. Check dining charges even if approved.",
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "How could I keep up during a placement?",
+        "UTulsa allows up to six free one-hour tutoring sessions each week. Check available subjects before building a recurring appointment around a shift at a partner organization. If your supervisor occasionally needs you at an evening event, review cancellation rules before you move a session to another day.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What if the organization I like isn’t listed?",
+        "The course instructor can work with students on new opportunities. Bring a description of the public need and a realistic project, such as improving a guide to neighborhood services. Ask career staff to review a targeted résumé and search Handshake for similar openings if the proposal falls through.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What would I ask a former intern?",
+        "Compare a city assignment with a placement at Youth Services Tulsa, another recent partner. Who decided what you worked on each week? How did you get there between classes? Ask what the organization kept using after the semester ended and what you could show a future employer.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "190451": {
+    "name": "Pomeroy College of Nursing at Crouse Hospital",
+    "route": "/colleges/new-york/pomeroy-college-of-nursing-at-crouse-hospital/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "East Syracuse location and nursing schedules",
+        "https://www.crouse.org/nursing/admissions/program-options/"
+      ],
+      [
+        "Application requirements and information sessions",
+        "https://www.crouse.org/nursing/admissions/requirements/"
+      ],
+      [
+        "Pomeroy tuition and fees",
+        "https://www.crouse.org/nursing/aid/tuition/"
+      ],
+      [
+        "Financial Aid Office",
+        "https://www.crouse.org/nursing/aid/"
+      ],
+      [
+        "Delta Zeta induction and community service",
+        "https://www.crouse.org/nursing/academics/honor-society/"
+      ],
+      [
+        "Advisement and career support",
+        "https://www.crouse.org/nursing/academics/overview/"
+      ],
+      [
+        "College contact information",
+        "https://www.crouse.org/nursing/contact/"
+      ]
+    ],
+    "description": "See why prior coursework matters for Pomeroy’s evening nursing option in East Syracuse, how credits affect costs and which weekend dates to ask for.",
+    "question": "Is evening nursing school at Pomeroy faster than the daytime option?",
+    "answer": "It can be. At Pomeroy College of Nursing in East Syracuse, the recommended evening and weekend sequence takes 16 months across four terms of different lengths. The daytime sequence takes two years of full-time study. Check how much general education work you have already completed before comparing those timelines.",
+    "sections": {
+      "path": [
+        "Which route suits someone returning to college?",
+        "Pomeroy points students with a previous degree or substantial general education credit toward the evening option. If you want to plan for a bachelor’s degree from the outset, also look at Degree in 3. That route enrolls you at both Pomeroy and Le Moyne for an associate degree followed by a bachelor’s in nursing.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Do I need records from courses taken in high school?",
+        "Yes. Pomeroy wants official transcripts from all colleges attended, including concurrent enrollment. A class taught at your high school may require a separate request to the college that issued the credit. Start there and line up two professional or academic references before submitting your application for rolling review.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What will my first term cost?",
+        "For 2026–27, nursing credits cost $535 each and general education credits cost $582 each. The college lists a $1,400 nursing fee per term and collects the $1,203 nursing electronic book charge in full in the first term. Ask Financial Aid for a term-by-term calculation using only the courses you still need.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where should I test the drive after work?",
+        "Use Building B at 5000 Brittonfield Parkway in East Syracuse for your trip to the college. Drive from work at your actual departure time. Clinical days could mean another destination, so ask for recent site examples before you tell an employer exactly when you can cover a shift.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "How could I meet students outside class?",
+        "One option later in the program is the Delta Zeta honor society chapter. Eligible students receive invitations for consideration after the third semester or equivalent term. Induction includes a volunteer project. Past groups have worked with the Food Bank of CNY and Samaritan Center. Ask about other opportunities to serve earlier.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Where can I get help preparing for an interview?",
+        "Pomeroy lists faculty advising, career counseling and placement assistance. Ask a faculty advisor which skills you could illustrate from your clinical education. Then work with a career counselor on telling that story clearly during an interview while keeping patient information private. Ask when employers begin considering applications from graduating students.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Can I see a real weekend calendar?",
+        "At a Wednesday information session, request the dates of weekend commitments for a recent evening cohort. How far ahead did students learn those dates? Bring a work calendar and look for conflicts in the shortest term, when it may be hardest to trade shifts at short notice.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "196042": {
+    "name": "Farmingdale State College",
+    "route": "/colleges/new-york/farmingdale-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Aviation Center fees and registration",
+        "https://www.farmingdale.edu/engineering/avn/aviation-education-faq.shtml"
+      ],
+      [
+        "Professional Pilot admissions rules",
+        "https://www.farmingdale.edu/admissions/aeronautical-science-pro-pilot-bs-admissions-requirements.shtml"
+      ],
+      [
+        "Aviation Administration BS",
+        "https://www.farmingdale.edu/engineering/info-sheets/bs-avn/index.shtml"
+      ],
+      [
+        "Republic Airport location and transportation",
+        "https://www.farmingdale.edu/engineering/avn/flight-center.shtml"
+      ],
+      [
+        "RamCentral and student activities",
+        "https://www.farmingdale.edu/student-activities/gettinginvolved.shtml"
+      ],
+      [
+        "Professional Pilot career preparation",
+        "https://www.farmingdale.edu/engineering/info-sheets/bs-aero/index.shtml"
+      ],
+      [
+        "Aviation course sequence",
+        "https://www.farmingdale.edu/curriculum/bs-aero.shtml"
+      ]
+    ],
+    "description": "Plan for Farmingdale’s separate flight fees, the trip to Republic Airport and the difference between a Professional Pilot degree and Aviation Administration.",
+    "question": "Does Farmingdale’s flight fee roll over if I have money left after a semester?",
+    "answer": "Yes. Unspent funds carry forward, but the college still charges the next semester’s flight fee. As of December 2026, the Aviation Center lists $10,000 per semester in addition to regular tuition and college fees. Training is billed by the hour, so some students may need to add funds during the term.",
+    "sections": {
+      "path": [
+        "Do I want to work in the cockpit or manage an airport?",
+        "The Professional Pilot BS prepares students for flying careers. Someone drawn to the business of keeping an airport running should also look at Aviation Administration, which includes management and business studies. Read a description of a typical job in each field before building a college budget around the cost of flying.",
+        [
+          2,
+          5
+        ]
+      ],
+      "admission": [
+        "Could extra training before college affect my application?",
+        "Check your credentials with admissions before paying for another qualification. Farmingdale says it will not consider candidates who already hold credentials above the private pilot level. The Professional Pilot program takes students in the fall only. Ask for a review well before that intake if you are transferring from another school.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "When does the money have to be available?",
+        "The Aviation Center says you need to meet the payment deadline for both college charges and the Aero Fee to keep a flight block. Ask Student Accounts how an installment plan works with that deadline and ask Financial Aid which awards could arrive in time. Keep room in the budget for extra hours.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "Can I commute by train?",
+        "Farmingdale describes public transportation connections with the LIRR and between campus and its Aviation Center at Republic Airport. The center is less than two miles from campus. Check the wait between connections in both directions. The distance alone tells you little about making a class right after an airport appointment.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "How do I find activities around a flight block?",
+        "RamCentral lets students browse events and reach club officers. Look at the dates of several meetings before joining a group, especially if you split your day between the airport and campus. Ask an officer whether a commuter could take responsibility for a single event before committing to a weekly role.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Which jobs can I investigate while studying?",
+        "Farmingdale names corporate aviation and government work alongside air transportation. Use the Aviation Law course as a starting point for career questions. Ask an instructor how two employers in those areas approach regulatory responsibilities and where graduates typically gain the experience needed for their next position.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I see on a visit?",
+        "Include the Aviation Center in your plans and ask to see a sample registration schedule. How many blocks would fit around your required classes? Who helps resolve conflicts? Before leaving, find out how you can check the remaining balance on your flight account throughout the semester.",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "134510": {
+    "name": "Hobe Sound Bible College",
+    "route": "/colleges/florida/hobe-sound-bible-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Teacher preparation and certification",
+        "https://hsbc.edu/degree-programs/education/"
+      ],
+      [
+        "Hobe Sound admissions expectations",
+        "https://hsbc.edu/academics/admissions-office/"
+      ],
+      [
+        "Tuition and fee schedule",
+        "https://hsbc.edu/finances/tuition-fees/"
+      ],
+      [
+        "Financial aid applications",
+        "https://hsbc.edu/finances/financial-aid/"
+      ],
+      [
+        "Campus visits and directions",
+        "https://hsbc.edu/visit/"
+      ],
+      [
+        "Programs and facilities",
+        "https://hsbc.edu/about/stats/"
+      ],
+      [
+        "College library resources",
+        "https://hsbc.edu/academics/library/"
+      ]
+    ],
+    "description": "Plan a teaching degree at Hobe Sound Bible College with a look at weekly classroom experience, certification planning, aid and overnight visits.",
+    "question": "Will I get classroom experience before graduating from Hobe Sound Bible College’s education program?",
+    "answer": "Yes. The college describes weekly classroom experience at Hobe Sound Christian Academy as part of its education curriculum. If you need a particular grade level for your career plans, ask how placements at the academy change as you progress through the degree.",
+    "sections": {
+      "path": [
+        "Do I want one class or one subject?",
+        "An aspiring teacher who likes moving from reading to math with the same group might start with elementary education. Hobe Sound lists English and math options for secondary teaching. Elementary students can also explore minors such as music and teaching English to speakers of other languages. Ask how a minor changes the classroom experiences you can request.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How does faith figure into admission?",
+        "The Admissions Office expects applicants to agree with the college’s doctrinal position and ethical standards. Read those statements alongside the description of its approach to preparing Christian teachers. If you have questions about what that agreement would mean in an elementary classroom, raise them before submitting your application.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Which costs can come up later?",
+        "Begin with the college’s 2026–27 fee schedule and use FAFSA code 015463 when applying for aid. Keep a separate line in your budget for teacher certification tests if you plan to pursue them. Ask when you would pay each testing fee and whether assistance is available for those charges.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "How can I test the trip from home?",
+        "From Interstate 95 the school directs visitors east on Bridge Road from Exit 96 toward Gomez Avenue. Time that drive on a school morning. Compare your arrival with the start of your academy assignment and allow time to get from parking to the classroom before the children arrive.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I work on lesson plans between classes?",
+        "The Addison Student Center has a coffee shop and study space. For an assignment involving Christian education, try the library’s collection first. Its online resources include a Gale collection in religion and philosophy. Check the posted evening hours before planning to stay after an afternoon at the academy.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "When should I ask about Florida certification?",
+        "Ask early. The college separates earning the BA from pursuing state certification. It suggests discussing general knowledge testing after sophomore year and professional education and subject testing during senior year. Have an advisor review the current requirements for your intended teaching field before scheduling any tests.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Can I try living on campus?",
+        "Prospective students can arrange a visit while classes are in session. The college offers up to three days and nights of meals and lodging. Ask Public Relations whether your dates could include a chapel service, an education course and a conversation with a student returning from the academy.",
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  },
+  "384254": {
+    "name": "Beacon College",
+    "route": "/colleges/florida/beacon-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Anthrozoology tracks",
+        "https://www.beaconcollege.edu/majors/anthrozoology/"
+      ],
+      [
+        "First-year application roadmap",
+        "https://www.beaconcollege.edu/admissions-aid/new-students/"
+      ],
+      [
+        "Tuition and room costs",
+        "https://www.beaconcollege.edu/admissions-aid/tuition-fees/"
+      ],
+      [
+        "Beacon aid process",
+        "https://www.beaconcollege.edu/admissions-aid/financial-aid/"
+      ],
+      [
+        "Leesburg housing options",
+        "https://www.beaconcollege.edu/student-life/housing/"
+      ],
+      [
+        "Academic support and writing help",
+        "https://www.beaconcollege.edu/academics/academic-support/"
+      ],
+      [
+        "Internship requirements",
+        "https://www.beaconcollege.edu/academics/internships/"
+      ],
+      [
+        "Individual campus visits",
+        "https://www.beaconcollege.edu/admissions-aid/plan-a-visit/"
+      ]
+    ],
+    "description": "Explore Beacon College’s animal studies tracks, learning support, internship requirement and first-year housing choices in downtown Leesburg.",
+    "question": "Can I focus on domestic animals instead of zoo animals at Beacon College?",
+    "answer": "Yes. Beacon’s anthrozoology major offers a Domestic Animal Care track alongside Captive Wildlife Care and Wildlife Conservation. All three explore relationships between people and animals. Expect to study behavior and welfare as well as working directly with animals.",
+    "sections": {
+      "path": [
+        "Which questions would I like to investigate?",
+        "Try imagining the first project you would want to do. Would you rather study how a dog settles into a shelter, how an animal responds to a new zoo enclosure or how people affect a wild population? Ask which classes let you test those questions before you commit to a track.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How should I prepare for the admissions interview?",
+        "Beacon’s first-year checklist includes recommendations, high school transcripts and documentation of a learning disability. Ask whether your current evaluation meets its requirements. Bring an example of an assignment you managed successfully and another where you needed help. Explain how you would approach a lab report with several deadlines.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Does tuition cover academic support?",
+        "Beacon includes academic support services in tuition. For 2026–27 the college lists base tuition of $28,080 each fall and spring semester. Add fees, housing and meals separately. Use school code 033733 on the FAFSA and ask Financial Aid for an estimate based on the room you actually expect to occupy. Request a separate quote for a single room if sharing would disrupt your sleep.",
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "What is the difference between RAP and PAR?",
+        "The names sound almost identical on a tour. RAP groups five private rooms together. PAR offers apartments with single bedrooms or shared space. Both serve first-year students in Leesburg. Walk from each building to your likely first class and ask where you could study quietly after dinner.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "What if I struggle to organize lab observations?",
+        "Try the Robert and Jane Weiner Writing Center. Individual consultations and tools such as Inspiration can help you arrange ideas visually. Bring one page of field notes and ask how to separate observations from conclusions before drafting a report. Find out how to reserve another session for revisions.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How could I test a shelter career?",
+        "The Jones Center for Career Preparation helps students explore ways to complete the 120-hour internship requirement. Ask whether a supervised shelter project near home could qualify during a break, what approvals you need in advance and who would evaluate your work with animals and visitors.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I request on a visit?",
+        "Beacon’s individual visits include time with an admissions or financial aid counselor. Ask in advance whether you can also see an animal care space. Have a student explain how hands-on assignments, writing appointments and regular coursework fit together during a busy week.",
+        [
+          7,
+          0
+        ]
+      ]
+    }
+  },
+  "161509": {
+    "name": "Maine College of Art & Design",
+    "route": "/colleges/maine/maine-college-of-art-and-design/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "BFA application and scholarship dates",
+        "https://meca.edu/admissions/how-to-apply-to-bfa/"
+      ],
+      [
+        "Creating a portfolio",
+        "https://meca.edu/admissions/creating-a-portfolio/"
+      ],
+      [
+        "Illustration BFA",
+        "https://meca.edu/academics/illustration/"
+      ],
+      [
+        "Financial aid and student accounts",
+        "https://meca.edu/student-financial-services/"
+      ],
+      [
+        "Portland residence halls and studio rules",
+        "https://meca.edu/student-life/residence-halls/"
+      ],
+      [
+        "Writing Center",
+        "https://meca.edu/academics/writing-center/"
+      ],
+      [
+        "Internship approval and eligibility",
+        "https://meca.edu/academics/internships-and-independent-study/"
+      ]
+    ],
+    "description": "Build an illustration portfolio for Maine College of Art & Design, check the fall 2027 scholarship deadline and plan studio time around living in Portland.",
+    "question": "Does applying to Maine College of Art & Design by February put me in the running for full tuition?",
+    "answer": "For fall 2027, a completed BFA application by February 1, 2027 brings automatic consideration for the renewable full-tuition scholarship. Selection takes artistic work, academics and community involvement into account. Leave time for your portfolio, school records and recommendation materials to arrive.",
+    "sections": {
+      "path": [
+        "Will illustration involve revising finished work?",
+        "Expect to spend time editing and explaining your choices. The Illustration BFA emphasizes how a setting, a narrative and a point of view shape the image. Try drawing the same scene as a book opening and a magazine cover. If changing the audience makes you curious about changing the composition, bring both ideas to a portfolio conversation.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "How many pieces should go into SlideRoom?",
+        "The college asks for twelve to twenty recent pieces made within the past two years. BFA applicants can submit through SlideRoom for free. Use the Common App for the application itself. Before submitting, request an informal portfolio review and ask which pieces add something a reader hasn’t seen elsewhere in the set.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What would I still have to pay for?",
+        "Ask Student Accounts to show housing, meals and insurance separately from tuition. Add your own estimate for paper, printing and other studio materials. The office handles payment plans and health insurance waivers. Ask Financial Aid how your particular scholarship would interact with other awards before counting each amount toward the same bill.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I finish a studio project in my room?",
+        "Incoming BFA students generally live in campus housing for their first year. Residence rules draw a line at activities involving chemicals, noise or a mess. The college lists around-the-clock access to the Porteous Building. Find out when your specific work area is staffed and which equipment requires supervision before planning a late session.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who could help me explain a series?",
+        "The Writing Center in the Joanne Waxman Library provides individual coaching on academic and professional writing. Bring a draft artist statement along with a few images. Ask a coach to point out where the text simply repeats what a viewer can see and where it helps explain your decisions.",
+        [
+          5,
+          2
+        ]
+      ],
+      "career": [
+        "Can I earn credit in a design studio?",
+        "The internship policy covers BFA students in good standing with a cumulative GPA of at least 2.0. Start with Artists at Work. A studio’s offer still needs academic review. Ask whether an assignment involves concept sketches, production work or both and which pieces you could show prospective clients afterward.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I bring on a Portland visit?",
+        "Take a rough sketch, a revision and a finished illustration to an informal review. Ask which version communicates the story most clearly. Then walk the route from a first-year hall to Porteous and imagine carrying that project in the rain. Where could a wet or oversize piece stay overnight?",
+        [
+          1,
+          2,
+          4
+        ]
+      ]
+    }
+  },
+  "212674": {
+    "name": "Gettysburg College",
+    "route": "/colleges/pennsylvania/gettysburg-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Funded internships and 2027 application",
+        "https://www.gettysburg.edu/experience/co-curricular/civil-war-institute/student-historians/funded-internships"
+      ],
+      [
+        "Interdisciplinary majors and minors",
+        "https://www.gettysburg.edu/academics/all-programs/interdisciplinary-studies"
+      ],
+      [
+        "Civil War Institute student historians",
+        "https://www.gettysburg.edu/academics/interdisciplinary/civil-war-institute/student-historians"
+      ],
+      [
+        "Admissions questions",
+        "https://www.gettysburg.edu/admissions-aid/admissions/faq"
+      ],
+      [
+        "2026–27 student costs",
+        "https://www.gettysburg.edu/admissions-aid/tuition-fees"
+      ],
+      [
+        "Housing and dining",
+        "https://www.gettysburg.edu/experience/housing-dining"
+      ],
+      [
+        "Center for Career Engagement",
+        "https://www.gettysburg.edu/experience/careers-outcomes"
+      ]
+    ],
+    "description": "Find out who can apply for Gettysburg College’s paid Civil War Institute internships, what housing is included and how to build a first public history project.",
+    "question": "Do I need to major in history for a funded Civil War Institute internship at Gettysburg?",
+    "answer": "No. All matriculated Gettysburg students can apply, including graduating seniors. Use coursework or activities to show why you want the position. The institute lists a minimum $4,000 stipend plus housing near the internship site. Applications for summer 2027 are due February 8, 2027, through Handshake.",
+    "sections": {
+      "path": [
+        "How do I choose between the two history minors?",
+        "Gettysburg lists both Public History and Civil War Era Studies. Picture the work you want to do with an original letter. Would you rather investigate what it reveals about the period or design an exhibit that makes it understandable to visitors? Bring that distinction to a meeting with faculty from both minors.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "When should I tell the college about my museum work?",
+        "An internship application comes later. For undergraduate admission, think about which teacher can describe the research or writing behind a project you have already done. Gettysburg asks for one teacher recommendation alongside the counselor materials, official transcript and Common Application. Regular Decision applicants also submit midyear grades.",
+        [
+          3,
+          0
+        ]
+      ],
+      "cost": [
+        "How much can summer work cover?",
+        "Gettysburg lists $71,730 in tuition and $17,340 for housing and food for 2026–27. Run the college’s net price calculator before counting any internship income. Free lodging near a summer site helps with that assignment, while your academic-year housing charge remains part of the college budget.",
+        [
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Where would I live between summers?",
+        "Campus housing is guaranteed for four years. First-year students live in traditional halls with resident assistants on each floor. Walk from a residence hall to Servo and then to the institute during your visit. Ask how move-out dates line up with arrival at a summer site outside Gettysburg.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "How do students get to know other researchers?",
+        "Civil War Institute Fellows meet as a group with staff three times a semester. Activities can include museum visits and battlefield workshops. A student who prefers editing to leading tours could ask how senior student project managers divide the work on a video or oral history project.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "How can I prepare for the interview?",
+        "Choose one task from the position description and rehearse a short example for the Center for Career Engagement. For a public tour, try explaining one artifact to two different audiences. The institute also recommends its résumé and interview workshop for first-time applicants.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What would I ask a Fellow on campus?",
+        "Ask to see a public project and find out who chose the sources, who checked the interpretation and what changed after feedback. Then ask which part a new student could reasonably take on while learning how an archive works. If you have no prior experience, find out which course or campus activity would give you a first piece for a portfolio.",
+        [
+          2
+        ]
+      ]
+    }
+  },
+  "126678": {
+    "name": "Colorado College",
+    "route": "/colleges/colorado/colorado-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "First-year course planning",
+        "https://www.coloradocollege.edu/offices/registrar/registration/first-year-registration.html"
+      ],
+      [
+        "Geology course descriptions",
+        "https://www.coloradocollege.edu/academics/dept/geology/majors-info/course-listing.html"
+      ],
+      [
+        "First-year application",
+        "https://www.coloradocollege.edu/admission/apply/first-year-students.html"
+      ],
+      [
+        "Block Away charges and aid",
+        "https://www.coloradocollege.edu/offices/globalandfieldstudy/blocks-off-campus/billing-and-finances.html"
+      ],
+      [
+        "Residential requirement",
+        "https://www.coloradocollege.edu/offices/housing-and-conferences/faq/returning-students.html"
+      ],
+      [
+        "Colket Center tutoring and writing support",
+        "https://www.coloradocollege.edu/us/parents/faq/index.html"
+      ],
+      [
+        "Geology career and research resources",
+        "https://www.coloradocollege.edu/academics/dept/geology/resources/postgrad-resources.html"
+      ],
+      [
+        "Block break calendar",
+        "https://www.coloradocollege.edu/basics/blockplan/blockbreak/index.html"
+      ]
+    ],
+    "description": "Map out a first semester at Colorado College in Colorado Springs, from required seminars to geology fieldwork, residential costs and funding for a Block Away.",
+    "question": "Can I start geology in my first block at Colorado College?",
+    "answer": "Plan for the Critical Inquiry Seminar in Block 1. A writing seminar takes another of your first four blocks. That leaves two blocks to explore other courses, so check when introductory geology runs before you rank your choices. A particular section or field trip is never a given.",
+    "sections": {
+      "path": [
+        "Would I rather map a rock layer or investigate floods?",
+        "Look at what you would actually do for several weeks. Introduction to Earth Systems covers mapping and local rock layers. Environmental Geology looks at hazards including earthquakes and floods. If you want field experience, ask which section gets outdoors and how much of the block students spend recording observations versus interpreting them back on campus.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What can I tell admissions about learning one subject at a time?",
+        "Colorado College has no application fee and lets first-year applicants decide whether to submit SAT or ACT scores. The readers consider writing alongside academic work and recommendations. If a project held your attention for weeks, use a concrete detail from that experience to explain what you did when your initial idea fell apart.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Does tuition cover a Block Away?",
+        "A fall or spring Block Away carries an additional program fee. Students receiving need-based aid can qualify for up to two Block Away awards, with the amount tied to the college’s assessment. Ask for the budget of the specific trip and a written estimate of your share before you count on taking a second one.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Should I price a Colorado Springs apartment for sophomore year?",
+        "Build your initial budget around campus housing. The residential policy covers the first three years. If you are looking at an off-campus block, ask housing which charges continue while you travel. Find out what time your group leaves on field days before you pick up a regular morning shift.",
+        [
+          4,
+          3
+        ]
+      ],
+      "support": [
+        "When should I look for a writing tutor?",
+        "Put the first draft deadline on your calendar as soon as you get the syllabus. The Colket Center offers tutoring, writing consultations and workshops on academic skills. Reserve time early enough to take a field notebook or rough introduction to a consultation and still have a day to revise.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "What does a research job ask for?",
+        "The geology department points students toward research employers including the Cooperative Institute for Research in Environmental Sciences. Pick a listing and highlight one skill you could show with a map or a data set. Ask a professor how to build that example during an undergraduate project and what training you would still need.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask a geology student on a campus visit?",
+        "Ask to see a real block calendar with field days, assignments and the final assessment marked. What happens if the weather changes a trip? Where does the class meet on the first morning after break? Use the answers to test whether a single intensive course leaves room for your other commitments.",
+        [
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "191621": {
+    "name": "Hilbert College",
+    "route": "/colleges/new-york/hilbert-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Forensic Science laboratory sciences BS",
+        "https://www.hilbert.edu/programs/forensic-science-bs/"
+      ],
+      [
+        "Transfer application and advising",
+        "https://www.hilbert.edu/admissions-aid/transfer-applicants/"
+      ],
+      [
+        "Traditional undergraduate expenses",
+        "https://www.hilbert.edu/admissions-aid/cost-aid/tuition-fees/undergraduate-costs/"
+      ],
+      [
+        "Financial aid checklist",
+        "https://www.hilbert.edu/admissions-aid/cost-aid/financial-aid-scholarships/financial-aid-checklist/"
+      ],
+      [
+        "Parking lot assignments",
+        "https://www.hilbert.edu/life-at-hilbert/campus-safety/parking-on-campus/"
+      ],
+      [
+        "Criminal Justice and Forensic Science Association",
+        "https://www.hilbert.edu/life-at-hilbert/clubs-organizations/criminal-justice-forensic-science-association/"
+      ],
+      [
+        "Internship search resources",
+        "https://www.hilbert.edu/academics/internships/forensic-science-csi/"
+      ]
+    ],
+    "description": "Explore the lab science side of Hilbert’s forensic science BS, what transfer students should bring to advising and how commuting changes the Hamburg campus budget.",
+    "question": "Does Hilbert’s forensic science laboratory degree include law and ethics?",
+    "answer": "Yes. The four-year Laboratory Sciences BS combines biology and chemistry with the legal system, rules of evidence and criminal justice ethics. Students interested in how a scientific conclusion holds up in a courtroom should look at both the science courses and the opportunities to explain findings to other people.",
+    "sections": {
+      "path": [
+        "What if my strongest interest is chemistry?",
+        "Look at the path from general science into forensic toxicology. Hilbert also describes career paths in forensic biology. Compare the advanced courses required for each area with those you would take as a general chemistry major. Ask a faculty member how much flexibility you would have to change direction after the first year.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will transferring shorten my time here?",
+        "Send official transcripts from every college you attended. Hilbert lists a minimum 2.0 cumulative GPA at your most recent college for regular transfer admission. Use a virtual or campus advising session to map out remaining science requirements. A course accepted for elective credit might still leave a prerequisite to complete.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Should I budget separately for a computer?",
+        "For traditional undergraduates in 2026–27, Hilbert includes a laptop and textbooks in the $34,850 annual tuition figure. The $2,500 comprehensive fee is separate. File the FAFSA each year and compare the actual aid offer with the commuter and residential totals. Add the one-time orientation fee if you are a new student.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where would I park between classes and work?",
+        "Commuters use lots C, D and G on the Hamburg campus. Check the parking permit instructions, then try the walk from a designated lot to your likely first class. If you have work afterward, time the reverse trip from the building where your longest lab meets. Leave time to clear snow from the car on winter afternoons.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Can I talk to students on the criminal justice side?",
+        "Hilbert’s Criminal Justice and Forensic Science Association brings together students and faculty in both fields. Members can discuss current events and visit facilities. Ask which upcoming meeting would let a new student hear how someone with a different major approaches a shared ethical question.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Where could I start looking for experience?",
+        "The college’s internship directory points to the Erie County Medical Examiner’s Office and laboratory opportunities at Roswell Park. Use those listings to start your search. Check current availability directly and bring the duties to your advisor to see whether they fit the laboratory sciences degree before you apply.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What would a useful faculty conversation cover?",
+        "Ask to see an example of a writing assignment intended for readers outside science. How do students learn to say what they know and where uncertainty remains? Then ask when an undergraduate first gets feedback on explaining those same limits aloud to a skeptical audience.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "195720": {
+    "name": "St. John Fisher University",
+    "route": "/colleges/new-york/st-john-fisher-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Fisher Pharmaceutical Studies 2+4",
+        "https://www.sjf.edu/major-minors/pharmacy-studies-2-4-pharmd/"
+      ],
+      [
+        "PharmD applications and scholarship contacts",
+        "https://www.sjf.edu/graduate-programs/doctor-of-pharmacy-pharmd/application-process/"
+      ],
+      [
+        "Undergraduate 2026–27 tuition",
+        "https://catalog.sjf.edu/2026-2027/undergraduate/resources/financial-information/tuition-and-basic-fees/"
+      ],
+      [
+        "Graduate and pharmacy 2026–27 rates",
+        "https://catalog.sjf.edu/2026-2027/graduate/resources/financial-information/tuition-and-fees/"
+      ],
+      [
+        "Pharmacy student housing eligibility",
+        "https://www.sjf.edu/student-life/residential-life/housing-selection/faqs/"
+      ],
+      [
+        "Wegmans School of Pharmacy service experiences",
+        "https://www.sjf.edu/major-minors/pharmacy-studies-2-4-pharmd/service-experiences/"
+      ],
+      [
+        "Pharmacy rotation sequence",
+        "https://www.sjf.edu/graduate-programs/doctor-of-pharmacy-pharmd/experiential-education/"
+      ]
+    ],
+    "description": "How Fisher’s six-year pharmacy pathway works in Rochester, including degree credit, changes in tuition, residence hall eligibility and advanced rotations.",
+    "question": "Does Fisher’s 2+4 pharmacy program lead to a bachelor’s degree as well as a PharmD?",
+    "answer": "Yes. St. John Fisher University’s competitive early assurance pathway leads to a BS in Pharmaceutical Studies and a PharmD in six years. After acceptance into the professional program, 36 credits of advanced coursework also apply to the bachelor’s degree.",
+    "sections": {
+      "path": [
+        "What would I be committing to early?",
+        "The first two years combine the Fisher Core with math, biology, chemistry and physics. Since the bachelor’s degree draws on later professional coursework, ask how your graduation plan would change if you chose a different field after three semesters. That possibility is worth exploring before you commit to an accelerated route.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How does early assurance differ from applying later?",
+        "The 2+4 major covers Fisher’s PharmD prerequisites. The separate professional application page directs candidates to PharmCAS and describes rolling decisions. Ask admissions for the specific steps an early assurance student must complete to advance, including any interview or application requirements. Mark those dates separately from your undergraduate admission deadlines.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Does the undergraduate tuition rate continue?",
+        "Plan for two sets of prices. Fisher’s 2026–27 catalogs list full-time undergraduate tuition of $43,736 a year and annual pharmacy tuition of $52,816 before fees. Future rates may change. Ask when your aid package switches and whether you qualify for the White Coat Award. Fourth-year campus pharmacy billing spans three semesters.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I keep living in a residence hall?",
+        "Fisher includes full-time pharmacy students in regular housing selection if they are 17 through 23 when the housing license starts. Check your age at the beginning of each remaining license period. If you’ll be outside that range, ask the Assistant Dean of Students about a written exception request.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How will I meet the professional cohort?",
+        "First-year pharmacy orientation includes service projects with local organizations. Past projects have involved hospitality houses and senior communities. Ask a student how the group chose its responsibilities and whether anyone continued volunteering together afterward. That gives you a way to explore Rochester beyond campus while getting to know classmates.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How much choice do I get on rotations?",
+        "In the fourth professional year, Fisher lists four required rotations and three electives. Ask how the school assigns sites across community, hospital, internal medicine and ambulatory care settings. Use the elective discussion to find out how you might explore a career you hadn’t considered when you started.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I take away from a visit?",
+        "Ask to see a six-year calendar with the degree milestones, Rochester placements and billing periods marked. Which summer would be the hardest time to keep a job at home? If a rotation requires a longer commute, when will you know enough to arrange transportation or change housing plans?",
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "196228": {
+    "name": "SUNY College of Optometry",
+    "route": "/colleges/new-york/suny-college-of-optometry/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "SUNY Optometry campus choices",
+        "https://www.sunyopt.edu/admissions/programs/od/"
+      ],
+      [
+        "OD curriculum and Manhattan clinical experience",
+        "https://www.sunyopt.edu/academics/programs/od-program/od-curriculum/"
+      ],
+      [
+        "OptomCAS submissions and recommendations",
+        "https://www.sunyopt.edu/admissions/how-to-apply/steps-to-apply-od/"
+      ],
+      [
+        "Tuition, instrument costs and aid",
+        "https://www.sunyopt.edu/academics/tuition-fees-financial-aid/"
+      ],
+      [
+        "New York City housing questions",
+        "https://www.sunyopt.edu/faqs-2/"
+      ],
+      [
+        "Student services and Housing Committee",
+        "https://www.sunyopt.edu/student-life/student-services/"
+      ],
+      [
+        "Student groups and service",
+        "https://www.sunyopt.edu/admissions/student-life-and-support/"
+      ],
+      [
+        "Fourth-year clinical rotations",
+        "https://www.sunyopt.edu/academics/programs/externship-program/"
+      ]
+    ],
+    "description": "Compare first-year optometry training in Midtown Manhattan with Syracuse, and plan for apartment hunting, instrument payments and the fourth-year rotation calendar.",
+    "question": "When do SUNY Optometry students in Manhattan start working in the University Eye Center?",
+    "answer": "New York City OD students begin clinical experiences in the University Eye Center during their first year. Responsibilities increase as they advance. SUNY also offers the OD in Syracuse, so check which clinical site a student panel is describing when you compare the two campuses.",
+    "sections": {
+      "path": [
+        "How much of the curriculum depends on campus choice?",
+        "The two locations share an OD curriculum. In the first two years students connect visual science and biology with clinical practice. What changes is where you learn and whom you see each day. Ask a Manhattan student how often they move between lectures, in-person lab sessions and time in the University Eye Center.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can my second science professor write a letter?",
+        "Yes. For the three recommendations, SUNY allows a second science faculty member in place of a professional supervisor. You still need a letter from an optometrist and the first science professor. Decide who can speak most specifically about your work outside a lecture hall. Submit your materials through OptomCAS.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much will I need before the first semester?",
+        "In its 2026–27 budget, SUNY estimates $1,800 to $2,100 for the first instrument set due in July. Another set costs about $2,000 in September. Those expenses come on top of tuition. Ask Financial Aid when funds arrive and how to handle the July purchase if your award comes later.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Does the Manhattan campus have dorms?",
+        "The college has no housing facilities of its own. Its Student Housing Committee operates from April through September and can help you look for apartments and potential roommates. Give the committee a rent ceiling and travel limit. Test a route to Midtown on a weekday before agreeing to a longer commute for more space.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I meet students interested in outreach?",
+        "Student Volunteer Optometric Services to Humanity is one group SUNY highlights. Ask its Manhattan members what a first-year volunteer can do locally and how often projects meet. If your week already involves a long commute, look for ways to participate on days you will be on campus anyway.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Will the fourth year keep me in New York City?",
+        "Plan for the possibility of travel. SUNY lists sites around the country. The fourth year includes four twelve-week rotations, including an internship at the University Eye Center. Ask how site preferences are handled and when you will have enough information to arrange temporary housing or adjust a lease.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask on a clinic tour?",
+        "Ask a current student to walk through a first-year week and then a week during the University Eye Center internship. When do the Senior Seminars meet? How does a student get feedback from a supervisor? Listen for how much responsibility changes between those two points.",
+        [
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "206914": {
+    "name": "Cameron University",
+    "route": "/colleges/oklahoma/cameron-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "University Farm locations and instruction",
+        "https://www.cameron.edu/ag-bio-health/facilities/university-farm"
+      ],
+      [
+        "Agriculture BS options",
+        "https://www.cameron.edu/ag-bio-health/degree-programs/bachelor-of-science-in-agriculture"
+      ],
+      [
+        "Transfer admissions",
+        "https://www.cameron.edu/admissions/transfer-students"
+      ],
+      [
+        "2026–27 published rates",
+        "https://www.cameron.edu/info/schedules/tuition"
+      ],
+      [
+        "Financial aid budget methodology",
+        "https://www.cameron.edu/financial_aid/understanding-your-financial-aid/cost-of-attendance"
+      ],
+      [
+        "Campus parking permits",
+        "https://www.cameron.edu/current-students/student-services/handbook/campus-safety/parking-regulations"
+      ],
+      [
+        "Library study and presentation rooms",
+        "https://www.cameron.edu/library/services-and-privileges/study-rooms"
+      ],
+      [
+        "Student Enrichment Center career guidance",
+        "https://www.cameron.edu/sec/cu-advance/career-knowledge"
+      ]
+    ],
+    "description": "Map Cameron University’s farm locations around Lawton and compare agriculture options, transfer requirements, course costs and internship planning.",
+    "question": "Are Cameron University’s agriculture labs all on the main Lawton campus?",
+    "answer": "No. The university farm headquarters sit west of campus, and Cameron describes a short drive to the greenhouse and teaching labs. The farm also includes land near Lake Ellsworth and another property about seven miles southwest of campus. Confirm your actual lab locations before arranging transportation.",
+    "sections": {
+      "path": [
+        "Would I work with livestock in a business-focused degree?",
+        "Cameron uses its cattle operation to connect animal and plant science with business decisions. Compare Agribusiness Management with Animal Science by asking who collects the herd data and who uses those numbers to make a purchasing decision. The BS also offers Agronomy and General Agriculture if pasture management interests you more.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Does a semester elsewhere make me a transfer student?",
+        "Cameron generally uses six attempted college hours, excluding developmental and pre-college work. Concurrent high school students apply as first-time freshmen. A transfer applicant with fewer than 24 college hours also needs an official high school transcript. Have an advisor compare any earlier agriculture labs with the requirements in your preferred option.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Where should I start a farm semester budget?",
+        "For spring 2027 Cameron lists a standard Oklahoma resident undergraduate rate of $236.50 per semester hour, including applicable mandatory fees. Check the separate guaranteed rate if you chose that plan. Ask financial aid how your residence and credit load affect the budget and whether you can document unusually high travel costs.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I get from campus to the farm between classes?",
+        "Test the interval between leaving a classroom on West Gore Boulevard and reaching your assigned meeting point. Ask whether transportation is provided for the more distant properties. Cameron issues one student parking permit at no charge each academic year. Check where to park at the farm before driving out for the first lab.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Where can a group review field observations?",
+        "If your team is comparing pasture records, book a library study room with your Cameron email address, then check for the confirmation link. Assign someone to walk the group through the most confusing table. Save the individual study carrels for quiet work like checking calculations afterward.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Could agriculture lead to a lending job?",
+        "Cameron identifies banks and cooperative lenders among employers of its agriculture graduates. The Student Enrichment Center suggests planning an internship during junior or senior year. Search Handshake for agricultural credit work and ask a professor how a farm budget exercise could become a sample for an interview.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask to see on a farm visit?",
+        "Request an example that starts in the greenhouse or pasture and ends in a management decision. Which observations did students record, and how did the numbers change the plan? Ask when a beginning student can first contribute and which classes prepare students to handle livestock.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "207449": {
+    "name": "Oklahoma City Community College",
+    "route": "/colleges/oklahoma/oklahoma-city-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Digital Cinema degrees and learning outcomes",
+        "https://occc.edu/academics/areas-of-study/digital-cinema/index.html"
+      ],
+      [
+        "Gray Frederickson department facilities and intensives",
+        "https://occc.edu/academics/areas-of-study/digital-cinema/digital-cinema.html"
+      ],
+      [
+        "Admissions and placement questions",
+        "https://occc.edu/admissions/faq.html"
+      ],
+      [
+        "Course-specific tuition and lab fees",
+        "https://www.occc.edu/paying-for-college/bursar/tuition-fees.html"
+      ],
+      [
+        "Financial aid applications",
+        "https://occc.edu/paying-for-college/financial-aid/index.html"
+      ],
+      [
+        "Parking decals and map",
+        "https://occc.edu/our-campus/campus-safety/police/parking.html"
+      ],
+      [
+        "Writing Center appointments",
+        "https://www.occc.edu/help-with-classes/learning-hub/writing-center/"
+      ],
+      [
+        "Career Success and Workforce Development Center",
+        "https://www.occc.edu/career-success/index.html"
+      ]
+    ],
+    "description": "Compare OCCC’s film technician degree paths and calculate digital cinema lab fees before planning your first semester on South May Avenue.",
+    "question": "How much should I add for lab fees in Oklahoma City Community College’s digital cinema classes?",
+    "answer": "OCCC lists a $30 fee per credit hour for specified Digital Cinema Production courses. If you take DCP 1133 and DCP 1214 for seven credits total, that works out to $210 in lab fees alone. Confirm the current amounts and which sections you can take together with the college.",
+    "sections": {
+      "path": [
+        "Which credential belongs on my plan?",
+        "OCCC lists a Digital Cinema Production Technician AA, AAS and certificate. Start with the work you want to show at the end. For example, if you hope to edit documentaries, ask which option includes both documentary production and a capstone film. Check the next two terms of actual offerings against the course list. A course may be in the catalog but unavailable when you need it.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I sign up for a camera class right away?",
+        "Admission gets you started, but previous courses and assessment results can affect registration. Bring transcripts from any earlier college work. If you’ve already studied lighting elsewhere, take the course description to advising and find out whether it clears a prerequisite or counts only toward your total hours.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How early should I file for aid?",
+        "OCCC recommends submitting the FAFSA by May 31 for fall and October 30 for spring to allow processing time. It continues handling applications throughout the year. Use school code 010391 and check Self-Service for the award. Compare it with a schedule that includes each applicable production fee.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where can I leave the car during a shoot?",
+        "Student parking is free with an OCCC decal. Bring your current plate number to the Admissions Counter in the Main Building. Check the MyWay map for a student lot near your destination and ask the department where equipment can be dropped off before you park for a long lab.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Who can read a documentary proposal?",
+        "Try a virtual or in-person Writing Center appointment before asking classmates to crew the project. Bring a paragraph explaining the story and an outline of your sources. Ask the tutor where the central question gets lost and what still needs evidence before you start scheduling interviews.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "What counts as experience for a first crew interview?",
+        "If you’ve taken a set construction, scenic painting or set dressing intensive, pick one problem you solved and describe the result in plain language. The Career Success and Workforce Development Center offers mock interviews. Ask the interviewer to flag places where your specific contribution disappears behind the team’s finished work.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I look for on the sound stage?",
+        "At the Gray Frederickson facility, ask an instructor to explain how a production moves from a bare stage to a finished scene. When do beginners join the crew? Who gets to plan the shoot, and how are camera, sound and editing assignments divided on a capstone film?",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "209038": {
+    "name": "Lane Community College",
+    "route": "/colleges/oregon/lane-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Aviation Professional Pilot costs and certificates",
+        "https://www.lanecc.edu/programs-academics/areas-study/industrial-trades-technologies-transportation-and-apprenticeship/aviation-professional-pilot"
+      ],
+      [
+        "Lane Aviation Academy programs",
+        "https://www.lanecc.edu/programs-academics/academic-departments/aviation-academy"
+      ],
+      [
+        "Credit enrollment and readmission",
+        "https://www.lanecc.edu/costs-admission/how-apply-enroll"
+      ],
+      [
+        "Scholarship help and Foundation awards",
+        "https://www.lanecc.edu/costs-admission/paying-college/scholarships"
+      ],
+      [
+        "Lane locations and Flight Technology Center",
+        "https://www.lanecc.edu/about-lane/our-locations"
+      ],
+      [
+        "Academic and Tutoring Services",
+        "https://www.lanecc.edu/get-support/academic-support/academic-and-tutoring-services"
+      ],
+      [
+        "Credit tuition for 2026–27",
+        "https://www.lanecc.edu/costs-admission/tuition-fees-and-payments/credit-tuition"
+      ]
+    ],
+    "question": "Does Lane Community College’s regular tuition rate tell me what flight school will cost?",
+    "answer": "No. Lane’s Aviation Professional Pilot page estimates $112,205 to $114,786 for the program as of December 2026 and warns that extra flight hours cost more. Request an itemized estimate from the Aviation Academy before comparing the Eugene program with a school that quotes only an hourly rate.",
+    "description": "Plan around Lane’s Aviation Professional Pilot costs, summer schedule and airport location, and compare stand-alone certificates with the Eugene associate degree.",
+    "sections": {
+      "path": [
+        "Would one certificate be enough to start?",
+        "Lane offers separate career pathways certificates for private pilot, instrument rating and commercial pilot milestones. You can pursue these as part of the associate degree or individually. If you are more interested in the aircraft than in being a pilot, the Aviation Academy also has a maintenance route with a different career goal.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which application do I need to complete?",
+        "Start with Lane’s credit enrollment instructions for the degree. The pilot program also links to a supplemental admission form. Ask the academy how completion of that step relates to your first available training date. If you have prior experience, bring your records and ask what the school would recognize toward each milestone.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Which expenses could change the most?",
+        "Use the regular credit tuition schedule for classroom comparisons, then ask the academy to separate fixed charges from expenses tied to hours completed. Request a second estimate with additional hours. Lane’s College Achievement Coaches can help with scholarship applications. Check whether each award can pay for flight charges and summer enrollment.",
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "How far apart are my classes in Eugene?",
+        "The Flight Technology Center is at 28715 Airport Road near Mahlon Sweet Field. Use that address for your trial commute. Check the meeting location for each general education course before accepting a timetable with back-to-back sessions. The full-time degree also includes summers, so plan around any seasonal work commitments.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I study between airport sessions?",
+        "Academic and Tutoring Services offers free help online through Zoom as well as in person. Check your subjects against the tutoring schedule. If an appointment falls between an airport class and a shift at work, try booking a remote slot somewhere quiet where you can share a written assignment.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Why does the pilot program include teaching skills?",
+        "Lane describes flight instruction as one way graduates build experience. The degree includes opportunities to pursue instructor credentials. Ask what graduates typically need to demonstrate to compete for teaching work and how much practice students get explaining a complex topic to someone encountering it for the first time.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during an airport visit?",
+        "Ask to see a recent student schedule alongside the corresponding charges. Which costs appeared before the term started? If training had to move to another date, how did that affect the student’s next course and the amount they needed to set aside for summer?",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "209056": {
+    "name": "Lewis & Clark College",
+    "route": "/colleges/oregon/lewis-and-clark-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Environmental Studies requirements (PDF)",
+        "https://docs.lclark.edu/undergraduate/environmentalstudies/environmentalstudies.pdf#page=1"
+      ],
+      [
+        "Course-by-course transfer review",
+        "https://college.lclark.edu/offices/admissions/transfer/transferring_credit/"
+      ],
+      [
+        "Residential semesters and exemptions",
+        "https://college.lclark.edu/student_life/campus_living/residency-requirement-and-exemptions/"
+      ],
+      [
+        "Undergraduate costs for 2026–27",
+        "https://www.lclark.edu/offices/account_services/student_statements/costs/college/"
+      ],
+      [
+        "Undergraduate financial aid application",
+        "https://www.lclark.edu/offices/financial_aid/undergrad/"
+      ],
+      [
+        "OtterBus service",
+        "https://www.lclark.edu/offices/transportation_and_parking/shuttle/"
+      ],
+      [
+        "College Outdoors equipment policy",
+        "https://www.lclark.edu/programs/college_outdoors/resources/rental_program/"
+      ],
+      [
+        "Career Center consultations",
+        "https://careercenter.lclark.edu/"
+      ]
+    ],
+    "question": "Does a semester overseas count toward Lewis & Clark College’s housing requirement for environmental studies students?",
+    "answer": "Yes, when the semester is through the college’s Office of Overseas and Off-Campus Programs. Campus Living counts it toward the six-semester requirement. The environmental studies program encourages students to consider studying overseas in their third year, so start mapping the major before choosing a destination.",
+    "description": "Plan environmental studies at Lewis & Clark College in Portland. Check study abroad costs, transfer rules, housing credit and opportunities near Tryon Creek.",
+    "sections": {
+      "path": [
+        "How much room is there for humanities?",
+        "The major takes at least 50 semester credits. Eight breadth credits each come from natural sciences, social sciences, and arts and humanities, with different departments represented within each area. If you want to investigate a watershed through both economics and literature, try building a sample plan around that question.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will my Oregon associate degree cover the breadth courses?",
+        "Lewis & Clark reviews courses individually. A transfer degree does not automatically clear a block of requirements. The college converts a quarter credit to 0.67 semester credits and generally requires at least a C-minus for credit. Ask the department to identify which of your accepted courses satisfy a specific breadth category.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What belongs in the overseas budget?",
+        "The 2026–27 undergraduate schedule lists $44,754 for a semester of overseas or off-campus study, combining tuition and the program fee. Avoid adding regular semester tuition a second time. Ask for a destination-specific breakdown of what is covered and have Financial Aid review the estimate alongside your FAFSA information.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "How would a Portland summer change my plans?",
+        "The free OtterBus links campus and downtown during the academic year, but it does not run during summer session. If you want a local summer internship, try the trip from your proposed housing on regular transit at the hour your supervisor would expect you to arrive. Check the return trip too, especially if the project involves late community meetings or weekend events.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "What can I borrow for an independent outing?",
+        "Organized College Outdoors trips include necessary equipment in the trip charge. A weekend you organize with classmates works differently. Only listed warehouse items are available for personal rentals. Check the inventory together before everyone signs up for an outing that assumes access to the same equipment.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Could I start with a local research question?",
+        "The program identifies nearby Tryon Creek State Natural Area as a setting for student work. Ask faculty what projects are active this term. A Career Center consultant can help you describe how the same local research could prepare you for a job communicating environmental information to the public.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Which questions should I take to advising?",
+        "Bring two possible overseas programs and your transfer evaluation. Can I complete Environmental Analysis before departure? What course abroad could advance my research interests? Ask which approved classes carry letter grades, since the major generally requires them and makes an exception for the practicum.",
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "209074": {
+    "name": "Linn-Benton Community College",
+    "route": "/colleges/oregon/linn-benton-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "LBCC mechatronics credentials",
+        "https://www.linnbenton.edu/future-students/explore-lb/programs/mechatronics.php"
+      ],
+      [
+        "Industrial Automation Technology degree map (PDF)",
+        "https://linnbenton.edu/future-students/explore-lb/programs/program-maps/mechatronics-industrial-automation-technology.pdf#page=1"
+      ],
+      [
+        "Credit student admission",
+        "https://www.linnbenton.edu/future-students/join-lb/index.php"
+      ],
+      [
+        "2026–27 tuition and required fees",
+        "https://www.linnbenton.edu/future-students/explore-lb/cost/tuition.php"
+      ],
+      [
+        "Financial aid eligibility policies",
+        "https://www.linnbenton.edu/current-students/financial-aid/eligibility.php"
+      ],
+      [
+        "Albany and Corvallis locations",
+        "https://linnbenton.edu/about/locations/index.php"
+      ],
+      [
+        "Learning Center services",
+        "https://linnbenton.edu/current-students/learning-center/"
+      ]
+    ],
+    "question": "How much more should I budget for winter than fall in Linn-Benton’s mechatronics degree?",
+    "answer": "About $551 more in tuition and mandatory fees if you follow the first-year degree map and qualify for Oregon or neighboring-state rates in 2026–27. The map moves from 13 credits in fall to 16 in winter. Books, supplies and individual class charges could widen that gap.",
+    "description": "Compare Linn-Benton’s mechatronics course loads and term costs, check credit enrollment and find support in Albany before starting the automation degree.",
+    "sections": {
+      "path": [
+        "What makes the winter schedule different?",
+        "LBCC’s 104-credit Industrial Automation Technology degree map starts with orientation, industrial safety and mechanical systems in the fall. The winter plan includes computer-aided design for factory automation. If you enjoy troubleshooting equipment but are unsure about design work, ask to compare a first-year drawing assignment with the later capstone.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can I sign up as a casual learner?",
+        "Apply as a credit student if you intend to earn the certificate or degree. LBCC also requires an application if you plan on six or more credits or have applied for aid. The program map mentions a flexible start, so ask for a revised sequence if your work contract ends in January. Ask which courses run only once every academic year.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Which rate applies to my calculation?",
+        "LBCC groups Oregon with California, Idaho, Nevada and Washington. At $183.55 per credit including required fees, the first fall comes to $2,386.15 and winter to $2,936.80. If you swap a required class for something outside the map, have financial aid check whether it counts toward your degree before relying on an award.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "What should I check before commuting from Corvallis?",
+        "Look at the location for each class when you build your schedule. LBCC has two Corvallis locations, while the Albany campus is at 6500 Pacific Boulevard SW. If a lab meets in Albany, measure the round trip from work and check which building entrances are open when it ends.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Where can I get help with technical writing?",
+        "The degree map includes Technical Writing for CTE. Bring a draft that explains a system to someone unfamiliar with its controls. The Learning Center offers free academic support upstairs in Willamette Hall on the Albany campus and online. Ask a reader to mark the first step they cannot follow.",
+        [
+          1,
+          6
+        ]
+      ],
+      "career": [
+        "What can I take away from the capstone?",
+        "The program map splits the capstone across two courses. Keep a record of the original problem, the approach you chose and what you changed after testing. When a potential employer asks how you isolate a fault, that record can help you explain your decisions in order.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Which lab questions are worth asking in Albany?",
+        "Could I see how a student goes from a CAD drawing to a project involving real equipment? When can students practice outside class? If my shift changes between capstone courses, how long would I have to wait to finish the sequence?",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    }
+  },
+  "137272": {
+    "name": "St. John Vianney College Seminary",
+    "route": "/colleges/florida/st-john-vianney-college-seminary/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Miami seminary admissions process",
+        "https://www.sjvcs.edu/about-us/admissions-and-tuition"
+      ],
+      [
+        "Degree programs in philosophy",
+        "https://www.sjvcs.edu/about-us/degree-programs-and-cip-codes"
+      ],
+      [
+        "2026–27 academic catalog and resident costs",
+        "https://cdn.givecloud.co/s/files/1/0000/0603/files/catalog-2026-2027.pdf"
+      ],
+      [
+        "Mission and languages",
+        "https://www.sjvcs.edu/about-us/mission"
+      ],
+      [
+        "Maytag Memorial Library",
+        "https://www.sjvcs.edu/library"
+      ],
+      [
+        "Readiness for further formation",
+        "https://www.sjvcs.edu/about-us/student-achievement-goals-and-outcomes"
+      ],
+      [
+        "Four dimensions of formation",
+        "https://www.sjvcs.edu/about-us/formation"
+      ]
+    ],
+    "description": "Find the first step for resident formation at St. John Vianney in Miami, including philosophy options, sponsorship, housing and Spanish placement.",
+    "question": "Can I apply directly for resident formation at St. John Vianney College Seminary?",
+    "answer": "Start with the vocation director for your diocese. The Miami college seminary accepts seminarians after a diocese or religious community has accepted them. Someone exploring philosophy as a lay student should ask separately about academic opportunities available outside residential formation.",
+    "sections": {
+      "path": [
+        "What if I already have a bachelor’s degree?",
+        "St. John Vianney offers both a BA in Philosophy and a Bachelor of Philosophy. The latter includes a two-year route for candidates with a previous bachelor’s degree preparing for theology. Bring your transcript to an advising conversation and ask how the 60-credit BPhil compares with the MA route for your particular background.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Who should receive my records?",
+        "Contact your vocation director before arranging for transcripts to go to Miami. Ask which documents the diocese collects and which the seminary needs separately. If your previous degree includes philosophy courses, bring the course descriptions too. A title on a transcript may leave questions about what the class covered.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "How much would my family actually pay?",
+        "The 2026–27 catalog lists $42,800 for a new resident seminarian, including $2,000 for orientation. It describes grant support from Florida bishops for their seminarians covering 75 percent of tuition and room and board. Confirm sponsorship terms in writing before doing the subtraction. Ask separately about books, orientation and filing the FAFSA.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "What would I share with other residents?",
+        "The catalog describes private rooms and rooms shared with one other student, with shared bathrooms on each floor. Ask what determines the room assignment. During your tour, see where you could study after your roommate goes to bed and how much of the day you would spend in community activities.",
+        [
+          2,
+          6
+        ]
+      ],
+      "support": [
+        "How much Spanish should I know?",
+        "The seminary operates in English and Spanish. Its catalog describes a placement test during the New Student Experience for students whose native language is not Spanish. Visit Maytag Memorial Library and ask a librarian to show you an introductory philosophy resource in both languages for practice. Ask whether placement changes the timing of your other first-year classes.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How does the seminary assess readiness to continue?",
+        "The college tracks degree completion and preparation for further formation. It looks at transitions to St. Vincent de Paul Regional Seminary and feedback from faculty there. Ask how you will receive individual feedback and which decisions involve the sponsoring diocese as you approach graduation.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask someone already in formation?",
+        "Ask a resident to describe one recent week of prayer, coursework and service. Where did personal study fit? Which conversation helped him decide whether to continue discerning priesthood? Those details may tell you more about daily life than a list of philosophy classes alone.",
+        [
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "484473": {
+    "name": "University of Florida-Online",
+    "route": "/colleges/florida/university-of-florida-online/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "UF Online General Business BSBA",
+        "https://ufonline.ufl.edu/degrees/undergraduate/business-administration-bs/"
+      ],
+      [
+        "UF Online transfer credit",
+        "https://ufonline.ufl.edu/apply/transfer-credit/"
+      ],
+      [
+        "Tuition and required fees",
+        "https://ufonline.ufl.edu/tuition/tuition-fees/"
+      ],
+      [
+        "Optional campus fee terms",
+        "https://ufonline.ufl.edu/tuition/optional-fee-package/"
+      ],
+      [
+        "Online community and OneStop",
+        "https://ufonline.ufl.edu/why-uf-online/student-experience/"
+      ],
+      [
+        "Career Connections Center online services",
+        "https://ufonline.ufl.edu/why-uf-online/network-and-career/"
+      ],
+      [
+        "Major advising contacts",
+        "https://ufonline.ufl.edu/current-students/advising/"
+      ]
+    ],
+    "description": "Compare the two UF Online business degrees and understand the difference between credits that transfer and business courses that fulfill your major.",
+    "question": "Will my junior-level business classes from another university count toward UF Online’s business degree?",
+    "answer": "No. UF Online’s General Business BSBA page says students must complete upper-division business coursework at UF. If you’re changing schools midway through a business major, have an advisor map out what remains before relying on your current graduation date.",
+    "sections": {
+      "path": [
+        "Do I have room for a minor?",
+        "The business BA gives you more room to pair business with another field or complete prerequisites for graduate study. The BSBA goes further into business subjects such as entrepreneurship and retail management. Compare them by choosing one outside subject you would regret dropping and seeing where it fits in each plan.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What if I finish my AA first?",
+        "UF Online says a Florida public community or state college AA generally brings 60 credits. For the BSBA, compare your transcript against the seven upper-division admission prerequisites. Check both accounting courses and survey of calculus in particular. A full credit total can still leave a missing subject that delays your start.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How much would campus access add?",
+        "Using the rates posted in December 2026, a Florida resident taking twelve credits at $129.18 per credit would pay $1,550.16 in tuition and required fees. The optional package adds another $576.48 at that load. UF says the financial aid budget won’t increase to absorb the extra charge.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Would I use Gainesville facilities often enough?",
+        "If you live near Gainesville, look at how often you could realistically get to a campus gym between work and classes. The optional package continues until you leave it. UF says opting out still leaves the current semester’s charge in place and prevents you from rejoining later.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where do I take a registration problem?",
+        "Use the business listing in the UF Online advisor directory for questions about degree progress. For a registration or billing issue, start with OneStop. If you miss meeting classmates between lectures, try a virtual event or use the Gator Network to connect with other students and alumni.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "Can I get interview practice from home?",
+        "UF Online students have access to the Career Connections Center, including virtual services and interview preparation. Take a listing for an entry-level retail management job to a session. Ask which examples from your coursework show that you can interpret sales figures and communicate a decision to a team.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What would make a virtual advising visit worthwhile?",
+        "Bring syllabi and a list of credits already earned. Ask the business advisor to identify the first semester that would look different under the BA and BSBA. Then ask which required classes you would still need to take at UF if you enrolled next term. Write down which course evaluations are still pending before registering elsewhere.",
+        [
+          0,
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  "161563": {
+    "name": "Thomas College",
+    "route": "/colleges/maine/thomas-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Sport Marketing concentration",
+        "https://www.thomas.edu/programs/sport-management-sport-marketing-bs/"
+      ],
+      [
+        "Kiest-Morgan Scholar selection and course load",
+        "https://www.thomas.edu/academics/3-plus-1-program/"
+      ],
+      [
+        "Undergraduate admissions and counselor contacts",
+        "https://www.thomas.edu/admissions-aid/undergraduate-admissions/"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.thomas.edu/admissions-aid/tuition-fees/"
+      ],
+      [
+        "Hinman Hall for first-year students",
+        "https://www.thomas.edu/campus-life/residential-life/residence-halls/hinman-hall/"
+      ],
+      [
+        "Peer tutoring subjects",
+        "https://www.thomas.edu/academics/student-success-center/peer-tutoring/"
+      ],
+      [
+        "Internship qualifications and credit",
+        "https://www.thomas.edu/academics/professional-career-development/career-services/internships/"
+      ]
+    ],
+    "description": "Compare a three-year Sport Marketing path at Thomas College with a longer Waterville schedule, including six-course terms and time for an internship.",
+    "question": "Can I complete a Thomas College sport marketing degree in three years?",
+    "answer": "Yes. The Waterville college lists a three-year option for the 121-credit Sport Management BS with a Sport Marketing concentration. Kiest-Morgan Scholars take six courses each fall and spring and may need more work outside those terms. The fourth year can lead to a master’s degree for eligible students.",
+    "sections": {
+      "path": [
+        "Would I rather promote a team or run an event?",
+        "The marketing concentration explores fan loyalty, digital campaigns and sponsorships. Try writing a proposal for a youth tournament sponsor. Would you rather figure out which businesses share your audience and how to measure interest, or organize the tournament itself? Ask which electives would let you try the side you know less about.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How do I put my name forward?",
+        "Indicate interest in the 3+1 program on the application. Thomas identifies entering first-year candidates with at least a 3.4 GPA and a record of rigorous classes. That threshold starts a selection conversation. Have an admissions counselor review your transcript and explain how any college courses you took in high school affect the plan.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Will all six classes fit the tuition rate?",
+        "For 2026–27, Thomas lists annual undergraduate tuition of $32,772 before aid for twelve to eighteen credits per semester. Count credits beside each proposed class. Ask about the price of any work beyond that range or outside the term. Compare the result after scholarships with a four-year bachelor’s estimate that leaves more time for employment.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Is there a quiet place to work near my room?",
+        "Hinman Hall groups new students into wings with shared lounges and bathrooms. Most rooms in each group are doubles. Visit the quiet study spaces on the upper floors and ask about access in the evening. A marketing presentation might call for a group rehearsal on the same night you need uninterrupted reading time.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How would I get help with a sponsorship budget?",
+        "Peer tutoring is free to current students and covers subjects including marketing, finance and writing. Start with the part of the pitch you find hardest. If the projected cost per spectator seems wrong, ask a finance tutor to review your assumptions before spending time polishing slides.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "When can I earn internship credit?",
+        "Thomas generally expects sixty completed credits and a 2.5 GPA. A three-credit internship starts at 150 hours. Across fifteen weeks that works out to ten hours each week before travel. Ask a career advisor to identify the first term you would qualify and whether an event-heavy weekend schedule could work.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask a Kiest-Morgan Scholar?",
+        "Have a student walk you through a week when several projects came due. How did they make room for a placement or club meeting? Ask a counselor what happens to course sequencing and financial aid if you later decide to spread the degree over another year.",
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "161457": {
+    "name": "University of New England",
+    "route": "/colleges/maine/university-of-new-england/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Animal Behavior BS and past placements",
+        "https://www.une.edu/cas/schools/psychology-brain-sciences/programs/bs-animal-behavior"
+      ],
+      [
+        "First-year application checklist",
+        "https://www.une.edu/admissions/undergrad/how-to-apply"
+      ],
+      [
+        "Undergraduate costs and gift aid",
+        "https://www.une.edu/sfs/undergraduate/costs"
+      ],
+      [
+        "Biddeford residential life",
+        "https://www.une.edu/student-affairs/life-une/biddeford-campus-life/residential-life"
+      ],
+      [
+        "Student Academic Success Center tutoring",
+        "https://www.une.edu/sasc/services/tutoring"
+      ],
+      [
+        "UNE internships",
+        "https://www.une.edu/academics/career-readiness-and-workforce-development/internships"
+      ]
+    ],
+    "description": "Explore animal behavior at UNE in Biddeford, including wildlife and service dog internships, pre-vet planning and the cost of changing your credit load.",
+    "question": "Can I study animal behavior at the University of New England if I don’t want to be a vet?",
+    "answer": "Yes. UNE offers a BS in Animal Behavior with a separate pre-vet option. Students have interned with wildlife organizations and NEADS World Class Service Dogs. Those examples suggest different directions for the degree. Ask about current openings before planning around a particular organization.",
+    "sections": {
+      "path": [
+        "Would I prefer behavior research or clinical work?",
+        "Animal Behavior draws on psychology, neuroscience, marine science and biology. Imagine watching how an animal responds when its surroundings change. If deciding what to observe and recording the results appeals to you, look into faculty research. If you want to practice veterinary medicine, ask how the pre-vet track accommodates the prerequisites for your intended schools.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Should I send standardized test results?",
+        "UNE uses a test-free policy for general admission. First-year applicants can use the Common App or UNE application and must provide an official high school transcript. If you have a particular research interest, prepare a question for admissions about how new Biddeford students find a faculty mentor in that field.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How expensive could a lighter semester be?",
+        "In 2026–27, full-time tuition covers twelve through eighteen credits per semester. Below twelve, UNE lists $1,625 per credit and limits university gift aid to full-time students. If placement hours conflict with a class, have Student Financial Services price the revised schedule before you drop it. Include fees and transportation in both estimates.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Where would I live during an internship?",
+        "UNE describes a three-year residency requirement. On the Biddeford campus, five halls are reserved for first-year students, including Assisi and Featherman. If an opportunity would take you away from campus, ask Residential Life how the dates affect your housing obligations before committing to a second rental or a long commute.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "How can I get help across disciplines?",
+        "Students can work with peer, graduate and professional tutors through the Student Academic Success Center. Search for help by the course giving you trouble. If a research assignment feels overwhelming, separate the question of how to interpret your observations from the job of turning those observations into a written explanation.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "What could I learn at a wildlife placement?",
+        "UNE lists Saco River Wildlife Center among past internship sites. Ask a coordinator what students actually did there. Compare the time spent observing behavior, documenting changes and communicating with staff with the responsibilities at a service dog organization. Find out who reviews your work and how often you meet with them.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Which questions are worth saving for campus?",
+        "Ask to hear about a student project in a psychology lab. How did the student choose what to measure? What happened when two observers disagreed? If you want to test the subject before committing to the full degree, ask how an introductory course would count toward the Animal Behavior minor.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "213385": {
+    "name": "Lafayette College",
+    "route": "/colleges/pennsylvania/lafayette-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Engineering admissions and advising FAQ",
+        "https://engineering.lafayette.edu/about/admissions-faq/"
+      ],
+      [
+        "Lafayette application options",
+        "https://admissions.lafayette.edu/apply/"
+      ],
+      [
+        "2026–27 billed expenses",
+        "https://admissions.lafayette.edu/college-costs/"
+      ],
+      [
+        "Financial aid estimates",
+        "https://admissions.lafayette.edu/financial-aid/"
+      ],
+      [
+        "Residential choices",
+        "https://campuslife.lafayette.edu/living-on-campus/"
+      ],
+      [
+        "Engineering Division opportunities",
+        "https://engineering.lafayette.edu/"
+      ],
+      [
+        "Engineering Center tours",
+        "https://connect.lafayette.edu/portal/engineering-visits"
+      ]
+    ],
+    "description": "Compare Lafayette College’s engineering degrees in Easton, plan the common first semester and find out which design tools you can use on campus.",
+    "question": "Do I have to choose an engineering major before applying to Lafayette College?",
+    "answer": "No. Lafayette admits you to the college. You can signal an interest in engineering for course planning and use the shared first semester to explore fields. Introduction to Engineering Design includes advising to help you choose a direction.",
+    "sections": {
+      "path": [
+        "Would I be happier in Civil Engineering or Engineering Studies?",
+        "Take a proposed bridge and list the questions you would want to answer. If your list starts with structural design, explore the Civil Engineering BS. If you are just as interested in which neighborhoods benefit and who sets transportation policy, compare the Engineering Studies BA. It pairs technical foundations with substantial work in the sciences, social sciences and humanities.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which credits might change my first semester?",
+        "Use the Common App or Coalition by Scoir to apply. When planning classes, bring AP or IB results in chemistry and mathematics. Those scores can affect chemistry requirements and calculus placement. Leave room for the first-year seminar alongside ES101, even if you arrive with advanced standing in math.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Should I budget for a new computer?",
+        "Try the engineering computer labs before buying a laptop for specialized software. The division provides PCs with dual screens around the clock. For 2026–27, Lafayette’s sample $92,492 bill includes a $750 first-semester matriculation fee, housing at room rate one and 20 meals a week. Use the net price calculator to estimate your share.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where might a project team meet after dinner?",
+        "Nearly all students live on campus through senior year. On your Easton visit, walk from a traditional residence hall to the Engineering Center. Ask where a group with different lab schedules can work in the evening and whether an interest-based living group fits the way you want to spend time outside class.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Can I explore a field before committing?",
+        "Use the advising built into ES101 to compare two projects. Ask a faculty member which design decisions a beginning student could handle and which would need additional coursework. The division offers research and hands-on design opportunities, so find out which projects welcome students still weighing their options.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "What does a policy or planning job involve?",
+        "Lafayette identifies transportation, construction management and sustainable urban planning among destinations for Engineering Studies graduates. Ask to see a student project that required both technical analysis and a public explanation. Decide which part you would want to be responsible for in your first job.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "How should I use an hour inside the Engineering Center?",
+        "Book the specific engineering tour and check separately for a general campus walk. Ask the guide to point out a first-semester workspace and a senior project. What could the older student do independently that required close supervision in the first year?",
+        [
+          6,
+          5
+        ]
+      ]
+    }
+  },
+  "213543": {
+    "name": "Lehigh University",
+    "route": "/colleges/pennsylvania/lehigh-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Rossin College IBE degree options",
+        "https://engineering.lehigh.edu/academics/undergraduate/interdisciplinary/integrated-business-engineering"
+      ],
+      [
+        "College of Business IBE overview",
+        "https://business.lehigh.edu/undergraduate/degree-programs/bs-integrated-business-and-engineering"
+      ],
+      [
+        "IBE application and internal transfer policy",
+        "https://ibe.lehigh.edu/prospective-students/apply"
+      ],
+      [
+        "Undergraduate 2026–27 fee schedule",
+        "https://financeadmin.lehigh.edu/content/undergraduate-tuition-and-fees"
+      ],
+      [
+        "Financial aid counselors",
+        "https://www2.lehigh.edu/financial-aid/undergraduate"
+      ],
+      [
+        "Housing and Gryphons",
+        "https://www2.lehigh.edu/student-life/housing-and-dining"
+      ],
+      [
+        "Center for Academic Success",
+        "https://www2.lehigh.edu/student-life/student-support-and-transition-to-college"
+      ],
+      [
+        "IBE capstone presentations",
+        "https://ibe.lehigh.edu/"
+      ]
+    ],
+    "description": "Compare Lehigh’s four-year Integrated Business and Engineering degree with the optional second BS, including the first-year transfer window and fifth-year costs.",
+    "question": "Does Lehigh’s Integrated Business and Engineering honors program give me two degrees in four years?",
+    "answer": "The four-year program awards one Bachelor of Science in Integrated Business and Engineering. Rossin College describes a fifth-year option for a second, professionally accredited BS in your engineering major. Ask an advisor for both plans if a specific engineering degree matters to your career.",
+    "sections": {
+      "path": [
+        "Do I want to build a product or get it to market?",
+        "Lehigh combines the two questions. The business and engineering colleges share responsibility for IBE, with an emphasis on developing products and bringing new ventures to life. Take an invention that interests you and sketch what you would need to learn to test its design, price the parts and persuade someone to buy it.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can I try a different major first?",
+        "Select IBE when applying and indicate whether you want consideration for a regular business or engineering place if IBE declines your application. Waiting carries a risk. The only internal transfer window comes at the end of the first year, with decisions depending on grades, faculty recommendations and space.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What should I ask about a fifth year?",
+        "The 2026–27 schedule puts annual full-time undergraduate tuition at $69,420 before other charges. It lists separate business and engineering fees. Ask which apply to your combination of courses and majors. Request a second calculation from your assigned aid counselor showing whether support would continue into an extra year at Bethlehem.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Who helps me settle into residence life?",
+        "Lehigh calls its resident advisors Gryphons. They mentor students and plan trips and activities. Ask a Gryphon where residents meet to work on shared assignments and where to go for quiet study. Try walking that route from a first-year hall after your tour, especially if you prefer to work late.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "What if I need help early in a technical class?",
+        "Check the Center for Academic Success tutoring list as soon as you have your schedule. It covers many courses from the first two years. If the problem is managing different kinds of work across two colleges, try a study skills appointment or workshop before the first round of exams.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "How do internships connect to the final project?",
+        "The program requires a summer industrial internship and a senior design project spanning two semesters. Watch a capstone presentation. Which claims would need test data from an engineer, and which depend on a customer interview? Use that distinction to pick a skill to practice on your internship.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What would I bring to an IBE advising visit?",
+        "Mark a potential semester abroad on a four-year calendar. Ask where to fit the required foreign language proficiency and summer internship. Then add the courses for your preferred engineering major and see which choices would change if you pursued the second degree. Ask which prerequisites deserve an early place on both versions of that calendar.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "215266": {
+    "name": "University of Pittsburgh-Bradford",
+    "route": "/colleges/pennsylvania/university-of-pittsburgh-bradford/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Energy Engineering Technology BS",
+        "https://www.upb.pitt.edu/academics/energy-engineering-technology-bs"
+      ],
+      [
+        "Duke Building and visits",
+        "https://www.upb.pitt.edu/academics/duke-building"
+      ],
+      [
+        "Bradford application requirements",
+        "https://www.upb.pitt.edu/how-apply"
+      ],
+      [
+        "2026–27 sample costs and aid",
+        "https://www.upb.pitt.edu/admissions-aid/financial-aid/affordability"
+      ],
+      [
+        "Residence Life and Housing",
+        "https://www.upb.pitt.edu/life-at-pitt-bradford/residence-life-and-housing"
+      ],
+      [
+        "Incoming student services",
+        "https://www.upb.pitt.edu/incoming-students"
+      ],
+      [
+        "Undergraduate research presentations",
+        "https://www.upb.pitt.edu/academics/undergraduate-research"
+      ],
+      [
+        "Internship planning",
+        "https://www.upb.pitt.edu/academics/internships"
+      ]
+    ],
+    "description": "Explore energy engineering technology at Pitt-Bradford, see what to ask in the Duke Building and avoid using the wrong sample tuition budget.",
+    "question": "Can I focus on renewable energy in Pitt-Bradford’s Energy Engineering Technology degree?",
+    "answer": "Yes. Renewable energy is one of three choices alongside conventional energy and energy efficiency. Expect a broad foundation that includes petroleum and mechanical technology, even if you intend to work on solar arrays. Ask to compare an elective plan for renewables with one for energy efficiency.",
+    "sections": {
+      "path": [
+        "What kind of problem would I learn to solve?",
+        "Picture a building that uses more power than its neighbors. Would you start by looking at its controls or investigating where to install solar panels? The Bradford program includes sensors, automation and geographic information systems. Ask which labs let you collect measurements and which courses teach you to interpret a map.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Does a high school transcript cover college classes?",
+        "Pitt-Bradford wants an official transcript from each college you attended, even for dual enrollment during high school. Get those requests moving while you arrange for your high school record. The campus lists no application fee for fall 2027 and makes SAT or ACT submission optional for new students.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Which tuition example fits an engineering technology student?",
+        "Read the exclusions on Bradford’s 2026–27 affordability page. Its standard in-state and out-of-state residential examples exclude engineering technology majors. Ask for the program rate, then compare housing, food and fees separately. Circle loans in any sample award so you can tell how much you would need to repay after graduation.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Could I live at home and still use the labs?",
+        "Sketch the drive to the Duke Building for an early class and again for a late project meeting. Residence Life in Commons Suite 211 can explain housing options if those trips look expensive. Ask what meal choices make sense for a week spent mostly in labs.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Where can I get feedback on a first project?",
+        "Bring the idea to your academic advising conversation and ask which faculty member works with energy data. The campus holds Research and Scholarship Day each spring. Ask to see a past poster so you can gauge the level of analysis a student needs before presenting work publicly.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How would I test two job options?",
+        "Compare the work of a building automation programmer and a solar consultant, both roles the program identifies. Write down one skill you want to test in each setting. Before pursuing an internship, ask your advisor which departmental requirements apply and whether the proposed work would qualify.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Duke Day?",
+        "The Duke Building houses several related programs. Ask a guide to point out a piece of equipment used by energy engineering technology students and explain how assignments differ from those in mechanical engineering technology. When can a beginner work with it, and how do groups reserve time outside class? If a project runs over two terms, where can a team safely store its work between sessions?",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "207306": {
+    "name": "Northwestern Oklahoma State University",
+    "route": "/colleges/oklahoma/northwestern-oklahoma-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Traditional and bridge nursing programs",
+        "https://www.nwosu.edu/nursing/bachelor-of-science-in-nursing/"
+      ],
+      [
+        "Transfer and transcript procedures",
+        "https://www.nwosu.edu/apply-for-admission/transfer-students/"
+      ],
+      [
+        "Estimated undergraduate costs",
+        "https://www.nwosu.edu/paying-for-college/undergraduate-student-costs/"
+      ],
+      [
+        "FAFSA and scholarship information",
+        "https://www.nwosu.edu/financial-aid/"
+      ],
+      [
+        "Division of Nursing locations",
+        "https://www.nwosu.edu/nursing/"
+      ],
+      [
+        "Alva Academic Success Center",
+        "https://www.nwosu.edu/student-services/academic-success-center/"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://www.nwosu.edu/student-services/office-of-career-services"
+      ]
+    ],
+    "description": "Check Northwestern Oklahoma State University’s nursing deadlines, science repeat policy and summer prerequisites before planning a move to Alva.",
+    "question": "Can I finish a prerequisite over the summer and still start Northwestern Oklahoma State’s junior nursing classes in the fall?",
+    "answer": "Possibly. Northwestern allows conditional admission for traditional BSN applicants finishing prerequisites in summer. You need at least a C in each required course and must meet both GPA requirements before starting junior nursing work. Apply during the October 1 to February 1 cycle instead of waiting for the summer grade.",
+    "sections": {
+      "path": [
+        "Which nursing plan should I follow with an associate degree?",
+        "An associate degree in a field outside nursing points you toward the traditional plan for students with prior degrees. Northwestern lists a separate route for registered nurses with a nursing diploma or associate degree and another for practical nurses. Licensed practical nurses should look for the May 1 through September 1 application cycle.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I repeat a science class after withdrawing?",
+        "Ask the division to review your transcript before registering. Its traditional track allows only one repeat per science course and counts a withdrawal as a repeat. Check both the 2.50 retention GPA requirement and the 2.5 science GPA. Arrange official transcripts from every college for the registrar in Alva.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Will the annual budget cover summer prerequisites?",
+        "Northwestern bases its standard on-campus estimate on 30 undergraduate hours across two 16-week semesters. Price any summer class separately. Use FAFSA code 003163 and ask how much aid would remain for summer. Out-of-state students should also confirm their waiver because the published nonresident example already assumes it.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Should I choose a room before confirming my site?",
+        "Get the teaching location in writing first. The division identifies Alva, Enid, Woodward and Ponca City locations. Ask where you’ll attend labs and how far clinical assignments might take you. If you’ll live in Alva, compare the cost of different meal plans with how often early departures could keep you away from campus.",
+        [
+          4,
+          2
+        ]
+      ],
+      "support": [
+        "Where can I study chemistry with classmates?",
+        "On the west side of the Alva campus, Industrial Education 113 houses the Academic Success Center. Organize a group at a study table and check the posted peer tutoring schedule for chemistry. Tackle one problem independently before meeting so you can pinpoint where the calculation started going wrong.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Can I work while completing prerequisites?",
+        "Northwestern lists campus and community jobs on Handshake. Compare shift flexibility against your science labs. Before accepting a position, ask whether you can change hours once junior coursework starts. The traditional degree leads to eligibility for the registered nurse licensing exam, so leave room for that later preparation too.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What belongs in a meeting with nursing faculty?",
+        "Bring a transcript marked with every attempt at anatomy, physiology and microbiology. Ask who needs to receive your final summer grade and by what date. If one of your three references knows you through work, ask how that person will receive the separate online submission instructions.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "207865": {
+    "name": "Southwestern Oklahoma State University",
+    "route": "/colleges/oklahoma/southwestern-oklahoma-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Music Therapy BM",
+        "https://www.swosu.edu/music/music-therapy-bm/index.php"
+      ],
+      [
+        "Music degree options",
+        "https://www.swosu.edu/music/index.php"
+      ],
+      [
+        "Auditions and music scholarships",
+        "https://www.swosu.edu/music/scholarships.php"
+      ],
+      [
+        "2026–27 tuition and applied music fees",
+        "https://www.swosu.edu/paying-for-swosu/tuition-and-fees/index.php"
+      ],
+      [
+        "Financial aid budget adjustments",
+        "https://bulldog.swosu.edu/student-services/financial-aid/apply-aid/cost-to-attend.php"
+      ],
+      [
+        "SWOSU housing questions",
+        "https://www.swosu.edu/campus-life/housing/faqs.php"
+      ],
+      [
+        "Academic tutoring locations",
+        "https://bulldog.swosu.edu/student-services/tutoring/academic-tutoring/"
+      ],
+      [
+        "Performance ensembles",
+        "https://www.swosu.edu/music/ensembles.php"
+      ]
+    ],
+    "description": "Plan a SWOSU music audition from home, estimate lesson costs and explore how the Weatherford music therapy degree connects performance to clinical work.",
+    "question": "Do I have to travel to Weatherford for a SWOSU music audition?",
+    "answer": "No. Southwestern Oklahoma State University accepts prerecorded videos and virtual music auditions alongside the campus option. Submit the audition form for your preferred date. The department lists March 1 for priority audition consideration, so confirm the schedule for your entering year before waiting for a spring concert recording.",
+    "sections": {
+      "path": [
+        "How does music therapy differ from performance?",
+        "SWOSU offers both as undergraduate paths. The Music Therapy BM uses performance skills in clinical settings to address therapeutic goals. If you’re choosing between them, think about a piece you know well. Would you enjoy adapting it to help someone else participate as much as refining it for a recital? Ask for examples from a clinical placement before choosing which degree plan to follow.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can I audition with a single instrumental piece?",
+        "Yes, if it shows both lyrical and technical playing. Another route is two contrasting selections, and the department accepts excerpts from All-State audition material. Vocalists should prepare two contrasting pieces and practice sight-reading. Complete the university application and the music scholarship form as well as arranging the audition.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What can lessons add to my bill?",
+        "For 2026–27, SWOSU lists private music lessons at $75 per hour and semi-private lessons at $35 per hour. Ask how many hours your plan uses and whether an accompanist fee applies. If a practicum brings unusual expenses, ask financial aid about documenting them for a possible budget adjustment.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I move in early for band?",
+        "Only approved groups have early access at the times arranged for them. Confirm your arrival date with the sponsoring department before planning the drive to Weatherford. A residence hall requires a meal plan, so check when dining starts if rehearsal begins before the regular move-in weekend.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Where can I get help between rehearsals?",
+        "The tutoring directory lists music at BMH 127 with the schedule posted on the door. Check it against lessons and ensemble commitments during your first week. SWOSU also welcomes students outside the major into ensembles, so a friend in another department could explore a group with you.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "What comes after the degree?",
+        "SWOSU identifies a national certification examination as a step available to graduates. Ask the program director how clinical experience is documented, what support is available during the transition to professional work and which requirements you’ll need to check separately for the state where you hope to practice.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Where should I start a campus audition day?",
+        "Head to Fine Arts Center 100 for music office check-in. Open practice rooms in the Fine Arts Center and Berrong Music Hall are available for warmups. Walk between the two buildings and ask how much time students usually have to change rooms between a lesson and an ensemble.",
+        [
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  "209065": {
+    "name": "Linfield University",
+    "route": "/colleges/oregon/linfield-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "BNSS 487 and sport management internships",
+        "https://www.linfield.edu/academics/business/business-internships/index.html"
+      ],
+      [
+        "Management major formats and coursework",
+        "https://www.linfield.edu/programs/management/"
+      ],
+      [
+        "Transfer transcripts and application",
+        "https://www.linfield.edu/admission/transfer/application.html"
+      ],
+      [
+        "McMinnville cost of attendance for 2026–27",
+        "https://linfield.edu/financial-aid/cost-of-attendance/coa-mcminnville.html"
+      ],
+      [
+        "McMinnville housing exemptions",
+        "https://catalog.linfield.edu/spg/student-code-conduct/community-standards-expectations/campus-housing-exemption/"
+      ],
+      [
+        "Individual academic coaching",
+        "https://www.linfield.edu/academics/academic-support/Learning-Support/academic-coaching.html"
+      ],
+      [
+        "Oregon Wine History Archive interviews",
+        "https://digitalcommons.linfield.edu/owha_oregon_interviews/"
+      ]
+    ],
+    "question": "Can I earn business credit for work with a sports organization at Linfield University?",
+    "answer": "Yes. Linfield’s School of Business offers internship credit through BNSS 487. Previous hosts include Linfield Athletics and the Portland Thorns. If you study in McMinnville, ask the internship coordinator about current openings close to campus before committing to a season of trips to Portland.",
+    "description": "Explore sports business internships at Linfield in McMinnville, compare the management major and check transfer, housing and travel costs for the season.",
+    "sections": {
+      "path": [
+        "What would I study outside the sports setting?",
+        "Linfield’s management major covers organizational behavior, human resources and strategic planning. Picture staffing a stadium on game day. Do you want to build the shift schedule and train a team, or attract fans and sponsors? If the second job sounds better, compare a marketing internship with a management placement before choosing your business courses.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which school records should a transfer applicant collect?",
+        "Linfield will consider unofficial transcripts from each college for admission, including college courses taken in high school. Plan to submit official records before enrollment and transfer credit. With fewer than 62 semester credits at entry, include your high school transcript showing graduation or your GED results. Ask when the evaluation will be available for internship planning.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How do I budget for away games or evening shifts?",
+        "McMinnville’s 2026–27 cost estimate lists $53,180 in annual tuition at 12 to 18 credits per semester. Financial Aid includes indirect expenses in its calculations. Compare those allowances with the mileage and meals your prospective internship would require. Ask the organization what it reimburses before counting on any travel support.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Can I move closer to a Portland host?",
+        "The residential rule follows your McMinnville enrollment. Exemptions include fourth-year college attendance, reaching 21 before the academic year starts and living with a parent or guardian at their primary Yamhill County home. Check your eligibility before looking for an apartment near a team’s offices. Portland campus students have a separate policy.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How can I keep projects moving during a busy season?",
+        "Ask Learning Support Services for an individual academic coaching session. Bring your team calendar and a business course syllabus. Mark the weeks when event preparation overlaps with group presentations, then decide which responsibilities need an earlier deadline or a backup plan with your classmates.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I practice interviewing an employer?",
+        "Try a short recording from Linfield’s Oregon Wine History Archive. Listen for a question that draws out a specific business decision. Adapt it for a sports operations manager. Asking how someone staffed an unexpectedly busy event could tell you more about the job than asking for a list of duties.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask the internship coordinator?",
+        "Could I compare recent assignments at Linfield Athletics and a professional organization? Which intern had regular access to a supervisor, and who produced something they could keep for a portfolio? Ask what needs approval before your first day for the work to earn BNSS 487 credit.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "487524": {
+    "name": "Husson University",
+    "route": "/colleges/maine/husson-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Bangor residency requirements",
+        "https://www.husson.edu/student-life/campus-life/residence-life/residential-requirements"
+      ],
+      [
+        "College of Business degree options",
+        "https://www.husson.edu/college-of-business/cob-programs"
+      ],
+      [
+        "Undergraduate admissions criteria",
+        "https://www.husson.edu/admissions/apply/undergraduate-and-professional-applications/"
+      ],
+      [
+        "2027–28 cost examples",
+        "https://www.husson.edu/financial-aid/application-process/Cost_of_Attendance"
+      ],
+      [
+        "Financial aid application",
+        "https://www.husson.edu/financial-aid/"
+      ],
+      [
+        "Tutoring Center in Peabody Hall",
+        "https://www.husson.edu/student-success/learning-center-tutoring/"
+      ],
+      [
+        "College of Business internship process",
+        "https://www.husson.edu/college-of-business/internships-in-the-college-of-business/"
+      ],
+      [
+        "November 2026 criminal justice placement example",
+        "https://www.husson.edu/news/2026/11/criminal-justice-student-interned-chief-medical-examiners-office"
+      ]
+    ],
+    "description": "Check Husson University’s Bangor commuter exemption, compare housing costs and see how a criminal justice internship could fit a schedule based at home.",
+    "question": "Can I commute to Husson from my grandparents’ home near Bangor as a first-year student?",
+    "answer": "You can request a release from the housing requirement if you commute from a grandparent’s residence within thirty miles of Bangor. Husson normally requires full-time first- and second-year undergraduates to live on campus. Submit the signed letter with the address, phone number and commuting arrangement. Watch campus email for a decision.",
+    "sections": {
+      "path": [
+        "Which degree fits the work I picture doing?",
+        "For a student weighing Criminal Justice against Forensic Science, consider what you want to do with a case file. Husson’s criminal justice coursework connects law and policy with communication and organizational decisions. Forensic science brings natural science to the investigation. Ask each program how much time students spend in labs and whether afternoon sessions have fixed end times.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Can I start in January?",
+        "Husson considers applications for January and September on a rolling basis once the materials are complete. Request your transcripts right after applying. Ask the department which first-year classes run in January, particularly if you want the accelerated criminal justice bachelor’s and master’s route. Confirm your housing release separately from admission.",
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How much could living at home change my budget?",
+        "Husson’s 2027–28 example for a new resident includes $14,686 for food and housing. Replace that figure with your contribution at home, meals between classes and the real cost of the drive. Both the number of trips and the distance matter. Complete the FAFSA and compare the aid offers for your actual living arrangement.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What belongs in the commuter letter?",
+        "Ask your grandparent to state that you will commute from the residence, give the address and phone number and sign to confirm the information. If you live close to the thirty-mile boundary, ask Student Life how distance is measured before giving up a room option or buying a car.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Can I use a long break between classes?",
+        "Look for tutoring in Peabody 210 and check WCOnline for appointments. If you leave Bangor immediately after class, try an online session instead. Send the course name to the Tutoring Center if it doesn’t appear in the schedule. Ask whether a tutor can review how you organize a written argument.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Will a nearby internship be assigned to me?",
+        "Students can pursue multiple hosts through the College of Business database, and employers may interview several candidates. In November 2026 Husson featured a criminal justice student who worked with missing-person records at the state medical examiner’s office. Use that example to ask what kinds of communication skills a supervisor values.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Which drive should I try before committing?",
+        "Drive to Bangor at the time your first class would meet. Then ask a career advisor to show you a sample internship week. Would you travel to a host and return for class the same day? Check whether you could concentrate those hours on days with fewer campus commitments.",
+        [
+          0,
+          6
         ]
       ]
     }
