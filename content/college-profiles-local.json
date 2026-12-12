@@ -50144,5 +50144,2403 @@
         ]
       ]
     }
+  },
+  "104425": {
+    "name": "Cochise County Community College District",
+    "route": "/colleges/arizona/cochise-county-community-college-district/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Sierra Vista automotive certificate map, 2026–27 (PDF)",
+        "https://www.cochise.edu/_resources/pdfs/automotive/Automotive-Technology-Certificate_26-27.pdf"
+      ],
+      [
+        "Automotive Technology degree and certificate options",
+        "https://cochise.edu/programs/automotive.html"
+      ],
+      [
+        "First-time registration and advising",
+        "https://www.cochise.edu/admissions/first/index.html"
+      ],
+      [
+        "Cochise tuition and fees",
+        "https://www.cochise.edu/paying-for-college/tuition-fees.html"
+      ],
+      [
+        "Financial aid questions and FAFSA listing",
+        "https://cochise.edu/paying-for-college/financial-aid/faq.html"
+      ],
+      [
+        "Sierra Vista campus",
+        "https://www.cochise.edu/about/contact-us/sierra-vista-campus.html"
+      ],
+      [
+        "Writing and STEM tutoring",
+        "https://www.cochise.edu/student-resources/tutoring/index.html"
+      ]
+    ],
+    "description": "Plan a two-semester Automotive Technology certificate at Cochise College in Sierra Vista. Check required campus time, first-term costs and the longer AAS route.",
+    "question": "Can I complete the Cochise College Automotive Technology certificate online?",
+    "answer": "No. The 2026–27 Sierra Vista map marks all eight courses as campus-based. Even a hybrid section requires physical attendance. The recommended plan splits 24 credits evenly between fall and spring, assuming you have met the prerequisites.",
+    "sections": {
+      "path": [
+        "Which automotive award matches my plans?",
+        "Cochise offers several certificates. The 24-credit Automotive Technology plan starts with introductory coursework and electrical fundamentals and includes automotive heating and air conditioning in spring. If you expect to continue studying, compare it with the 60–61 credit associate degree and find out exactly which courses would carry over.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How do I reserve a place in the right classes?",
+        "New students must meet with an academic advisor before registering for the first time. Take the Sierra Vista map to that meeting with your prior coursework and work schedule. Ask the advisor to check placement and show you the next available section of any course that conflicts with a shift.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How much is tuition before course fees?",
+        "At the standard 2026–27 in-state rate of $96 a credit, twelve fall credits work out to $1,152 before fees. Request a breakdown by course and confirm your residency rate. On the FAFSA, look for Cochise College in Sierra Vista under code 001072. Ask whether your specific certificate qualifies for aid.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Can I keep my day job?",
+        "Cochise offers day and evening automotive classes. Check all four fall sections before counting on an evening schedule. Start your trial commute at work and head for 901 North Colombo Avenue in Sierra Vista. Leave time to park and find the assigned classroom before the earliest required meeting. Check the return trip after dark as well.",
+        [
+          5,
+          1,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I brush up on math?",
+        "The STEM Lab offers free help with math on the Sierra Vista campus and online. If you feel rusty, take an example of a unit conversion or a calculation from a class assignment to a tutor. Ask for a similar problem to work through on your own afterward.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What about industry exams?",
+        "Cochise specifically describes the associate degree as preparation for the ASE Automobile and Light Truck certification tests. Ask a local shop which qualifications it expects an entry-level employee to have. Bring that list to the department to compare the preparation you would get at each exit point.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What should I check before starting in spring?",
+        "The sample plan begins in fall. Ask which spring classes require a fall course first and when those introductory classes run again. Have the advisor draw up an alternate graduation date for a January start, particularly if you need to give an employer a firm availability date.",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "236948": {
+    "name": "University of Washington-Seattle Campus",
+    "route": "/colleges/washington/university-of-washington-seattle-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Allen School first-year direct admission",
+        "https://www.cs.washington.edu/academics/undergraduate/admissions/direct-major/"
+      ],
+      [
+        "UW admission by major",
+        "https://admit.washington.edu/apply/admission-to-majors/"
+      ],
+      [
+        "Student Financial Aid attendance estimates",
+        "https://www.washington.edu/financialaid/cost-of-attendance/"
+      ],
+      [
+        "Seattle U-PASS and Link stations",
+        "https://www.washington.edu/parents/transportation/"
+      ],
+      [
+        "Allen School peer advising",
+        "https://www.cs.washington.edu/academics/undergraduate/advising/peer-advising/"
+      ],
+      [
+        "Undergraduate research credit options",
+        "https://www.cs.washington.edu/academics/undergraduate/research-opportunities/research-credit/"
+      ],
+      [
+        "Allen School student representatives and tours",
+        "https://www.cs.washington.edu/academics/undergraduate/admissions/student-recruit-rep/"
+      ]
+    ],
+    "question": "If I list computer science second at UW Seattle, will the Allen School consider me for direct admission?",
+    "answer": "No. First-year applicants must put computer science or computer engineering first to be considered for direct entry to the Allen School. You can list a different second choice without a penalty. Check your decision for admission to the major as well as admission to the Seattle campus.",
+    "description": "Read a UW Seattle computer science decision, compare alternative majors, budget for commuting and plan a visit to both Allen School buildings.",
+    "sections": {
+      "path": [
+        "Would I be happy with my second choice?",
+        "UW distinguishes open majors, those with minimum requirements and those with limited capacity. Look up the entry category for any other technology program you are considering. If computing is your only acceptable degree and you miss direct admission, the Allen School itself recommends seriously considering a different university.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Will a high school without programming courses put me out of the running?",
+        "The Allen School does not require previous computing experience for first-year direct admission. Use the writing portion of the application to give context for any gaps in activities or changes in academic performance. If your school offered few electives, describe a problem you chose to explore with the resources you did have.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "How much difference could living with family make?",
+        "UW’s 2026–27 resident undergraduate budget estimates $6,156 for housing and food with family and $18,858 living on or off campus. That $12,702 difference is an estimate. Work out your own household contribution, then check the effect of your living arrangement on your financial aid package before comparing offers.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Which light rail stop should I try?",
+        "Seattle students have Link access near Husky Stadium and in the U District. Use the campus visit to try a different station in each direction and include the walk to class in your estimate. The quarterly U-PASS gives students access to Link and regional buses through the Husky Card. Repeat the trip at the time you would usually leave a late study group to see how much the wait changes.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who helps once I’m a UW student?",
+        "Allen School peer advisers meet with current computing students and current UW students considering the major. They can discuss a personal statement, course planning and internship preparation. Book ahead if you have an application coming up. Their published schedule excludes finals week and academic breaks.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Can I get paid and earn research credit?",
+        "For graded research under CSE 496 or 498, the same hours cannot count toward both hourly wages and credit. Ask a prospective faculty sponsor whether funding allows separate paid and credit hours. Discuss how you would record your time and what work the sponsor expects to evaluate.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I ask a student representative?",
+        "Look for a tour that includes both Allen School buildings. Ask where a first-year student would go with a question about finding a research group, then ask which activities a student admitted to UW without a computing place could participate in right away.",
+        [
+          6,
+          0
+        ]
+      ]
+    }
+  },
+  "168005": {
+    "name": "Suffolk University",
+    "route": "/colleges/massachusetts/suffolk-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Suffolk Law 3+3 admission and billing",
+        "https://www.suffolk.edu/law/admission/apply/3-plus-3-bachelor-jd-program"
+      ],
+      [
+        "Undergraduate Law BA and BS pathways",
+        "https://www.suffolk.edu/cas/degrees-programs/3-plus-3-bachelors-jd-program/undergraduate-law-major-pathway"
+      ],
+      [
+        "First-year admission to Suffolk",
+        "https://www.suffolk.edu/undergraduate-admission/information-for/freshman"
+      ],
+      [
+        "Boston undergraduate tuition",
+        "https://www.suffolk.edu/about/directory/student-account-services/tuition-fees/undergraduate-boston-campus"
+      ],
+      [
+        "Discount MBTA passes",
+        "https://www.suffolk.edu/student-life/housing-dining/student-resources/discount-mbta-program"
+      ],
+      [
+        "Academic support and drop-in tutoring",
+        "https://www.suffolk.edu/academics/advising-student-services/academic-success-services/tutoring-study-groups/tutoring"
+      ]
+    ],
+    "description": "Compare Suffolk’s undergraduate law pathways in Boston, the junior-year LSAT timeline, fourth-year tuition and the difference between law and paralegal preparation.",
+    "question": "Does choosing the law major at Suffolk University guarantee a place in the 3+3 JD program?",
+    "answer": "No. The accelerated pathway organizes your undergraduate requirements into three years. Eligible juniors still apply to Suffolk Law alongside regular applicants. You need a valid LSAT score, a complete application and certification from your undergraduate school. Starting the JD in year four depends on admission.",
+    "sections": {
+      "path": [
+        "Should I follow the BA or BS plan?",
+        "Compare the second year closely. The BS map includes a lab and quantitative analysis. The BA map makes room for literature and carries a language requirement with proficiency provisions. Ask an advisor to place any language or science credit you already have on both plans before you choose one.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Which application deadline matters first?",
+        "For first-year admission in Boston, Suffolk accepts its own application or the Common App. Domestic applicants can apply test-optional. The LSAT is a separate decision later on. Suffolk Law describes March 15 as typical for 3+3 applicants. Confirm the date with your undergraduate advisor well before scheduling a junior-year test.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Who bills me in the fourth year?",
+        "Students admitted through 3+3 pay tuition to Suffolk Law once they begin law school. Budget the two stages separately. In 2026–27, Boston undergraduate tuition is $25,670 a semester for twelve through seventeen credits. Ask what happens to an undergraduate scholarship at the transition and request a separate estimate from the law school.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "How often do I need to pick up a train pass?",
+        "Suffolk offers discounted semester MBTA passes. Commuter rail and ferry riders must collect their passes each month. Watch for the pickup email because the university doesn’t mail them. When comparing options, count how many days you will travel for classes and separate trips for study sessions or interviews.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who could review my writing?",
+        "The academic support center lists drop-in writing help as well as math and statistics support. Bring a paragraph from a first-year paper and ask the tutor to identify your central claim. If you’re on the BS route, look up math drop-in hours before quantitative analysis begins.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Will this prepare me for paralegal work?",
+        "Suffolk explicitly says this degree isn’t designed to prepare paralegals. If you want to work in a legal office immediately after the bachelor’s degree, take a job posting to advising. Identify the practical skills the employer expects and ask which program gives you a chance to demonstrate them.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Boston visit?",
+        "Bring the junior-year course map to a meeting with a 3+3 advisor. Which electives would still count if you decided to wait a year to apply? Ask how your fourth year would look if law admission fell through and when you would finish your bachelor’s degree in that case.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "460190": {
+    "name": "Concorde Career Institute-Orlando",
+    "route": "/colleges/florida/concorde-career-institute-orlando/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Orlando Dental Assistant diploma",
+        "https://orlando-catalogs.concorde.edu/dental-assistant-orlando"
+      ],
+      [
+        "Orlando credit review policy",
+        "https://orlando-catalogs.concorde.edu/transfer-of-credit-to-concorde-orlando"
+      ],
+      [
+        "Orlando program expenses",
+        "https://orlando-catalogs.concorde.edu/program-costs-orlando"
+      ],
+      [
+        "Grant eligibility and applications",
+        "https://orlando-catalogs.concorde.edu/financial-aid-orlando"
+      ],
+      [
+        "Orlando location and programs",
+        "https://www.concorde.edu/campus/orlando-florida"
+      ],
+      [
+        "Externship assignments",
+        "https://orlando-catalogs.concorde.edu/clinical-experienceexternship-orlando"
+      ],
+      [
+        "Learning platform assistance",
+        "https://orlando-catalogs.concorde.edu/student-services-orlando"
+      ],
+      [
+        "Graduate employment services",
+        "https://orlando-catalogs.concorde.edu/graduate-employment-orlando"
+      ],
+      [
+        "Dental lab equipment",
+        "https://orlando-catalogs.concorde.edu/equipment-orlando"
+      ]
+    ],
+    "description": "See what Concorde Orlando expects before dental assistant externships, how lab practice works, and which expenses to include in a training budget.",
+    "question": "What do I need to pass before I can start a dental assistant externship at Concorde Orlando?",
+    "answer": "Orlando requires a clinical skills test before students can begin their externship. Practice starts in the lab, where an instructor evaluates practical work. Students also practice certain activities on classmates, so ask which activities involve a partner before committing to the program.",
+    "sections": {
+      "path": [
+        "How much time will I spend in a lab?",
+        "The 800-hour diploma includes 240 lab hours. The catalog assigns 192 of those to in-person work. There are also classes on business operations and preventive dentistry. If you want a mix of patient contact and office work, ask to compare a chairside practice session with an appointment scheduling exercise.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Could my previous dental office work shorten the diploma?",
+        "Orlando’s transfer policy excludes credit for life experience. If you also completed a college course, collect the syllabus, the original catalog description and your official transcript. Ask for a review right after enrolling. The transfer request deadline falls at least 72 hours before the program begins.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I compare two dental assistant offers?",
+        "Concorde Orlando lists $19,712 in tuition for this diploma on its December 10, 2026 schedule. Estimated learning materials and the technology fee bring the figure to $21,045. Apply for grant consideration through the FAFSA. When comparing offers, subtract awarded grants and keep borrowed amounts in your cost calculation.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where will I need to be on practice days?",
+        "The campus is at Lawton Road and McCrory Place, between Audubon Park and Colonial Town Center. Practice the turn off Maguire before a morning lab. The extern coordinator arranges fieldwork separately. Ask when you will know the location and whether the two externships will involve different commutes.",
+        [
+          4,
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help me catch up?",
+        "A problem opening an online lesson belongs with the Online Success Coach. Missing a required CPR lecture is different. Even a student who passes the exams must repeat a missed lecture. Contact the instructor promptly to see whether another shift offers it that term.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "How can I show an employer what I learned?",
+        "Prepare one example of handling a scheduling conflict and one of responding to instructor feedback in the lab. Ask Graduate Employment to help translate those examples into résumé entries. Use an interview practice session to explain which tasks you performed under supervision and which you only observed.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I look for on the tour?",
+        "The equipment list includes dental operatories, radiography mannequins and a dental laboratory. Ask an instructor to show where students work in pairs and where they practice individually. How many opportunities would you have to repeat an unfamiliar task before the skills test? Ask whether extra lab practice is available after regular class hours and how to reserve a station for it.",
+        [
+          8,
+          0
+        ]
+      ]
+    }
+  },
+  "178396": {
+    "name": "University of Missouri-Columbia",
+    "route": "/colleges/missouri/university-of-missouri-columbia/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Journalism reporting opportunities",
+        "https://journalism.missouri.edu/degrees-programs/undergraduate-degrees/journalism/"
+      ],
+      [
+        "Professional media outlets",
+        "https://journalism.missouri.edu/real-world-experiences/professional-media-outlets/"
+      ],
+      [
+        "Undergraduate journalism and strategic communication",
+        "https://journalism.missouri.edu/degrees-programs/undergraduate-degrees/"
+      ],
+      [
+        "Mizzou transfer admission",
+        "https://admissions.missouri.edu/apply/transfer/admission-requirements/"
+      ],
+      [
+        "Undergraduate financial aid budget",
+        "https://financialaid.missouri.edu/cost-of-attendance/undergraduate/"
+      ],
+      [
+        "University housing exemptions",
+        "https://housing.missouri.edu/housing-policy/"
+      ],
+      [
+        "Learning Center coaching and tutoring",
+        "https://learningcenter.missouri.edu/"
+      ],
+      [
+        "Career Center internship search",
+        "https://career.missouri.edu/jobs-and-internships/internships/"
+      ]
+    ],
+    "description": "Compare newsroom and agency experience at Mizzou in Columbia, check how transfer credits apply and plan a reporting schedule around housing and costs.",
+    "question": "Can I report for a local TV station while studying journalism at Mizzou?",
+    "answer": "Yes. At the University of Missouri in Columbia, journalism students can report for KOMU-TV, an NBC affiliate. The school also provides experience in radio at KBIA and community reporting at the Columbia Missourian. Ask which classes lead to a broadcast assignment and when a new student can first go on air.",
+    "sections": {
+      "path": [
+        "Would I rather cover a story or represent a client?",
+        "The Missouri Method puts students to work in professional settings. Consider how you’d approach a downtown business opening. A reporter might interview nearby merchants and check the public record. A strategic communication student could instead work on a campaign for a client through one of the school’s two advertising agencies.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Does junior standing put me straight into a newsroom?",
+        "An eligible associate of arts transfer from a qualifying two-year institution can receive junior standing and satisfy general education requirements with a 2.0 GPA. Specific degree requirements still apply. Have the journalism school map out the courses between your previous reporting class and the first semester you could cover a regular beat.",
+        [
+          3,
+          0
+        ]
+      ],
+      "cost": [
+        "Which tuition estimate applies to journalism?",
+        "Use the university’s tuition tool to select the major and find the semester total. Double that figure to identify the matching annual cost category on the 2026–27 aid chart. The estimate assumes 12 to 18 hours per term. Ask about additional tuition if transferring leaves you with one unusually heavy semester.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Could I commute from my family’s home?",
+        "First-time students generally live in university housing. Living with a parent or legal guardian within 60 miles is one basis for requesting an exemption through the Housing Portal. Before deciding, price a week with a morning class and an evening assignment. Can you get home and back between the two?",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help with a changing deadline schedule?",
+        "Take a calendar of story deadlines and exams to a one-on-one Learning Center coaching session. Ask how to protect time for reading when an interview moves. For help in a particular subject, check drop-in availability or plan around one appointment-based tutoring session per subject each week.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Can I afford a summer reporting internship?",
+        "Use the paid internship filter in Handshake. Before applying, choose clips that show two different skills, such as interviewing someone on scene and editing a longer audio piece. Ask a newsroom instructor which clips best demonstrate independent work and whether you can link to them in an application.",
+        [
+          7,
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during a newsroom tour?",
+        "Ask someone to follow a local story from the morning pitch through the evening broadcast. Which decisions belong to student reporters? Who checks the facts before air? If a tip comes in just as class begins, how does the newsroom handle coverage and handoffs?",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "215275": {
+    "name": "University of Pittsburgh-Greensburg",
+    "route": "/colleges/pennsylvania/university-of-pittsburgh-greensburg/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Honors pathways and course agreements",
+        "https://www.greensburg.pitt.edu/academics/frederick-honors-college/academics"
+      ],
+      [
+        "Honors admissions at Greensburg",
+        "https://www.greensburg.pitt.edu/academics/frederick-honors-college/admissions"
+      ],
+      [
+        "Fall 2027 scholarship competition",
+        "https://www.greensburg.pitt.edu/admissions/full-tuition-scholarship"
+      ],
+      [
+        "Commuter services and dining",
+        "https://www.greensburg.pitt.edu/student-life/commuter-students"
+      ],
+      [
+        "Honors opportunities",
+        "https://www.greensburg.pitt.edu/academics/frederick-honors-college/benenfits"
+      ],
+      [
+        "Outside the Classroom Curriculum",
+        "https://www.greensburg.pitt.edu/student-life/gem-occ"
+      ],
+      [
+        "Frederick Honors College at Greensburg",
+        "https://www.greensburg.pitt.edu/academics/frederick-honors-college"
+      ]
+    ],
+    "description": "Compare Pitt-Greensburg Honors Distinction and the Honors Degree, including first-week paperwork, commuter mentoring and the separate tuition competition.",
+    "question": "Can I turn a regular Pitt-Greensburg class into an honors course?",
+    "answer": "Yes, if you and the instructor agree on additional work. Complete and sign the Honors Designated Course Agreement together and submit it to the Greensburg honors administrator by the end of the first week. The registrar handles the designation once you complete the agreed work.",
+    "sections": {
+      "path": [
+        "How much extra work does the Honors Degree involve?",
+        "Honors Distinction calls for nine approved academic credits and three global or experiential credits. The Honors Degree requires 18 academic and six experiential credits. Both include the Honors Outside the Classroom Curriculum. Map the requirements against your major to find out whether an internship or independent study you already want could fit.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I join after starting college in Greensburg?",
+        "Yes. The campus lists a 3.5 GPA for current students. For high school applicants it describes a typical 3.8 while allowing for other considerations. Once admitted, keep track of the graduation standard for your chosen credential. The minimum cumulative GPA is 3.00 for Distinction and 3.25 for the Honors Degree.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Is a tuition award automatic with honors admission?",
+        "No. The separate competition for students entering in fall 2027 offers up to two full-tuition awards. It covers the in-state rate for up to 18 credits a semester and has its own eligibility and renewal rules. Check the exclusions carefully if you are considering pre-engineering or pre-pharmacy. Build a budget without the award first.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Is it worth buying meals if I drive home?",
+        "Count the days you would stay on campus between a morning class and an evening honors event. The 2026–27 commuter options include blocks of 15 and 50 meals. Start with the number of lunches you would actually use and allow two to five business days for processing.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "How can commuters get involved?",
+        "First-year and transfer commuters can connect with an experienced commuter through the mentoring program. Ask your mentor which activities fit between classes. Then check the honors program’s speaker and excursion schedule to find one event worth staying for on a day you would usually head home.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "What could I show a future employer?",
+        "The co-curricular program includes career preparation and communication. Pair those goals with the project in your course agreement. For instance, propose turning an extended reading assignment into a short presentation for a general audience. Ask for feedback on how clearly you explained the evidence and save a revised version.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I bring to an honors visit?",
+        "Bring a possible first semester and ask which instructor to approach before classes begin. Who checks that your enrichment proposal meets the requirements? Ask the national fellowship advisors how to use an early project to explore a research opportunity later in college.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "104577": {
+    "name": "Eastern Arizona College",
+    "route": "/colleges/arizona/eastern-arizona-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Eastern Arizona music degrees and emphases",
+        "https://eac.edu/academics/programs/music/"
+      ],
+      [
+        "Music scholarship audition instructions",
+        "https://eac.edu/academics/music-scholarship-auditions/"
+      ],
+      [
+        "University transfer planning",
+        "https://eac.edu/academics/transfer-opportunities/"
+      ],
+      [
+        "College application steps",
+        "https://eac.edu/apply/"
+      ],
+      [
+        "Housing and dining catalog",
+        "https://catalog.eac.edu/resources/housinganddiningfacilities"
+      ],
+      [
+        "Costs and payment plans",
+        "https://eac.edu/costs-aid/"
+      ],
+      [
+        "Thatcher campus map",
+        "https://eac.edu/visit/map-directions/"
+      ]
+    ],
+    "description": "Compare the music AA and music education bachelor’s in Thatcher. See what to prepare for a piano scholarship audition and how to plan around rehearsals.",
+    "question": "Do pianists have to memorize both pieces for an Eastern Arizona College music scholarship audition?",
+    "answer": "The published 2026 instructions preferred memorization but allowed pianists to use music. They called for two contrasting selections from different eras, performed in person. The listed February and March 2026 dates have passed. Confirm the next audition dates and repertoire rules with the department before booking travel.",
+    "sections": {
+      "path": [
+        "Can I study piano without deciding to teach?",
+        "Eastern Arizona offers a piano emphasis in the music AA as well as the music education bachelor’s. The associate route makes sense to explore if you might finish elsewhere. If you already picture yourself directing a school music program, ask how early the bachelor’s path gives you experience with younger musicians.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which applications should I track?",
+        "Keep your college application, the music program form and scholarship audition signup on separate lines in your calendar. If you plan to transfer after the AA, bring the destination university’s catalog to advising. Check whether it expects another audition and which music courses it will count toward your intended major.",
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "How much should I reserve for a room?",
+        "The 2026–27 housing catalog lists $1,300 a semester for a double in Mark Allen or Wesley Taylor Hall or a triple in Nellie Lee. Add dining costs and tuition before subtracting confirmed scholarships. Eastern Arizona offers payment plans covering tuition, dorm and meal expenses if the amounts come due together.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Does a lighter course load affect housing?",
+        "Apply early for a room in Thatcher. Housing gives preference to full-time students and requires at least six credits. Before dropping a course to make more time for practice, ask how your new credit load could affect both the housing assignment and any scholarship tied to enrollment.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I find people outside the music program?",
+        "Head to the Hoopes Activities Center on North Campus. The Student Life office and Gila Hank’s Cafe are both there. Take a rehearsal calendar along and look for a club with regular meetings on an afternoon when you have time between class and an evening performance.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Where can I explore teaching jobs?",
+        "The Alumni Library houses the Career Service Center. Ask a counselor to help you read an Arizona school music job posting, then take the requirements to the music department. Which experiences in the degree would let you demonstrate how you teach beginners as well as how you play?",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I listen for at a concert?",
+        "Combine a concert visit with a faculty meeting. Ask how pianists get opportunities to accompany vocalists and instrumentalists. How much preparation time do they have with a soloist, and what happens if two groups need the same pianist during a busy performance week? Ask a current student how they handled their last scheduling conflict.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "105206": {
+    "name": "Mohave Community College",
+    "route": "/colleges/arizona/mohave-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Mohave College name change",
+        "https://www.mohave.edu/2025/08/04/mcc-officially-becomes-mohave-college/"
+      ],
+      [
+        "Advanced Manufacturing Training Center",
+        "https://www.mohave.edu/life-at-mcc/campus-locations/amtc/"
+      ],
+      [
+        "2026 Kingman certificate announcement",
+        "https://www.mohave.edu/2026/04/28/mohave-college-launches-new-mechatronics-and-manufacturing-programs-for-mohave-county-student/"
+      ],
+      [
+        "Pathway advising and registration",
+        "https://www.mohave.edu/getting-started-at-mcc/"
+      ],
+      [
+        "Tuition by course level",
+        "https://www.mohave.edu/paying-for-college/tuition-cost/"
+      ],
+      [
+        "Financial aid eligibility",
+        "https://www.mohave.edu/paying-for-college/financial-aid/financial-aid-eligibility/"
+      ],
+      [
+        "Neal Campus in Kingman",
+        "https://www.mohave.edu/life-at-mcc/campus-locations/neal-campus-kingman/"
+      ],
+      [
+        "Kingman Student Activities Council",
+        "https://www.mohave.edu/life-at-mcc/clubs/sac-neal-campus-kingman/"
+      ]
+    ],
+    "description": "Find Mohave’s manufacturing center in Kingman, compare its two certificates and plan travel between the airport industrial park and Neal Campus.",
+    "question": "Where are Mohave’s new manufacturing certificates taught in Kingman?",
+    "answer": "Head to the Advanced Manufacturing Training Center in the Kingman Airport Industrial Park. Mohave announced both certificates there in April 2026. If your search turns up two names, Mohave Community College announced its change to Mohave College in August 2025.",
+    "sections": {
+      "path": [
+        "Which certificate should I look at first?",
+        "Manufacturing Processes and Systems introduces industrial safety, motor controls and pneumatics. The college describes Industrial Maintenance and Mechatronics as the more advanced option. If you already work on a production floor, take a list of your responsibilities to an instructor and ask which program would give you the most new experience.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "How do I register for the right kind of class?",
+        "The center offers credit programs alongside noncredit corporate education. For a certificate, meet with a pathway advisor and build an education plan first. When you sign into myMohave Self-Service, compare the course codes in Student Planning with that list before enrolling in a class with a familiar title.",
+        [
+          1,
+          3,
+          0
+        ]
+      ],
+      "cost": [
+        "Can I use aid for a short program?",
+        "Ask the financial aid office to verify the exact award you plan to pursue. Eligibility depends in part on enrollment in a qualifying program. In December 2026, Mohave lists in-state tuition of $98 per credit for courses through the 200 level. Check the separate 2026–27 fee schedule before estimating the total.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Will I need to cross town between classes?",
+        "Check each room assignment. Neal Campus, with its library and computer area, is east of Stockton Hill Road and about four miles north of Interstate 40. The manufacturing center has a separate location near the airport. Test the trip between them before booking consecutive classes or a study session.",
+        [
+          1,
+          6
+        ]
+      ],
+      "support": [
+        "How can I get involved if my classes meet at the center?",
+        "Reach out to the Kingman Student Activities Council at Neal Campus. Students help plan events and manage budgets. Ask how the council gathers ideas from people who spend most of their week in the industrial park, and whether there is a project you could organize around a work shift.",
+        [
+          7,
+          1
+        ]
+      ],
+      "career": [
+        "What should I look for in local job postings?",
+        "Mohave identifies several possible directions, including industrial machinery maintenance and mechatronics technician work. Compare two current openings in Kingman. Highlight which duties call for prior workplace experience and which you could demonstrate through class projects. Ask a faculty member how graduates usually document those skills for a first interview.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Can I visit before applying?",
+        "The center’s Makerspace welcomes community members as well as students. Contact the center to check access hours and ask whether you can see a sample student project on the same trip. Find out which activities are open to visitors and which require enrollment in a course.",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "236328": {
+    "name": "University of Puget Sound",
+    "route": "/colleges/washington/university-of-puget-sound/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Puget Sound Outdoors leader selection and training",
+        "https://www.pugetsound.edu/puget-sound-outdoors/become-pso-leader"
+      ],
+      [
+        "Environmental Studies and Sciences pathways",
+        "https://www.pugetsound.edu/academics/environmental-studies-sciences"
+      ],
+      [
+        "Transfer admission and credit review",
+        "https://www.pugetsound.edu/admission/apply/transfer-students"
+      ],
+      [
+        "2026–27 attendance budget and billed costs",
+        "https://www.pugetsound.edu/student-financial-services-current-undergraduate-students/tuition-billing"
+      ],
+      [
+        "Incoming student scholarships and grants",
+        "https://www.pugetsound.edu/admission/student-financial-services/scholarships-grants"
+      ],
+      [
+        "Housing agreement for transfer students",
+        "https://www.pugetsound.edu/residence-life/housing-selection/housing-agreement"
+      ],
+      [
+        "Career and Employment Services advising",
+        "https://ces.pugetsound.edu/"
+      ]
+    ],
+    "question": "Can I train to lead Puget Sound Outdoors trips if I’ve never been backpacking?",
+    "answer": "Yes. The University of Puget Sound says previous outdoor recreation experience is optional. Students apply for STAF 104 and complete Wilderness First Responder training after the course. The program covers training fees for selected students. Leading trips is a volunteer commitment.",
+    "description": "Explore outdoor leadership at the University of Puget Sound in Tacoma, compare environmental majors and check housing credit, aid and weekend commitments.",
+    "sections": {
+      "path": [
+        "Do I want to study environmental policy or science?",
+        "Separate the interest that brings you outside from the question you want to study in Tacoma. The Environmental Policy and Decision Making major emphasizes community relationships and how policy affects environmental issues. Earth and Environmental Science trains students to examine human impacts scientifically. Ask both departments how they might approach the same local shoreline issue.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Will my prior environmental courses count toward the major?",
+        "Puget Sound sends an official transfer credit evaluation after admission. A department decides which accepted credits fit its own requirements. Keep syllabi and samples of any field assignments. If the evaluation lists a class only as elective credit, ask the department which information would help it make a more specific decision.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What will I owe beyond the training program?",
+        "Puget Sound’s 2026–27 full-time tuition is $67,550 before aid, with the comprehensive student fee listed separately. Incoming students receive merit consideration. Ask what your award would leave to cover and remember to budget for supplies and transportation outside the university bill. Volunteer weekends may also mean passing up a paid shift.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Do previous semesters in a residence hall count in Tacoma?",
+        "They can. Undergraduates generally live on campus for their first two full-time academic years. Transfer students can receive credit toward that rule for semesters spent living on campus elsewhere. Ask Residence Life to confirm how many terms remain before making an off-campus deposit or promising to share a rental with friends.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "What does the training schedule look like?",
+        "STAF 104 includes both classroom and field sessions. The separate responder course takes additional time. Bring your lab and work schedules to Puget Sound Outdoors and ask which dates require an entire weekend. Ask a current leader how often teams meet to organize trips during a busy academic month.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Could leading a trip help with a first job?",
+        "Use a Career and Employment Services appointment to practice describing how you organized an outing. Choose one decision you shared with a co-leader, explain what the group needed and describe how you adjusted plans. That example could be useful in interviews for community outreach roles as well as recreation jobs.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Who should I talk to on a Tacoma visit?",
+        "Meet a student leader and ask what they found hardest to learn without earlier outdoor experience. Then ask a faculty advisor to mark likely field days on a degree plan. Where might major requirements and volunteer weekends compete for the same dates?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "237057": {
+    "name": "Whitman College",
+    "route": "/colleges/washington/whitman-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Chemistry course sequence and placement",
+        "https://www.whitman.edu/academics/majors-and-programs/chemistry/curriculum"
+      ],
+      [
+        "Transfer credit conversion and evaluation",
+        "https://www.whitman.edu/registrar/current-students-and-alumni/transfer-credit/transfer-credit-faqs"
+      ],
+      [
+        "Published charges and financial aid estimates",
+        "https://www.whitman.edu/admission-and-aid/financial-aid-and-costs/how-much-does-whitman-cost"
+      ],
+      [
+        "Junior and senior housing in Walla Walla",
+        "https://www.whitman.edu/life-at-whitman/residence-life/junior-senior-housing-information/junior-senior-housing-faq"
+      ],
+      [
+        "Academic Resource Center tutoring",
+        "https://www.whitman.edu/academics/academic-resource-center/tutoring-at-whitman/arc-peer-tutors-and-coaches"
+      ],
+      [
+        "Faculty research groups in chemistry",
+        "https://www.whitman.edu/academics/majors-and-programs/chemistry/chemistry-research"
+      ]
+    ],
+    "question": "Can I start the organic chemistry sequence in spring at Whitman College?",
+    "answer": "Whitman’s chemistry department offers Organic I only in fall and Organic II only in spring. Most chemistry majors take both in their second year. If you plan to transfer to Walla Walla in January, find out whether previous work satisfies Organic I before building a schedule around the spring course.",
+    "description": "Check Whitman College’s organic chemistry sequence, quarter-credit conversions, research labs and the effect of a January transfer on housing and aid.",
+    "sections": {
+      "path": [
+        "Which first-year chemistry course should I choose?",
+        "Whitman offers several introductory tracks and uses a Chemistry Placement Tool to advise new students. Take it before you settle on a section with a convenient lab time. Ask how each possible starting point would prepare you for Organic I the following fall and where the accompanying math courses fit.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will five quarter credits cover a full semester course?",
+        "Whitman converts each quarter credit to two-thirds of a semester credit and does not award fractional credit. Its example shows that five quarter credits could count for three semester credits. Bring a course description and lab schedule to the department so you can discuss both the credit total and the preparation needed for spring.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What if the calendar leaves me with a light semester?",
+        "Whitman publishes full-time tuition of $70,752 for 2027–28. If a delayed course would put you on a part-time schedule, request a new estimate using the exact credits you expect to carry. The college bases aid on registered credits. Compare that term with the cost of staying in Walla Walla longer to finish.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Could I rent nearby as a junior?",
+        "For 2026–27, Whitman encourages juniors and seniors to use college housing but leaves them the choice. Check the rule for your own year and confirm your class standing. If you expect a summer away, compare a yearlong lease with the cost of moving supplies and finding summer storage.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where should I go if I fall behind?",
+        "Request an Academic Resource Center peer tutor early in the course. Whitman uses students who have completed the class and received a faculty recommendation, and availability varies. While you wait, narrow a difficult assignment down to the first step you cannot explain and take that question to the instructor.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Is chemistry research always based at a bench?",
+        "Whitman’s Biswas group uses computational models to study chemical questions. Compare that approach with a lab using instruments to collect measurements. Ask faculty what a beginning researcher would spend the most time doing and how much experience with mathematics or coding would help before joining a project.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I ask at a chemistry department visit?",
+        "Bring a two-year calendar with every fall and spring marked. Ask an advisor to place both organic courses, the remaining labs and time for independent research on it. If one transfer course falls short, which change would keep your next fall available for Organic I?",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    }
+  },
+  "443410": {
+    "name": "DigiPen Institute of Technology",
+    "route": "/colleges/washington/digipen-institute-of-technology/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "BA in Game Design concentrations and projects",
+        "https://www.digipen.edu/academics/game-design-and-development-degrees/ba-in-game-design"
+      ],
+      [
+        "Transfer evaluation and project restrictions",
+        "https://www.digipen.edu/admissions/how-to-apply/for-transfer-applicants"
+      ],
+      [
+        "Redmond undergraduate costs for 2026–27",
+        "https://www.digipen.edu/admissions/tuition-and-cost/2026-27-undergraduate-cost-of-attendance"
+      ],
+      [
+        "Financial aid and net price",
+        "https://www.digipen.edu/admissions/tuition-and-cost"
+      ],
+      [
+        "Housing shuttle and parking registration",
+        "https://www.digipen.edu/campus-life/student-services/transportation-and-parking"
+      ],
+      [
+        "Academic and student success advising",
+        "https://www.digipen.edu/student-portal/student-services/academic-advising"
+      ],
+      [
+        "Career and Alumni Relations opportunities",
+        "https://www.digipen.edu/student-portal/student-services/career-services"
+      ]
+    ],
+    "question": "Can I skip DigiPen’s game projects if I’ve already made games at another college?",
+    "answer": "Don’t count on it. DigiPen generally excludes designated project and performance courses from transfer credit. In Redmond, the BA in Game Design builds team projects into every year. Get a semester-by-semester plan showing which projects you would still need before estimating your graduation date.",
+    "description": "Compare transfer credit, tuition thresholds and yearly team projects in DigiPen’s BA in Game Design, with practical questions for a visit to Redmond.",
+    "sections": {
+      "path": [
+        "What would my job be on a game team?",
+        "BA students work with programmers, artists and audio specialists. Imagine that a player keeps missing an important clue. Would you move the clue, change the path through the level or study how people notice it? Junior-year concentration options include level design, user experience and user research, giving you several ways to explore that question.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How can I prepare for a transfer review?",
+        "Collect course descriptions from the year you took each class and arrange for official transcripts. DigiPen describes a transfer evaluation process after admission. Ask the registrar to distinguish a course accepted for general credit from one that actually satisfies a degree requirement or lets you register for a later project.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Would a lighter semester save much money?",
+        "In 2026–27 DigiPen charges $1,410 per credit below 15 credits. Fourteen credits cost $19,740 in tuition, only $670 less than the $20,410 flat rate covering 15 to 22 credits. Ask Financial Aid for a revised estimate before dropping a course, especially if the change would add a semester of living expenses.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How would I get home after a late playtest?",
+        "DigiPen runs a shuttle between campus and nearby DigiPen Housing units. Compare the final departure with the time your group expects to finish. If you plan to drive, register your vehicle and leave time to look for a space. Free campus parking is available in order of arrival.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who helps when two project deadlines collide?",
+        "Talk with a Student Success Advisor about the sequence before changing your registration. Bring the project calendar and a list of courses that depend on this semester’s work. Ask which change would protect your team responsibilities and leave enough room for the design concentrations you want to pursue.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Which parts of a group game belong in my portfolio?",
+        "Keep a short record of one design choice, what happened in testing and what you changed. Take that record to a one-on-one career appointment. Ask how to credit teammates clearly. If a studio offers an internship, check the college’s approval steps before starting work for credit.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask to see in Redmond?",
+        "Ask to compare an early playable version with the finished game from the same team. Which decision belonged to a design student, and how did feedback reach the programmers and artists? Ask a transfer student when they first joined a project team. What did they wish they had learned about working in a group before arriving?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "166027": {
+    "name": "Harvard University",
+    "route": "/colleges/massachusetts/harvard-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Sophomore concentration declaration",
+        "https://college.harvard.edu/about/news/exploring-sophomore-concentration-declaration"
+      ],
+      [
+        "Liberal arts and sciences degree options",
+        "https://college.harvard.edu/academics/liberal-arts-sciences"
+      ],
+      [
+        "Harvard College application requirements",
+        "https://college.harvard.edu/admissions/apply/application-requirements"
+      ],
+      [
+        "Undergraduate aid by income and assets",
+        "https://college.harvard.edu/admissions/why-harvard/affordability"
+      ],
+      [
+        "First-year residential life",
+        "https://college.harvard.edu/student-life/residential-life"
+      ],
+      [
+        "College advising network",
+        "https://college.harvard.edu/academics/advising"
+      ],
+      [
+        "Undergraduate research and faculty positions",
+        "https://college.harvard.edu/academics/research"
+      ]
+    ],
+    "description": "Explore when Harvard College students choose a concentration, how joint and double programs differ and what first-year advising and aid cover in Cambridge.",
+    "question": "Do I need to choose my major when applying to Harvard College?",
+    "answer": "No. Harvard College calls a major a concentration. Students generally declare in the fall of sophomore year. Use your first year in Cambridge to try introductory work in several fields and check which sequences need an early start. This timeline applies to Harvard’s undergraduate College.",
+    "sections": {
+      "path": [
+        "How do a joint and a double concentration differ?",
+        "A joint concentration brings two disciplines together around an interdisciplinary senior thesis. A double concentration keeps two distinct paths with little overlap. The double option generally doesn’t require a thesis unless an honors-only field requires one. Try writing down the research question that connects your interests. If you have two unrelated questions, examine the double option first.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Can I also wait to decide about testing?",
+        "Plan for the SAT or ACT during the application process. Harvard College describes exceptions when those tests are inaccessible. If access is an issue, check the alternatives and explanation the admissions office accepts before submitting your file. The flexibility to explore a field later has no bearing on the testing requirement.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Does free tuition cover my room?",
+        "For families with typical assets, Harvard distinguishes between covering tuition at incomes up to $200,000 and covering all billed expenses at incomes up to $100,000. Ask for your own estimate. If your family is budgeting for housing, meals and travel, mark which expenses the offer pays and which still require money from home.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Where does a first-year student spend the day?",
+        "New students share suites near Harvard Yard and have most meals in Annenberg Hall. On a visit, walk between the Yard and buildings used by two departments on your list. Notice how much of a break you would need to eat between a morning seminar and an afternoon lab.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who helps me narrow down my choices?",
+        "Start with the advising network and seek out departmental advisors when your questions turn to prerequisites and timing. Bring a possible schedule to each department. Your residential proctor can help with a different issue, such as finding a workable way to share a suite when everyone keeps different hours.",
+        [
+          5,
+          4
+        ]
+      ],
+      "career": [
+        "How can I test an interest through work?",
+        "Harvard’s Faculty Aide Program connects undergraduates interested in research assistant work with professors. The Harvard College Research Program is another route to investigate for research support. Ask what a beginner would actually do each week and how much preparation you need before developing a project of your own.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask before leaving Cambridge?",
+        "Ask an advisor to sketch two sophomore schedules around the same pair of subjects. Which course would you need this spring to keep both possible? Ask who could advise a joint thesis and whether there is room for a research job alongside the proposed course load.",
+        [
+          0,
+          1,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "168430": {
+    "name": "Worcester State University",
+    "route": "/colleges/massachusetts/worcester-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Combined occupational studies and occupational therapy catalog",
+        "https://catalog.worcester.edu/undergraduate/school-education-health-natural-sciences/occupational-studies/"
+      ],
+      [
+        "Worcester State first-year deadlines",
+        "https://www.worcester.edu/admissions-aid/undergraduate-admissions/first-year-students/"
+      ],
+      [
+        "Undergraduate tuition and fee breakdown",
+        "https://www.worcester.edu/admissions-aid/cost-financial-aid/undergraduate-tuition-fees/"
+      ],
+      [
+        "Applying for financial aid",
+        "https://www.worcester.edu/admissions-aid/cost-financial-aid/applying-for-financial-aid/"
+      ],
+      [
+        "Commuter decals and parking",
+        "https://www.worcester.edu/university-police/parking/"
+      ],
+      [
+        "Writing Center reading appointments",
+        "https://www.worcester.edu/academics/academic-resources/academic-support-services/writing-center/"
+      ],
+      [
+        "Occupational therapy applied learning",
+        "https://www.worcester.edu/occupational-therapy/applied-learning/"
+      ]
+    ],
+    "description": "Check Worcester State’s occupational studies application deadline, conditional master’s admission, commuter parking and the fees beyond in-state tuition.",
+    "question": "Can a first-year student enter Worcester State’s combined occupational therapy program in January?",
+    "answer": "No. Worcester State accepts first-year Occupational Studies applications for fall entry and lists January 15 as the firm application deadline. That’s earlier than the March 1 general regular decision deadline. Apply for the combined program when you apply to the university.",
+    "sections": {
+      "path": [
+        "What does conditional admission mean?",
+        "The five-and-a-half-year program combines a BS in Occupational Studies with a Master of Occupational Therapy. Admission to the undergraduate program brings conditional graduate admission. To move into the master’s program, complete the major with at least a 3.2 major GPA. The catalog also requires a C or better in undergraduate prerequisites and major courses.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What goes into the first-year review?",
+        "Worcester State considers high school rank and coursework relevant to the program. Ask your school to send an official transcript that includes first-quarter senior grades directly to Admissions. Check when your school releases grades and how long processing takes. Enrollment is limited, so leave time to correct a missing item before January 15.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Why is the tuition line so much lower than the total?",
+        "The 2026–27 undergraduate day schedule lists $970 in annual Massachusetts resident tuition and $11,824 in fees. That adds up to $12,794 before housing and other expenses. Use school code 002190 on the FAFSA. Ask for a separate cost projection for the graduate portion and find out which undergraduate awards would end.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What if my commuter decal hasn’t arrived?",
+        "For fall 2026, Worcester State directed registered commuters missing a mailed decal to University Police in Wasylean Hall with student ID. Check the instructions for your own term. Separately, map travel to any off-campus fieldwork sites before assuming that getting to Chandler Street covers the entire week.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Can someone help me work through a difficult reading?",
+        "The Writing Center in Sullivan 306 offers individual reading sessions. Take a challenging article and ask a consultant to help you find the author’s main claim and mark the supporting evidence. That skill becomes useful when the occupational studies program asks you to assess research and develop a proposal.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "When will I work outside the classroom?",
+        "The university describes simulation work and student experiences in community settings. The catalog places Level II fieldwork after completion of academic coursework. Ask the department how a site is chosen, how much notice students get and which travel or scheduling constraints to disclose before assignments are made.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I bring to the department?",
+        "Bring a calendar showing when you expect to finish each part of the combined degree. At the Ghosh Science and Technology Center, ask which courses run only once a year and what happens if you need to repeat one. Have someone explain when your major GPA is reviewed for progression.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "442295": {
+    "name": "Ave Maria School of Law",
+    "route": "/colleges/florida/ave-maria-school-of-law/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Naples law clinics",
+        "https://www.avemarialaw.edu/clinical-programs/"
+      ],
+      [
+        "Externship fieldwork and seminar",
+        "https://www.avemarialaw.edu/certified-legal-internships/"
+      ],
+      [
+        "JD application requirements",
+        "https://www.avemarialaw.edu/admissions/application-requirements/"
+      ],
+      [
+        "Entering student costs and scholarships",
+        "https://www.avemarialaw.edu/financial-aid/"
+      ],
+      [
+        "December 2026 accreditation and aid update",
+        "https://www.avemarialaw.edu/accreditation-status-next-steps/"
+      ],
+      [
+        "Campus apartments and rental terms",
+        "https://www.avemarialaw.edu/admissions/campus-housing/"
+      ],
+      [
+        "Naples campus life",
+        "https://www.avemarialaw.edu/campus-life/"
+      ]
+    ],
+    "description": "Compare Ave Maria School of Law’s Naples clinics and externships, estimate first-year expenses and plan a visit before choosing a place to live.",
+    "question": "Could I work directly with clients as a law student at Ave Maria in Naples?",
+    "answer": "Yes. Students in Ave Maria School of Law’s legal clinics work with clients under faculty supervision. For example, students in the Veterans and Servicemembers Law Clinic interview clients, research questions and draft arguments. Ask when you would be eligible to apply and how the clinic allocates places.",
+    "sections": {
+      "path": [
+        "Should I pursue a clinic or an externship?",
+        "For practice following a client matter from an interview to a written argument, look closely at the veterans clinic. If you want to see how a judge evaluates competing positions, explore a judicial externship. The externship program combines work in a host office with a seminar for academic credit.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which application materials have a time limit?",
+        "Ave Maria asks for an LSAT score within five years and a recent recommendation written within two years. Begin with the Credential Assembly Service and have each postsecondary institution send transcripts directly to LSAC. Budget time to edit your personal statement down to the school’s three-page limit.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much of the first-year estimate goes to the school?",
+        "The 2026–27 entering class figures include $50,900 in tuition and $2,850 in fees. The $86,515 attendance estimate also accounts for living expenses and other costs. Your application doubles as your institutional scholarship application. Read the law school’s December 2026 update and request current written funding information for your entering year before relying on loans.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "When can I request a campus apartment?",
+        "You can submit a housing application after depositing. Compare the campus rental terms with a lease near Vineyards Community Park. Water and an electricity allowance are among the campus benefits. Ask how the school bills usage above that allowance. A student bringing a pet should review the housing restriction before applying.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "What could I do between long reading sessions?",
+        "The Naples campus has a chapel, student organizations and the Cancro Family Wellness Center. Walk from the law library to the fitness center and see whether a class or a short workout could fit into your timetable. Commuters might also want to check when student groups typically meet.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "How can I use an externship to explore a practice setting?",
+        "The school reports placements in Southwest Florida as well as other cities. Ask a site supervisor which assignments allow a student to receive written feedback and how often the supervisor meets with an extern. Compare those expectations with the travel and housing costs of leaving Naples for a term.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask a clinic professor?",
+        "Ask for a walk-through of an anonymized matter. Which parts could a student prepare independently? When would the professor review the work, and how would the team maintain contact with the client during exams or semester breaks? Ask how many hours students reserve for that work each week.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "446048": {
+    "name": "Ave Maria University",
+    "route": "/colleges/florida/ave-maria-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Biology curriculum and faculty",
+        "https://www.avemaria.edu/academics/degree-programs/biology"
+      ],
+      [
+        "Undergraduate application and interview",
+        "https://www.avemaria.edu/admissions/admissions-process"
+      ],
+      [
+        "Undergraduate cost summary",
+        "https://www.avemaria.edu/admissions/tuition-and-cost"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://www.avemaria.edu/admissions/financial-aid"
+      ],
+      [
+        "Residence hall floor plans",
+        "https://www.avemaria.edu/campus-life/residence-halls"
+      ],
+      [
+        "Tutoring and student support",
+        "https://www.avemaria.edu/academics/student-support-services"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://www.avemaria.edu/academics/career-services"
+      ]
+    ],
+    "description": "Learn how to budget for biology labs at Ave Maria University, compare residence hall layouts and prepare questions for a science faculty visit.",
+    "question": "Does Ave Maria University’s 2027–28 undergraduate price include biology lab fees?",
+    "answer": "No. Ave Maria’s published $34,804 undergraduate tuition and fees subtotal for 2027–28 excludes laboratory fees and textbooks. Ask the biology department for a likely first-year course list, then request an estimate for the sections with labs before comparing offers.",
+    "sections": {
+      "path": [
+        "How broad is the biology degree?",
+        "The department spans botany, zoology and ecology as well as physiology and cell and molecular biology. If you enjoy both field observations and work at a lab bench, ask the undergraduate program director to compare the BA and BS plans. Identify which courses would let you try both approaches before choosing upper-level electives.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should I cover in the interview?",
+        "AMU accepts online applications without an application fee and asks applicants to arrange an admissions interview, either virtually or in person. Request official transcripts early. The admissions page references an older test policy for 2025, so confirm the requirements for your entry year and for any scholarships you intend to pursue.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What would living on campus add?",
+        "For 2027–28, the university’s on-campus subtotal adds $16,094 for housing, meals, laundry and medical fees. That brings the combined annual figure to $50,898 before the separate biology expenses. Ask Financial Aid which academic or faith-based scholarship opportunities require additional materials and what you would need to do to renew an award.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where does the third desk fit?",
+        "In a typical AMU triple room, one bed is elevated above the third study area. It can be easy to miss that desk on the floor plan. Look at the photos alongside the drawings and compare a triple with a suite. Think about how you would handle an early lab when roommates are sleeping.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "What if I need help after my first exam?",
+        "Free tutoring is available by appointment through the tutoring app. Look up your specific biology class and bring one example of a topic you could explain aloud but struggled to answer in writing. Academic counselors can also work on study routines, time management and test preparation.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Where do I start looking for science experience?",
+        "AMU’s career team offers workshops and uses Handshake for internship and job searches. Try searching separately for laboratory and environmental work. Make a short list of skills employers request and ask a professor which courses give you meaningful practice in those techniques.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during a department visit?",
+        "Request a look at an introductory lab assignment. How large is the working group, who reviews the results and when can students discuss an unexpected finding with the instructor? Ask whether you could see where students prepare reports between classes. Bring your draft schedule and check the walk between lab buildings.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "500087": {
+    "name": "Doral College",
+    "route": "/colleges/florida/doral-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Doral dual enrollment application",
+        "https://doral.edu/ApplyDualEnrollment-new"
+      ],
+      [
+        "School partners by district",
+        "https://doral.edu/Participating-Dual-Enrollment-Partners"
+      ],
+      [
+        "Eligibility and restricted admission",
+        "https://doral.edu/Admissions-Requirements-new"
+      ],
+      [
+        "Dual enrollment planning",
+        "https://doral.edu/AdvisingDualEnrollmentStudents-new"
+      ],
+      [
+        "Doral dual enrollment FAQ",
+        "https://doral.edu/uploads/DE%20FAQ%20%281%29.pdf"
+      ],
+      [
+        "Registration and student services",
+        "https://doral.edu/Enrollment-StudentServices"
+      ],
+      [
+        "Library access",
+        "https://doral.edu/Learning-Support"
+      ],
+      [
+        "Transfer and placement assistance",
+        "https://doral.edu/StudentServices-new"
+      ]
+    ],
+    "description": "Find the right Doral College application for your high school, check dual enrollment costs and plan courses that work toward both graduation and an AA.",
+    "question": "Why can’t I find my high school in Doral College’s dual enrollment application?",
+    "answer": "If your school uses Colegia, open the DC SIS app inside Colegia. Doral says the separate application for other schools will cause errors for Colegia students. If your school is still missing, stop and contact your dual enrollment advisor or studentaffairs@doral.edu before creating another application.",
+    "sections": {
+      "path": [
+        "Which classes could count twice?",
+        "Bring your high school graduation checklist to the advising meeting. Doral’s equivalency guide identifies courses that satisfy high school and Associate in Arts requirements, the terms when they run and which involve writing. Match any planned AP courses against the AA planning sheet before you register so you can spot possible overlap.",
+        [
+          3
+        ]
+      ],
+      "admission": [
+        "How will I know if I qualify?",
+        "Check the partner list by district and grade range. The standard route calls for a 3.0 unweighted GPA, school recommendation and evidence of college readiness. A student meeting the reading and writing standards but missing the math standard may qualify for restricted enrollment. That route excludes both science and math classes until the requirement is met.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Will I get a tuition bill?",
+        "Doral’s FAQ says dual enrollment students are exempt from tuition and fees. The calculation changes after high school graduation. If you plan to finish your AA at Doral as a regular undergraduate, ask for a separate price estimate for those remaining courses and find out when to apply for financial aid.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Would I travel to Doral for every class?",
+        "Start at your school. Dual enrollment students register through the onsite advisor, and the college publishes a suggested plan for students doing most or all of the AA online. Ask where each section meets, what time you need to log in and how it fits around your regular school day.",
+        [
+          5,
+          3
+        ]
+      ],
+      "support": [
+        "Where can I get help after the school day?",
+        "Open Canvas to reach Doral’s electronic library through LIRN. Try finding a journal article as soon as you receive a research assignment. If you need help organizing an argument after practice, the college lists round-the-clock online tutoring through Tutor.com for dual enrollment students.",
+        [
+          6,
+          3
+        ]
+      ],
+      "career": [
+        "What happens when I choose a university major?",
+        "Doral offers transfer assistance for AA students, including help comparing schools, applying and navigating financial aid. Its majors guide can help you work backward from a university prerequisite. Bring two possible majors and ask which introductory class would keep both options open next year.",
+        [
+          7,
+          3
+        ]
+      ],
+      "visit": [
+        "What should I bring to an advisor meeting?",
+        "Bring a copy of the agreement signed by you and your parent or guardian. Ask who will certify your eligibility, how to check that registration went through and which AA calendar deadline applies to your intended term. Save the original application email in case you need to reopen it.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "178411": {
+    "name": "Missouri University of Science and Technology",
+    "route": "/colleges/missouri/missouri-university-of-science-and-technology/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "S&T catalog on student design teams",
+        "https://catalog.mst.edu/undergraduate/generalinformation/studentdesignandexperientiallearningcentersdelc/"
+      ],
+      [
+        "Student Design Center enrollment",
+        "https://design.mst.edu/joinsdelc/"
+      ],
+      [
+        "Transfer guides and admissions",
+        "https://futurestudents.mst.edu/admissions/transfer/"
+      ],
+      [
+        "Tuition and housing estimator",
+        "https://sfs.mst.edu/tuitioncosts/cost-estimates/"
+      ],
+      [
+        "Approved housing policy",
+        "https://reslife.mst.edu/livingoptions/housing-policy/"
+      ],
+      [
+        "Student Success Center tutoring",
+        "https://ssc.mst.edu/tutoring/drop-intutoring/"
+      ],
+      [
+        "Spring 2027 career fair",
+        "https://career.mst.edu/careerfair/"
+      ]
+    ],
+    "description": "Explore design team roles for any Missouri S&T major and check Rolla housing rules, transfer credits and career fair preparation.",
+    "question": "Can I join a design team at Missouri S&T if I’m studying business?",
+    "answer": "Yes. Missouri S&T opens its student design teams to all majors. At the Kummer Student Design Center in Rolla, teams have access to business offices and support for marketing, fundraising and communications alongside engineering facilities. Current students can select a team through the center’s member portal.",
+    "sections": {
+      "path": [
+        "How would I find a role that fits?",
+        "Think about what you’d enjoy doing when a project falls behind. You might want to test a component, find another supplier or explain a delay to a sponsor. The student-run teams bring those interests together. Ask a team lead which decisions a new member can own through the end of a project.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What if a course is missing from the transfer database?",
+        "S&T says a missing entry can mean the course still needs evaluation. Compare the transfer guide with your transcript, then send admissions a syllabus for any class without an equivalent. Before accepting an offer, ask the department whether a credit satisfies a prerequisite for the next course in your major.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Would a lighter term leave more money for project travel?",
+        "S&T lists flat tuition for 12 through 18 credits. Dropping from 16 to 13 hours could free time without lowering tuition. Run the cost tool with your degree and residency, then ask financial aid how the change affects scholarships. Find out separately how the team funds trips and what members pay themselves.",
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Can I use dual enrollment to meet the housing rule?",
+        "The 60-credit route out of approved housing counts work completed after high school graduation. Other ways to meet the requirement include four semesters living in approved housing or turning 21 before the term starts. If you plan to stay with family near Rolla, check the exemption criteria before deciding where to live.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where should I turn if a build takes over my study time?",
+        "The Student Success Center directs students to Innovation Lab 117 for tutoring help. Ask for the current drop-in calendar and group learning options. Pick a weekly session before agreeing to evening team commitments. If your lab report is the sticking point, also check the Writing & Communication Center.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What could I bring to the career fair?",
+        "S&T lists its spring 2027 fair for February 9 at the Gale Bullman Multi-Purpose Building. Review participating employers on Handshake. Prepare a short account of one design decision, including its cost and the result. Ask an employer how an intern would participate in that same decision at work.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I see on North Bishop Avenue?",
+        "At the Kummer Student Design Center, ask a member to show how the team records training in the portal. Which activities can begin right after signup? How does the group make sure the person managing purchases understands what changed on the shop floor before placing an order?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "178420": {
+    "name": "University of Missouri-St Louis",
+    "route": "/colleges/missouri/university-of-missouri-st-louis/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Internships by department",
+        "https://bulletin.umsl.edu/internshipandcoops/"
+      ],
+      [
+        "Criminology and criminal justice course requirements",
+        "https://bulletin.umsl.edu/artsandsciences/criminologyandcriminaljustice/"
+      ],
+      [
+        "Transfer admission thresholds",
+        "https://www.umsl.edu/admissions/transfer/requirements.html"
+      ],
+      [
+        "Tuition by college and degree",
+        "https://www.umsl.edu/sfs/tuition-fees/index.html"
+      ],
+      [
+        "Directions to the Millennium Student Center",
+        "https://www.umsl.edu/admissions/explore-visit/directions-to-campus.html"
+      ],
+      [
+        "University Tutoring Center",
+        "https://www.umsl.edu/outreach-and-support/utc/"
+      ],
+      [
+        "Criminology career resources",
+        "https://www.umsl.edu/ccj/resources/career.html"
+      ],
+      [
+        "Career Services",
+        "https://www.umsl.edu/career-services/index.html"
+      ]
+    ],
+    "description": "Plan a UMSL criminology internship, check junior standing and resident tuition, and try the North Campus MetroLink trip to the Millennium Student Center.",
+    "question": "Is the criminology internship required at the University of Missouri–St. Louis?",
+    "answer": "No. UMSL lists CRIMIN 3280 as an elective and encourages majors to take it as juniors or seniors. You need junior standing to enroll. The faculty-supervised internship is worth three semester hours and can be repeated for up to six credits total.",
+    "sections": {
+      "path": [
+        "What if I’d rather analyze data than work in the field?",
+        "Look at the department’s research methods and quantitative analysis coursework. The latter includes a lab and applies statistics to criminal justice questions. If you’re drawn to research, ask the internship coordinator whether a placement could include analyzing trends and presenting findings alongside the usual experience in an agency.",
+        [
+          1,
+          6
+        ]
+      ],
+      "admission": [
+        "How does a transfer student reach the prerequisite?",
+        "UMSL uses 24 earned college semester hours for its transfer admission threshold. Below that, first-year requirements also apply and the college transcripts must document at least a 2.3 GPA. After evaluation, ask which credits move you toward junior standing. Meeting the transfer threshold alone won’t establish eligibility for the internship.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What might three credits cost?",
+        "UMSL lists $550 per credit for Missouri residents in Arts and Sciences bachelor’s programs in 2026–27. At that rate, three credits work out to $1,650 in tuition. Ask Student Financial Services how your aid would change if you took the internship over summer instead of replacing a fall elective.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Which MetroLink stop should I try on a visit?",
+        "Use UMSL North Campus for the Millennium Student Center. If you drive, the garages and Lot E are nearby. The university directs daytime visitors to Room 327 for a parking pass. Try the trip again at the hour you would need to leave campus for a potential internship.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I get steady help with statistics?",
+        "Ask the University Tutoring Center about a semester-long peer match early in the course. The center also offers free drop-in support and online help through NetTutor. Check which service covers your class and bring a sample problem that shows where interpreting the result gets difficult.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "What jobs could use those skills?",
+        "The department points students to Missouri’s Statistical Analysis Center and the state judiciary among other career resources. Pick one opening and identify which skills you can already demonstrate with classroom work. Ask Career Services how to explain your contribution to a group research project without disclosing sensitive data.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "What would make a second internship worthwhile?",
+        "Ask an advisor how repeat credit fits your degree audit. Could you compare a community organization with a public agency or undertake a more substantial project with the same supervisor? Find out who approves the second assignment and when the faculty member reviews your goals. Take a draft timeline with you, including the date you expect to graduate.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "215293": {
+    "name": "University of Pittsburgh-Pittsburgh Campus",
+    "route": "/colleges/pennsylvania/university-of-pittsburgh-pittsburgh-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Pittsburgh pharmacy pathway for prospective students",
+        "https://www.pharmacy.pitt.edu/academics/doctor-pharmacy/prospective-students"
+      ],
+      [
+        "Pharmacy guarantee requirements",
+        "https://www.pharmacy.pitt.edu/academics/doctor-pharmacy/apply-pharmd-program/pitt-pharmacy-guarantee-applicant"
+      ],
+      [
+        "Tuition and mandatory fees",
+        "https://www.tuition.pitt.edu/"
+      ],
+      [
+        "Pitt financial aid",
+        "https://financialaid.pitt.edu/"
+      ],
+      [
+        "Panther Central housing options",
+        "https://www.pc.pitt.edu/housing-services"
+      ],
+      [
+        "Pharmacy student organizations",
+        "https://www.pharmacy.pitt.edu/student-life/student-organizations"
+      ],
+      [
+        "Office of Experiential Learning",
+        "https://www.pharmacy.pitt.edu/academics/doctor-pharmacy/office-experiential-learning"
+      ]
+    ],
+    "description": "Follow the Pittsburgh campus path from Dietrich to Pitt Pharmacy, including the guarantee application, separate GPA checks and professional rotations.",
+    "question": "Does a Pitt pharmacy guarantee let me skip the PharmCAS application?",
+    "answer": "No. Even students who receive a guarantee must complete the pharmacy application requirements, usually during their second undergraduate year. On the Pittsburgh campus, you start in the Dietrich School of Arts and Sciences and move into the School of Pharmacy for the professional program.",
+    "sections": {
+      "path": [
+        "What does the full timeline look like?",
+        "Pitt describes 60 to 62 credits of prerequisites, typically over two years, followed by four years in the professional PharmD program. The guarantee requires at least a C in every preprofessional course. Track two separate GPA calculations of at least 3.25, one for all prerequisite work and another for required math and science courses.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Where do I indicate pharmacy in high school?",
+        "Choose Dietrich for Pittsburgh and select pharmacy in the Guaranteed Admissions Program menu on your first-year application. That puts you under consideration. If you get the guarantee, check with an advisor before scheduling summer classes elsewhere. Pitt requires its own math and science courses and reviews AP and dual enrollment credit individually.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How much of my first aid offer carries forward?",
+        "Use Pitt’s 2026–27 rate tables to practice pricing a Dietrich year separately from a professional year. Then ask financial aid which scholarships would still apply when your school changes. Request the required fees for each stage and mark the years when you might need additional funding beyond your original undergraduate plan.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Will my housing status change when I enter Pharmacy?",
+        "Panther Central has different housing instructions for guaranteed upper-class students and those without a housing guarantee. Ask which category will apply before you make plans with roommates. A pharmacy seat concerns academics. Check housing deadlines independently and compare the university’s leased apartment options if you want a longer stay in Pittsburgh.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "How can I explore the profession while still in Dietrich?",
+        "Start with RxPrep, the undergraduate pharmacy organization, or contact an RxAmbassador for a student perspective. Later, compare groups in the professional school such as the Pharmaceutical Consulting Network and the Academy of Managed Care Pharmacy. Ask which activities an undergraduate can observe before committing to the next stage.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "How much choice is there during rotations?",
+        "Pitt’s Office of Experiential Learning builds a sequence of practice experiences and offers electives in different fields. Ask a student how they selected an elective after an earlier rotation changed their interests. Find out what a preceptor observes and how a student receives feedback on progress.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Can I tour the professional school before I apply?",
+        "Pitt Pharmacy lists Monday tours at noon during the academic year. Arrange one separately from your undergraduate visit. Bring an outline of your first four semesters and ask how to check both GPA requirements before the PharmCAS cycle begins. Leave time to walk back to your likely first-year classrooms.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "215284": {
+    "name": "University of Pittsburgh-Johnstown",
+    "route": "/colleges/pennsylvania/university-of-pittsburgh-johnstown/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Johnstown campus residency requirement",
+        "https://www.johnstown.pitt.edu/student-life/living/housing-services/housing-how-tos/campus-residency-requirement"
+      ],
+      [
+        "Academic and REB commuter scholarships",
+        "https://www.johnstown.pitt.edu/admissions/financial-aid/financial-aid-process/scholarships"
+      ],
+      [
+        "Mechanical Engineering",
+        "https://www.johnstown.pitt.edu/academics/degree-finder/mechanical-engineering"
+      ],
+      [
+        "Civil Engineering",
+        "https://www.johnstown.pitt.edu/academics/degree-finder/civil-engineering"
+      ],
+      [
+        "First-year application process",
+        "https://www.johnstown.pitt.edu/admissions/first-year-students-application-process"
+      ],
+      [
+        "Student Success and Owen Library",
+        "https://www.johnstown.pitt.edu/student-life/student-success"
+      ],
+      [
+        "Career Services",
+        "https://www.johnstown.pitt.edu/student-life/student-success/career-services"
+      ],
+      [
+        "Campus visits",
+        "https://www.johnstown.pitt.edu/admissions/visit-pitt-johnstown"
+      ]
+    ],
+    "description": "Compare Pitt-Johnstown’s 50-mile housing exemption with the separate REB commuter scholarship, then plan a campus visit around engineering and student support.",
+    "question": "Does living within 50 miles of Pitt-Johnstown qualify me for the REB Commuter Scholarship?",
+    "answer": "Distance alone won’t qualify you. The campus uses 50 miles for its housing exemption. The fall 2027 REB competition requires full-time commuter status and residence in Bedford, Cambria, Indiana, Somerset or Westmoreland County, along with financial need and exceptional academic performance. It is for new first-time freshmen.",
+    "sections": {
+      "path": [
+        "Can I study engineering without moving to Pittsburgh?",
+        "Pitt-Johnstown offers accredited mechanical and civil engineering majors locally. Compare the kind of work you would travel to campus for. If you want to analyze machinery or design a product, explore mechanical engineering. For questions about a road network, a building or water infrastructure, start with civil. Ask both departments when students usually work on team projects.",
+        [
+          2,
+          3
+        ]
+      ],
+      "admission": [
+        "What would I submit for fall 2027?",
+        "The campus accepts its free admission application online or on paper. You can use the online STARS option to report your academic record. SAT and ACT scores are optional for general admission. If you want the REB award, review the scholarship’s separate academic criteria before deciding whether to send scores.",
+        [
+          4,
+          1
+        ]
+      ],
+      "cost": [
+        "What costs could REB cover?",
+        "Selected recipients can receive tuition, required fees, books and parking registration for up to four years or until they complete the degree. For full consideration, Johnstown lists January 22 for admission materials, the FAFSA and the REB application. Other academic scholarships receive automatic consideration with admission, so keep the two processes separate.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "How does the housing exemption work?",
+        "Full-time first-year students generally live on campus for four consecutive fall and spring semesters. The policy lists living with parents or a legal guardian within 50 commuting miles as an exception. It says a home address inside the radius triggers automatic exemption. If your mailing address and actual living arrangements differ, contact Housing before signing a lease.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Where can I spend a long break between labs?",
+        "Find Owen Library and the Academic Success Center on your visit. Try accessing a journal database before you need it for a project. Ask the center how to arrange learning support on a day you already have classes so an appointment does not add another round trip.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Can a local internship help me choose a field?",
+        "Career Services has resources for internships and graduate study. Take a pair of job descriptions, perhaps one in manufacturing and another in transportation. Ask which technical skills you could practice before the summer and whether you could reach the suggested worksites from home on your current schedule.",
+        [
+          6,
+          2,
+          3
+        ]
+      ],
+      "visit": [
+        "What would I ask a Mountain Cat Ambassador?",
+        "The weekday visit combines a student-led tour with an admissions meeting. Ask the ambassador where commuters meet teammates after class and how long it takes to reach the engineering spaces from parking. Save your scholarship and residency questions for the staff meeting.",
+        [
+          7,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "479956": {
+    "name": "Pennsylvania State University-World Campus",
+    "route": "/colleges/pennsylvania/pennsylvania-state-university-world-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Master of Geographic Information Systems curriculum, costs and admission",
+        "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-gis-geographic-information-systems-masters-degree"
+      ],
+      [
+        "Spatial Data Science MS",
+        "https://www.worldcampus.psu.edu/degrees-and-certificates/penn-state-online-spatial-data-science-masters-degree"
+      ],
+      [
+        "Online learning experience",
+        "https://www.worldcampus.psu.edu/how-online-learning-works/online-learning-experience"
+      ],
+      [
+        "Scheduling and technology questions",
+        "https://www.worldcampus.psu.edu/how-online-learning-works/how-it-works-faqs"
+      ],
+      [
+        "Financial aid information",
+        "https://www.worldcampus.psu.edu/tuition-and-financial-aid/financial-aid"
+      ],
+      [
+        "World Campus student services",
+        "https://www.worldcampus.psu.edu/how-online-learning-works/student-services"
+      ]
+    ],
+    "description": "Explore Penn State World Campus’s certificate route into the GIS master’s, compare spatial data science and plan the cost of ten-week online courses.",
+    "question": "Can I use a Penn State GIS certificate to apply for accelerated admission to the online master’s?",
+    "answer": "Possibly. Penn State World Campus lists a GPA of at least 3.67 after the first three courses in qualifying certificates, including GIS and remote sensing. The accelerated option waives the professional experience and recommendation requirements. You still need to apply and meet graduate school requirements.",
+    "sections": {
+      "path": [
+        "Which mapping degree fits the work I want to do?",
+        "Imagine a county considering a new bus route. If you want to build a system that combines maps and information about stops, explore the 33-credit Master of Geographic Information Systems. If analyzing large location datasets and writing code appeal more, compare the 33- to 36-credit Spatial Data Science MS. Both use ten-week terms.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How early should I start the application?",
+        "For the accelerated route, submit a complete application at least four weeks before your intended term. Work backward from that date to check when your third grade will post. Prepare the résumé and two- to three-page personal statement while waiting. Explain how a particular mapping problem connects your experience to the degree.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What would one course cost?",
+        "For 2026–27, the GIS master’s lists $1,048 per credit for students taking up to 11 credits per semester. A three-credit course comes to $3,144 in tuition. Ask financial aid how your certificate status and the distribution of credits across shorter terms affect eligibility before relying on a graduate aid offer.",
+        [
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Will I need to travel to University Park?",
+        "The GIS degree is fully online. Set aside time for weekly assignments and interaction with classmates even without a campus commute. Some World Campus courses require live meetings. Before taking a course across time zones, check for scheduled discussions and confirm which deadlines fall during your workday.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "Where do I turn if a mapping assignment stalls?",
+        "Test your access to the university libraries and required software early. World Campus offers technical help and guidance on using university systems. Separate a login problem from a question about interpreting a map. Send technical support the error message and take questions about methods to your instructor.",
+        [
+          5,
+          3
+        ]
+      ],
+      "career": [
+        "Can the capstone become a work sample?",
+        "GEOG 870 calls for an applied spatial analysis project addressing a problem in your field. If you use the bus example, explain the tradeoff between reaching more households and keeping trips short. Ask your supervisor what data you can share publicly before building a portfolio around work from your employer.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during a virtual appointment?",
+        "Bring a list of your planned certificate courses and ask which would satisfy specific master’s requirements. If one is unavailable in your preferred term, which alternative keeps the admission timeline intact? Ask how early students find a supervisor for the independent capstone.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "188340": {
+    "name": "Vaughn College of Aeronautics and Technology",
+    "route": "/colleges/new-york/vaughn-college-of-aeronautics-and-technology/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Aviation Maintenance AAS",
+        "https://www.vaughn.edu/degrees-programs/aviation/aviation-maintenance-aas/"
+      ],
+      [
+        "Airframe and Powerplant certificate",
+        "https://www.vaughn.edu/degrees-programs/aviation/aviation-maintenance-certificate/"
+      ],
+      [
+        "Transferring to Vaughn",
+        "https://www.vaughn.edu/admissions/transfer-students/"
+      ],
+      [
+        "2026–27 rates and financial planning",
+        "https://www.vaughn.edu/admissions-aid/tuition-and-fees/"
+      ],
+      [
+        "Student teams and competitions",
+        "https://www.vaughn.edu/student-life/student-experience/"
+      ],
+      [
+        "Student services and advisement",
+        "https://www.vaughn.edu/student-services/student-resources/"
+      ],
+      [
+        "United Airlines engagement day report",
+        "https://www.vaughn.edu/news/vaughn-college-hosts-united-airlines-employer-engagement-day/"
+      ]
+    ],
+    "description": "Compare Vaughn College’s aviation maintenance certificate and AAS in Queens, including credit for prior training, tuition categories and the trip to campus.",
+    "question": "How much of Vaughn’s aviation maintenance associate degree can an A&P certificate cover?",
+    "answer": "Vaughn awards 30 credits toward its 70-credit Aviation Maintenance AAS for the Airframe and Powerplant certificate. That leaves 40 credits before any other approved transfer work. Have the college show you where each credit fits before estimating your graduation date.",
+    "sections": {
+      "path": [
+        "What would I study beyond the certificate?",
+        "The certificate concentrates on aviation maintenance. Vaughn says students can complete it in as little as 16 months. The AAS adds a broader college education, with sample classes in public speaking, government and computer science. If you want a bachelor’s degree later, take the AAS course list to an advisor and mark the classes that serve both degrees.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can my training count if I took a different route?",
+        "The college also lists completion of its approved Aviation Training Institute curriculum or an equivalent military certificate of eligibility for the 30-credit award. Bring that documentation to a transfer review. Request official transcripts directly from each previous college early enough for Vaughn to evaluate them before you register.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Which tuition column should I use?",
+        "For 2026–27 Vaughn lists full-time semester tuition of $10,975 for Aviation Training Institute students and $15,485 for academic students. Have financial aid identify your category for each term of your proposed sequence. Compare the fees and grants on that worksheet with the net price calculator estimate, especially if you already hold the certificate.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Would a room save enough commuting time?",
+        "Try the trip to the 23rd Avenue campus in Flushing at your likely class time. Repeat it when a student team meeting would end. For comparison, the 2026–27 fall and spring rate for a double is $5,665 per semester. Ask housing to add meal and other charges before comparing that figure with living at home.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Where could I meet other students interested in maintenance?",
+        "The maintenance club is one of the teams Vaughn identifies with national competitions. Ask the team what beginners can contribute and when it meets. If you’re working during the day, use the advisement team’s Zoom front desk to talk through a class schedule before agreeing to a competition commitment.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Which airport jobs should I ask about?",
+        "A May 2026 college report describes a United Airlines event with technical operations leaders from LaGuardia and Newark. Use those two airports to frame a career conversation. How does a new hire’s first assignment differ between a maintenance hub and a smaller station? Ask career services about the next employer session and who can attend.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I leave the advising office with?",
+        "Ask for a sample sequence showing the first term after the 30 credits are applied. Circle courses offered only at particular times and check whether your previous English or computing classes fill a requirement. If the same credits appear as electives, ask how that changes the number of semesters you still need.",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "105349": {
+    "name": "Northland Pioneer College",
+    "route": "/colleges/arizona/northland-pioneer-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Construction Technology locations and program limits",
+        "https://www.npc.edu/construction"
+      ],
+      [
+        "Painted Desert Campus in Holbrook",
+        "https://www.npc.edu/locations/holbrook"
+      ],
+      [
+        "Steps for future students",
+        "https://www.npc.edu/future-students"
+      ],
+      [
+        "New student registration and payment",
+        "https://www.npc.edu/records-registration/new-student-registration"
+      ],
+      [
+        "Financial aid and payment plans",
+        "https://www.npc.edu/financial-aid"
+      ],
+      [
+        "Virtual One-Stop Service Centers",
+        "https://www.npc.edu/news/20240405/virtual-one-stop-service-centers-now-available-northland-pioneer-college"
+      ],
+      [
+        "Construction program recognition",
+        "https://www.npc.edu/other-agencies-accredit-npc-programs"
+      ]
+    ],
+    "description": "Find construction classes in Holbrook, check who can enroll in drafting and masonry certificates and learn how to meet Northland Pioneer advisors closer to home.",
+    "question": "Can an adult enroll in Northland Pioneer’s drafting certificate at the Holbrook Skills Center?",
+    "answer": "NPC currently limits the drafting and AutoCAD certificate of proficiency to dual enrollment at participating high schools. Construction Technology instruction is available in Holbrook and Whiteriver. An adult interested in building plans should ask which individual drawing courses are open before choosing a program.",
+    "sections": {
+      "path": [
+        "What could I study in Holbrook?",
+        "The construction degree covers framing, roofing and several building systems. Students can also explore electives in welding or business. If you picture yourself eventually managing a small crew, ask how many business courses fit without extending the degree. If you mainly want design work, compare the time spent on drawings with time spent building.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How do I choose a first course?",
+        "Complete the college application and take a list of your job goals to an academic advisor. Ask for the section numbers offered at the Painted Desert Campus before registering online. One more distinction matters here. The construction degree includes masonry topics, but NPC lists its separate masonry proficiency certificate only through the Arizona Department of Corrections.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What if aid arrives after registration?",
+        "NPC offers an eCashier plan that can cover tuition, fees and books while an aid award is pending. Payment deadlines still apply. Ask the Business Office in Holbrook for a calendar of installments and check which supplies you must pay for separately before deciding how much to set aside for the first month.",
+        [
+          4,
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Will every class meet at the Skills Center?",
+        "The Holbrook Skills Center houses construction, automotive repair and welding instruction. The wider Painted Desert Campus also offers general education classes. Use the campus floor plans to locate both kinds of rooms and check each section’s location, particularly if you are combining a technical class with an evening general education course.",
+        [
+          1,
+          0
+        ]
+      ],
+      "support": [
+        "Do I have to drive to Holbrook for paperwork?",
+        "You may be able to meet remotely from another NPC location. In 2024 the college announced private video stations at sites including Kayenta, Winslow and St. Johns for help with registration, advising and financial aid. Call the closest location first to confirm availability and ask which records to bring.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How will I explain my training to an employer?",
+        "NPC says its construction program meets National Center for Construction Education and Research requirements. Ask an instructor which credentials you can document after the first term and how employers verify them. Compare that answer with the qualifications listed in a local job posting before deciding where to stop.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Skills Center tour?",
+        "Ask to see an example of a group project and find out how instructors assess each person’s contribution. Who keeps track of materials and explains progress to the team? If you work changing shifts, ask what happens when you miss a session that other students depend on.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "165662": {
+    "name": "Emerson College",
+    "route": "/colleges/massachusetts/emerson-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Media Arts Production BA",
+        "https://emerson.edu/programs/media-arts-production-ba/"
+      ],
+      [
+        "First-year applications and creative samples",
+        "https://emerson.edu/admission-aid/undergraduate-admission/undergraduate-application-process/first-year-application-process/"
+      ],
+      [
+        "2026–27 tuition and housing",
+        "https://emerson.edu/admission-aid/undergraduate-admission/undergraduate-tuition-and-cost/"
+      ],
+      [
+        "Undergraduate scholarship consideration",
+        "https://emerson.edu/admission-aid/undergraduate-admission/undergraduate-financial-aid/"
+      ],
+      [
+        "Housing and residency requirements",
+        "https://emerson.edu/policies/housing-and-residential-education-policies/"
+      ],
+      [
+        "Digital post-production labs",
+        "https://emerson.edu/visit-campus/studios-stages-spaces/digital-post-production/"
+      ],
+      [
+        "Emerson students at Slamdance in 2026",
+        "https://emerson.edu/news/students-network-get-inside-look-at-indie-film-scene/"
+      ],
+      [
+        "Studios, stages and screening spaces",
+        "https://emerson.edu/visit-campus/studios-stages-spaces/"
+      ]
+    ],
+    "description": "Explore the rights to student films at Emerson College, the Boston editing labs, housing requirements and how the Los Angeles internship semester works.",
+    "question": "Do Media Arts Production students at Emerson College own the films they make?",
+    "answer": "Yes. Emerson’s BA program says students retain the rights to their work. For a group project, agree on individual credits, who keeps the files and which clips each person can use in a reel. Check permissions for music and other material before sending the finished piece to a festival.",
+    "sections": {
+      "path": [
+        "Can I concentrate on editing without owning a studio setup?",
+        "Emerson’s Video Editing Lab serves introductory and advanced classes. Its workstations have tools including Avid Media Composer, DaVinci Resolve Studio and Adobe Creative Cloud. The BA also involves working with other production roles. If you prefer editing, ask how often you can join another student’s crew to practice turning unfamiliar footage into a story.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "Where does a creative sample go?",
+        "Use the Admission Portal after submitting your application and fee. Check the current BA instructions before you export a file because sample rules vary by program. For collaborative work, prepare a short account of what you personally contributed. Leave enough time to check that a reviewer can open and hear the piece.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What should I price beyond a camera?",
+        "The BA offers access to the Equipment Distribution Center. Check borrowing rules before buying gear. For 2026–27, tuition for twelve to sixteen credits is $30,080 each semester. Price housing and additional credits separately. Emerson automatically reviews applications completed by the deadline for scholarship and grant consideration through the admission process.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I plan on renting in Boston after freshman year?",
+        "For new first-time students entering in the fall, the college requires six semesters in its housing. Spring entrants generally have a five-semester requirement. Ask Housing how an approved semester away affects your particular timeline. Once you finish the requirement, continuing campus housing isn’t guaranteed.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where could I find a collaborator?",
+        "Start with the student organizations linked from the BA program. If a cut feels flat, try sharing a scene with a sound designer before shooting it again. Ask how student teams get access to the audio studios and where a small crew could screen an early version for feedback.",
+        [
+          0,
+          7
+        ]
+      ],
+      "career": [
+        "What happens in Los Angeles?",
+        "Students can apply for a semester combining classes with an internship. In March 2026 Emerson reported that a group from its Los Angeles campus attended Slamdance, where one student’s short screened. Ask what help students receive with festival submissions and how they balance internship hours against finishing a personal film.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What would be worth seeing on a tour?",
+        "Ask to follow one assignment from the Paramount Sound Stage to an editing workstation and then into audio post-production. Which rooms can a first-semester student reserve independently? Ask where teams store footage between sessions and how a student can leave the program with usable copies of finished projects.",
+        [
+          0,
+          5,
+          7
+        ]
+      ]
+    }
+  },
+  "178402": {
+    "name": "University of Missouri-Kansas City",
+    "route": "/colleges/missouri/university-of-missouri-kansas-city/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "BA/MD admission and eligibility",
+        "https://med.umkc.edu/academics/degree-and-certificate-programs/ba-md/admission-requirements.php"
+      ],
+      [
+        "BA/MD curriculum, credits and advising",
+        "https://med.umkc.edu/academics/degree-and-certificate-programs/ba-md/faqs.php"
+      ],
+      [
+        "BA/MD tuition and financial aid",
+        "https://med.umkc.edu/academics/degree-and-certificate-programs/ba-md/costs-and-aid/"
+      ],
+      [
+        "Rockhill location and transit",
+        "https://www.umkc.edu/residential-life/housing-options/umkc-rockhill-apartments.html"
+      ],
+      [
+        "UMKC peer tutoring",
+        "https://www.umkc.edu/asm/umkc-tutoring/"
+      ],
+      [
+        "Courses supported by tutoring",
+        "https://www.umkc.edu/asm/umkc-tutoring/supported-courses.html"
+      ],
+      [
+        "Combined medical degree overview",
+        "https://med.umkc.edu/academics/degree-and-certificate-programs/ba-md/"
+      ]
+    ],
+    "description": "Check the UMKC BA/MD college credit limit, match prior work to a degree path and plan for clinical travel, advising and costs in Kansas City.",
+    "question": "Can I apply to the UMKC six-year BA/MD after starting college?",
+    "answer": "Yes, within limits. UMKC permits up to 24 college credits earned after high school graduation through the end of the semester when you apply. Current college applicants also need a cumulative GPA of at least 3.0 at the end of their first fall semester and must meet the program’s other admission requirements.",
+    "sections": {
+      "path": [
+        "Which credits affect my degree plan?",
+        "Separate dual enrollment and exam credit from work completed after high school. The medical school describes three undergraduate options, in liberal arts, chemistry and biology. Bring your transcript and scores to an Education Team Coordinator to see how each option fits. Prior credit can lighten a term, but UMKC still describes an 18-hour minimum.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Should I wait for fall grades before applying?",
+        "Submit the general application, medical school supplement and three reference forms by the published November 1 deadline. High school transcripts and official test scores have a separate November 15 deadline. Current college applicants need an official transcript showing fall grades before they can receive an interview invitation. Confirm dates for your own cycle.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Can I multiply the first-year price by six?",
+        "Build separate estimates for year one, year two and years three through six. The medical school bases tuition on both program year and residency, with additional expenses for equipment and university fees. Submit the FAFSA and ask which aid would carry forward as the balance shifts toward medical coursework.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "How far might I travel in Kansas City?",
+        "During the first two years, students spend two to three hours weekly at a hospital or clinic in the area. Use the transit stops near Rockhill Apartments on the Volker campus as one starting point for a trial trip. Check actual clinic addresses and arrival times before counting on a shuttle connection.",
+        [
+          1,
+          3
+        ]
+      ],
+      "support": [
+        "Where can I take a difficult chemistry question?",
+        "Look up your enrolled course in RooLearning+ before booking a free peer tutoring session. A tutor may be able to help with a concept underlying an experiment, while questions about a particular lab section belong with the lab assistant. Bring one example of where your reasoning broke down.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How early can I learn from a physician?",
+        "The year-round program introduces clinical experience in the first year through a teaching physician called a docent. A new team forms for years three through six. Ask a student how feedback changes as the team spends a half-day each week in an outpatient clinic and takes on more responsibility.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask during a program visit?",
+        "Request two sample weeks, one from the first year and another after the change in docent teams. Where do students find study time between clinical work and classes? Ask the coordinator how a transfer course would change that calendar and who would advise you if you reconsidered the accelerated route.",
+        [
+          1,
+          6
+        ]
+      ]
+    }
   }
 }

@@ -1486,5 +1486,17 @@
     "text": "The Academy of Performing and Visual Arts at Hillcrest High School appears in both the theater and visual arts instructions. The preparation is different. Actors need two contrasting monologues, while visual artists photograph original work. Check which discipline you plan to submit with Hillcrest before making your recordings. NYC lists both virtual and in-person auditions for this Jamaica school.",
     "source_label": "NYC Public Schools Hillcrest Academy audition disciplines",
     "source_url": "https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/high-school/high-school-auditions"
+  },
+  "new-york/elmhurst": {
+    "heading": "Which address should I use for a visit to Newtown High School in Elmhurst?",
+    "text": "Check your invitation for a building number. NYC Public Schools lists Q455 at 48-01 90 Street and Q457 at 90-20 56 Avenue. If the invitation says only “Newtown,” call the school at 718-595-8400 for the entrance before you plan the trip.",
+    "source_label": "NYC Public Schools Newtown building directory",
+    "source_url": "https://www.schools.nyc.gov/schools/Q455/"
+  },
+  "new-york/flushing": {
+    "heading": "Why does a search for Flushing International show two different school codes?",
+    "text": "Use Q263 when looking up Flushing International High School in the city directory. Q189 is the building code on its facilities reports. Both point you to 144-80 Barclay Avenue. If you’re checking access before a visit, open the building accessibility report and call the school about the entrance you’ll need.",
+    "source_label": "NYC Public Schools school and building records for Flushing International",
+    "source_url": "https://www.schools.nyc.gov/schools/Q263"
   }
 }

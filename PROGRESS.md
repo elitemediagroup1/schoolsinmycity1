@@ -1,3 +1,18 @@
+# 539 full profiles · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Previous 514-profile checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/51e923c84643c218ed1adab450830db87cbce479)
+
+This group added 25 guides including 24 first guides and a Vaughn College upgrade. The cumulative change from 460 is 79 profiles across 12 states, with 57 first guides and 22 upgrades. The additional Elmhurst and Flushing city answers and two NYC school answers bring local coverage to 1,745 cities and 1,639 K–12 records. Remaining research includes 33,491 cities, 121,738 schools and 3,324 colleges (1,173 with short answers and 2,151 without). State answers cover all 50. Keep 84 college and 19 school status cases separate.
+
+## Status evidence
+
+- [Penn State’s undergraduate bulletin](https://bulletins.psu.edu/undergraduate/campuses/) confirms DuBois, Fayette, New Kensington, Mont Alto, Shenango, Wilkes-Barre and York are closed to new students and scheduled to close after spring 2027. Each campus now points current students to [transition guidance](https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term).
+- [Fontbonne](https://fontbonne.edu/fontbonne-announcement-2025/) closed in summer 2025. [Saint Louis University](https://www.slu.edu/academics/fontbonne-students.php) now holds the academic records. The [Missouri system office](https://www.umsystem.edu/policies/collected-rules/administration/chapter-20-organization/20010-general-organization) is distinct from the four teaching campuses. All four have new guides.
+
+## Verification
+
+The 25 additions passed directory journeys at 320, 375, 390 and 1,280 pixels. All 180 references opened successfully including redirects. Checks on the 79 recent profiles found no missing destinations or fragments among 2,047 internal links. The focused scan of 3,947 college records reported zero flags. Confirmed all 50 state listing and guide counts against the local inventory. Hosted previews returned the expected guide and campus ID at Albany Medical, AIMS Education, Concorde Miramar, Morgan Community College, Bowdoin and Chemeketa. Newer edits still need hosted verification. No production release.
+
 # 514 full profiles · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [First nine](https://github.com/elitemediagroup1/schoolsinmycity1/commit/484de2b195c5dba41f7b5c0fe4671d367533321e) · [Next 15 and four local answers](https://github.com/elitemediagroup1/schoolsinmycity1/commit/737def16e08b1a533ee479f0354fc5e706581224) · [Full registry](content/college-profiles-local.json)

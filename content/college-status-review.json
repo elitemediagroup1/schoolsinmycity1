@@ -644,5 +644,93 @@
     "source_urls": [
       "https://jazzschool.org/news/an-important-message-to-our-cjc-community/"
     ]
+  },
+  "177418": {
+    "name": "Fontbonne University",
+    "status": "closed",
+    "reason": "Fontbonne University ended operations in summer 2025. For a transcript or degree verification, contact the Office of the University Registrar at Saint Louis University. SLU became the permanent custodian of Fontbonne academic records in summer 2026.",
+    "source_urls": [
+      "https://fontbonne.edu/fontbonne-announcement-2025/",
+      "https://www.slu.edu/academics/fontbonne-students.php"
+    ]
+  },
+  "178439": {
+    "name": "University of Missouri-System Office",
+    "status": "system_administrative_office",
+    "reason": "This Columbia record identifies the University of Missouri System administration. For applications, tuition or a campus tour, choose the teaching institution you plan to attend. The system includes the universities in Columbia, Kansas City and St. Louis, plus Missouri University of Science and Technology.",
+    "source_urls": [
+      "https://www.umsystem.edu/policies/collected-rules/administration/chapter-20-organization/20010-general-organization",
+      "https://www.umsystem.edu/about"
+    ]
+  },
+  "214740": {
+    "name": "Pennsylvania State University-Penn State DuBois",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State DuBois is no longer taking new students. The campus is scheduled to close after spring 2027. If you are finishing an associate degree, take your degree audit to a navigation coach and check whether every remaining requirement is on the DuBois timetable before choosing your last semester of classes.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214759": {
+    "name": "Pennsylvania State University-Penn State Fayette- Eberly",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State plans to close its Fayette campus in Lemont Furnace after spring 2027. New students cannot start here. If you already study at Fayette and plan to change campuses, ask an advisor to map the courses you have completed against the major at your proposed destination. Check how the move would affect your aid and travel costs.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214625": {
+    "name": "Pennsylvania State University-Penn State New Kensington",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State New Kensington has stopped admitting new students ahead of its planned closure after spring 2027. Current students should review their graduation plans with a navigation coach. If a course you need will run after the campus closes, ask where you could take it and whether an earlier prerequisite is available in New Kensington.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214795": {
+    "name": "Pennsylvania State University-Penn State Mont Alto",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State Mont Alto is scheduled to close after spring 2027 and is closed to new admissions. For students partway through a degree, the university offers individual transition support. If you need a lab or a supervised placement, ask your advisor where you could complete it and what travel the change would involve.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214634": {
+    "name": "Pennsylvania State University-Penn State Shenango",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State is no longer admitting students to the Shenango campus in Sharon. Classes there are scheduled to end after spring 2027. If you commute to Sharon, ask a navigation coach to compare the actual weekly schedules at campuses that offer your remaining courses before committing to a new drive.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214643": {
+    "name": "Pennsylvania State University-Penn State Wilkes-Barre",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "The Wilkes-Barre campus in Dallas, Pennsylvania, will close after spring 2027 under Penn State’s approved plan. It is not accepting new students. Current students planning a campus change should check their remaining credits and ask a financial aid advisor which costs and awards would change at the new location.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214829": {
+    "name": "Pennsylvania State University-Penn State York",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "New applicants cannot start at Penn State York. The university’s trustees approved closing the campus after spring 2027. If you are already enrolled and expect to finish later, work with a navigation coach to identify where your major continues. Ask when you need to arrange a campus change and how to avoid a gap between terms.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
   }
 }
