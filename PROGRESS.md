@@ -1,3 +1,27 @@
+# 624 full college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [600 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/9ee3c53f327831531e749a8360dee294b650fff4) · [Profile registry](content/college-profiles-local.json) · [Status evidence](content/college-status-review.json)
+
+**24 additional guides** since 600, comprising 20 first guides and four upgrades. This group covers four campuses each in New York, Florida, Pennsylvania, Maryland, Colorado and Wisconsin. The four Maryland answers remain alongside the new profiles. The Bryant & Stratton guides distinguish Albany, Liverpool, Buffalo and Greece. New Fennimore material covers school locations, Spanish supply lists, middle school athletics paperwork and high school schedule changes.
+
+| Scope | Authored answers or full profiles | Outstanding | Separate status records |
+| --- | ---: | ---: | ---: |
+| States | 50 | 0 | 0 |
+| Cities | 1,748 | 33,488 | 0 |
+| K–12 | 1,648 | 121,729 | 19 |
+| Colleges | 624 | 3,232 | 91 |
+
+Of 3,232 colleges remaining, 1,156 have a short answer alone and 2,076 have neither kind of editorial coverage. The last two groups since the hosted 576 version added 48 full guides, of which 41 were first guides and seven upgrades. Since 460, the cumulative increase is 164 across 30 states, with 125 first guides, 39 upgrades, six new city answers and 14 K–12 answers. Sixteen separate status decisions are excluded.
+
+## Verification
+
+- The [completed nationwide crawl at 576](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48995186637/artifacts/16626780522) reached 321,448 of 321,448 pages. There were 4,342 indexable pages and 4,342 sitemap destinations. The automated findings file had no rows. Manual review remains open for 227 pages without a recognized source and 250 without a detected direct answer. These indicators can overlap.
+- The latest local scan covered 3,947 college records and raised no automated flags. All 624 full guides passed visible-answer, source, metadata and menu checks. All 4,235 internal links on the 164 additions resolved, including fragments. The latest 24 passed browser journeys at 320, 375, 390 and 1,280 pixels. The staged and production environments still need separate review.
+- Of 187 source references in the newest group, 179 returned HTTP 200 including redirects. Eight Colorado Northwestern references returned HTTP 202 to direct checks and opened separately for content review. All four upgraded short-answer links returned 200.
+- Retain 447847 in the research backlog. [Closure reports](https://www.highereddive.com/news/florida-for-profit-flight-college-shuts-down-suddenly/818137/) and unavailable school pages require primary confirmation before changing the official status. Hold 161864 for conflicting certificate credit totals and blocked direct access. Hold 127389 for inaccessible pages. Next candidates include 192785, 192688, 189811, 417327, 199962, 240198 and 210492. Confirm identity and operation against the latest queue before writing.
+
+Keep the PR in draft. The newest hosted build and the final national editorial and SEO/AEO review remain outstanding.
+
 # 600 full college profiles · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Prior 581 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/faee182649dfc729391d47ae2c77a4540067627c) · [Full profiles by UNITID](content/college-profiles-local.json) · [Status evidence](content/college-status-review.json)

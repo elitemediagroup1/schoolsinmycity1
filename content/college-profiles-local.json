@@ -58599,5 +58599,2406 @@
         "https://www.desu.edu/admissions/visit-dsu/admissions-events"
       ]
     ]
+  },
+  "188517": {
+    "name": "Bryant & Stratton College-Albany",
+    "route": "/colleges/new-york/bryant-and-stratton-college-albany/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Albany campus programs, hours and directions",
+        "https://www.bryantstratton.edu/location/albany/"
+      ],
+      [
+        "Health Services Administration AAS courses and internship",
+        "https://www.bryantstratton.edu/degrees/healthcare/aas-health-services-administration/"
+      ],
+      [
+        "Campus transfer credit evaluation",
+        "https://www.bryantstratton.edu/admissions/transfer-credits/"
+      ],
+      [
+        "Bryant & Stratton tuition by degree and enrollment status",
+        "https://www.bryantstratton.edu/degrees/catalog/tuition-and-fees/"
+      ],
+      [
+        "New York Tuition Assistance Program",
+        "https://www.bryantstratton.edu/financial-aid/state-aid/"
+      ],
+      [
+        "Student advising and tutoring",
+        "https://www.bryantstratton.edu/student-experience/student-support/"
+      ],
+      [
+        "Career planning and interview preparation",
+        "https://www.bryantstratton.edu/career-services/"
+      ],
+      [
+        "New York catalog by campus",
+        "https://bryantstratton.edu/degrees/catalog/new-york-programs/"
+      ]
+    ],
+    "description": "Compare Health Services Administration options on Central Avenue in Albany, with transfer planning, internship hours and tuition for each degree level.",
+    "question": "Can I start with a two-year health administration degree in Albany before deciding on a bachelor’s?",
+    "answer": "Yes. Bryant & Stratton’s Albany campus offers both the associate and bachelor’s degrees in Health Services Administration. The 60-credit associate program can lead into the bachelor’s. Ask for a course plan showing where you could pause to work and what would remain when you return.",
+    "sections": {
+      "path": [
+        "What would I learn about running a healthcare office?",
+        "The associate curriculum pairs accounting and healthcare information systems with a course on how health and human services organizations get funding. Think about the part of a busy practice you would most like to improve. If managing records and budgets appeals to you, compare this route with Albany’s more specialized Medical Administrative Assistant degree.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Could previous business classes shorten the program?",
+        "Send your transcript to the Albany transfer coordinator for a preliminary evaluation, then arrange an official copy for the final decision. If you have already taken accounting or management, ask where each class lands in the degree. Replacing a required first-term course might free time to begin healthcare coursework earlier.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "How does tuition change at the bachelor’s level?",
+        "In December 2026 the catalog lists base semester tuition of $10,230 for the administration associate degree and $10,380 for bachelor’s programs. Those figures apply to qualifying credit loads. Ask the aid office to compare your remaining semesters under each plan, including whether you qualify for New York’s Tuition Assistance Program.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I get to Central Avenue after work?",
+        "Use 1259 Central Avenue when timing the trip from your workplace. Albany lists campus hours until 9 p.m. Monday through Thursday and a 3 p.m. Friday close. Check the actual section times for accounting and healthcare information systems before committing to a schedule built around evening access.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Where can I get help with the numbers?",
+        "Free tutoring includes appointments, drop-in help and online support around the clock. Try bringing one practice budget from your accounting work and identifying the first calculation you cannot explain. A tutor can help with the math while your instructor can clarify how to interpret the result for an office manager.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "How much time should I reserve for an internship?",
+        "The associate program describes at least 60 hours at a host site for its internship course. Ask Career Services about the types of administrative assignments available around Albany and how students arrange supervision. Bring a list of times you could reliably leave your current job for an off-site commitment.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "What would make an Albany visit useful?",
+        "Ask to compare a sample office administration assignment with one from the funding course. What changes when you are responsible for an organization’s budget? Then ask which of the courses on your proposed path will actually run on Central Avenue next term. The New York catalog cautions that offerings vary by semester.",
+        [
+          0,
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  "189565": {
+    "name": "Bryant & Stratton College-Syracuse North",
+    "route": "/colleges/new-york/bryant-and-stratton-college-syracuse-north/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Liverpool campus programs and visiting hours",
+        "https://www.bryantstratton.edu/location/syracuse-ny/liverpool/"
+      ],
+      [
+        "Medical coding diploma and associate degree comparison",
+        "https://www.bryantstratton.edu/degrees/medical-billing-and-coding-degrees/"
+      ],
+      [
+        "Medical Reimbursement and Coding curriculum and practicum",
+        "https://www.bryantstratton.edu/degrees/healthcare/aas-medical-reimbursement-coding/"
+      ],
+      [
+        "Campus admissions appointments and financial aid codes",
+        "https://www.bryantstratton.edu/admissions-process/"
+      ],
+      [
+        "Tuition, registration and technology fees",
+        "https://www.bryantstratton.edu/degrees/catalog/tuition-and-fees/"
+      ],
+      [
+        "Syracuse North and Syracuse campus directory",
+        "https://www.bryantstratton.edu/degrees/catalog/about-the-college/"
+      ],
+      [
+        "Student technology help and academic advising",
+        "https://www.bryantstratton.edu/student-experience/student-support/"
+      ],
+      [
+        "New York program availability by location",
+        "https://bryantstratton.edu/degrees/catalog/new-york-programs/"
+      ]
+    ],
+    "description": "Explore medical coding at Syracuse North in Liverpool, including diploma credits, the associate practicum and which campus to visit on Oswego Road.",
+    "question": "Can I start with a medical coding diploma in Liverpool and use the credits toward an associate degree?",
+    "answer": "Yes. Bryant & Stratton lists both routes at Syracuse North. Credits from the 36-credit Medical Billing & Coding diploma can apply to the 60-credit Medical Reimbursement & Coding associate degree. Have an adviser mark the courses that carry over before estimating the time you will save.",
+    "sections": {
+      "path": [
+        "What would I gain by continuing into the associate program?",
+        "Look at what happens after the introductory coding course. The associate curriculum includes advanced diagnostic coding, revenue cycle management and a practicum. If you want to understand how a documentation problem can affect payment, ask to see an assignment that follows a claim through several stages of review.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "How do I apply to the right Syracuse location?",
+        "Use Liverpool when scheduling a visit for Syracuse North. The campus lists both coding options, but the New York catalog warns that programs can vary by term. Take a proposed start date to your admissions meeting and ask which first courses meet on Oswego Road and which require joining remotely.",
+        [
+          0,
+          3,
+          7
+        ]
+      ],
+      "cost": [
+        "Does the diploma have a lower tuition rate?",
+        "The published base tuition rate is the same for these two credentials. The difference in your bill depends on credits and semesters. Ask for two estimates including the $65 technology fee each term. Liverpool and Syracuse share federal school code 008276, so confirm the location on your enrollment paperwork too. A gap between credentials could also trigger another registration fee when you return.",
+        [
+          4,
+          3
+        ]
+      ],
+      "daily": [
+        "Where is Syracuse North if I am coming from the city?",
+        "The Liverpool campus is at 7805 Oswego Road. The college also operates a Syracuse campus at 953 James Street. If you have an evening appointment, check your confirmation before leaving work. Liverpool posts a 7 p.m. closing time Monday through Thursday and closes earlier on Friday.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Can I study effectively on my home computer?",
+        "Ask an adviser what software the electronic health records class uses and whether you can run practice exercises from home. The college offers technology support for campus systems and personal devices on its network. Find out where to turn for help if a login fails during an evening study session off campus.",
+        [
+          2,
+          6
+        ]
+      ],
+      "career": [
+        "Will I get to practice under time pressure?",
+        "The three-credit Professional Coder Practicum uses cases and timed practice exams. Ask how instructors review an answer that uses the wrong part of the record. When you compare entry-level job descriptions, separate the ability to explain a coding choice from any certification an employer asks applicants to hold.",
+        [
+          2,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask to see during a Liverpool visit?",
+        "Request a sample diploma exercise and an advanced associate case built around a similar record. Where does the second assignment expect more independent judgment? Ask whether students who finish the diploma can begin the next required class immediately or must wait for another offering at Syracuse North.",
+        [
+          1,
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  "189583": {
+    "name": "Bryant & Stratton College-Buffalo",
+    "route": "/colleges/new-york/bryant-and-stratton-college-buffalo/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Buffalo campus degrees, hours and Metro Rail access",
+        "https://www.bryantstratton.edu/location/buffalo-ny/buffalo/"
+      ],
+      [
+        "Networking Technology courses and certification preparation",
+        "https://www.bryantstratton.edu/degrees/technology/aas-networking-technology/"
+      ],
+      [
+        "Transfer evaluation for major requirements",
+        "https://www.bryantstratton.edu/admissions/transfer-credits/"
+      ],
+      [
+        "Day and evening tuition rules",
+        "https://www.bryantstratton.edu/degrees/catalog/tuition-and-fees/"
+      ],
+      [
+        "Scholarship matching and eligibility",
+        "https://www.bryantstratton.edu/financial-aid/scholarships/"
+      ],
+      [
+        "Academic and technology support",
+        "https://www.bryantstratton.edu/student-experience/student-support/"
+      ],
+      [
+        "Career Services for students and alumni",
+        "https://www.bryantstratton.edu/career-services/"
+      ],
+      [
+        "Western New York campus addresses",
+        "https://www.bryantstratton.edu/degrees/catalog/about-the-college/"
+      ]
+    ],
+    "description": "Study networking at Bryant & Stratton in downtown Buffalo. Compare degree coursework with certification prep, campus access and evening tuition rules.",
+    "question": "Can I prepare for CompTIA exams while earning a networking degree in downtown Buffalo?",
+    "answer": "Yes. The Buffalo campus offers the Networking Technology associate degree, and its coursework helps prepare students for CompTIA A+, Network+ and Security+. Earning an industry credential takes a separate exam. Ask which exam best matches the job you want before buying study materials.",
+    "sections": {
+      "path": [
+        "How far beyond desktop support does the degree go?",
+        "Hardware and operating systems are part of the curriculum. Students also study Windows server management, wireless networking and network design. Compare those classes with Buffalo’s Information Technology Assistant diploma. If you want to move from helping one user to planning equipment for a whole office, ask to see a degree design project.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What if I already took computer courses elsewhere?",
+        "Bring your transcript and a description of the systems you used in each course. The campus transfer coordinator can make a preliminary evaluation and needs an official transcript to finalize it. Ask whether a previous hardware course satisfies a specific requirement and how that changes the earliest term you can begin network design.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Why might two 12-credit schedules have different bills?",
+        "Bryant & Stratton applies base semester tuition to day students taking 12 through 18 credits. For evening students that range starts at 13, so a 12-credit evening schedule uses the per-credit rate. Ask how the college classifies your schedule and whether an outside professional association scholarship qualifies for matching funds.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Which Buffalo address should I use for a train commute?",
+        "The downtown campus is at 110 Broadway, near Metro Rail. Put the Broadway entrance into your route planner and check the walk back to the station after class. If a course listing says Amherst or Orchard Park, price and time that trip separately before adding it to your week.",
+        [
+          0,
+          7
+        ]
+      ],
+      "support": [
+        "Can I finish a project on Saturday?",
+        "Buffalo lists Saturday campus hours of 9 a.m. to 1 p.m. Check whether your specific lab and the equipment you need are available then. Ask about technology support hours as well, especially if you rely on a personal laptop that needs to connect to the college network.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "What can I take from an internship into a job interview?",
+        "The networking curriculum describes an internship with at least 60 hours at a host site. Ask a supervisor what you may share publicly. Take a short, anonymized account of a support request to Career Services and practice explaining how you communicated with the user and checked that the issue was resolved.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask to see at 110 Broadway?",
+        "Ask a faculty member to walk you through the equipment used in the routing and switching course. Which assignments require a trip downtown and which can you finish from home? Also ask where students take their certification exams and whether the school covers any exam vouchers for your entering class.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "211608": {
+    "name": "Cheyney University of Pennsylvania",
+    "route": "/colleges/pennsylvania/cheyney-university-of-pennsylvania/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Aquaculture Research and Education Laboratory",
+        "https://cheyney.edu/aquacultureresearch/"
+      ],
+      [
+        "Natural and Applied Sciences degrees",
+        "https://cheyney.edu/academics/programs/natural-and-applied-sciences/"
+      ],
+      [
+        "Admissions requirements",
+        "https://cheyney.edu/admissions/apply-today/"
+      ],
+      [
+        "Undergraduate cost of attendance",
+        "https://cheyney.edu/studentfinancialservices/cost-of-attendance/"
+      ],
+      [
+        "Pennsylvania aid programs",
+        "https://cheyney.edu/studentfinancialservices/state-funds/"
+      ],
+      [
+        "Residence Life and Housing",
+        "https://cheyney.edu/for-current-students/residential-housing-communities/"
+      ],
+      [
+        "Academic Success Center",
+        "https://cheyney.edu/academic-success-center/asc-services-and-programs/"
+      ],
+      [
+        "Campus organizations",
+        "https://cheyney.edu/campus-experience/student-activities/student-organizations/"
+      ],
+      [
+        "Career Development Center openings",
+        "https://cheyney.edu/career-center/jobs-internships/"
+      ]
+    ],
+    "description": "Find aquaponics research opportunities at Cheyney, see where biology fits and compare the cost of living on campus with a lease near the lab.",
+    "question": "Can I study aquaponics at Cheyney, and what degree would I earn?",
+    "answer": "Cheyney’s aquaculture lab offers students experience building and maintaining systems that grow fish and plants. The Natural and Applied Sciences department lists a Biology BS with health-related concentrations. Ask for a degree plan showing where the lab work fits before assuming you can major in aquaponics.",
+    "sections": {
+      "path": [
+        "Which part of aquaculture would I actually study?",
+        "Consider two questions about the same tank. What happens to the fish when their diet changes? How much water can the system reuse? Cheyney’s lab describes opportunities in fish nutrition and urban aquaculture. Ask which project could give you practice measuring the outcome that interests you most.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How should I prepare to apply?",
+        "Cheyney offers a free online application and requests an official high school transcript or GED. Admissions considers course rigor alongside grades and class rank, with three years each of science and math in its guidance. Ask how your current courses prepare you for first-year biology and chemistry labs.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Would a rental save money?",
+        "For 2026–27, Cheyney budgets $7,148 for campus housing and $3,868 for food. Its separate estimate for independent students and those living off campus away from parents puts housing alone at $10,872. Compare a real lease plus meals and transportation. Pennsylvania residents should file the FAFSA annually for state aid consideration.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What if I want to stay near a research project during breaks?",
+        "Take the dates to Residence Life and Housing on the first floor of Marcus Foster. Ask when your hall opens and closes and whether dining is available on the days you would need to stay. Check with lab staff about the actual schedule before paying for additional housing.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Who could help me explain a lab result?",
+        "The Academic Success Center has writing assistants across disciplines and space to practice a group presentation. Bring a chart and ask someone to explain it back to you. If you want to explore how producers reach buyers, ask the Business Club about upcoming discussions with entrepreneurs.",
+        [
+          6,
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "Where do I look for research internships?",
+        "The department helps students pursue training on and off campus. Check the Natural and Applied Sciences section of the Career Development Center listings. Compare positions by what you could do independently by the end of the term, from keeping accurate tank records to summarizing results for a supervisor.",
+        [
+          1,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Cheyney visit?",
+        "Request time with someone from the Aquaculture Research and Education Laboratory. Can a newcomer help build a system or only observe? Which tasks require previous coursework? Ask how many hours a typical week takes and whether your proposed project would earn credit, wages or neither. If access is limited, ask when the next group of beginners can apply.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "212115": {
+    "name": "East Stroudsburg University of Pennsylvania",
+    "route": "/colleges/pennsylvania/east-stroudsburg-university-of-pennsylvania/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Exercise Science BS concentrations",
+        "https://www.esu.edu/academics/undergraduate-programs/bs-exercise-science.php"
+      ],
+      [
+        "First-year application checklist",
+        "https://www.esu.edu/admission-aid/undergraduate-admissions/freshman-students/how-to-apply.php"
+      ],
+      [
+        "Undergraduate tuition by credit load",
+        "https://www.esu.edu/admission-aid/tuition-fees/undergraduate-tuition-fees.php"
+      ],
+      [
+        "Office of Financial Aid",
+        "https://www.esu.edu/admission-aid/scholarships-aid/financial-aid/index.php"
+      ],
+      [
+        "Room rates and meal plans",
+        "https://www.esu.edu/admission-aid/tuition-fees/housing-dining-costs.php"
+      ],
+      [
+        "Warrior Tutoring Center",
+        "https://www.esu.edu/current-students/tutoring/index.php"
+      ],
+      [
+        "Student Involvement Fair and WarriorLink",
+        "https://www.esu.edu/life-at-esu/things-to-do/index.php"
+      ],
+      [
+        "Career Development Center and internship approvals",
+        "https://www.esu.edu/current-students/careers-internships/index.php"
+      ]
+    ],
+    "description": "Compare East Stroudsburg exercise science routes for clinical experience, sports performance or movement research, with costs and internship planning tips.",
+    "question": "Which East Stroudsburg exercise science concentration includes two clinical internships?",
+    "answer": "Therapeutic Sciences lists two internship experiences and emphasizes patient contact for students preparing for graduate health programs. If you are considering physical or occupational therapy, ask your intended graduate schools which experiences they will count before choosing a site.",
+    "sections": {
+      "path": [
+        "What if I prefer working with athletes or testing equipment?",
+        "Compare two other options in the Exercise Science BS. Strength and Conditioning for Sports Performance emphasizes coaching and internships. Applied Clinical and Movement Sciences offers early internship opportunities in sophomore year and connects movement research with fields like footwear and medical devices. Ask which pathway lets you spend more time measuring performance than coaching it.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Does taking dual enrollment classes change my application?",
+        "If East Stroudsburg will be your first college apart from dual enrollment, use the first-year process. Choose the ESU application or Common App and have your counselor send the official high school transcript. Request a separate review of any college science credits before choosing your first lab section.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Can I take fewer classes during an internship?",
+        "Start with the number of credits the placement will carry. For Pennsylvania residents in 2026–27, ESU lists $4,169 in semester tuition for 12 through 18 undergraduate credits, plus fees. Taking 11 moves you to per-credit billing. Ask Financial Aid to review your specific grants and loans before changing enrollment.",
+        [
+          2,
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "How can I plan meals around off-campus hours?",
+        "Campus residents start with a 19-meal plan and can make changes through Warriors Connect. Before switching plans, count which meals you would miss on an early clinic or late coaching day. Budget for transportation from your hall to the placement in addition to the posted housing rate.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where do I find a study partner or a tutor?",
+        "Browse WarriorLink or attend the Student Involvement Fair at the beginning of the semester to meet other students with similar interests. For help with a specific class, check the Courses tab in WarriorFish for tutors. The Warrior Tutoring Center also lists online help through NetTutor.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "What needs approval before I start work?",
+        "Talk to your department before committing to a start date for a credit-bearing internship. Ask which paperwork the supervisor signs and how you should document responsibilities and hours. Take a sample position description to the Career Development Center and practice explaining how your biomechanics coursework applies to the role.",
+        [
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask at Koehler Fieldhouse?",
+        "The department is on the first floor. Ask to compare a weekly schedule from Therapeutic Sciences with one from sports performance. How much time is spent traveling between campus and an internship? Who helps students find another site if the first one cannot offer enough hours? Ask when to start making those arrangements.",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "213349": {
+    "name": "Kutztown University of Pennsylvania",
+    "route": "/colleges/pennsylvania/kutztown-university-of-pennsylvania/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Visual arts portfolio review requirements",
+        "https://www.kutztown.edu/academics/colleges-and-departments/visual-and-performing-arts/prospective-students/portfolio-review-requirements.html"
+      ],
+      [
+        "Communication Design BFA curriculum",
+        "https://www.kutztown.edu/academics/colleges-and-departments/visual-and-performing-arts/majors-minors-and-certificates/art-and-design/bachelor-of-fine-arts-in-communication-design-%28bfa%29.html"
+      ],
+      [
+        "First-year application timeline",
+        "https://www.kutztown.edu/admissions/apply/first-year-students.html"
+      ],
+      [
+        "Financial aid filing dates",
+        "https://www.kutztown.edu/affordability/apply-for-financial-aid/when-to-apply.html"
+      ],
+      [
+        "Housing and commuting requirements",
+        "https://www.kutztown.edu/about-ku/administrative-offices/residence-life-housing-and-dining-services/housing-information-and-residence-halls/residency-requirement.html"
+      ],
+      [
+        "Tutoring Services",
+        "https://www.kutztown.edu/about-ku/administrative-offices/student-success-center/tutoring-services.html"
+      ],
+      [
+        "KUCD Designathon",
+        "https://kucd.kutztown.edu/index.php/kucddesignathon/"
+      ]
+    ],
+    "description": "Prepare a Kutztown Communication Design portfolio, check the drawing requirement and explore how students work with nonprofit clients through Designathon.",
+    "question": "Can I submit an entirely digital portfolio for Communication Design at Kutztown?",
+    "answer": "Upload your portfolio digitally through SlideRoom, but include at least one drawing made with traditional materials. Kutztown prefers a drawing from observation. The first-year review calls for eight to twelve distinct pieces, so photograph the original drawing clearly and count it as one of those pieces.",
+    "sections": {
+      "path": [
+        "Should I already know which kind of designer I want to be?",
+        "The in-person, 120-credit BFA covers graphic design, illustration, interactive design and advertising before a chance to specialize in senior year. Try imagining one project as a poster and then as a mobile page. If deciding how someone navigates the page interests you as much as the imagery, look closely at interactive design.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Does sending the university application start the portfolio review?",
+        "You need to complete both the university application and the online portfolio process. First-year admissions operate on a rolling basis. Make a separate checklist for the art submission. Include at least two views of any three-dimensional piece and keep the combined running time of time-based work within ten minutes.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Which expenses and dates should I plan for first?",
+        "Kutztown lists a $10 SlideRoom upload charge as of December 2026. Ask the department about software, printing and supplies before deciding what remains for a computer. Financial Aid identifies February 15 as the priority FAFSA date for university need-based scholarships and certain campus funds. File each year.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I live at home while taking studio classes?",
+        "Full-time undergraduates with fewer than 60 earned credits generally live on campus. Students living with parents or a legal guardian within the university’s 30-mile ZIP code rule can request permission to commute. Check your eligibility before making plans and allow time for work in the art and computer labs.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Where can I get feedback outside a critique?",
+        "Ask Kutztown’s American Institute of Graphic Arts club how members share projects in progress. For a general education class that competes with your studio schedule, look under Courses in Starfish for tutoring options. Tutoring Services is based in room 26 of Rohrbach Library.",
+        [
+          1,
+          5
+        ]
+      ],
+      "career": [
+        "Can I practice working with a client before graduation?",
+        "Designathon brings student volunteers together with faculty and alumni to create work for nonprofits. Ask to see a brief and how a team narrowed it down to a deliverable. Before showing a team project to an employer, confirm permission and explain exactly which decisions and files were yours.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I look for at Sharadin?",
+        "Compare an exhibited project with a piece in your own portfolio. Ask what changed between the first sketch and the final version, which classes taught those techniques and when students get access to the labs. Find out how evening access works if you plan to commute. Can you book a workstation ahead of a major deadline?",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "161873": {
+    "name": "University of Baltimore",
+    "route": "/colleges/maryland/university-of-baltimore/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "GameLab research and student projects",
+        "https://www.ubalt.edu/schools-and-colleges/yale-gordon-college-of-arts-and-sciences/about-cas/labs-and-studios/gamelab.cfm"
+      ],
+      [
+        "Simulation and Game Design BS specializations",
+        "https://www.ubalt.edu/schools-and-colleges/yale-gordon-college-of-arts-and-sciences/academics/explore-all-programs/bachelors-simulation-and-game-design/"
+      ],
+      [
+        "Transfer admission and site-specific prerequisites",
+        "https://www.ubalt.edu/admission-and-aid/transfer-admissions/apply-to-transfer/index.cfm"
+      ],
+      [
+        "2026–27 undergraduate financial aid budgets (PDF)",
+        "https://www.ubalt.edu/admission-and-aid/financial-aid/policies/UGRD%202026-27%20%20COA.pdf#page=1"
+      ],
+      [
+        "Midtown rail connections",
+        "https://www.ubalt.edu/admission-and-aid/visit-and-connect/directions/transportation/index.cfm"
+      ],
+      [
+        "UBalt tutoring and writing fellows",
+        "https://www.ubalt.edu/about/offices-and-services/tutoring-services/index.cfm"
+      ],
+      [
+        "Transfer application timing",
+        "https://www.ubalt.edu/admission-and-aid/transfer-admissions/faqs.cfm"
+      ]
+    ],
+    "question": "Can I use the University of Baltimore GameLab to test my own game?",
+    "answer": "Yes. UBalt’s GameLab in Baltimore supports interface development and testing for student games, including portfolio and outside projects. Bring a playable version and one question about the controls. Ask how to arrange a session with the equipment you need.",
+    "description": "Compare UBalt’s game design tracks, check transfer requirements for Baltimore and plan a GameLab test around a Midtown rail commute.",
+    "sections": {
+      "path": [
+        "Would I enjoy technical art or coding more?",
+        "Imagine a character that looks fine standing still but moves awkwardly once you start playing. If you want to adjust the model and bring its animation into the game engine, look at Technical Art. If you want to rewrite how the character responds to a button press, try Coding and Development.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Does the 56-credit transfer rule apply in Baltimore?",
+        "UBalt lists that requirement and additional prerequisites for Simulation and Game Design applicants at the Universities at Shady Grove only. The general transfer route starts at 30 college credits and a 2.0 GPA. Send transcripts from every college attended. You can apply with classes in progress once you have earned 30 credits.",
+        [
+          2,
+          6
+        ]
+      ],
+      "cost": [
+        "How much does UBalt allow for getting to class?",
+        "In its 2026–27 budget for independent full-time undergraduates taking 12 credits per semester, financial aid estimates $2,224 for transportation over the academic year. Compare that estimate with your actual rail fares and trips to meet teammates. Keep the travel allowance separate from tuition and fees when checking your bill.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Which station works for an evening in Midtown?",
+        "MARC riders can walk from Baltimore Penn Station. Light Rail riders can get off at University of Baltimore/Mount Royal near Oliver Street and Mount Royal Avenue. Check the last departure on your particular route before picking a group meeting time. Leave room to save and pack up your work.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I get feedback on a written project?",
+        "A writing fellow can help you explain a design problem on paper. Upload the assignment before your appointment, then try describing the player’s goal without showing the screen. For a different kind of feedback, look for GameLab workshops and exhibitions where visiting artists and scholars discuss their work.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "How could a capstone help me apply for a job?",
+        "Students build games and simulations over two capstone seminars. Save a short clip of an early play test alongside the revised version. For a technical art position, show how your tools changed the animation workflow. For a development role, explain the logic behind the fix and how you tested it.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "What would make a GameLab visit useful?",
+        "Ask how a team decides who will observe a session, whether students can book time for projects outside class and which equipment works with your prototype. If you are transferring, ask an advisor to trace a course you already took through the prerequisites for the capstone seminars.",
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "162007": {
+    "name": "Bowie State University",
+    "route": "/colleges/maryland/bowie-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Visual Communication and Digital Media Arts concentrations",
+        "https://bowiestate.edu/academics/colleges/college-of-arts-and-sciences/departments/fine-and-performing-arts/undergraduate-programs/vcdma-major/concentrations-and-minors/concentrations/"
+      ],
+      [
+        "Student organizations, internships and screenings",
+        "https://www.bowiestate.edu/academics/colleges/college-of-arts-and-sciences/departments/fine-and-performing-arts/undergraduate-programs/vcdma-major/special-opportunities.php"
+      ],
+      [
+        "Freshman admissions and Honors test policy",
+        "https://www.bowiestate.edu/admissions-and-aid/undergraduate-admissions/freshman-admissions.php"
+      ],
+      [
+        "Financial aid steps in Bulldog Connection",
+        "https://www.bowiestate.edu/admissions-and-aid/financial-aid/financial-aid-process/index.php"
+      ],
+      [
+        "Shuttle closure notice and alternate routes",
+        "https://www.bowiestate.edu/about/administration-and-governance/division-of-administration-and-finance/office-of-auxiliary-services/transportation-services/bulldog-shuttle-service/"
+      ],
+      [
+        "Student Success Center and writing support",
+        "https://www.bowiestate.edu/academics/support-services/student-success-center/"
+      ],
+      [
+        "Studio Ayoka Chenzira production facilities",
+        "https://www.bowiestate.edu/academics/colleges/college-of-arts-and-sciences/departments/fine-and-performing-arts/undergraduate-programs/vcdma-major/studio-ayoka-chenzira.php"
+      ],
+      [
+        "Campus location and dated tuition figures",
+        "https://bowiestate.edu/about/at-a-glance/"
+      ]
+    ],
+    "question": "Can Bowie State animation students write a script and turn it into a stop-motion film?",
+    "answer": "Yes. Bowie State’s Animation and Motion Graphics concentration includes screenwriting as well as animation and video production. Students make stop-motion films in Studio Ayoka Chenzira. Ask which courses give you studio access and whether you can develop your own script across several assignments.",
+    "description": "Compare animation and digital cinema at Bowie State, explore stop-motion production and plan travel after the December 2026 campus shuttle change.",
+    "sections": {
+      "path": [
+        "Which concentration fits the story I want to tell?",
+        "Start with a scene you can picture. If the challenge is making a miniature set feel real or giving a puppet a convincing gesture, explore Animation and Motion Graphics. If you want to direct performers and shape the action in the edit, compare the four-year plan for Digital Cinema and Time-Based Media.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Should I send test scores with a freshman application?",
+        "Bowie State describes freshman admission as test optional but asks Honors applicants to provide scores. Check that distinction before you submit. Arrange official transcripts through Parchment or your counselor and use the online account to track outstanding requirements. Ask the department separately when it reviews creative work for your concentration.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How do I plan for costs beyond tuition?",
+        "Bowie State’s overview labels its undergraduate rates 2025–26, so get a figure for your entering year before working out a shortfall. Use school code 002062 on the FAFSA and check Bulldog Connection for requests for more information. Ask the studio which materials it supplies and what you would spend to build a set yourself.",
+        [
+          7,
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "Can I rely on the campus shuttle after a late shoot?",
+        "Plan another way home. Bowie State lists December 18, 2026 as the last day for both the Campus Loop and Store Loop. The MARC Penn Line serves Bowie State Station, and Prince George’s County bus P71 connects to New Carrollton. Check service for the day you expect to finish filming, including weekends.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who could help me revise a scene?",
+        "The Writing Center at Smith Vidal Literacy and Language Center offers consultations at any stage of writing. Bring a scene and ask whether the action makes sense without your explanation. To meet other visual artists who might give feedback on a storyboard, look into the BSU Artists Guild.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "How can a student film become a work sample?",
+        "The department points students toward screenings and festival submissions. Keep a short sequence showing the progression from a sketch through a lighting test to the finished shot. If the work was collaborative, credit the whole team and describe which frames or effects you handled when you apply for internships.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I find out about Studio Ayoka Chenzira?",
+        "Ask how teams reserve time for stop-motion and green screen work. Can students leave a miniature set in place between sessions, and where can they store fragile pieces overnight? The answers could change how much action you can realistically film in a semester.",
+        [
+          6
+        ]
+      ]
+    }
+  },
+  "239910": {
+    "name": "Southwest Wisconsin Technical College",
+    "route": "/colleges/wisconsin/southwest-wisconsin-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Golf Course Management courses and admissions",
+        "https://www.swtc.edu/academics/programs/service-industry/golf-course-management"
+      ],
+      [
+        "Summer internship hours by program",
+        "https://www.swtc.edu/student-resources/career-services/internships"
+      ],
+      [
+        "Admission status and waitlist policy",
+        "https://swtc.edu/admissions/admissions-waitlist-policy"
+      ],
+      [
+        "Tuition charges and fee schedule",
+        "https://www.swtc.edu/student-resources/financial-resources/tuition-fees"
+      ],
+      [
+        "Scholarship review and Student Success Plan",
+        "https://www.swtc.edu/foundation/scholarships/information"
+      ],
+      [
+        "Fennimore student apartments",
+        "https://www.swtc.edu/student-resources/student-life/housing/"
+      ],
+      [
+        "Knox Learning Center academic support",
+        "https://www.swtc.edu/student-resources/learning-resources/academic-services"
+      ],
+      [
+        "Career Services interview practice",
+        "https://www.swtc.edu/student-resources/career-services/interviewing"
+      ]
+    ],
+    "description": "Compare clubhouse and maintenance internships at Southwest Tech in Fennimore, with golf management classes, summer housing questions and costs.",
+    "question": "Can I try clubhouse work instead of course maintenance in Southwest Tech’s golf management internship?",
+    "answer": "Yes. Southwest Tech lists a choice of clubhouse or maintenance work for the one-credit, 72-hour summer internship. Ask the Golf Course Management faculty to approve your proposed assignment before accepting a seasonal position.",
+    "sections": {
+      "path": [
+        "Is this degree mainly about improving my game?",
+        "The two-year associate degree spends time on the business behind a round of golf. You’ll study buying plans, tournament operations and budgets for turf and equipment alongside golf instruction. Consider how you’d feel handling a busy pro shop or a food service problem on a day when you never get to play.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How do I know I can register for the August start?",
+        "Check the exact admission status in your Southwest Tech portal. An acceptance with requirements still outstanding means there’s more to do. Select Golf Course Management individually in the Document Center and book an advisor meeting to map out your courses. If you hold PGA membership, bring documentation for a prior learning review.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Which costs belong in my scholarship plan?",
+        "For 2026–27 Southwest Tech lists Wisconsin resident associate tuition at $157.45 per credit, plus separate fees for technology, activities, program completion and materials. Ask how often the technology charge applies. Scholarship consideration requires a Student Success Plan. Include travel to a summer placement when building that budget with your financial aid advisor.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Will the student apartment cover a summer job?",
+        "The standard student lease covers nine months. The apartments are within walking distance of the Fennimore campus, which helps with daytime classes. Before taking an internship nearby, compare its dates with your lease and ask Housing about the gap. A roommate assignment during the school year won’t settle your summer plans.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help me make sense of a tournament budget?",
+        "Take a draft with expected registration income and expenses to Academic Services in the Knox Learning Center. Ask a tutor to help you separate fixed charges from costs that change with each player. Evening and online appointments give you options if a daytime class runs straight into a work shift.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "How can I use the internship to test a career direction?",
+        "For a clubhouse placement, ask to follow a group booking from first inquiry through final payment. On the maintenance side, ask how supervisors balance equipment costs and course availability. Practice explaining your choice in a mock interview with Career Services, then check the proposed duties with your program instructor.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask faculty in Fennimore?",
+        "Request an example of a tournament promotion and the buying plan behind it. What happens to the budget when fewer players sign up? Ask which decisions students handle in class and which they can expect to observe on site during those 72 hours with a club.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "240170": {
+    "name": "Western Technical College",
+    "route": "/colleges/wisconsin/western-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Architectural Technology sequence and capstone",
+        "https://www.westerntc.edu/programs-possibilities/explore-programs/architectural-technology"
+      ],
+      [
+        "Western program application",
+        "https://www.westerntc.edu/admissions/how-to-apply"
+      ],
+      [
+        "Tuition and separate course fees",
+        "https://www.westerntc.edu/paying-for-college/tuition-and-fees"
+      ],
+      [
+        "Financial aid eligibility",
+        "https://www.westerntc.edu/paying-for-college/financial-aid/types-of-aid"
+      ],
+      [
+        "La Crosse city and regional buses",
+        "https://www.westerntc.edu/maps-and-parking/parking/alternative-transportation-options"
+      ],
+      [
+        "Learning Commons study spaces",
+        "https://www.westerntc.edu/current-students/learning-commons"
+      ],
+      [
+        "Math Center drop-ins",
+        "https://www.westerntc.edu/current-students/learning-commons/math-center"
+      ],
+      [
+        "Handshake and The Lineup",
+        "https://www.westerntc.edu/current-students/career-services/find-a-job-or-internship"
+      ]
+    ],
+    "description": "Map Western Technical College’s Architectural Technology schedule in La Crosse, from the summer term and bus commute to capstone drawings and job searches.",
+    "question": "Can I take the summer off during Architectural Technology at Western Technical College?",
+    "answer": "The published plan includes summer. Students attend in person in La Crosse for four consecutive terms, starting in fall and finishing the next fall. Ask which courses would have to wait a year before committing to a full-time summer job.",
+    "sections": {
+      "path": [
+        "How far does a building idea have to go?",
+        "At Western you’ll take a capstone proposal all the way to construction documents. The work combines building information modeling with material selection, structural principles and estimating. If you like drawing houses, consider whether you’d also enjoy revising a commercial building model after the client changes a budget or the mechanical layout changes.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should I check before applying for fall?",
+        "Select Architectural Technology in the program application and allow for Western’s $30 nonrefundable fee. Check the portal for any transcript request. Because the program starts in fall and Western uses a waiting list when seats fill, ask an admissions coach when you’ll know whether you have a place in the starting group.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How much room should I leave for equipment?",
+        "Western’s program estimate of $10,784 covers tuition and basic fees. Ask for the current computer specifications for modeling work before pricing a laptop, then check whether you qualify for help through a Student Resource Request. When filing the FAFSA, have Financial Aid confirm which summer credits count toward your eligible program.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I commute without paying for city bus trips?",
+        "Western students ride La Crosse MTU buses free by showing a student ID. From West Salem or Sparta, check the separate SMRT regional schedule and fares. Test the trip home after your last class and again after a group work session, especially if you’ll need a connection downtown.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I check an estimate with someone?",
+        "Gather your group in the Learning Commons and mark where your area calculations start to disagree. The Math Center takes drop-ins in La Crosse and on Zoom for courses involving math. Bring the drawing scale and units along with the totals so you can work through the conversion together.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can I turn a capstone into an interview example?",
+        "Look at a drafting opening and an estimating opening on Handshake. For the first, pick a sheet that shows how you coordinated building systems. For the second, explain how a material substitution changed the total. Western also sends program-specific job and event leads to students through The Lineup.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What’s worth seeing on a La Crosse visit?",
+        "Ask to compare an early model with the construction documents for the same student project. Which drawing had to change most after structural review? Find out when students can use campus computers outside class and whether those hours change during the summer portion of the program. Which parts of the project can students complete on a personal laptop?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "126562": {
+    "name": "University of Colorado Denver/Anschutz Medical Campus",
+    "route": "/colleges/colorado/university-of-colorado-denver-anschutz-medical-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Nursing bridge locations, clinical placements and tuition",
+        "https://nursing.cuanschutz.edu/degrees-programs/undergraduate/cu-denver"
+      ],
+      [
+        "CU Denver bridge selection and deadlines",
+        "https://clas.ucdenver.edu/health-professions-programs/cu-denvercu-nursing-bridge-pathway"
+      ],
+      [
+        "College Opportunity Fund billing",
+        "https://catalog.ucdenver.edu/cu-anschutz/financial-information/cof-undergraduate/"
+      ],
+      [
+        "CU Denver financial aid and Lynx Central",
+        "https://www.ucdenver.edu/student-finances/financial-aid"
+      ],
+      [
+        "Auraria transportation",
+        "https://www.ucdenver.edu/wellness/services/basic-needs/transportation-resources"
+      ],
+      [
+        "CU Anschutz parking and maps",
+        "https://catalog.ucdenver.edu/cu-anschutz/about-cu-anschutz/campus-map-parking-directions/"
+      ],
+      [
+        "CU Denver Learning Resources Center",
+        "https://www.ucdenver.edu/learning-resources-center/learning-resources-center"
+      ],
+      [
+        "LynxConnect internship advising",
+        "https://www.ucdenver.edu/lynxconnect/internships"
+      ]
+    ],
+    "description": "Map the CU Denver nursing bridge from three years of prerequisites in Denver to two at CU Anschutz in Aurora, including selection, travel and tuition.",
+    "question": "Do I attend classes in Denver or Aurora on the CU Denver nursing bridge?",
+    "answer": "Both. The bridge starts with three years of prerequisites at CU Denver and moves to the Anschutz Medical Campus in Aurora for two years of nursing coursework. Clinical assignments can take you elsewhere in Colorado. The bridge has its own selection process.",
+    "sections": {
+      "path": [
+        "What happens before the move to Aurora?",
+        "The Denver portion includes anatomy, physiology, math and general studies. Selected students can also pursue a certificate such as Spanish for Health Professions or Health Communication. Ask an advisor to fit one into your prerequisite plan and compare the extra coursework with the time you want for paid work before clinicals begin.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Applying during your first year",
+        "CU Denver describes the bridge for Colorado residents starting college at CU Denver. Its application table pairs fall 2027 with summer 2029 nursing entry and lists a March 1, 2027 close. Check which prerequisites must be complete by that date and allow time for all required materials to reach NursingCAS.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Price each campus separately",
+        "Based on 2026–27 rates, CU Anschutz Nursing estimates $40,854 in Colorado resident tuition for the nursing portion, or $33,198 with the College Opportunity Fund stipend. That stipend reduces the tuition bill. Start a separate estimate for your first three years with Lynx Central and ask when to move financial aid questions to Anschutz.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "A parking permit for which campus?",
+        "For the Denver years, look up Auraria parking through the campus transportation office. Before the nursing phase, check the Anschutz map and ask about carpool parking in Aurora. Even a reliable campus carpool may leave a gap on clinical days if your group travels to different sites around the state.",
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Support while you build the science foundation",
+        "CU Denver’s Learning Resources Center offers free course tutoring online and in person. Check whether your specific science section has a tutor before the first exam. Bring the bridge prerequisite list to advising, too. Ask how a course repeat or change of sequence could affect your eligibility to move forward.",
+        [
+          1,
+          6
+        ]
+      ],
+      "career": [
+        "Can you explore health work before clinicals?",
+        "LynxConnect’s Experiential Learning Center helps CU Denver students explore internships with or without academic credit. If you’re considering a health communication certificate, ask about opportunities to work on patient education materials. Keep that experience separate in your planning from the clinical placements arranged through nursing school.",
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Use two maps at the information session",
+        "Mark your Denver commute on one map and the Anschutz teaching area on the other. Ask an advisor when you’ll first need to be in Aurora and how much notice you’ll get about clinical locations. What would a week look like for a student trying to keep a weekend job?",
+        [
+          0,
+          1,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "127060": {
+    "name": "University of Denver",
+    "route": "/colleges/colorado/university-of-denver/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Korbel international studies BA and minor",
+        "https://korbel.du.edu/undergraduate-degrees/international-studies-bachelor-of-arts/"
+      ],
+      [
+        "Global 4D Experience eligibility and travel bookings",
+        "https://internationalization.du.edu/index.php/abroad/cherrington-global-scholars"
+      ],
+      [
+        "First-year application and transcript FAQ",
+        "https://www.du.edu/admission-aid/undergraduate-admission/faq"
+      ],
+      [
+        "Undergraduate tuition by quarter",
+        "https://www.du.edu/admission-aid/financial-aid-scholarships/undergraduate-financial-aid/price-and-affordability/cost-attendance"
+      ],
+      [
+        "Live-on policy and exemptions",
+        "https://studentaffairs.du.edu/housing/services-and-policies/two-year-live-requirement"
+      ],
+      [
+        "Language Center tutoring",
+        "https://liberalarts.du.edu/cwlc/tutoring"
+      ],
+      [
+        "Korbel career coaching and interterm trips",
+        "https://korbel.du.edu/experiential-learning/"
+      ]
+    ],
+    "description": "Plan the University of Denver international studies BA around a required term abroad, partner travel funding, language practice and a Denver housing budget.",
+    "question": "Is study abroad required for international studies at the University of Denver?",
+    "answer": "Yes. The Korbel School requires study abroad for the international studies BA. Before picking a destination, check that its coursework fits your major and that your dates work for funding. DU’s Global 4D Experience travel benefit excludes summer programs.",
+    "sections": {
+      "path": [
+        "Start with a question you could research abroad",
+        "How do cities respond to water shortages? An international studies student could approach that through global environmental sustainability or the politics of the global economy. Compare those specializations with an advisor and ask how the Global Issues Research Practicum could help you design a project to pursue overseas.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "First steps for an applicant in Denver",
+        "DU uses the Common App for first-year admission. Ask your school to send an official transcript through a secure service or in a sealed school envelope. Korbel lists November 1 for Early Decision and Early Action and January 15 for Early Decision II and Regular Decision for admission and merit aid priority.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Check airfare rules before paying for a flight",
+        "DU lists 2026–27 tuition at $21,240 per quarter for 12 to 18 credits. Ask for the bill for your proposed term abroad. Eligible upperclass students on qualifying partner programs can receive up to $1,450 toward travel or immigration costs. Airfare must go through the designated travel partner. Check all eligibility rules before booking.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "When a Denver lease makes sense",
+        "DU’s live-on and residential meal plan policy covers incoming first-year, second-year and transfer students. Exemptions require documentation. If you expect to rent after campus housing, map your planned departure and return against the lease dates. How many months would you pay for a room in Denver while living abroad?",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Practice a conversation before departure",
+        "The Language Center on the main floor of Anderson Academic Commons offers free drop-in tutoring starting in week two of the quarter. Check which languages are available and take a specific task, like practicing an introduction for a research interview. Plan around the break in tutoring during finals and vacations.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "From a classroom question to a policy internship",
+        "Ask a Korbel career coach which internships would let you compare local and international responses to a problem you studied. For a different perspective, the Diplomat in Residence advises students on State Department opportunities. Bring a short research sample and ask how to describe your contribution to a prospective supervisor.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Does a short winter trip count?",
+        "Korbel describes a past winter interterm trip to the Netherlands that explored climate resilience with water managers and policy advisors. During a visit, ask whether a trip of that length can satisfy the BA requirement, what credits it carries and whether it qualifies for the same funding as a partner quarter.",
+        [
+          0,
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  "434441": {
+    "name": "Florida College of Integrative Medicine",
+    "route": "/colleges/florida/florida-college-of-integrative-medicine/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Dual degrees and supervised clinic",
+        "https://www.fcim.edu/program-degree/"
+      ],
+      [
+        "Admission and prior coursework",
+        "https://www.fcim.edu/admissions-process/"
+      ],
+      [
+        "Transfer review and clinic locations",
+        "https://www.fcim.edu/faq"
+      ],
+      [
+        "Tuition and installments",
+        "https://www.fcim.edu/tuition-fees"
+      ],
+      [
+        "Graduate aid requirements",
+        "https://www.fcim.edu/financial-aid"
+      ],
+      [
+        "Library and bookstore",
+        "https://www.fcim.edu/library"
+      ],
+      [
+        "Semester and orientation dates",
+        "https://www.fcim.edu/academic-calendar"
+      ],
+      [
+        "ACAHM program disclosure",
+        "https://www.fcim.edu/acahm-accreditation-disclosure"
+      ]
+    ],
+    "description": "Compare admission and aid credit thresholds at Florida College of Integrative Medicine, then plan around Orlando clinic hours, study time and travel.",
+    "question": "Can I enter Florida College of Integrative Medicine with 60 college credits?",
+    "answer": "FCIM’s Orlando program requires at least 60 semester credits, including 30 in general education or liberal arts. The college lists a separate 90-credit threshold for graduate loans. Have Admissions and Financial Aid review the same transcript before budgeting.",
+    "sections": {
+      "path": [
+        "Which degrees come out of the three years?",
+        "FCIM combines professional health studies at the bachelor’s level with graduate study in acupuncture and herbal medicine. The program includes Western medical sciences and supervised work in a campus clinic. Check the scope of accreditation carefully. The college’s February 2026 disclosure identifies the master’s program and explains that ACAHM does not accredit bachelor’s programs.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "Could previous coursework shorten my schedule?",
+        "Meeting the entry minimum and getting a course waived involve different reviews. FCIM asks transfer applicants to complete their files for transcript evaluation. Its FAQ specifies an eight-year window for prior courses. Flag older credits and ask which can count toward admission even if you repeat a subject in Orlando.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What if I enter with fewer than 90 hours?",
+        "Ask Financial Aid to identify the first semester in which you could qualify for graduate funding and how you would pay until then. FCIM offers semester payments or monthly installments. Its published tuition example covers fall 2025 and spring 2026, so request a current written quote before signing an enrollment agreement.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "How many trips will take me beyond Lake Ellenor Drive?",
+        "The intern clinic shares the main building at 7100 Lake Ellenor Drive. FCIM says Central Florida extern clinics can account for up to a quarter of required clinical hours each semester. Ask which locations are available to your class and try the drive at shift time. FCIM lists no online courses.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Where can classmates meet after a clinic shift?",
+        "The library lists weekday hours from 8:30 a.m. to 6 p.m. and closes on weekends. If your group relies on reference materials, set a weekday session before everyone leaves campus. Check holiday hours first and ask the bookstore which required texts you will use across multiple terms.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What does supervised practice prepare you for?",
+        "Ask a clinic supervisor how students learn to communicate with other health professionals and how faculty evaluate that work. For a career outside Florida, bring the destination state’s credential requirements to advising. Have staff identify which documents the college supplies after graduation and which examination steps you arrange independently.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "When should a new student be in Orlando?",
+        "The spring 2027 calendar places mandatory orientation on January 21 and the first day of class on January 25. Those are separate trips for a commuter. On a visit, ask to see a sample semester with classroom days and clinic shifts marked together before deciding where to live.",
+        [
+          6,
+          2
+        ]
+      ]
+    }
+  },
+  "189592": {
+    "name": "Bryant & Stratton College-Greece",
+    "route": "/colleges/new-york/bryant-and-stratton-college-greece/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Greece campus labs and Rochester address",
+        "https://www.bryantstratton.edu/location/rochester-ny/greece/"
+      ],
+      [
+        "Hybrid OTA lab locations and program accreditation",
+        "https://www.bryantstratton.edu/degrees/accreditation/aas-occupational-therapy-assistant/"
+      ],
+      [
+        "Occupational Therapy Assistant coursework and fieldwork",
+        "https://www.bryantstratton.edu/degrees/healthcare/aas-occupational-therapy-assistant/"
+      ],
+      [
+        "OTA admission criteria and placement tests",
+        "https://www.bryantstratton.edu/degrees/catalog/admissions/"
+      ],
+      [
+        "Hybrid OTA acceptance and toolkit charges",
+        "https://www.bryantstratton.edu/degrees/catalog/tuition-and-fees/"
+      ],
+      [
+        "Financial aid appointments and Greece campus code",
+        "https://www.bryantstratton.edu/admissions-process/"
+      ],
+      [
+        "Rochester area campus directory",
+        "https://www.bryantstratton.edu/degrees/catalog/about-the-college/"
+      ],
+      [
+        "Academic advising and WellConnect services",
+        "https://www.bryantstratton.edu/student-experience/student-support/"
+      ],
+      [
+        "Career planning and interview practice",
+        "https://www.bryantstratton.edu/career-services/"
+      ]
+    ],
+    "description": "See what the hybrid Occupational Therapy Assistant degree requires in Greece, from Rochester lab visits to daytime fieldwork and program fees.",
+    "question": "Can I finish the Occupational Therapy Assistant degree in Greece while working days?",
+    "answer": "Plan for time away from a daytime job. Bryant & Stratton uses its Greece campus for in-person labs in the hybrid program. The final semester requires full-time daytime fieldwork. Ask about the lab calendar and your employer’s leave options before accepting a place.",
+    "sections": {
+      "path": [
+        "How much of the hybrid program happens in person?",
+        "The degree combines online coursework with in-person clinical experience. Greece is a lab location for the hybrid route, while the college separately identifies an in-person program in Syracuse. Request a calendar for Human Occupations and the first fieldwork course so you can see how often you would travel early in the degree.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "What do I need beyond general college admission?",
+        "The program lists a minimum 2.5 GPA, biology and another science course, plus an interview with the program director or a designee. Bring official transcripts from both high school and college if your science credits are split between them. Ask whether accepted English or math transfer credit satisfies the corresponding placement requirement.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "When will I need money for equipment?",
+        "The hybrid program charges $500 for a toolkit when you enroll in OTAP120. A separate $150 nonrefundable acceptance fee is due within two weeks of acceptance. At your financial aid appointment, ask which expenses come before aid disbursement and confirm you have used the Greece campus FAFSA code, 012470.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Which Rochester location has the lab?",
+        "For the occupational therapy assistant lab, head to 854 Long Pond Road in Greece. The college also lists a Henrietta location on Jefferson Road. Check the building in your class confirmation, then ask how far students may travel from the Greece campus for fieldwork at other sites.",
+        [
+          0,
+          1,
+          6
+        ]
+      ],
+      "support": [
+        "Who can help me plan the switch to fieldwork?",
+        "Meet with an academic adviser well before the last semester to identify the weeks when class, work and family routines will change. The college also offers coaching and resource referrals through WellConnect. If your household depends on your shifts, ask about budgeting help while you still have time to save.",
+        [
+          7,
+          2
+        ]
+      ],
+      "career": [
+        "What comes after the associate degree?",
+        "Graduates are eligible to sit for the national occupational therapy assistant certification exam through NBCOT. Ask Career Services to help you read a Rochester job posting alongside that exam timeline. Practice describing what you learned during fieldwork while making clear which responsibilities you carried out under supervision.",
+        [
+          2,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I look for during a Long Pond Road visit?",
+        "Ask to see the occupational therapy assistant lab and an example from Adaptive Interventions. Which items in the student toolkit do you use there, and what equipment stays on campus? If you need extra practice before a fieldwork placement, find out how to reserve supervised time in the lab.",
+        [
+          0,
+          2,
+          4
+        ]
+      ]
+    }
+  },
+  "214041": {
+    "name": "Millersville University of Pennsylvania",
+    "route": "/colleges/pennsylvania/millersville-university-of-pennsylvania/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Meteorology BS courses and student groups",
+        "https://www.millersville.edu/programs/meteorology.php"
+      ],
+      [
+        "Weather Information Center forecasts",
+        "https://www.atmos.millersville.edu/~wic/forecasts.html"
+      ],
+      [
+        "First-year application and MySpyglass",
+        "https://www.millersville.edu/admissions/undergrad/apply/firstyear.php"
+      ],
+      [
+        "Undergraduate charges by residency",
+        "https://www.millersville.edu/osa/tuition-fees/ug-costs-current.php"
+      ],
+      [
+        "Merit consideration and aid",
+        "https://www.millersville.edu/admissions/cost-and-aid/"
+      ],
+      [
+        "Campus residency policy",
+        "https://www.millersville.edu/housing/student-info/residency-requirement.php"
+      ],
+      [
+        "Math tutoring and departmental referrals",
+        "https://www.millersville.edu/tutoringcenter/students-seeking-tutoring/"
+      ],
+      [
+        "Meteorology student research and internships",
+        "https://www.millersville.edu/egem/degrees/meteorology/student-opportunities.php"
+      ]
+    ],
+    "description": "Explore meteorology at Millersville through Lancaster forecasts, weather balloon work and summer internships. Plan for calculus, housing and equipment questions.",
+    "question": "Can I study weather at Millersville without planning to work on television?",
+    "answer": "Yes. Meteorology students learn to collect observations with instruments and work with weather data in Python. You can explore air quality, water resources or space weather. To see the forecasting side, compare the Lancaster outlook from Campus Weather Service with the model guidance in the Weather Information Center.",
+    "sections": {
+      "path": [
+        "How can I tell if I would enjoy the science?",
+        "Pick a day when a Lancaster forecast changes. Which observation might explain the shift? If you want to investigate how measurements become predictions, compare the instrumentation courses with work in radar analysis. The BS also draws on calculus, statistics and physics, so expect to explain the numbers behind a weather map.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should I do before my first math class?",
+        "Apply directly from high school through the first-year process, send your transcript and track progress in MySpyglass. Admissions considers the rigor of available courses as well as grades. Take your math record to an advisor and ask when you could begin calculus and which physics or meteorology courses depend on it.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What would commuting leave on my bill?",
+        "For 2026–27, Millersville estimates a Pennsylvania resident commuter taking 12 to 18 credits will pay $5,998 per fall or spring semester in tuition and general and technology fees. Add your own travel and food costs. The university considers all admitted students for merit scholarships, so compare actual offers before choosing housing.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I move out when I reach 60 credits?",
+        "Students admitted as residential students must generally live on campus until they complete 60 credits. Crossing that threshold during an agreement does not end the contract early. If you plan to request a waiver through MAX, confirm the decision before arranging a rental closer to an internship.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Where can I practice outside class?",
+        "Ask the Weather Balloon Team when newcomers can observe a launch, or meet students forecasting with Campus Weather Service. For calculus help, the university directs most students to the Math Assistance Center. Students registered with Learning Services can also apply directly to the Tutoring Center in Lyle Hall.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "What did a local internship actually involve?",
+        "Millersville’s summer 2026 account describes a meteorology student pursuing broadcast experience at WGAL in Lancaster and WFMZ in Allentown. Read the other student projects alongside that example. Ask faculty which opportunities call for a forecast sample and which would benefit more from a small data analysis project.",
+        [
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask on a department visit?",
+        "Ask to follow one observation from a radiosonde to a finished forecast. When do undergraduates first operate the instruments? Can a beginner compare balloon observations with the Lancaster forecast? Ask where field activities start and whether you would need transportation beyond campus for the work you want to try.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "239442": {
+    "name": "Nicolet Area Technical College",
+    "route": "/colleges/wisconsin/nicolet-area-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Natural Resources pre-major and Treehaven eligibility",
+        "https://www.nicoletcollege.edu/programs-degrees/university-transfer/associate-science-natural-resources"
+      ],
+      [
+        "Enrollment steps and official records",
+        "https://www.nicoletcollege.edu/admissions/become-student/enroll-program"
+      ],
+      [
+        "University and technical course rates",
+        "https://www.nicoletcollege.edu/cost-aid/tuition"
+      ],
+      [
+        "Financial aid at Red Oak Center",
+        "https://www.nicoletcollege.edu/cost-aid"
+      ],
+      [
+        "Rhinelander campus loop and parking",
+        "https://www.nicoletcollege.edu/about/campus"
+      ],
+      [
+        "Lakeside Center and online tutoring",
+        "https://www.nicoletcollege.edu/admissions/current-students/academic-support"
+      ],
+      [
+        "Career Services and work-study",
+        "https://www.nicoletcollege.edu/admissions/current-students/student-career-services"
+      ]
+    ],
+    "description": "Plan Nicolet College’s Natural Resources transfer route from Rhinelander to UW–Stevens Point, including Treehaven eligibility and university course fees.",
+    "question": "Can I attend Treehaven before transferring from Nicolet College to UW–Stevens Point?",
+    "answer": "Yes. Nicolet lists students in its Natural Resources pre-major as eligible for Treehaven summer camp before transfer. Have a Success Coach confirm the prerequisites and application timeline before you reserve the summer.",
+    "sections": {
+      "path": [
+        "How specific is the transfer plan?",
+        "Nicolet built the 60-credit Associate of Science sequence with UW–Stevens Point for students headed to its College of Natural Resources. You can explore ecology, soil and water, forestry, fisheries and wildlife before specializing. If you’re considering a second destination, have a coach compare how each institution would use the same science credits.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should I bring to my first advising meeting?",
+        "Apply to Nicolet and arrange for your high school to send its official transcript directly to Admissions. Bring a list of any college courses you’ve already taken to the Welcome Center. Ask which will satisfy the transfer plan, especially if you’ve completed advanced math and want to start science courses right away.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Which tuition column applies to my estimate?",
+        "Check each course against Nicolet’s university and technical rates. For 2026–27 the Wisconsin university liberal arts program fee is $196.05 per credit, compared with $157.45 for technical coursework. Materials vary. Ask Financial Aid in Red Oak Center to price your exact schedule and explain how to budget separately for a summer field session.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How often will I need to drive to Rhinelander?",
+        "The pre-major lists both online and campus classes. Mark any required lab meetings before choosing your workdays. From the Highway 8 intersection, go south on Highway G to reach the campus on Lake Julia. Parking is free. Allow time to get around the loop road to the correct building.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Can I get help without another trip into town?",
+        "Open Brightspace through MyNicolet and look under Nicolet Tools for NetTutor. Check subject availability or leave a question about an assignment there. On a campus day, combine a stop at the second-floor tutoring desk in Lakeside Center with research upstairs at the Richard J. Brown Library.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I test an interest in fieldwork?",
+        "Search Handshake with your Nicolet login for seasonal positions involving water sampling or forest inventories. Compare the mapping skills and statistics employers request with the options in your transfer plan. Before accepting a position, ask whether the start and end dates leave room for the Treehaven session you hope to attend.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask on the Lake Julia campus?",
+        "Take a copy of the Natural Resources outline to your visit. Which local field assignments go with General Ecology and which require a separate trip? Ask a coach to show you when to take Geographic Information Systems if you want to use mapping software before your first field season.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "240116": {
+    "name": "Chippewa Valley Technical College",
+    "route": "/colleges/wisconsin/chippewa-valley-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Electrical Power Distribution program and expenses",
+        "https://www.cvtc.edu/academics/programs/electrical-power-distribution"
+      ],
+      [
+        "CVTC application checklist",
+        "https://www.cvtc.edu/admissions/ready-to-apply"
+      ],
+      [
+        "Financial aid steps and timing",
+        "https://www.cvtc.edu/pay-for-college"
+      ],
+      [
+        "UW–Eau Claire residence hall partnership",
+        "https://www.cvtc.edu/experience-cvtc/student-life/housing"
+      ],
+      [
+        "Energy Education Center map and advising",
+        "https://www.cvtc.edu/experience-cvtc/campuses/energy-education-center"
+      ],
+      [
+        "Library and Academic Support peer tutoring",
+        "https://libguides.cvtc.edu/homeworkhelp/aboutpeertutoring"
+      ],
+      [
+        "CVTC employer events and internships",
+        "https://www.cvtc.edu/community-resources/employers"
+      ]
+    ],
+    "description": "Check how CVTC’s June start for Electrical Power Distribution fits Eau Claire housing, materials expenses and travel to the Energy Education Center.",
+    "question": "Will CVTC’s UW–Eau Claire housing option cover the June start of Electrical Power Distribution?",
+    "answer": "No. The residence hall agreement runs from August through May. Arrange a summer commute or a separate place to stay for June and July. Check your fall and spring course loads against the residence program’s 12-credit minimum.",
+    "sections": {
+      "path": [
+        "What does a year in linework training look like?",
+        "Electrical Power Distribution is a 35-credit technical diploma taught face to face in Eau Claire. Students study electrical theory alongside outdoor work on overhead and underground lines. If you’re drawn to the equipment but unsure about climbing, ask how much of the first term involves working on distribution structures before committing to the sequence.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Should I choose January on the application?",
+        "Choose the start term listed for your program. CVTC advertises January entry for some students, but Electrical Power Distribution specifies June and carries a high enrollment demand flag. Have your previous school information ready, use the program checklist and ask Admissions whether the upcoming group still has openings before arranging a move.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Why is the estimate higher than the three term charges?",
+        "CVTC’s online estimate, checked in December 2026, totals $11,730, including $4,124 for materials, $449 for books and $150 for credentials. Request the purchase schedule so you can see what’s due in June. You can file the FAFSA while applying, but CVTC processes it after admission to an eligible program.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "How should I plan the commute?",
+        "Time a trip to the Energy Education Center at 4000 Campus Road. If you expect to move into a UW–Eau Claire hall in August, test a second route from there. The partnership limits participation to 50 students each academic year, so keep a backup housing option until your assignment is confirmed.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Where can I get help with the classroom work?",
+        "Ask an academic advisor at the Energy Education Center to mark the weeks when theory assignments overlap with field sessions. Library and Academic Support arranges individual and small group tutoring for selected coursework. Ask about math coverage for the summer term before you need a particular time slot.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Which employers should I talk to first?",
+        "Compare an electric cooperative and a construction contractor at a CVTC career fair if both are attending. The diploma page lists past employers in both settings. Ask how a new groundworker progresses toward an apprenticeship and how frequently crews travel. The answers can change where it makes sense to live after graduation.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I look for on a campus tour?",
+        "Register your vehicle at the kiosk inside Door 1. Ask whether the tour includes a view of the distribution lab, then find out how instructors divide the week between indoor study and outdoor practice. What changes when weather interrupts a session, and how much advance notice do commuting students get?",
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  },
+  "446109": {
+    "name": "Cambridge College of Healthcare & Technology",
+    "route": "/colleges/florida/cambridge-college-of-healthcare-and-technology/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Altamonte Springs campus and facilities",
+        "https://www.cambridgehealth.edu/campus/orlando-area-medical-school/"
+      ],
+      [
+        "Orlando radiologic technology associate degree",
+        "https://www.cambridgehealth.edu/radiologic-technology-program/orlando-experience/"
+      ],
+      [
+        "Altamonte Springs curriculum and goals",
+        "https://www.cambridgehealth.edu/radiologic-technology-program/curriculum-altamonte-springs/"
+      ],
+      [
+        "How to apply",
+        "https://www.cambridgehealth.edu/admissions/admissions-process/"
+      ],
+      [
+        "Program entry requirements",
+        "https://www.cambridgehealth.edu/admissions/"
+      ],
+      [
+        "Financial aid and campus codes",
+        "https://www.cambridgehealth.edu/financial-aid/"
+      ],
+      [
+        "Student portals and campus contacts",
+        "https://www.cambridgehealth.edu/studentsandfaculty/"
+      ],
+      [
+        "Career Services",
+        "https://www.cambridgehealth.edu/career-services/"
+      ]
+    ],
+    "description": "See where Cambridge’s Orlando radiology students study in Altamonte Springs, which parts require travel and how to plan a visit to the imaging labs.",
+    "question": "Can I earn Cambridge’s Orlando radiologic technology degree from home?",
+    "answer": "Only part of the two-year associate program is online. Students also work in imaging labs at the Altamonte Springs campus and train at clinical sites. The Orlando-area campus is at 555 Douglas Avenue, Suite 1100.",
+    "sections": {
+      "path": [
+        "How much of the program is physics?",
+        "Cambridge includes radiographic physics and image production alongside anatomy, psychology and medical terminology. One of the Orlando program’s goals is for students to judge image quality. Ask for a sample assignment that shows how a physics concept carries into that judgment. Consider whether you enjoy technical analysis as well as patient interaction.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Does submitting the online form secure a seat?",
+        "Cambridge places registration early in the process, followed by contact from Admissions and a campus visit. Class enrollment follows admission. Ask for the radiologic technology checklist for Altamonte Springs and a deadline for each document. If you studied anatomy elsewhere, request a review before planning to skip that course. Check whether a course review changes the sequence of labs.",
+        [
+          3,
+          4,
+          2
+        ]
+      ],
+      "cost": [
+        "Which school code belongs to this campus?",
+        "Cambridge lists 038425 for Orlando in Altamonte Springs on its FAFSA instructions. Ask the campus financial aid officer for a breakdown of billed costs and potential grants. Then add travel to clinical placements and ask whether participation in the professional society meeting listed in the curriculum involves a separate charge.",
+        [
+          5,
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "Would a short drive to Douglas Avenue be enough?",
+        "Commute time to campus covers only one part of the schedule. Cambridge describes externships at local hospitals and clinics. Ask staff to show a recent week for a radiology student, separating online work, campus labs and travel to the assigned facility. Test the earliest arrival against your transportation options.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "support": [
+        "Who can help between lab meetings?",
+        "Altamonte Springs offers individual academic support and tutoring. Cambridge’s student portal links to Blackboard and the LIRN library database. Ask a tutor how to review course material from home and where classmates can work together on campus before the next session in the imaging room.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "Use a society meeting to prepare for interviews",
+        "The local curriculum includes attending a professional society meeting. Choose a setting that caught your attention at the meeting and bring a related opening to Career Services. Practice describing how you checked the quality of a classroom project and responded to feedback. Ask which experiences belong on an entry-level résumé.",
+        [
+          2,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask to see in the imaging room?",
+        "Request a walk through the Altamonte Springs lab and an example of how instructors assess student work. How many classmates share a practice period? When can a student return for additional feedback? Ask how the team decides someone is ready to move from simulation to an assigned clinical setting.",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "162283": {
+    "name": "Coppin State University",
+    "route": "/colleges/maryland/coppin-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Center for Nanotechnology summer research eligibility",
+        "https://www.coppin.edu/research/center-nanotechnology/education-and-outreach"
+      ],
+      [
+        "Chemistry major and concentration options",
+        "https://www.coppin.edu/academics/chemistry"
+      ],
+      [
+        "Coppin high school preparation checklist",
+        "https://www.coppin.edu/high-school-students"
+      ],
+      [
+        "Financial aid budgets and living arrangements",
+        "https://www.coppin.edu/tuition-and-aid/cost-attendance"
+      ],
+      [
+        "Residence halls and campus activities",
+        "https://www.coppin.edu/student-life/housing-and-dining/office-housing"
+      ],
+      [
+        "Academic Success Study Halls and online help",
+        "https://www.coppin.edu/tutoring-students"
+      ],
+      [
+        "Solar cell projects at the Center for Nanotechnology",
+        "https://www.coppin.edu/research/center-nanotechnology/nanotechnology-research"
+      ],
+      [
+        "West Baltimore visitor parking and transit",
+        "https://www.coppin.edu/plan-your-campus-visit"
+      ],
+      [
+        "Fall 2026 and spring 2027 undergraduate charges",
+        "https://www.coppin.edu/tuition-and-aid/tuition-and-fees"
+      ]
+    ],
+    "question": "Can a Baltimore high school student apply for a summer research internship at Coppin State?",
+    "answer": "Yes. Coppin State University’s Center for Nanotechnology accepts applications from nearby high school students and Coppin undergraduates for summer lab work involving nanotechnology and solar energy. Contact the center to confirm that your school qualifies and ask when applications open for the next group.",
+    "description": "Explore summer research at Coppin State, compare chemistry concentrations and plan for tuition, tutoring and travel to the West Baltimore campus.",
+    "sections": {
+      "path": [
+        "What could I study if solar energy caught my interest?",
+        "Coppin’s chemistry major offers Materials Science and Biochemistry concentrations. Start with a project from the Center for Nanotechnology that uses dye from pomegranates in a solar cell. Would you rather investigate how the material performs in a device or explore the molecules found in living things? Bring that distinction to a chemistry advisor.",
+        [
+          1,
+          6
+        ]
+      ],
+      "admission": [
+        "Which science courses should be on my high school record?",
+        "Coppin looks for three years of physical and life science with two years of laboratory experience, along with four years of math. If your transcript combines classroom and laboratory time under one course name, ask your counselor how that experience is documented. Plan for college admission separately from a summer internship application.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How much should I budget before housing?",
+        "For fall 2026 and spring 2027, full-time Maryland undergraduates pay $3,762 per semester in tuition and mandatory fees. Coppin lists an additional $974 health insurance charge that students can waive with approved coverage. For your aid comparison, add books, travel and your own living expenses to the charges that apply to you.",
+        [
+          8,
+          3
+        ]
+      ],
+      "daily": [
+        "Could I reach an early lab from home?",
+        "Try the trip to West North Avenue on a weekday at the time you would leave for class. Check the transfer from your train or bus and walk the last stretch to the building. Compare that routine with living on campus, where Residence Life coordinates hall activities and student leadership opportunities.",
+        [
+          7,
+          4
+        ]
+      ],
+      "support": [
+        "Where could a study group meet between classes?",
+        "Coppin welcomes group projects and independent work at Academic Success Study Halls in Grace Jacobs, room 218. Check when a coach covers your subject. If your group needs help interpreting a graph after everyone goes home, free individual tutoring is also available through the tools folder in Blackboard.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How do I find out what a summer researcher actually does?",
+        "The center describes both physical solar cells and computer simulations. Ask which projects involve assembling a device, collecting measurements or interpreting a model. An internship spent comparing experimental results could help you decide whether to pursue graduate research. Find out who would supervise you and how you would present your findings.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I arrange before visiting the center?",
+        "Contact the center to request a conversation about current projects and confirm which spaces visitors can enter. If driving, Coppin lists visitor spaces in lots B, C, F and H. Pick up a permit at a pay station and display the receipt on the dashboard.",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "162584": {
+    "name": "Frostburg State University",
+    "route": "/colleges/maryland/frostburg-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Field methods and environmental internships",
+        "https://www.frostburg.edu/academics/colleges-and-departments/physical-environmental-sciences/experiential-learning.php"
+      ],
+      [
+        "Joint sustainability master’s program and estimated cost",
+        "https://www.frostburg.edu/academics/majorminors/graduate/mem-sustainability/index.php"
+      ],
+      [
+        "Environmental management admission prerequisites",
+        "https://www.frostburg.edu/academics/majorminors/graduate/mem-sustainability/Additional-Resources/admission-requirements.php"
+      ],
+      [
+        "Graduate tuition and online technology fee",
+        "https://www.frostburg.edu/admissions-and-cost/tuition-and-fees/graduate-tuition-and-fees.php"
+      ],
+      [
+        "Graduate aid and assistantship applications",
+        "https://www.frostburg.edu/admissions-and-cost/graduate/financing-your-education-grad/index.php"
+      ],
+      [
+        "Visitor passes and campus parking",
+        "https://www.frostburg.edu/about-frostburg/visitor-parking-information.php"
+      ],
+      [
+        "Career center internship listings",
+        "https://www.frostburg.edu/student-life/campus-services/career-and-professional-development-center/internship-opportunities.php"
+      ]
+    ],
+    "question": "Does Frostburg State’s online environmental management master’s require fieldwork?",
+    "answer": "Yes. Frostburg State University requires a field methods course and an internship for its Master of Environmental Management in Sustainability. Before rearranging your work schedule, ask where the field activities take place and whether you can complete the internship near home.",
+    "description": "Plan for field methods in Frostburg State’s online sustainability master’s, check science prerequisites and compare graduate costs with aid options.",
+    "sections": {
+      "path": [
+        "Would I be writing a thesis?",
+        "Frostburg and the University of Maryland Center for Environmental Science offer this joint degree around teamwork and an applied capstone. It could suit someone who wants to solve a problem for a public agency or nonprofit. If you hope to conduct an independent thesis study, compare the final projects in research programs before deciding.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Can I apply with a background outside science?",
+        "Yes, but check your transcript against four pairs of prerequisites. You need two introductory natural science courses with labs, two advanced sciences, two quantitative courses and two upper-level foundations courses related to sustainability or environmental management. Each requires at least a C. Line up three recommendations while you check possible course equivalents.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What does the online price include?",
+        "Frostburg estimates $16,350 for the program using fall and spring 2026–27 rates. The graduate schedule lists $525 per credit for fully online programs plus a $20 technology fee per online credit. Confirm any field expenses separately. Degree-seeking graduate students planning at least six credits per semester can apply for federal loans through the FAFSA.",
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Should I plan to move to Frostburg?",
+        "The university lists online delivery. Ask for a calendar of required field activities and locations before signing a lease. If you plan to come to campus regularly for other reasons, graduate students can choose university housing and a meal plan. Compare those costs with occasional travel from your current home.",
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "support": [
+        "How can I stay connected to faculty while studying remotely?",
+        "Use the choice of electives at both institutions to meet faculty working on a problem you care about. Ask how teams meet across schedules and which instructors advise partner projects. For a more regular campus role, explore graduate assistantships and ask where the work takes place. Those positions require a separate application.",
+        [
+          1,
+          4
+        ]
+      ],
+      "career": [
+        "How could I find a partner for my capstone?",
+        "The career center organizes internship leads by subject and location. Take a promising organization to your program advisor before approaching it. Ask whether a proposed internship could lead to a capstone that the partner would use and how much of the final analysis you could share with potential employers.",
+        [
+          0,
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "What would make a campus visit worthwhile for an online student?",
+        "Arrange a conversation about a recent field assignment. How did students collect samples, report results and coordinate with a partner while working in different places? If driving to the meeting, request a free visitor pass from your host or University Police and check parking restrictions for the Annapolis Lot.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "126748": {
+    "name": "Colorado Northwestern Community College",
+    "route": "/colleges/colorado/colorado-northwestern-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Health programs by campus",
+        "https://www.cncc.edu/degrees/meta-majors/health_sciences"
+      ],
+      [
+        "Dental hygiene degree and entry routes",
+        "https://cncc.edu/degrees/cte/dental-hygiene/index"
+      ],
+      [
+        "Programs with additional applications",
+        "https://www.cncc.edu/admissions/admissions-more"
+      ],
+      [
+        "CNCC teaching clinic services",
+        "https://www.cncc.edu/community/cncc-dental-clinic"
+      ],
+      [
+        "Financial aid priority and Rangely office",
+        "https://www.cncc.edu/admissions/financial-aid/index"
+      ],
+      [
+        "Rangely housing and airport transportation",
+        "https://cncc.edu/student-life/housing/index"
+      ],
+      [
+        "Gateway tutoring appointments",
+        "https://cncc.edu/academics/gateway"
+      ],
+      [
+        "McLaughlin Building library and reserves",
+        "https://cncc.edu/academics/library"
+      ]
+    ],
+    "description": "Compare dental hygiene entry routes at Colorado Northwestern Community College and plan for clinic training, housing and tutoring in Rangely.",
+    "question": "Can I complete Colorado Northwestern’s dental hygiene degree in Craig?",
+    "answer": "CNCC lists the dental hygiene associate degree in Rangely. You can study pre-health in Craig or Rangely. Before choosing a starting campus, ask the pre-dental hygiene advisor to check your courses against the separate dental hygiene application requirements.",
+    "sections": {
+      "path": [
+        "Which courses belong in the five semesters?",
+        "The dental hygiene Associate of Applied Science combines classroom instruction and clinical training across five semesters. Compare that sequence with the pre-health Associate of Science. Ask the advisor to separate courses you need before applying from those taken after selection, especially if moving from Craig would mean leaving a job.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Where you take prerequisites matters",
+        "College admission alone leaves a second application to complete. CNCC’s Guaranteed Admission route is designed for students completing most coursework at CNCC. Competitive Entry evaluates work at another college along with dental experience and application materials. The department lists September 1 through March 1 for applications. Confirm your route before requesting references.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Two dates to put on a budget worksheet",
+        "Alongside the March program deadline, mark May 1 for first consideration by financial aid. Bring a program expense list to the Johnson Building Student Services Center in Rangely. Ask which clinical supplies you need before the first session and whether you’ll owe a housing deposit before receiving aid.",
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Planning a return trip to Rangely",
+        "Compare a double in Ross Hall with a single in Nichols and add a meal plan to each estimate. If you fly home during breaks, check the 2026–27 Grand Junction Regional Airport shuttle dates before buying a ticket. Student Life asks for a reservation at least three days ahead and fares depend on ridership.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Where to get help between classes",
+        "Head to the lower level of the McLaughlin Building for the Rangely library. Ask at circulation about materials your professor has placed on reserve, then look for the Gateway Center at the back. Tutoring in Rangely is by appointment, so request a time that fits around your clinic blocks.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How does clinic work lead to the next step?",
+        "The teaching clinic offers services including preventive care and oral hygiene evaluations. Graduates are eligible for national and regional or state clinical board exams. Ask which skills you’ll demonstrate during supervised appointments and what separate requirements you’ll need to check for the state where you hope to work.",
+        [
+          1,
+          3
+        ]
+      ],
+      "visit": [
+        "What to ask the two clinic coordinators",
+        "CNCC identifies separate first-year and second-year clinic coordinators. Ask each to describe a typical week. How do appointment lengths and faculty feedback change as students progress? If a patient cancels, how does a student make up the experience, and how much flexibility should you leave in a work schedule?",
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  "127918": {
+    "name": "Regis University",
+    "route": "/colleges/colorado/regis-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Environmental science BS and companion fields",
+        "https://www.regis.edu/academics/majors-and-programs/undergraduate/environmental-science-bs"
+      ],
+      [
+        "Undergraduate application options",
+        "https://www.regis.edu/admissions/apply"
+      ],
+      [
+        "Traditional undergraduate tuition and fees",
+        "https://www.regis.edu/financial-aid/cost-of-attendance/on-campus-daytime-undergraduate-students"
+      ],
+      [
+        "Financial aid and FAFSA",
+        "https://www.regis.edu/financial-aid/"
+      ],
+      [
+        "Campus housing and rental search",
+        "https://www.regis.edu/life-at-regis/campus-life/student-housing/"
+      ],
+      [
+        "Learning Commons coaching",
+        "https://www.regis.edu/Academics/student-success/learning-commons/"
+      ],
+      [
+        "Undergraduate academic internships",
+        "https://www.regis.edu/Academics/colleges-and-schools/regis-college/academic-opportunities/internships-undergraduate"
+      ],
+      [
+        "Regis Arboretum and tree map",
+        "https://www.regis.edu/about/regis-in-the-community/arboretum"
+      ]
+    ],
+    "description": "Compare environmental science with environmental studies at Regis University in Denver, then map a companion minor, internship and arboretum visit.",
+    "question": "Do I need a second major for the environmental science BS at Regis University?",
+    "answer": "A qualifying minor also works. Regis requires environmental science students to pair the degree with an approved major or minor. Options include biology, chemistry, computer science and mathematics. Ask how the courses for your pairing fit together before committing to a second major.",
+    "sections": {
+      "path": [
+        "Would you rather investigate a pollutant or debate a policy?",
+        "For a student curious about how a pollutant moves through an ecosystem, the BS offers courses such as General Chemistry I and Principles of Ecology. If the question you most want to answer is how a city should regulate that pollutant, compare the broader policy and advocacy emphasis of environmental studies.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What to send with the application",
+        "The environmental science program asks for an application, official high school transcripts and a personal statement. High school seniors applying for full-time campus study can use the Regis application or Common App. The program lists October 15 for early action and January 1 for first-year priority. Confirm dates for your entry year.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What will a companion minor cost?",
+        "For 2027–28, Regis lists $48,440 in combined fall and spring tuition for traditional full-time undergraduates. The flat rate covers 12 to 18 credits per semester. Ask an advisor to flag any summer coursework on your proposed plan, then compare those separate charges with your aid offer after filing the FAFSA.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What comes with a room in Denver?",
+        "Regis includes furniture, internet, water and electricity in campus housing. Use the university’s off-campus housing service to price a nearby rental with those same expenses included in your comparison. Check your housing eligibility and walk from each option to campus before deciding how early a morning lab would start your day.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Turn observations into a readable report",
+        "The Learning Commons offers writing coaching across disciplines, including paper drop-off and live online sessions. Bring a draft with a figure and its caption. Can a reader tell what you measured and where your interpretation begins? For trouble with the underlying calculation, check subject tutoring availability separately.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "When can an internship count for credit?",
+        "Regis lists juniors and seniors as eligible for undergraduate internship credit and encourages earlier conversations. Take two possible roles to an appointment, one with a conservation organization and one with a consulting firm. Ask what field data you could collect, who would review your analysis and how to arrange credit before starting.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Find a tree before the tour starts",
+        "Use the public Regis Arboretum map to locate the Japanese pines near Claver Hall. Follow the walking directions and compare the trees with another species nearby. Ask an environmental science professor how a student might study the effect of shade or soil conditions here and which companion field would help interpret the results.",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "244279": {
+    "name": "Meridian College",
+    "route": "/colleges/florida/meridian-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Sarasota main campus and Orlando branch",
+        "https://www.meridian.edu/locations/meridian-college-sarasota"
+      ],
+      [
+        "Dental Assistant diploma and externship",
+        "https://www.meridian.edu/programs/dental-assistant/"
+      ],
+      [
+        "Application and enrollment sequence",
+        "https://www.meridian.edu/admissions/"
+      ],
+      [
+        "Financial aid interview and award estimate",
+        "https://www.meridian.edu/financial-aid/"
+      ],
+      [
+        "Sarasota student support and labs",
+        "https://www.meridian.edu/locations/career-training-in-sarasota-florida/"
+      ],
+      [
+        "Sarasota office directory",
+        "https://www.meridian.edu/staff-directory/"
+      ],
+      [
+        "Campus catalogs and supplements",
+        "https://www.meridian.edu/disclosures/"
+      ]
+    ],
+    "description": "Plan for dental assisting at Meridian College in Sarasota, including a dental office externship, the Lakewood Ranch commute and the financial aid interview.",
+    "question": "Will I train in a dental office at Meridian College in Sarasota?",
+    "answer": "Yes. The Sarasota Dental Assistant diploma includes an externship course in a dental office alongside classroom and lab work. Ask for both the Lakewood Ranch area class schedule and typical hours at participating practices before arranging transportation.",
+    "sections": {
+      "path": [
+        "Do you want time with patients or office records?",
+        "The dental diploma involves both. Students learn to support a dentist during appointments and work with dental records. If the administrative side interests you most, compare the medical billing and coding option at the Sarasota campus. Ask to see an assignment from each and compare how much of the day involves patient interaction.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When will I know my class times?",
+        "Meridian lists a conversation with Admissions before the application and puts the class schedule and orientation details after enrollment. Use that first conversation to request a recent Sarasota timetable. Verify which transcripts or graduation documents you need and how soon the school can confirm your actual start and lab days.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What will the estimated award letter tell me?",
+        "The admissions interview includes arranging a Financial Aid meeting. Meridian describes an estimated award covering tuition, books and fees. Separate grant aid from any proposed loans, then ask which dental supplies you would have to purchase yourself. If you need installments, compare the in-house payment dates with your paydays.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Which trip should I try from Bradenton?",
+        "Start with the main campus in the Lakewood Ranch area. Meridian lists its Sarasota programs as on campus and identifies Gwinnett Institute as its Orlando branch. Ask how the dental office assignment is made and whether you can share transportation limits before staff select a site. Allow for a different drive during the externship.",
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Who can help before the next lab?",
+        "The Sarasota staff directory has separate contacts for Academics and Student Services. Ask Academics to connect you with tutoring for a difficult subject. If your work hours change, ask Student Services how to keep in touch with classmates and where to discuss a conflict with a required lab.",
+        [
+          5,
+          4
+        ]
+      ],
+      "career": [
+        "What can I take from the externship into an interview?",
+        "Ask a supervisor for feedback on how you communicated with the dental team during a busy appointment. Use that feedback to practice an interview answer with Sarasota Career Services. Focus on your contribution and keep patient details private. Ask for help putting that experience into one clear résumé bullet.",
+        [
+          1,
+          4
+        ]
+      ],
+      "visit": [
+        "Which documents should I bring to Sarasota?",
+        "Open the Sarasota catalog and its Florida supplement on Meridian’s disclosures page before the visit. Ask an instructor to show where the diploma shifts from classroom study to lab work and then into a dental office. Which milestones must you meet before starting the externship, and who signs off on each?",
+        [
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  "366553": {
+    "name": "Southern Technical College",
+    "route": "/colleges/florida/southern-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Fort Myers programs and location",
+        "https://www.southerntech.edu/locations/fort-myers/"
+      ],
+      [
+        "Medical Assisting diploma",
+        "https://www.southerntech.edu/programs/school-of-allied-health/diploma/medical-assistant/"
+      ],
+      [
+        "Medical Assisting associate curriculum",
+        "https://www.southerntech.edu/programs/school-of-allied-health/associates-degree/medical-assistant/"
+      ],
+      [
+        "Enrollment and transfer rules",
+        "https://www.southerntech.edu/admissions/enrollment-faqs/"
+      ],
+      [
+        "Financial assistance options",
+        "https://www.southerntech.edu/admissions/financial-options/"
+      ],
+      [
+        "Career guidance and recruiting",
+        "https://www.southerntech.edu/career-guidance/"
+      ],
+      [
+        "Admissions information",
+        "https://www.southerntech.edu/admissions/admissions-information/"
+      ]
+    ],
+    "description": "Compare Southern Technical College’s two medical assisting routes in Fort Myers, from transfer deadlines and included materials to fitting an externship around work.",
+    "question": "How long does medical assisting take at Southern Technical College in Fort Myers?",
+    "answer": "The Medical Lane campus offers both routes. Southern Technical College designs the diploma for 10 months and the Associate in Science for 18 months. Compare the associate degree’s externship and listed courses with your work schedule before choosing.",
+    "sections": {
+      "path": [
+        "What do the extra months buy?",
+        "The diploma prepares students for work such as appointment scheduling and maintaining patient records. The associate curriculum names courses in electronic records and office administration alongside clinical labs and an externship. Ask the Fort Myers team to highlight what each credential adds for someone who already works at a medical front desk.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "When do college transcripts have to arrive?",
+        "Start with the admissions interview, proof of high school graduation or equivalent and enrollment agreement. For transfer credit, Southern Technical College requires official transcripts from all previous colleges within 30 days of your first term starting. The college caps transfer credit at half of a degree program. Order records early to avoid repeating classes.",
+        [
+          3,
+          6
+        ]
+      ],
+      "cost": [
+        "Are books included in both options?",
+        "Both program pages include a set of required textbooks and materials at no extra charge. Ask which items you would still need to buy and whether exam fees appear on the bill. Compare the full cost of each route after any Pell Grant, separating borrowed money from grant support.",
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Can evening students keep a daytime job?",
+        "The associate program lists evening classes and an externship. Ask for the actual hours of both in Fort Myers. If you commute from Cape Coral, compare the trip to 1685 Medical Lane with the trip to a recent placement site. An early start there may change your childcare or transportation arrangements.",
+        [
+          2,
+          0
+        ]
+      ],
+      "support": [
+        "Where can you catch up on lab work?",
+        "The Fort Myers campus describes instructor support and practical exercises. Ask how medical assisting students get feedback after a lab, when instructors are available for extra help and where evening classmates can meet before class. Try fitting one practice session into the busiest week on your work calendar.",
+        [
+          0,
+          2
+        ]
+      ],
+      "career": [
+        "Use a recruiting day to compare credentials",
+        "Southern Technical College hosts career fairs and arranges employer recruiting days. Ask Career Services when a medical office employer will next meet Fort Myers students. Bring descriptions of both programs and ask the recruiter which duties a new hire handles first and where an associate degree affects advancement.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during the interview?",
+        "Request a sample assignment from Introduction to Electronic Health Records and ask how that subject appears in diploma classes. Who evaluates the work? Can a student who finishes the diploma return later for the degree, and which courses would count? Get that answer in writing before planning two enrollments.",
+        [
+          2,
+          3,
+          1
+        ]
+      ]
+    }
   }
 }
