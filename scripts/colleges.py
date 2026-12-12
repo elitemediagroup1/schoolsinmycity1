@@ -369,6 +369,10 @@ def main():
         peers = nearby_section(r, cities[(r["stateCode"],r["city"].casefold())])
         if peers:
             output = insert_college_section(output, peers)
+        if not original.is_file() and r["unitid"] not in editorial and not r.get("status_review"):
+            output = re.sub(r'<meta\b[^>]*\bname=["\']robots["\'][^>]*>', '', output, flags=re.I)
+            output = output.replace('</head>', '<meta name="robots" content="noindex,follow"></head>', 1)
+        r["indexable"] = not re.search(r'<meta\b[^>]*noindex[^>]*>', output, re.I)
         p.write_text(output,encoding="utf-8")
         groups[r["state"]].append(r)
     for state,group in groups.items():

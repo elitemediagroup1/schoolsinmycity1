@@ -297,6 +297,8 @@ class Directory:
         import_map(self.root / 'sitemap.xml')
         self.sitemap.update(BASE+'/colleges/'+state+'/' for state in {row['stateSlug'] for row in colleges})
         self.sitemap.update(BASE + '/' + row['path'].lstrip('/').removesuffix('index.html') for row in colleges)
+        self.excluded.update(BASE + '/' + row['path'].lstrip('/').removesuffix('index.html')
+                             for row in colleges if not row.get('indexable', True))
         locations = sorted(self.sitemap - self.excluded)
         def write_xml(name, tag, child, values):
             document = ET.Element(tag, xmlns=SITEMAP_NS)
@@ -427,7 +429,8 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
     additional_answers = school_note.get('additional_answers', []) if school_note else []
     writer.write(route+'k12/', f'K–12 schools in {label}', school_answer,
                  [*(local_note(answer) for answer in additional_answers), school_list(schools, school_context),
-                  nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs, bool(schools or editorial),
+                  nearby_section(nearby_schools,'k12',city['name']), geography, related], crumbs,
+                 bool(school_note or any(row.get('editorial') or row.get('status_review') for row in schools)),
                  lead_note=school_note)
     ipeds_url = 'https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?gotoReportId=7&year=2024'
     ipeds_source = link(ipeds_url, 'NCES IPEDS 2024–25 directory information (HD2024)')
@@ -460,7 +463,7 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
                  [*(local_note(answer) for answer in (college_note or {}).get('additional_answers', [])),
                   college_list(colleges), college_source, section('Explore statewide', links([(state_route+'college/', state_label+' colleges')])),
                   nearby_section(nearby_colleges,'colleges',city['name']), geography, related], crumbs,
-                 bool(colleges or college_note), lead_note=college_note)
+                 bool(college_note), lead_note=college_note)
     category_links = links((route + 'services/' + slug + '/', name) for slug, (name, _) in CATEGORIES.items())
     service_example = support_copy('after-school-enrichment', city, current_schools, current_colleges, nearby_schools)
     writer.write(route+'services/', f'Student services in {label}',

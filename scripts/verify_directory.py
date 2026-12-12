@@ -204,9 +204,10 @@ def verify(site, cities, schools, colleges):
         if path.startswith("/") or ".." in PurePosixPath(path).parts:
             raise ValueError(f"Invalid college path: {path}")
         expected.add(path)
-        check_canonical(read_page(site, path), path)
-        if path not in sitemap:
-            raise ValueError(f"College profile absent from sitemap: {path}")
+        page = read_page(site, path)
+        check_canonical(page, path)
+        if page.noindex == (path in sitemap) or page.noindex == college.get("indexable", True):
+            raise ValueError(f"College profile sitemap and robots metadata disagree: {path}")
     missing = [path for path in sorted(expected) if not (site / path).is_file()]
     if missing:
         raise ValueError(f"{len(missing)} inventory routes missing; first: {missing[:8]}")
