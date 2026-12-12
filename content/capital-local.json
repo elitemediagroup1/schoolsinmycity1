@@ -1,0 +1,318 @@
+{
+  "alabama/montgomery": {
+    "heading": "Does Montgomery Public Schools take applications from outside its zones?",
+    "text": "For 2026–27, MPS opened a nonresident enrollment process. If you live outside the district and are considering a Montgomery campus, ask which grades have space and how transportation would work before counting on that school for your morning commute.",
+    "source_label": "Montgomery Public Schools nonresident enrollment",
+    "source_url": "https://www.mps.k12.al.us/article/2869991"
+  },
+  "alaska/juneau": {
+    "heading": "Where do I start if my children will attend different Juneau schools?",
+    "text": "Juneau School District points new families to its boundary map and asks them to create a parent account in its enrollment application for each school where they need to register. Find both buildings first so the older child’s paperwork reaches the right office.",
+    "source_label": "Juneau School District registration",
+    "source_url": "https://www.juneauschools.org/en-US/student-registration-180de1f1"
+  },
+  "arizona/phoenix": {
+    "heading": "Can two siblings open-enroll at the same Phoenix elementary school?",
+    "text": "Phoenix Elementary District No. 1 lists open-enrollment availability by campus and grade. Check each child’s grade separately, even at the same school. Look at the year attached to the list and confirm current openings with the office before building a shared pickup schedule.",
+    "source_label": "Phoenix Elementary open enrollment",
+    "source_url": "https://www.phxschools.org/programs/enroll/open-enrollment"
+  },
+  "arkansas/little-rock": {
+    "heading": "Which office handles K–12 registration in Little Rock?",
+    "text": "For a child entering Little Rock School District, start with the district’s Student Registration page and its K–12 enrollment contact. Tell the office whether this is a first enrollment or a move between schools, and have the new address handy so staff can direct you to the right building.",
+    "source_label": "Little Rock School District registration",
+    "source_url": "https://www.lrsd.org/page/student-registration"
+  },
+  "california/sacramento": {
+    "heading": "What if a Sacramento specialty program is at a different high school?",
+    "text": "For a Sacramento City Unified address, use School Finder to identify the attendance school first. The district lists a separate high school specialty program process along with open enrollment and permit requests. Ask the program which route applies before submitting paperwork to the neighborhood school.",
+    "source_label": "Sacramento City Unified School Finder",
+    "source_url": "https://www.scusd.edu/enroll/find-your-school",
+    "additional_answers": [
+      {
+        "heading": "Does Sacramento City Unified open applications for high school specialty programs at the same time as K–8 open enrollment?",
+        "text": "They had different windows for the 2027–28 school year. The high school specialty application opened in October 2026, while K–8 open enrollment and the transitional kindergarten lottery open in January 2027. Use the district’s enrollment calendar for your application year so you can plan around the right deadline.",
+        "source_label": "Sacramento City Unified enrollment calendar",
+        "source_url": "https://www.scusd.edu/enroll"
+      }
+    ]
+  },
+  "colorado/denver": {
+    "heading": "Why does Denver’s School Finder return several schools for my address?",
+    "text": "Denver Public Schools has both single-school boundaries and enrollment zones. A K–12 student living in a DPS enrollment zone has a place at one of the schools serving it. If your address returns a zone, ask about placement before arranging care next to one particular campus.",
+    "source_label": "Denver Public Schools current-year enrollment",
+    "source_url": "https://eba.dpsk12.org/o/schoolchoice/page/current-year-enrollment"
+  },
+  "connecticut/hartford": {
+    "heading": "Can someone help me register in Hartford in my preferred language?",
+    "text": "Hartford Public Schools offers English and Spanish registration forms and lists language assistance by phone or at its office on Wethersfield Avenue. If you want an interpreter, contact the registration office ahead of your visit and ask what records to bring for each child.",
+    "source_label": "Hartford Public Schools registration",
+    "source_url": "https://www.hartfordschools.org/page/online-registration-copy-copy-copy/"
+  },
+  "delaware/dover": {
+    "heading": "How do I know whether to register with Capital School District in Dover?",
+    "text": "Capital School District directs families to the Delaware School Locator to find the resident school by street address. Run the address before starting Capital’s registration. A Dover mailing address on its own leaves the district and school assignment unsettled.",
+    "source_label": "Capital School District enrollment",
+    "source_url": "https://www.capital.k12.de.us/families/enrollment-and-registration"
+  },
+  "florida/tallahassee": {
+    "heading": "Who can untangle an enrollment question in Tallahassee?",
+    "text": "Leon County Schools has a Student Admissions team for families enrolling in the district. The district directs school-specific questions to the child’s school. Ask Admissions which office serves the address, then call that campus about first-day details like arrival and after-school pickup.",
+    "source_label": "Leon County Schools Student Admissions",
+    "source_url": "https://www.leonschools.net/studentAdmissions"
+  },
+  "georgia/atlanta": {
+    "heading": "Is an Atlanta Public Schools transfer the same as zoned enrollment?",
+    "text": "APS uses its School Zone Locator to identify a student’s zoned campus. Going to a different APS school may involve open enrollment, an employee transfer or a hardship transfer. Check the zoned result first, then ask which transfer process fits your situation.",
+    "source_label": "Atlanta Public Schools enrollment and registration",
+    "source_url": "https://www.atlantapublicschools.us/about/departments/operations/student-assignment-records/enrollment"
+  },
+  "hawaii/urban-honolulu": {
+    "heading": "Where do I check an elementary school address in Honolulu?",
+    "text": "For public K–12 enrollment, Hawaiʻi’s statewide school system directs families to the SchoolSite Locator. Enter the home address to identify the designated school. If you also have a preschooler, follow the separate early-learning guidance on the enrollment page so both children reach the appropriate office.",
+    "source_label": "Hawaiʻi public school enrollment",
+    "source_url": "https://hawaiipublicschools.org/enrolling-in-school/how-to-enroll/?highlight=express+bus+pass"
+  },
+  "idaho/boise-city": {
+    "heading": "Can I use Boise’s new-student form for any campus I like?",
+    "text": "Boise School District describes its new-student online form as registration for the school serving the home boundary. Check the attendance area and required documents on the enrollment page. If another building works better for your family, contact the district about that option before submitting the form.",
+    "source_label": "Boise School District enrollment",
+    "source_url": "https://boiseschools.org/enrollment"
+  },
+  "illinois/springfield": {
+    "heading": "What if I don’t have a computer for Springfield registration?",
+    "text": "Springfield District 186 says families without a device at home can register at school on its in-person registration days. Check the current dates with the school and ask which documents to bring, especially if several children will enroll at different buildings.",
+    "source_label": "Springfield District 186 registration",
+    "source_url": "https://www.sps186.org/page/registration"
+  },
+  "indiana/indianapolis-city-balance": {
+    "heading": "Where can I see the Indianapolis Public Schools options for my address?",
+    "text": "If you’re looking within IPS, start with the Choose Your IPS zone map. Enter the home address to see the schools associated with its enrollment zone. Save the names you’re considering and ask how placement works for your child’s grade before treating a nearby campus as settled.",
+    "source_label": "Choose Your IPS",
+    "source_url": "https://www.myips.org/enrollment-options/choose-your-ips"
+  },
+  "iowa/des-moines": {
+    "heading": "Who helps a family moving into Des Moines Public Schools?",
+    "text": "Des Moines Public Schools identifies an Enrollment Center for new families. If your children are arriving from different schools or need language support, contact the center ahead of your visit and ask which records each child should bring. Give the home address so staff can confirm district coverage.",
+    "source_label": "Des Moines Public Schools Enrollment Center",
+    "source_url": "https://www.dmschools.org/enrollment-registration/enrollment-center/"
+  },
+  "kansas/topeka": {
+    "heading": "Should I use the same Topeka boundary map for preschool and middle school?",
+    "text": "Topeka Public Schools posts separate attendance maps for elementary, middle and high school and a preschool map for Sheldon. Open the map for each child’s level. If a boundary line falls near your block, contact the district with the exact house number.",
+    "source_label": "Topeka Public Schools attendance maps",
+    "source_url": "https://topeka.ss11.sharpschool.com/departments/assessment_demographics/attendance_boundaries"
+  },
+  "kentucky/frankfort": {
+    "heading": "Does Second Street School in Frankfort have after-school care?",
+    "text": "Frankfort Independent Schools links a YMCA after-care resource directly from Second Street School’s page. Before planning pickup around it, ask who manages sign-up, whether your child’s grade is eligible and when care ends. Confirm school enrollment separately with the district.",
+    "source_label": "Frankfort Independent Schools’ Second Street School",
+    "source_url": "https://www.frankfort.kyschools.us/page/second-street-school"
+  },
+  "louisiana/baton-rouge": {
+    "heading": "Where can I get face-to-face enrollment help in Baton Rouge?",
+    "text": "East Baton Rouge Parish School System has a Welcome Center where families can complete registration and get help from district staff in one place. If EBR Schools serves your address, check what to bring before heading over, especially if you are enrolling siblings in different grades.",
+    "source_label": "EBR Schools enrollment",
+    "source_url": "https://ebrschools.org/enroll/"
+  },
+  "maine/augusta": {
+    "heading": "Which registration packet does a student entering Cony need?",
+    "text": "Augusta Schools keeps a Cony Middle/High School registration folder with a packet labeled by school year. Start there if your child is headed to Cony. Double-check the year and ask how to transfer a current schedule before choosing courses with the new school.",
+    "source_label": "Augusta Schools’ Cony registration packets",
+    "source_url": "https://www.augustaschools.org/documents/school-enrollment-%2F-registration-forms/cony-middle-high-school-registrations/780846"
+  },
+  "maryland/annapolis": {
+    "heading": "Why might an older Annapolis school map disagree with the current assignment?",
+    "text": "Anne Arundel County Public Schools’ Phase 2 redistricting took effect in 2026–27 and included the Annapolis cluster. If a home listing repeats an older school assignment, check the district’s student-movement chart and confirm the specific address and grade before relying on it.",
+    "source_label": "AACPS Phase 2 redistricting",
+    "source_url": "https://www.aacps.org/o/aacps/page/redistricting-process-phase-2"
+  },
+  "massachusetts/boston": {
+    "heading": "Can my child register with Boston Public Schools after the year has started?",
+    "text": "Boston Public Schools says families new to Boston can register during the school year for a current-year assignment. Families already in BPS who have changed addresses should use the Welcome Center’s address-update procedure and check its list of accepted proof before going in.",
+    "source_label": "Boston Public Schools Welcome Services FAQ",
+    "source_url": "https://www.bostonpublicschools.org/enrollment/welcome-services/faq"
+  },
+  "michigan/lansing": {
+    "heading": "Where can I look at kindergarten locations in Lansing?",
+    "text": "Lansing School District’s kindergarten registration page includes a map of its schools and an Enrollment Office contact. Use the map to identify practical options, then ask the office which process applies to the campus you have in mind. Check the morning trip as well as the afternoon pickup.",
+    "source_label": "Lansing School District kindergarten registration",
+    "source_url": "https://www.lansingschools.net/parents/kindergarten-registration/"
+  },
+  "minnesota/st-paul": {
+    "heading": "Can I enroll in Saint Paul Public Schools with help in person?",
+    "text": "Saint Paul Public Schools offers online applications as well as help by phone or through its Student Placement Center. If your child already has an IEP, see the district’s enrollment checklist and ask how to share the plan before your first conversation with the receiving school.",
+    "source_label": "Saint Paul Public Schools enrollment process",
+    "source_url": "https://www.spps.org/apply/enrollment-process"
+  },
+  "mississippi/jackson": {
+    "heading": "Which Jackson registration link should a transferring student use?",
+    "text": "Jackson Public Schools offers distinct paths for new transfer students, returning students and kindergarten registration. Select the transfer link if your child is arriving from another school system. The district provides English and Spanish registration options.",
+    "source_label": "Jackson Public Schools enrollment",
+    "source_url": "https://www.jackson.k12.ms.us/enroll"
+  },
+  "missouri/jefferson-city": {
+    "heading": "What happens after I submit a Jefferson City new-student application?",
+    "text": "JC Schools tells new families to select the intended school year, submit the application and watch for a confirmation email. A further message follows after processing with instructions to finish enrollment. Keep an eye on that inbox before assuming the new school has everything it needs.",
+    "source_label": "Jefferson City School District new-student guide",
+    "source_url": "https://www.jcschools.us/students-families/new-to-the-district"
+  },
+  "montana/helena": {
+    "heading": "What should I bring to a Helena kindergarten registration?",
+    "text": "Helena Public Schools asks kindergarten families to register within their home boundary and bring the completed form and proof of their current address, such as a lease or utility bill. If you’re moving just before the school year, ask the office which address documentation fits your timing.",
+    "source_label": "Helena Public Schools kindergarten information",
+    "source_url": "https://www.helenaschools.org/registration-and-enrollment/kindergarten-information"
+  },
+  "nebraska/lincoln": {
+    "heading": "What if the Lincoln kindergarten I prefer is outside my attendance area?",
+    "text": "Lincoln Public Schools directs kindergarten questions to the school the child would attend. For another LPS school, the district identifies a Special Attendance Permit available from a school or online. Ask about that process before committing to a particular care or carpool arrangement.",
+    "source_label": "Lincoln Public Schools kindergarten registration",
+    "source_url": "https://www.lps.org/o/enrollment/page/kindergarten-registration-assessment-testing/"
+  },
+  "nevada/carson-city": {
+    "heading": "Can I check my Carson City school zone before gathering documents?",
+    "text": "Yes. Carson City School District includes its School Zone Locator and new-student document information on the same registration page. Run your address first, then use the district’s checklist to prepare the copies the school will need.",
+    "source_label": "Carson City School District registration",
+    "source_url": "https://www.carsoncityschools.com/families-and-students/student-registration",
+    "additional_answers": [
+      {
+        "heading": "Do I start Carson City district pre-K enrollment in Infinite Campus?",
+        "text": "Start with the district’s pre-K application and document checklist. For 2026–27, Carson City School District asked families to submit documents for an eligibility review before registering in Infinite Campus. The pre-K office on West Musser Street is the point of contact for application questions.",
+        "source_label": "Carson City School District pre-K registration",
+        "source_url": "https://www.carsoncityschools.com/programs-services/pre-k"
+      }
+    ]
+  },
+  "new-hampshire/concord": {
+    "heading": "How do I check whether my Concord address is in SAU 8?",
+    "text": "Concord School District’s registration system verifies whether the address falls inside the district. Start with that check, then select the registration information for your child’s grade and school year. This is particularly useful if your paperwork lists a Concord mailing address.",
+    "source_label": "Concord School District registration",
+    "source_url": "https://sau8.org/registration"
+  },
+  "new-jersey/trenton": {
+    "heading": "How do I search Trenton’s school-zone map by street address?",
+    "text": "Trenton Public School District’s zoning page lets you open the map in a new window for address search. Enter the full address there. If you are moving between apartments, look up the new location and call registration about any change in school before arranging transportation.",
+    "source_label": "Trenton Public School District zoning",
+    "source_url": "https://trentonps.ss20.sharpschool.com/students_and_families/registration/zoning_information"
+  },
+  "new-mexico/santa-fe": {
+    "heading": "Does my child count as a new student when returning to Santa Fe Public Schools?",
+    "text": "Santa Fe Public Schools includes children returning from an outside school in its enrollment guidance. Use the address map, then check the proof-of-residence instructions. Its example asks that a utility bill show the service address, a detail worth checking before uploading a copy.",
+    "source_label": "Santa Fe Public Schools registration",
+    "source_url": "https://www.sfps.info/page/registration-enrollment"
+  },
+  "new-york/albany": {
+    "heading": "Where does a family new to Albany’s district start?",
+    "text": "The City School District of Albany has a dedicated new-student registration page. For a teenager with an interest in hands-on coursework, the district identifies career and technical education facilities at Albany High. Ask the registration team how to connect with a counselor about entry points and course sequences.",
+    "source_label": "City School District of Albany registration",
+    "source_url": "https://www.albanyschools.org/registration/new-student"
+  },
+  "north-carolina/raleigh": {
+    "heading": "What does “base school” mean when I enroll in Raleigh?",
+    "text": "Wake County Public School System uses “base school” for the school tied to an address. Its enrollment sequence starts with the address lookup, then the online form and delivery of enrollment materials to the base school. Keep that school’s name handy while completing the steps.",
+    "source_label": "Wake County base schools",
+    "source_url": "https://www.wcpss.net/enroll/base-schools"
+  },
+  "north-dakota/bismarck": {
+    "heading": "Can I search Bismarck school boundaries before I have the full street address?",
+    "text": "Bismarck Public Schools’ tool accepts a house number or street name and can also display a boundary by school name. Use those searches to explore, then rerun the full address before planning around a campus. That last step matters if a street crosses a boundary.",
+    "source_label": "Bismarck Public Schools school finder",
+    "source_url": "https://www.bismarckschools.org/about-bps/departments/transportation/find-your-school"
+  },
+  "ohio/columbus": {
+    "heading": "Do I choose a Columbus kindergarten the same way I choose pre-K?",
+    "text": "Columbus City Schools distinguishes the two processes. Families make pre-K school selections in the Parent Portal after Central Enrollment processes registration. For kindergarten, the district describes enrollment at the school assigned to the home address. Check the relevant path for each sibling.",
+    "source_label": "Columbus City Schools early childhood FAQ",
+    "source_url": "https://www.ccsoh.us/academics/early-childhood-education/frequently-asked-questions"
+  },
+  "oklahoma/oklahoma-city": {
+    "heading": "How do I check an Oklahoma City Public Schools application after sending it?",
+    "text": "Keep the confirmation email from OKCPS. The district says it contains the application number used to check enrollment status. If you need in-person help, check the listed school office options and hours before taking time off to go.",
+    "source_label": "Oklahoma City Public Schools enrollment status",
+    "source_url": "https://www.okcps.org/student-and-families/enrollment-events"
+  },
+  "oregon/salem": {
+    "heading": "How do I find the Salem-Keizer school for a new home in Salem?",
+    "text": "Salem-Keizer Public Schools provides both an address lookup and attendance boundary maps. Enter the home address in the lookup first, then use the map to understand where the school sits relative to your block. Confirm the result with the district if the address is new or unclear.",
+    "source_label": "Salem-Keizer attendance areas",
+    "source_url": "https://salkeiz.k12.or.us/schools/attendance-areas"
+  },
+  "pennsylvania/harrisburg": {
+    "heading": "Where can I get help with Harrisburg kindergarten registration?",
+    "text": "Harrisburg School District offers online kindergarten registration and identifies its Student Services Enrollment Center on the second floor of the administration building on North Seventh Street. Check the current year’s instructions before heading over and ask what records the center can accept.",
+    "source_label": "Harrisburg School District kindergarten registration",
+    "source_url": "https://www.hbgsd.us/article/2635458"
+  },
+  "rhode-island/providence": {
+    "heading": "Does ranking a Providence school first guarantee placement there?",
+    "text": "Providence Public Schools uses a lottery with family preferences and factors including program type, sibling enrollment and proximity. A first choice is a preference. Include other schools that work for your household and ask registration how sibling placements are handled for the grades involved.",
+    "source_label": "Providence school choice FAQ",
+    "source_url": "https://www.providenceschools.org/registration/registration/registration-school-choice-faqs"
+  },
+  "south-carolina/columbia": {
+    "heading": "How do I check a Columbia listing that says it is in Richland One?",
+    "text": "Use Richland One’s School Zone Locator for the street address. The district’s guide for home searches describes school assignments, a street map and bus information. Verify the result for the child’s grade before scheduling a tour based on a listing’s school names.",
+    "source_label": "Richland One address and school-zone guide",
+    "source_url": "https://www.richlandone.org/about-us/richland-one-for-realtors"
+  },
+  "south-dakota/pierre": {
+    "heading": "Where can I ask about Early Kindergarten in Pierre?",
+    "text": "Buchanan Elementary in Pierre School District 32-2 lists an Early Kindergarten program alongside its K–5 classrooms. Ask Buchanan how placement is decided, what the daily schedule looks like and which enrollment steps apply to your address before making childcare plans.",
+    "source_label": "Pierre School District’s Buchanan Elementary",
+    "source_url": "https://www.pierre.k12.sd.us/apps/pages/index.jsp?pREC_ID=2751574&type=d&uREC_ID=4477225"
+  },
+  "tennessee/nashville-davidson-metropolitan-government-balance": {
+    "heading": "How does a Nashville family find its zoned Metro school?",
+    "text": "Metro Nashville Public Schools directs families to enter their residential address in its Zone Finder. Save that result before exploring other options. When comparing two homes, look up both addresses and ask how a school change would affect the siblings’ morning trip.",
+    "source_label": "Metro Nashville school finder",
+    "source_url": "https://www.mnps.org/students-families/register-for-school/find-my-school"
+  },
+  "texas/austin": {
+    "heading": "Does an Austin ISD pre-K application carry over to kindergarten?",
+    "text": "Austin ISD says students must apply separately for pre-K3, pre-K4 and kindergarten. If your child is moving up from pre-K, check the new application step and the boundary map for the applicable school year. Confirm the address is within Austin ISD before relying on its zoned-school guidance.",
+    "source_label": "Austin ISD enrollment process",
+    "source_url": "https://www.austinisd.org/enrollment/process"
+  },
+  "utah/salt-lake-city": {
+    "heading": "Where do I enter an address in Salt Lake City’s school locator?",
+    "text": "Salt Lake City School District’s parent guide directs families to the address search in the upper-right corner of the locator. Select the matching address from the results. If the tool suggests several similar streets, double-check the directional and house number before using the school result.",
+    "source_label": "Salt Lake City School District parent guide",
+    "source_url": "https://www.slcschools.org/parents-home"
+  },
+  "vermont/montpelier": {
+    "heading": "Which residency records does Montpelier Roxbury accept?",
+    "text": "Montpelier Roxbury Public Schools lists several options, including a property utility bill, a tax bill, voter registration and a notarized lease. If you’ve just moved to Montpelier and utilities are still being transferred, check the enrollment page for an option you already have.",
+    "source_label": "Montpelier Roxbury enrollment",
+    "source_url": "https://www.mrpsvt.org/enrollment"
+  },
+  "virginia/richmond": {
+    "heading": "Where do I begin a selective school application in Richmond?",
+    "text": "Richmond Public Schools directs families to Enroll RPS for enrollment and applications, including selective-admission options. If you are transferring into the division while pursuing one of those programs, ask which steps and deadlines apply to each part of the process.",
+    "source_label": "Richmond Public Schools enrollment",
+    "source_url": "https://www.rvaschools.net/enroll"
+  },
+  "washington/olympia": {
+    "heading": "Who receives new-student forms in Olympia?",
+    "text": "Olympia School District tells families living within its attendance boundaries to submit completed new-student forms to the neighborhood school. If you have the paperwork but are unsure which office to visit, use the district’s address guidance before dropping it off.",
+    "source_label": "Olympia School District K–12 enrollment",
+    "source_url": "https://osd.wednet.edu/k-12-enrollment"
+  },
+  "west-virginia/charleston": {
+    "heading": "How do I identify my home school in Charleston, West Virginia?",
+    "text": "Kanawha County Schools links its home-school address finder from the enrollment options page. Enter the home address before exploring another enrollment option. If the tool cannot find your street, contact the county school office with the address and child’s grade.",
+    "source_label": "Kanawha County Schools enrollment options",
+    "source_url": "https://kcs.kana.k12.wv.us/page/enrollment-options/"
+  },
+  "wisconsin/madison": {
+    "heading": "Why am I seeing only one attendance area on Madison’s map?",
+    "text": "Madison Metropolitan School District’s interactive map displays the layers you have turned on. Click the location and use the arrows in the popup to move through those layers. For siblings at different levels, make sure both relevant layers are visible before recording the results.",
+    "source_label": "Madison Metropolitan attendance areas",
+    "source_url": "https://www.madison.k12.wi.us/about/attendance-areas"
+  },
+  "wyoming/cheyenne": {
+    "heading": "Which Cheyenne registration form applies after a year away?",
+    "text": "Laramie County School District 1 tells families returning after a year outside the district to use its new-family registration path. Use Add New Student for each child who will attend. Check this before starting separate applications for siblings moving back together.",
+    "source_label": "Laramie County School District 1 new-student registration",
+    "source_url": "https://laramie1.org/new-students"
+  }
+}

@@ -1,0 +1,1370 @@
+{
+  "pennsylvania/philadelphia": {
+    "heading": "Does my child need Philly’s School Selection application to attend our neighborhood school?",
+    "text": "Your home address determines your child’s catchment school. If that’s where you want to enroll, use neighborhood registration. School Selection is the route for requesting another district school with an open seat. A charter-school student applying to a district school uses the non-district applicant link.",
+    "source_label": "School District of Philadelphia school selection",
+    "source_url": "https://www.philasd.org/studentplacement/school-selection/"
+  },
+  "pennsylvania/pittsburgh": {
+    "heading": "Which Pittsburgh school goes with an address I’m considering for next fall?",
+    "text": "Pittsburgh Public Schools has a separate SchoolSearch map for 2027–28. Enter the prospective home address in the map for the year your child will attend and check their grade. A magnet program is a separate option, so keep the assigned school on your list while you explore it.",
+    "source_label": "Pittsburgh Public Schools magnet and attendance maps",
+    "source_url": "https://www.pghschools.org/about/enrollment/magnet-schools-homepage"
+  },
+  "pennsylvania/allentown": {
+    "heading": "My child turns five in January. Can we still ask about kindergarten in Allentown?",
+    "text": "Yes. For 2026–27, Allentown School District lists February 1, 2027 as the fifth-birthday cutoff for children who live within its boundaries. The district offers the enrollment form in English and Spanish. Use the kindergarten form if that cutoff fits your child’s birthday.",
+    "source_label": "Allentown School District enrollment",
+    "source_url": "https://www.allentownsd.org/families-and-students/enrollment-dropdown/enrollment"
+  },
+  "pennsylvania/reading": {
+    "heading": "Who can help me register an elementary student and a teenager in Reading?",
+    "text": "Start by entering your home address in Reading’s School Locator Map. You can call each assigned school directly. If you need district help, Elementary Education handles the younger child’s questions at 484-258-7032, and Secondary Education handles the older student’s at 484-258-7041.",
+    "source_label": "Reading School District enrollment and locator",
+    "source_url": "https://www.readingsd.org/o/rsd/page/enroll-in-rsd"
+  },
+  "pennsylvania/bethlehem": {
+    "heading": "My child attended a cyber charter while we lived in Bethlehem. Which registration form do we use?",
+    "text": "Bethlehem Area School District directs previously resident students to its Returning Student Registration form, including children who attended a cyber charter, other charter, or nonpublic school while living in the district. That prior address matters even if your child has never sat in a BASD classroom.",
+    "source_label": "Bethlehem Area School District returning student registration",
+    "source_url": "https://www.basdschools.org/our-district/departments/child-accounting/2026-2027-kindergarten-registration"
+  },
+  "new-jersey/camden": {
+    "heading": "Where do I enroll a child in a Camden City School District school now?",
+    "text": "Use Camden City School District’s own online registration portal. The district introduced this route on December 1, 2026. Families with a child already enrolled can leave that registration in place. The district’s Solution Center & Welcome Center can walk you through the paperwork for a new student.",
+    "source_label": "Camden City School District enrollment update",
+    "source_url": "https://camdencityschools.org/enroll-today/"
+  },
+  "new-jersey/elizabeth": {
+    "heading": "Which Elizabeth welcome center should I visit if my children are in different grades?",
+    "text": "For a child in kindergarten through eighth grade, contact the Children’s Welcome Center at 507 Westminster Avenue. High school enrollment has its own Welcome Center at 600 Pearl Street. If you’re registering siblings on either side of that grade split, call both offices before planning the trip.",
+    "source_label": "Elizabeth Public Schools welcome center directory",
+    "source_url": "https://www.epsnj.org/students-and-families/contact-information"
+  },
+  "new-york/ithaca": {
+    "heading": "We live in the Ithaca district and chose a private school. Does the district still want a registration?",
+    "text": "Yes. Ithaca City School District asks resident families to register school-age children who attend private or charter schools as well. If you’re moving in and your child will stay at their current school, tell the district registrar that when you submit the registration so the office knows your plans.",
+    "source_label": "Ithaca City School District registration",
+    "source_url": "https://www.ithacacityschools.org/o/icsd/page/icsd-registration"
+  },
+  "new-york/syracuse": {
+    "heading": "My Syracuse eighth grader wants a career and technical program. Is that part of regular registration?",
+    "text": "Start with your eighth grader’s guidance counselor and the district’s High School Choice and CTE applications. Syracuse lists a separate grade-nine choice window on its registration page. Look under Grade 9 when planning for next fall, even though your child is still in eighth grade.",
+    "source_label": "Syracuse City School District registration and high school choice",
+    "source_url": "https://www.syracusecityschools.com/registration"
+  },
+  "new-york/new-rochelle": {
+    "heading": "Where do I send proof of my New Rochelle address when registering a child?",
+    "text": "Upload it at the end of the City School District of New Rochelle’s online application, along with the other documents listed under Registration Process. Have those files ready before you start. Central Registration can help with the upload, and the district lists separate links for its pre-K and magnet lotteries.",
+    "source_label": "City School District of New Rochelle registration",
+    "source_url": "https://www.nred.org/page/registration"
+  },
+  "new-york/white-plains": {
+    "heading": "What happens after I submit a White Plains kindergarten choice application?",
+    "text": "Save the application number. A staff member from the Family Information Center follows up to finish registration. For families applying for 2027–28, the published Kindergarten Choice window runs from January 11 through February 22, 2027. The same page links school tours if you want to see the buildings first.",
+    "source_label": "White Plains Public Schools kindergarten choice registration",
+    "source_url": "https://www.whiteplainspublicschools.org/district-offices/family-info-center/kindergarten/controlled-parents-choice-kindergarten-registration"
+  },
+  "connecticut/new-haven": {
+    "heading": "Can I bring enrollment documents to an office in New Haven if I can’t upload them?",
+    "text": "Yes. New Haven registers incoming students through its online application, but families can deliver the supporting documents to the Office of School Choice & Enrollment on the first floor at 54 Meadow Street. This also applies when you’re enrolling an incoming kindergartner.",
+    "source_label": "New Haven Public Schools online student registration",
+    "source_url": "https://www.nhps.net/page/online-student-registration"
+  },
+  "connecticut/stamford": {
+    "heading": "How do I find the Stamford school for our new address, and what if we want another one?",
+    "text": "Start with School Look Up on Stamford’s registration page. Once you have the assigned school, look for Out of Attendance Zone Placement if you want to request another attendance area. Magnet Schools has its own link on the same page. Knowing which route you need saves a second application search.",
+    "source_label": "Stamford Public Schools student registration",
+    "source_url": "https://www.stamfordpublicschools.org/departments/office-of-family-community-engagement/student-registration"
+  },
+  "connecticut/bridgeport": {
+    "heading": "We just moved to Bridgeport during the school year. Where can we register in person?",
+    "text": "Bridgeport accepts enrollment year-round. Make an appointment at the Enrollment Center in Beacon Hall at Housatonic CT State College, 900 Lafayette Boulevard. A parent or legal guardian needs to attend. Use the district’s appointment link before heading downtown, since appointment times can differ from office hours.",
+    "source_label": "Bridgeport Public Schools Enrollment Center",
+    "source_url": "https://www.bridgeportedu.net/information/student-registration/student-registration-home"
+  },
+  "massachusetts/cambridge": {
+    "heading": "If we move to Cambridge midway through kindergarten, do we need to wait for January’s lottery?",
+    "text": "No. Cambridge says age-eligible children who move to the city or enter school midyear can register at any time. The January Kindergarten Lottery serves a different timetable. Tell the Student Registration Center when your child needs to start so you get the right instructions.",
+    "source_label": "Cambridge Public Schools kindergarten registration",
+    "source_url": "https://www.cpsd.us/administration/student-registration-center/registering-for/kindergarten-registration"
+  },
+  "massachusetts/worcester": {
+    "heading": "Does a Worcester preschooler need a new registration for kindergarten?",
+    "text": "It depends on the preschool. Worcester asks families with children in Head Start to register for kindergarten. Children already enrolled in Worcester Public Schools’ own preschool continue into the next school year without a fresh district registration. The Parent Information Center on Main Street can help if you’re unsure which applies.",
+    "source_label": "Worcester Public Schools enrollment",
+    "source_url": "https://www.worcesterschools.org/page/enrollment"
+  },
+  "massachusetts/springfield": {
+    "heading": "We moved across Springfield. Who handles the school address change?",
+    "text": "Use Address Change through Springfield Public Schools’ Student Assignment Services Center. That office handles both address updates and school assignments. Give the team your new street address and your child’s current school, and ask whether the move changes where they should report.",
+    "source_label": "Springfield Public Schools Student Assignment Services Center",
+    "source_url": "https://www.springfieldpublicschools.com/departments/student_assignment_services"
+  },
+  "massachusetts/lowell": {
+    "heading": "Can we include a Lowell kindergarten outside our zone on our list?",
+    "text": "Lowell asks families to identify three school choices. Start with schools in your own zone, then consider the citywide schools, which families in either zone can select. If your child already attends a Lowell Public Schools preschool, you still need to complete kindergarten registration.",
+    "source_label": "Lowell Public Schools kindergarten registration",
+    "source_url": "https://www.lowell.k12.ma.us/departments/family-resource-center/kindergarten-registration"
+  },
+  "vermont/burlington": {
+    "heading": "Does living near a Burlington elementary school guarantee my child a place there?",
+    "text": "Burlington uses school choice for its six elementary schools. Families list their first, second, and third preferences, and an address alone does not guarantee a placement. If one school works especially well for your morning commute, rank it first and think through the trip to your next two choices as well.",
+    "source_label": "Burlington School District elementary placement guide",
+    "source_url": "https://www.bsdvt.org/wp-content/uploads/2022/10/How-elementary-school-placement-is-decided.pdf#page=1"
+  },
+  "vermont/rutland": {
+    "heading": "Is Rutland’s Kindergarten Child Count Form the same as school registration?",
+    "text": "Rutland Northwest Primary lists two separate links for families. One is the Kindergarten Child Count Form. The other opens Rutland City Public Schools’ enrollment application for pre-K through grade 12. To enroll your child, use the school-year registration link. Northwest’s office can help if you’ve already filled out the count form.",
+    "source_label": "Rutland Northwest Primary registration",
+    "source_url": "https://northwest.rutlandcitypublicschools.org/families/registration"
+  },
+  "rhode-island/pawtucket": {
+    "heading": "I started a Pawtucket Skyward account but can’t log in. What should I check?",
+    "text": "New families receive their password by email from Skyward. Check your spam folder before creating another account. Families who already have a Pawtucket Skyward login can go straight to Begin Registration. Preschool has its own contact on the page, separate from the kindergarten–grade 12 team.",
+    "source_label": "Pawtucket School Department central registration",
+    "source_url": "https://sites.google.com/psdri.net/pawtucketschooldepartment/central-registration"
+  },
+  "rhode-island/cranston": {
+    "heading": "My teenager wants Cranston’s Apprenticeship Exploration School. Where does the application start?",
+    "text": "The school takes applications through EnrollRI for its grades 9–12 lottery, open to Rhode Island students. If your child receives and accepts an offer, the next step is to register with Cranston Public Schools. Keep an eye on the email address you used to apply because the school sends acceptance letters there.",
+    "source_label": "Apprenticeship Exploration School admissions",
+    "source_url": "https://aes.cpsed.net/apps/pages/index.jsp?pREC_ID=1804247&type=d&uREC_ID=1657327"
+  },
+  "new-hampshire/manchester": {
+    "heading": "Where can I get help in my language with Manchester school enrollment?",
+    "text": "Manchester’s district Welcome Center helps families with registration and language interpretation. It’s at 148 Concord Street, across from the city library. If you’re registering a child new to the district and the online form stalls, that’s a place to get help from a person.",
+    "source_label": "Manchester School District registration and Welcome Center",
+    "source_url": "https://wilson.mansd.org/article/2775173"
+  },
+  "new-hampshire/nashua": {
+    "heading": "Do I take Nashua kindergarten paperwork to my neighborhood elementary school?",
+    "text": "For 2026–27, Nashua processes K–12 registrations through its Welcome Center in the portables at Birch Hill Elementary, 17 Birch Hill Drive. That’s the registration office even if your family lives in another elementary attendance area. Franklin Street preschool has a separate registration link.",
+    "source_label": "Nashua School District enrollment and registration",
+    "source_url": "https://www.nashua.edu/families-community/enrollment"
+  },
+  "maine/portland": {
+    "heading": "Our family speaks another language at home. Where do we register a child in Portland?",
+    "text": "Portland Public Schools directs families who use a language other than English at home to the Family Welcome Center. Registration there is by appointment. Call 207-874-8135 and ask for an interpreter when you book, so someone who speaks your language can help you through the visit.",
+    "source_label": "Portland Public Schools Family Welcome Center",
+    "source_url": "https://www.portlandschools.org/department/mlc/family-welcome-center"
+  },
+  "maine/bangor": {
+    "heading": "Can my child use last year’s Bangor bus stop and pickup time?",
+    "text": "Check the current Bangor School Department route before the next ride. The department flagged changes to stops and times because of Fairmount School’s relocation and bridge work around the city. Even if your family stayed at the same address, look up both the pickup location and the time.",
+    "source_label": "Bangor School Department bus routes",
+    "source_url": "https://www.bangorschools.net/page/bus-routes"
+  },
+  "maine/south-portland": {
+    "heading": "Does a South Portland district pre-K student need a new kindergarten application for 2026–27?",
+    "text": "South Portland says children already enrolled in its own pre-K program can move into kindergarten without another registration form. Families coming from another preschool should use the district’s kindergarten application. The registrar can help distinguish the two situations at 207-767-3266, extension 3941.",
+    "source_label": "South Portland School Department kindergarten registration",
+    "source_url": "https://www.spsd.org/article/2126297"
+  },
+  "new-hampshire/dover": {
+    "heading": "Which Dover school registration details can I update electronically?",
+    "text": "Dover uses its online student registration system for demographic details, emergency information and some medication information. Keep the supporting paperwork handy after submitting online. The district says it still needs some paper forms and documents, and its registration page explains which enrollment instructions apply for the school year.",
+    "source_label": "Dover School District student registration",
+    "source_url": "https://www.sau11.nh.gov/apps/pages/index.jsp?pREC_ID=2163322&type=d&uREC_ID=2140303"
+  },
+  "new-hampshire/keene": {
+    "heading": "Where should a student transferring into Keene High School take their records?",
+    "text": "Keene asks families to register at their neighborhood school. For a high school transfer, bring transcripts from the previous high school along with the district’s other registration documents. Those transcripts are a separate item on the Keene High transfer checklist, so request them while arranging the move.",
+    "source_label": "Keene School District family FAQ",
+    "source_url": "https://www.keeneschoolsnh.org/families"
+  },
+  "vermont/south-burlington": {
+    "heading": "How do I choose the right elementary school on South Burlington’s online form?",
+    "text": "Use Find My School on the district registration page before selecting an elementary school. A child arriving from another district, state or country uses the new-student form. If you need a computer, internet access or translation to finish the form, the district asks you to contact the school.",
+    "source_label": "South Burlington School District registration",
+    "source_url": "https://www.sbschools.net/page/school-registration/"
+  },
+  "vermont/winooski": {
+    "heading": "Which form starts Winooski enrollment if one child is in preschool and another is a teenager?",
+    "text": "Winooski uses the same New Student Pre-Registration form from preschool through grade 12. Start there for each child joining the district. The registration page has a separate set of directions for annual student forms, which is useful if another child in your household already attends.",
+    "source_label": "Winooski School District registration",
+    "source_url": "https://winooski.k12.vt.us/register/"
+  },
+  "massachusetts/somerville": {
+    "heading": "How many schools can our family rank for a K–8 placement in Somerville?",
+    "text": "List five schools in order of preference. Under Somerville’s Controlled Choice process, placement priorities such as a sibling already attending apply to the first choice. Put the school you actually prefer first and check the district’s sibling rules and deadline before submitting your list.",
+    "source_label": "Somerville Public Schools assignment priorities",
+    "source_url": "https://www.somerville.k12.ma.us/schools/enrollment/school-assignment/"
+  },
+  "massachusetts/lynn": {
+    "heading": "My child attended Lynn Public Schools before. Where do we go to re-enroll?",
+    "text": "Start with the Lynn Welcome Center if there was a break in enrollment. The center also handles students entering Lynn schools for the first time and families seeking a transfer between two Lynn schools. Tell the center which situation applies so you use the correct process.",
+    "source_label": "Lynn Public Schools Welcome Center",
+    "source_url": "https://www.lynnschools.org/217355_3"
+  },
+  "massachusetts/quincy": {
+    "heading": "Can I look up Quincy school assignments before choosing an apartment?",
+    "text": "Yes. Quincy Public Schools links its Street Directory from the student registration page and bases school assignments on the student’s home address. Look up the exact address of each apartment. When you’re ready to enroll, the district asks families to document where the student lives.",
+    "source_label": "Quincy Public Schools student registration",
+    "source_url": "https://www.quincypublicschools.com/cms/one.aspx?pageId=23457634&portalId=22782402"
+  },
+  "massachusetts/new-bedford": {
+    "heading": "Can I read New Bedford’s school registration packet in Cape Verdean Creole?",
+    "text": "Yes. The Family Welcome Center lists a packet labeled “CV CRIOULO” alongside its English, Spanish, Portuguese and Haitian packets. That distinction helps if someone sends you the Portuguese form but Cape Verdean Creole is easier for your family to read together.",
+    "source_label": "New Bedford Public Schools Family Welcome Center",
+    "source_url": "https://www.newbedfordschools.org/family-welcome-center-home"
+  },
+  "rhode-island/warwick": {
+    "heading": "When will I find out my Warwick school assignment after registering online?",
+    "text": "Expect a phone appointment with Warwick’s Student Registration team after you submit the online K–12 form. During the call, staff review the application, determine the assignment and answer questions. Your address is the starting point, though grade capacity and certain services can affect placement.",
+    "source_label": "Warwick Public Schools student registration",
+    "source_url": "https://www.warwickschools.org/page/student-enrollment"
+  },
+  "rhode-island/woonsocket": {
+    "heading": "Can I drop off paper registration packets for two children in Woonsocket?",
+    "text": "Yes. Bring them to the McFee Administration Building at 108 High Street. For more than one packet, the district asks families to arrive before 2 p.m. The office also lists a midday closure, so check the posted hours before taking time away from work.",
+    "source_label": "Woonsocket Education Department student registration",
+    "source_url": "https://www.woonsocketschools.com/student-registration.html"
+  },
+  "connecticut/norwalk": {
+    "heading": "Where do kindergarten documents go after I finish Norwalk’s online registration?",
+    "text": "Bring the supporting paperwork to the NPS Family Center at 46 Concord Street. If you still need to identify the school serving your home, Norwalk links a street-by-street school assignment list from the kindergarten registration page. The page also offers registration in English and Spanish.",
+    "source_label": "Norwalk Public Schools kindergarten registration",
+    "source_url": "https://www.norwalkps.org/for-families/student-registration/kindergarten-registration"
+  },
+  "connecticut/waterbury": {
+    "heading": "Where is Waterbury’s Welcome Center if I want to talk about school registration in person?",
+    "text": "The Welcome Center is on the first floor of 1 Jefferson Square, at 185 South Main Street. Waterbury lists weekday hours of 8 a.m. to 4 p.m. for both the center and the registration office. The center can also connect families with district and community resources.",
+    "source_label": "Waterbury Public Schools Welcome Center",
+    "source_url": "https://www.waterbury.k12.ct.us/welcome-center"
+  },
+  "new-york/utica": {
+    "heading": "Where do bilingual or multilingual families register for school in Utica?",
+    "text": "Utica directs bilingual and multilingual families and English learners to the Family Welcome Center at Conkling Elementary, 1115 Mohawk Street. Its phone is 315-368-6819. If your child also has an IEP, call ahead, since the district separately directs IEP registrations to Central Administration.",
+    "source_label": "Utica City School District registration requirements",
+    "source_url": "https://www.uticaschools.org/departments/registration/registration-requirements"
+  },
+  "new-york/troy": {
+    "heading": "Can I re-enroll a student in Troy City Schools from my phone?",
+    "text": "Yes. Troy’s online process works from any device for new and returning students, including those entering kindergarten. If you need someone to help in person, book through the district’s registration calendar or call 518-328-5431. Families with appointments get priority at the office.",
+    "source_label": "Troy City School District registration",
+    "source_url": "https://www.troycsd.org/district-services/registration/"
+  },
+  "new-jersey/paterson": {
+    "heading": "What school records should I request before a midyear move to Paterson?",
+    "text": "Ask the previous school for a transfer card, the latest report card or grades through the departure date, and transcripts. Paterson also lists IEP or 504 records when applicable. Central Registration at 90 Delaware Avenue can help you check what you have before making the trip.",
+    "source_label": "Paterson Public Schools registration requirements",
+    "source_url": "https://www.paterson.k12.nj.us/parents/central-registration/registration-requirements-and-forms"
+  },
+  "new-jersey/clifton": {
+    "heading": "When is my child in line for a Clifton public preschool place?",
+    "text": "Clifton says preschool availability is first come, first served once the entire registration process is complete. For a child applying for free full-day preschool, work through the district checklist and check with Registration Services if a document is outstanding. Opening the form alone does not establish a place.",
+    "source_label": "Clifton Public Schools registration services",
+    "source_url": "https://www.clifton.k12.nj.us/registration-services"
+  },
+  "pennsylvania/erie": {
+    "heading": "Who can help me upload my child’s enrollment papers in Erie?",
+    "text": "Call the Child Accounting and Student Enrollment office at 814-874-6150 if the online form or document upload is giving you trouble. The same district page has separate pre-K and K–12 instructions and a school-assignment link, so choose the grade group before gathering documents.",
+    "source_label": "Erie’s Public Schools student enrollment",
+    "source_url": "https://www.eriesd.org/page/child-accounting-student-enrollment/"
+  },
+  "pennsylvania/lancaster": {
+    "heading": "What if one of my documents won’t upload in Lancaster’s ParentVUE enrollment form?",
+    "text": "Bring it to your enrollment appointment. The School District of Lancaster uses ParentVUE to collect information and schedule a visit to sign the paperwork. The district specifically allows families to bring documents they couldn’t upload. For help completing the online portion, call 717-291-6140.",
+    "source_label": "School District of Lancaster enrollment",
+    "source_url": "https://sdlancaster.org/enroll-your-child/"
+  },
+  "pennsylvania/scranton": {
+    "heading": "Where do I check my assigned school before opening Scranton’s registration application?",
+    "text": "Start with “Identify your Assigned School” on the district registration page. Scranton then directs families to collect supporting documents and use its Infinite Campus registration portal. A walkthrough video on the same page shows the online process if this is your first student in the district.",
+    "source_label": "Scranton School District registration",
+    "source_url": "https://www.scrsd.org/departments/registration"
+  },
+  "new-york/beacon": {
+    "heading": "Can my Beacon kindergartner take the bus to after-school care?",
+    "text": "Beacon City School District accepts written requests for K–8 transportation between school and a childcare address inside the district. File a fresh request each school year. The district lists April 1 as its deadline for the upcoming year and asks families to allow up to two weeks for processing. Start with the DayCare form on the transportation page.",
+    "source_label": "Beacon City School District alternate-site transportation",
+    "source_url": "https://www.beaconk12.org/departments/transportation/alternate-sitedaycare-transportation"
+  },
+  "new-york/schenectady": {
+    "heading": "Can I rank more than one Schenectady pre-K site?",
+    "text": "Yes. Schenectady City School District lets families rank their preferred locations when applying for full-day pre-K. For the 2026–27 program, the district used a random lottery for limited seats. Choose the sites that fit your drop-off and pickup plans, then check the district’s pre-K page for the current application cycle and available locations.",
+    "source_label": "Schenectady City School District pre-K registration",
+    "source_url": "https://www.schenectadyschools.org/page/prekindergarten"
+  },
+  "new-york/middletown": {
+    "heading": "Which Middletown campus is the Maple Hill Annex?",
+    "text": "The Maple Hill Annex is at Truman Moon Elementary on Bedford Avenue. The district lists it for pre-K through second grade. Maple Hill Elementary, which covers kindergarten through fifth grade, is on County Route 78. Check the full campus name before setting a pickup location or heading to a school appointment.",
+    "source_label": "Enlarged City School District of Middletown campus directory",
+    "source_url": "https://www.middletowncityschools.org/families"
+  },
+  "maine/auburn": {
+    "heading": "How does an Edward Little student sign up for school sports?",
+    "text": "Register online through the FamilyID link on Edward Little High School’s athletics page. The school uses FamilyID registration for every team, so start there if your student is trying a new sport at the Harris Street campus. The same page links to the school’s Bona Fide Team Rule.",
+    "source_label": "Edward Little High School athletic registration",
+    "source_url": "https://elhs.auburnschl.edu/athletics/athletic_registration"
+  },
+  "maine/biddeford": {
+    "heading": "Can I finish a high school diploma through Biddeford Adult Education?",
+    "text": "Yes. Biddeford Adult Education offers a high school diploma route for adults who left school before graduating. The program combines academic classes with individualized planning. If you already earned some high school credits, ask the program to review what you’ve completed and explain which classes you’d still need.",
+    "source_label": "Biddeford Adult Education program overview",
+    "source_url": "https://www.biddefordschools.me/o/bae/page/about"
+  },
+  "new-hampshire/portsmouth": {
+    "heading": "Where do I park for a visit to Portsmouth’s career and technical center?",
+    "text": "Use the entrance and parking behind Portsmouth High School at 50 Andrew Jarvis Drive. When you face the high school, go left to follow the clockwise one-way drive around the building. The career and technical education office lists its main number on the contact page if you need to confirm where to meet.",
+    "source_label": "Portsmouth Career Technical Education directions",
+    "source_url": "https://www.portsmouthnh.gov/school/career-technical-educations/contact-us"
+  },
+  "new-hampshire/rochester": {
+    "heading": "Who can help me enroll siblings in different Rochester schools?",
+    "text": "Start one Infinite Campus registration for your family. Rochester School District lets you submit enrollment for more than one child through the portal. If you hit a snag, the registration page lists separate contacts for preschool through fifth grade, grades six through eight, and high school. The district recommends using a device other than a phone.",
+    "source_label": "Rochester School District new student registration",
+    "source_url": "https://www.rochesterschools.com/o/rsd/page/online-enrollment"
+  },
+  "vermont/barre": {
+    "heading": "Can a Barre City family choose pre-K outside the public school?",
+    "text": "Yes. Barre Unified Union School District works with approved local and regional pre-K providers, so families can look beyond the public-school classroom. Public pre-K at Barre City and Barre Town schools is offered on a first-come, first-served basis. Check the district’s Early Education page for both options before choosing a setting.",
+    "source_label": "Barre Unified Union School District early education",
+    "source_url": "https://www.buusd.org/departments/early-education"
+  },
+  "vermont/st-albans": {
+    "heading": "How do I report a last-minute bus change at St. Albans City School?",
+    "text": "Use PickUp Patrol or email the school’s bus contact. St. Albans City School lists both on its homepage. Use the bus contact for a ride change, the attendance contact for an absence, and the registrar for a new address. Those are three separate contacts for the Bellows Street school.",
+    "source_label": "Maple Run Unified School District St. Albans City School contacts",
+    "source_url": "https://www.maplerun.org/o/sacs"
+  },
+  "connecticut/bristol": {
+    "heading": "What happens after I submit Bristol’s Pre-K Scholars application?",
+    "text": "Wait for Edgewood Pre-K Academy to contact you or send the registration link. Bristol Public Schools uses two steps: an application, then a separate registration form. When the link comes, sign in or create an enrollment account and have the required documents ready to upload.",
+    "source_label": "Bristol Public Schools pre-K registration",
+    "source_url": "https://www.bristol.k12.ct.us/pre-k-registration"
+  },
+  "connecticut/danbury": {
+    "heading": "Where can Danbury families find the ninth-grade academy presentation in Portuguese?",
+    "text": "Open the Academies of Danbury High School’s ninth-grade presentation page and select Portuguese. The school also shares English and Spanish versions. If you’re visiting in person after reviewing the materials, confirm the location first. The same page lists the main campus on Clapboard Ridge Road and the West Campus on Apple Ridge Road.",
+    "source_label": "Danbury High School ninth-grade academy presentation",
+    "source_url": "https://dhs.danbury.k12.ct.us/o/dhs/article/2628801"
+  },
+  "connecticut/meriden": {
+    "heading": "Where should we look before choosing courses at Maloney or Platt?",
+    "text": "Use Meriden Public Schools’ High School Program of Studies page and select the guide for your school and year. Meriden posts course planning material there for both Maloney and Platt. Review it together before course selection and bring questions about next year’s classes to your student’s counselor.",
+    "source_label": "Meriden Public Schools program of studies",
+    "source_url": "https://www.meridenk12.org/parents/program-of-studies/"
+  },
+  "rhode-island/east-providence": {
+    "heading": "Do Martin and Riverside middle schools use the same bus distance rule?",
+    "text": "They use different cutoffs. East Providence lists regular bus eligibility at more than one mile for Martin Middle School and more than one and a half miles for Riverside Middle School. If your family is denied transportation and needs to request an exception, use the appeal instructions on the district transportation page.",
+    "source_label": "East Providence School Department transportation",
+    "source_url": "https://www.epschoolsri.org/transportation"
+  },
+  "rhode-island/newport": {
+    "heading": "Where can Newport families ask about care before or after the Pell school day?",
+    "text": "Start with the Newport Family & Child Opportunity Zone at Pell Elementary. The center lists licensed before- and after-school care on site, along with vacation camps and family support. Use its current programs link to check enrollment, the ages served by each program, and what’s available this school year.",
+    "source_label": "Newport Public Schools Family & Child Opportunity Zone",
+    "source_url": "https://www.npsri.net/page/newport-family-child-opportunity-zone-home"
+  },
+  "massachusetts/brockton": {
+    "heading": "Where can an adult in Brockton prepare for the GED or HiSET?",
+    "text": "Brockton Public Schools’ Adult Learning Center on Union Street offers high school equivalency preparation. The center lists morning, afternoon and evening sessions across its programs. Use the dedicated GED/HiSET registration form on its page and ask which sessions are available for your class.",
+    "source_label": "Brockton Public Schools Adult Learning Center",
+    "source_url": "https://www.bpsma.org/apps/pages/index.jsp?pREC_ID=2637012&type=d&uREC_ID=4408298"
+  },
+  "massachusetts/fall-river": {
+    "heading": "Where can Fall River families read the district’s Child Find notice in Portuguese?",
+    "text": "Choose the Portuguese notice on Fall River Public Schools’ Child Find page. The district provides both the notice and a fact sheet in Portuguese, with English and Spanish versions on the same page. For questions about the documents or help accessing them, contact the Office of Special Education using the number listed there.",
+    "source_label": "Fall River Public Schools Child Find information",
+    "source_url": "https://www.fallriverschools.org/departments/sped/child-find"
+  },
+  "massachusetts/taunton": {
+    "heading": "Which public buses stop at Taunton High School?",
+    "text": "GATRA Routes 5 and 7 stop at the high school. If your student is classified as a walker, ask Taunton High School whether the district can provide a GATRA pass. The school transportation page explains the pass option and the separate eligibility rules for district school buses.",
+    "source_label": "Taunton Public Schools transportation guide",
+    "source_url": "https://www.tauntonschools.org/school-transportation"
+  },
+  "new-jersey/vineland": {
+    "heading": "Which Vineland district preschool site should I look up before planning a visit?",
+    "text": "Use the provider directory from the Casimer Dallago Early Childhood Center. It links to Vineland preschool locations, including separate pages for Gateway Head Start’s Chestnut and Elmer sites. If your paperwork names Tiny Tots, its listing is on East Elmer Road. Match the provider name before heading out.",
+    "source_label": "Vineland Public Schools preschool directory",
+    "source_url": "https://www.vineland.org/o/cdecc"
+  },
+  "pennsylvania/wilkes-barre": {
+    "heading": "Can I upload enrollment documents for Wilkes-Barre Area schools online?",
+    "text": "Yes. Wilkes-Barre Area School District says families can attach documents directly to the K–12 registration application. The district’s registration page has both the portal and the new registration checklist. Open the checklist before starting so you can gather the documents in one pass.",
+    "source_label": "Wilkes-Barre Area School District registration",
+    "source_url": "https://www.wbasd.k12.pa.us/Registration.aspx"
+  },
+  "pennsylvania/york": {
+    "heading": "Where can York City families find the school year calendar in Haitian Creole?",
+    "text": "Open the School District of the City of York’s Our District document page. It posts the 2026–27 School Year at a Glance in Haitian Creole, English and Spanish. Choose the Haitian Creole PDF and check the school year on the filename before sharing it with someone who helps with school pickup.",
+    "source_label": "School District of the City of York calendar downloads",
+    "source_url": "https://www.ycs.k12.pa.us/documents/our-district/24047428"
+  },
+  "new-york/poughkeepsie": {
+    "heading": "Can former English learners join Poughkeepsie’s Young Explorers after-school program?",
+    "text": "Yes. The district lists Young Explorers at Sojourner Truth Elementary for current and former English learners in grades 3–5. Students practice language skills through activities such as theater, cooking, and science. Use the program contacts to ask about availability and pickup before making an after-school plan.",
+    "source_label": "Poughkeepsie City School District ENL Extended Learning Time",
+    "source_url": "https://www.poughkeepsieschools.org/enl-extended-learning-time-program-"
+  },
+  "new-york/kingston": {
+    "heading": "Will another college take the SUNY Ulster credits a student earns at Kingston High?",
+    "text": "It depends on the receiving college. Kingston High’s Collegian handbook says SUNY Ulster coursework may transfer, with conditions that can vary by institution. Send your prospective college the SUNY Ulster course name and number and ask how the credit would apply to your intended degree.",
+    "source_label": "Kingston High School SUNY Ulster Collegian handbook",
+    "source_url": "https://khs.kingstoncityschools.org/guidance-office/suny-ulster-collegian-program-handbook"
+  },
+  "new-york/batavia": {
+    "heading": "Where can a Batavia City School family ask for clothing or household supplies?",
+    "text": "Contact the district’s Heart of Kindness Center through the Community Schools office. It offers clothing, hygiene items, household supplies, and food to Batavia City School students and their families. The district page gives the appointment contact, so call or email before making a trip.",
+    "source_label": "Batavia City School District Community Schools",
+    "source_url": "https://www.bataviacsd.org/48470_3"
+  },
+  "new-york/yonkers": {
+    "heading": "Where can I get help signing into the Yonkers Public Schools parent portal?",
+    "text": "Start on the district’s Parent Portal page. Yonkers says its PowerSchool support team emails families their account information. If you’re trying to check an enrolled student’s record and can’t find the message, use the parent portal support email listed on the district page.",
+    "source_label": "Yonkers Public Schools PowerSchool Parent Portal",
+    "source_url": "https://www.yonkerspublicschools.org/page/parentportal"
+  },
+  "new-york/binghamton": {
+    "heading": "Can a Binghamton family join PACT before their child starts kindergarten?",
+    "text": "Yes. Binghamton City School District describes PACT as a voluntary parent education program for families expecting a child and families with children through the end of kindergarten. If you’re planning for the early years, ask the PACT team how to get started and which visit options are available.",
+    "source_label": "Binghamton City School District PACT program overview",
+    "source_url": "https://www.binghamtonschools.org/article/1336460"
+  },
+  "new-jersey/new-brunswick": {
+    "heading": "Where can a New Brunswick family find English–Spanish immersion at the elementary level?",
+    "text": "Start with A.C. Redshaw Elementary School. New Brunswick Public Schools lists dual-language instruction in both English and Spanish across subjects there, beginning in pre-K. The bilingual education page links the registration and consent forms. Check with the program about entry points for your child’s grade.",
+    "source_label": "New Brunswick Public Schools bilingual and ESL education",
+    "source_url": "https://www.nbpschools.net/curriculum/bilingualesl-education/home"
+  },
+  "new-jersey/atlantic-city": {
+    "heading": "Does Atlantic City High School’s arts choice program include TV or radio?",
+    "text": "Yes. The school lists TV production and radio alongside dance, theater, visual arts, and music in its Fine and Performing Arts Academy. If you live outside the district and are looking at the interdistrict choice program, start with the Capstone Academy page for its application information.",
+    "source_label": "Atlantic City High School Capstone Academy",
+    "source_url": "https://achs.acboe.org/academics/capstone-academy"
+  },
+  "pennsylvania/altoona": {
+    "heading": "When can an Altoona Area High student take part in School-to-Career work experience?",
+    "text": "Altoona Area High School offers the work experience component in senior year. The school describes placements tied to students’ interests and training. Students at the Greater Altoona Career and Technology Center can pursue cooperative experience through their own CTC program. Ask your counselor which route fits your schedule.",
+    "source_label": "Altoona Area High School School-to-Career and Cooperative Education",
+    "source_url": "https://aahs.aasdcat.com/apps/classes/show_class.jsp?classREC_ID=795743"
+  },
+  "pennsylvania/state-college": {
+    "heading": "Do State College families use one application for both Delta schools?",
+    "text": "Start with the Delta enrollment page for your entry year. For current-year applicants, the school posts one form for Delta Middle School in grades 6–8 and another for Delta High School in grades 9–12. Families must establish State College Area School District residency to be considered.",
+    "source_label": "State College Area School District Delta enrollment procedures",
+    "source_url": "https://delta.scasd.org/our-school/delta-enrollment-procedures"
+  },
+  "massachusetts/pittsfield": {
+    "heading": "Can a student apply for tenth grade in Taconic’s technical programs?",
+    "text": "Yes. For 2027–28, Taconic offers an application for potential tenth-grade openings. The school determines which programs have space after its current ninth graders receive placements at the end of the second quarter. If you’re considering a move to Taconic, check availability for the particular program you want.",
+    "source_label": "Taconic High School career and technical admissions",
+    "source_url": "https://taconic.pittsfield.net/en-US"
+  },
+  "connecticut/new-britain": {
+    "heading": "Where can New Britain families compare part-time and full-day preschool?",
+    "text": "The district’s preschool enrollment page lists both schedules at Roosevelt Early Learning Center and Gaffney Elementary School. New Britain says placement is first come, first served after registration is complete. Look at the required documents, signed contract, and deposit before you pick a site or schedule.",
+    "source_label": "Consolidated School District of New Britain preschool enrollment",
+    "source_url": "https://www.csdnb.org/enrollment/preschool"
+  },
+  "connecticut/west-hartford": {
+    "heading": "Does a West Hartford kindergartner who lives in the Smith zone enter the magnet lottery?",
+    "text": "The district says students zoned to Florence E. Smith may attend their neighborhood school in grades K–5 without entering the lottery. The same neighborhood rule applies to Charter Oak. Check the district’s magnet FAQ for preschool or for a request to attend a magnet outside your neighborhood zone.",
+    "source_label": "West Hartford Public Schools magnet school FAQ",
+    "source_url": "https://www.whps.org/district-info/magnet-schools"
+  },
+  "new-hampshire/lebanon": {
+    "heading": "Which Lebanon School District campus houses preschool?",
+    "text": "The district preschool is at Mount Lebanon School on White Avenue in West Lebanon. The Hanover Street School in Lebanon begins at kindergarten. Start with the preschool link on the district’s enrollment page to review the program before choosing the appropriate registration process.",
+    "source_label": "Lebanon School District enrollment and school directory",
+    "source_url": "https://www.sau88.net/families/enrollment"
+  },
+  "rhode-island/central-falls": {
+    "heading": "Which Central Falls school should I contact about dual-language immersion?",
+    "text": "Start with Raíces Dual Language Academy on Hunt Street. Central Falls School District identifies it as the city’s dual-language immersion school. Call the school office and ask how the program works in your child’s grade and whether the district has an enrollment or placement form to complete.",
+    "source_label": "Central Falls School District Raíces Dual Language Academy",
+    "source_url": "https://www.cfschools.net/o/raices-dual-language-academy/page/principal-s-message"
+  },
+  "vermont/brattleboro": {
+    "heading": "Where can Brattleboro Union High students compare technical classes and community internships?",
+    "text": "Start with the school’s community learning page. It describes a Community Based Learning internship course for grades 10–12 and hands-on courses at Windham Regional Career Center on the same campus. Ask your counselor how each option would fit the rest of your course schedule.",
+    "source_label": "Brattleboro Union High School community learning",
+    "source_url": "https://buhs.wsesdvt.org/our-community.html"
+  },
+  "maine/farmington": {
+    "heading": "Do Mt. Blue High and Foster Career and Technical Education Center share a campus in Farmington?",
+    "text": "Yes. Mt. Blue Regional School District lists the high school and Foster CTE together at Mt. Blue Campus on Seamon Road. If you’re drawing up next year’s classes, ask how a Foster program would fit around required classes at the high school.",
+    "source_label": "Mt. Blue Regional School District campus overview",
+    "source_url": "https://www.mtbluersd.org/mbc"
+  },
+  "maine/fort-kent": {
+    "heading": "Do all UMaine Fort Kent Early College classes meet on the university campus?",
+    "text": "Some meet at partner high schools. UMaine Fort Kent calls this concurrent enrollment. An approved high school teacher teaches the college course during the regular school day. Check the active course list or ask your counselor which courses are offered at your school and what the application requires.",
+    "source_label": "University of Maine at Fort Kent Early College course options",
+    "source_url": "https://www.umfk.edu/offices/early-college/course-options/"
+  },
+  "maine/ellsworth": {
+    "heading": "Where can an Ellsworth high schooler compare biomedical science and health occupations programs?",
+    "text": "Start with Hancock County Technical Center on Boggy Brook Road. The center lists Biomedical Sciences and Health Occupations as separate career and technical programs. Ask the center or your high school counselor about what each course covers, its prerequisites, and how to apply for the next school year.",
+    "source_label": "Hancock County Technical Center first-year application and program list",
+    "source_url": "https://hancock.ellsworthschools.org/o/hancock-county-technical-center/article/2666745"
+  },
+  "maine/camden": {
+    "heading": "Does Camden use the same school district for middle and high school?",
+    "text": "Camden and Rockport share MSAD 28 for kindergarten through eighth grade. Camden Hills Regional High School belongs to the separate Five Town CSD, which serves grades 9–12. If you’re moving with children in different grades, check the enrollment instructions for each district before gathering paperwork.",
+    "source_label": "Camden–Rockport school district annual report",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5637/Sad/b57c62fb-6950-44d5-8224-238aef253ecb/2026-SAD-Annual-Report.pdf?disposition=inline#page=17"
+  },
+  "maine/rockland": {
+    "heading": "Can a Rockland technical-school student also take an academic class toward graduation?",
+    "text": "Yes. Mid-Coast School of Technology says students in its programs may also take English, math, or social studies to meet graduation requirements. Its Rockland campus lists programs such as Marine Technology. Check the technical and academic options together with your counselor before setting your schedule.",
+    "source_label": "Mid-Coast School of Technology high school programs",
+    "source_url": "https://mcst8.org/cte-programs/"
+  },
+  "vermont/middlebury": {
+    "heading": "What should a Middlebury sophomore finish before pursuing the full IB Diploma?",
+    "text": "Middlebury Union High School requires students to complete the Middle Years Programme Personal Project successfully by the end of tenth grade to be eligible for the full IB Diploma Programme. If you’re considering that route, use your sophomore planning meeting to check the project timeline and discuss junior-year courses.",
+    "source_label": "Middlebury Union High School IB Diploma Programme",
+    "source_url": "https://muhs.acsdvt.org/academics/diploma-program"
+  },
+  "vermont/woodstock": {
+    "heading": "What school comes after fourth grade at Woodstock Elementary?",
+    "text": "The Town of Woodstock lists The Prosper Valley School for fifth and sixth grades. Woodstock Elementary serves pre-K through fourth grade, and Woodstock Union Middle School begins in seventh. Confirm the campus and morning transportation with Mountain Views Supervisory Union when planning the fifth-grade transition.",
+    "source_label": "Town of Woodstock school guide",
+    "source_url": "https://www.townofwoodstock.org/community/schools"
+  },
+  "new-hampshire/littleton": {
+    "heading": "Are there college-credit options at Littleton’s Hugh J. Gallen Career and Technical Center?",
+    "text": "Yes. The Hugh J. Gallen Career and Technical Center says students can earn college credit in most of its programs. It serves Littleton High School and regional schools including Profile and Lisbon. Ask your counselor which programs offer credit and how travel to the center fits your school day.",
+    "source_label": "Hugh J. Gallen Career and Technical Center overview",
+    "source_url": "https://ctc.sau84.org/"
+  },
+  "new-hampshire/hanover": {
+    "heading": "Why does Hanover’s Richmond Middle School include students from Norwich, Vermont?",
+    "text": "Richmond Middle School is in Hanover and serves sixth through eighth graders from both Hanover and Norwich. It belongs to the interstate Dresden School District, which also includes Hanover High School. Start with SAU 70’s school guide if you’re comparing the transition from elementary school on either side of the river.",
+    "source_label": "SAU 70 Hanover and Norwich school guide",
+    "source_url": "https://www.sau70.org/parentportal/my-school"
+  },
+  "new-hampshire/plymouth": {
+    "heading": "Does Plymouth Regional High School serve students from nearby towns?",
+    "text": "Yes. New Hampshire’s high school service-area list includes Plymouth as well as neighboring communities such as Campton, Holderness, Rumney, Thornton, and Wentworth. If you’re comparing homes outside Plymouth, check the district’s enrollment instructions with your full address before relying on a mailing city.",
+    "source_label": "New Hampshire Department of Education high school towns served",
+    "source_url": "https://my.doe.nh.gov/myNHDOE/Help/PublicReports.aspx?ReportName=HighSchoolTowns"
+  },
+  "massachusetts/great-barrington": {
+    "heading": "Where can Great Barrington families follow the Monument Mountain Regional High School building project?",
+    "text": "Use Berkshire Hills Regional School District’s Monument Mountain project website for the project’s latest status and building committee information. The district says the project moved into its next phase after voter approval. Families from Great Barrington, Stockbridge, and West Stockbridge can use the same project site for updates.",
+    "source_label": "Berkshire Hills Regional School District building project",
+    "source_url": "https://monumentbuildingproject.org/"
+  },
+  "new-york/cooperstown": {
+    "heading": "Does submitting a Cooperstown universal pre-K interest form secure a seat?",
+    "text": "For the 2026–27 cycle, Cooperstown Elementary says the interest form entered families in a lottery. Families received written notice of their status after the application window closed. Use the school’s pre-K page to check the process for your enrollment year and contact the school about available places.",
+    "source_label": "Cooperstown Elementary UPK and kindergarten registration",
+    "source_url": "https://cooperstowncs1.smartsiteshost.com/pre-k"
+  },
+  "new-york/potsdam": {
+    "heading": "What’s the difference between SUNY Potsdam’s College in High School and College Advancement programs?",
+    "text": "College in High School courses are taken at a participating high school. The College Advancement Program is for taking classes on the SUNY Potsdam campus as a part-time student while you’re still in high school. Start with the university’s early college office to compare course availability and ask your school counselor about scheduling.",
+    "source_label": "SUNY Potsdam Early College program options",
+    "source_url": "https://www.potsdam.edu/academics/programs-study/early-college-programs"
+  },
+  "pennsylvania/bedford": {
+    "heading": "Does Bedford County Technical Center serve both Bedford and Everett high school students?",
+    "text": "Yes. Bedford County Technical Center describes itself as a shared-time career and technical school for both districts. It also says students can apply for early college credit while at the center. Start with your high school counselor to see which programs fit your graduation plan and when you can apply.",
+    "source_label": "Bedford County Technical Center district and program overview",
+    "source_url": "https://www.bedfordctc.org/page/about-us-summary"
+  },
+  "pennsylvania/jim-thorpe": {
+    "heading": "Which Jim Thorpe Area School District K–8 campus is on Route 903?",
+    "text": "Penn-Kidder is at 2850 State Route 903 in Albrightsville. The district’s K–8 handbook also lists a separate L.B. Morris campus. Use the full campus name when confirming where to report for a school visit, registration appointment, or pickup.",
+    "source_label": "Jim Thorpe Area School District K–8 campus handbook",
+    "source_url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2793/PKC/4731984/25-26_Student_Handbook.pdf#page=1"
+  },
+  "new-york/commack": {
+    "heading": "Will a second grader in Commack change schools next year?",
+    "text": "Commack has four primary schools for kindergarten through grade 2 and two intermediate schools for grades 3–5. A family moving midyear should check both assignments before planning transportation. The district brings grades 6–8 together at one middle school.",
+    "source_label": "Commack school registration and grade groupings",
+    "source_url": "https://www.commackschools.org/newstudentregistration"
+  },
+  "new-york/geneva": {
+    "heading": "Where can a family in Geneva look for high school equivalency and English classes?",
+    "text": "Geneva City School District lists classes offered with Finger Lakes Community College. Ask about the English language and high school equivalency schedules separately, including whether you can attend both. Confirm the meeting location before arranging transportation or child care.",
+    "source_label": "Geneva City School District community classes",
+    "source_url": "https://www.genevacsd.org/community/ged"
+  },
+  "new-york/mineola": {
+    "heading": "Can a child continue studying in English and Spanish through high school in Mineola?",
+    "text": "Mineola describes a bilingual pathway extending from preschool through grade 12. Ask the curriculum office where students in your child’s grade attend, how a student joining after kindergarten is placed and which high school subjects are taught in Spanish.",
+    "source_label": "Mineola curriculum and dual language program",
+    "source_url": "https://mineola.k12.ny.us/curriculum-home"
+  },
+  "new-york/baldwin": {
+    "heading": "How can a Baldwin student explore a legal career before college?",
+    "text": "Baldwin High School’s Academic Academies page shows a legal job-shadow day. A student interested in law can ask the academy coordinator how participants are selected and which classes students take before the visit. Ask about the next available date before building a schedule around it.",
+    "source_label": "Baldwin High School Academic Academies",
+    "source_url": "https://bhs.baldwinschools.org/academies-school2career/academic-academies-at-baldwin-high-school"
+  },
+  "new-york/corning": {
+    "heading": "What can independent research look like for a Corning high school student?",
+    "text": "In 2023 the Corning–Painted Post school board recognized an IB student who investigated home carbon capture at Cornell. Use that example to ask a science teacher how students find mentors, how early to propose a topic and what work can be done locally.",
+    "source_label": "Corning–Painted Post school board research recognition",
+    "source_url": "https://www.corningareaschools.com/article/1048841"
+  },
+  "new-york/long-beach": {
+    "heading": "What should Long Beach families check about the bus to a nonpublic school?",
+    "text": "The district’s posted request form describes assigned stops and a 15-mile distance limit. Before enrolling, get the form for the coming year and confirm how the district measures the trip. Ask where the stop would be and whether the return bus fits the school’s dismissal time.",
+    "source_label": "Long Beach nonpublic transportation request form",
+    "source_url": "https://www.lbeach.org/newsassets/150857/042622_non_public_transportation_form_4.pdf#page=1"
+  },
+  "rhode-island/east-greenwich": {
+    "heading": "Does an 02818 mailing address tell me where to register for elementary school?",
+    "text": "Check the street first. East Greenwich posts both an elementary school lookup by address and a separate list of Warwick streets that share ZIP code 02818. Families on those Warwick streets register with Warwick Public Schools. The two lists sit together on the East Greenwich registration page.",
+    "source_label": "East Greenwich School District registration and address lists",
+    "source_url": "https://www.egsd.net/families/student-enrollment"
+  },
+  "rhode-island/barrington": {
+    "heading": "Can a Barrington High student earn internship credit over summer break?",
+    "text": "Yes. Barrington High allows internship hours to take place over the summer, after school, during a break or during the school day. Its pathway packet lists a half credit for 50 hours and one credit for 100. A student considering a summer position can use the internship application linked in the packet to arrange credit.",
+    "source_label": "Barrington High School internship credit guide",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/995/Barrington_Schools/09514ce5-ff3b-4439-9ded-8bb345228c56/CTE_Pathway_Information_Packet_3.pdf?disposition=inline#page=30"
+  },
+  "rhode-island/coventry": {
+    "heading": "What happens to cosmetology hours if a Coventry student leaves the program before finishing?",
+    "text": "Coventry’s Regional Career Center says students who leave before completing the program may transfer up to 1,000 hours to a postsecondary cosmetology school. Ask the center for your completed-hour record and the receiving school how many it will accept before deciding where to finish training.",
+    "source_label": "Coventry Regional Career Center cosmetology program",
+    "source_url": "https://rctc.coventryschools.net/cosmetology"
+  },
+  "rhode-island/harrisville": {
+    "heading": "When would a Harrisville student study renewable energy at Burrillville High?",
+    "text": "The environmental science pathway puts conservation and renewable energy in Environmental Science II, suggested for eleventh grade. Students first study ecosystems and energy flow in Environmental Science I. The suggested senior course, AP Environmental Science, returns to alternative energy and the challenges of using it.",
+    "source_label": "Burrillville High School environmental science course sequence",
+    "source_url": "https://bhs.bsd-ri.net/academics/cte-pathways/environmental-science"
+  },
+  "rhode-island/narragansett": {
+    "heading": "Can a Narragansett student grow something that people in town actually buy?",
+    "text": "Yes. Narragansett High agriscience students grow plants for the annual Mariner Marketplace. The school also describes students making maple syrup in its Sugar Shack and taking classes in the greenhouse. For a student comparing an agriculture class with a general science elective, the market gives those projects a local customer.",
+    "source_label": "Narragansett High School agriscience program",
+    "source_url": "https://www.nhs.nssk12.org/departments/agriscience"
+  },
+  "rhode-island/bristol": {
+    "heading": "Which Mt. Hope pathway should a Bristol student look at for filmmaking or graphic design?",
+    "text": "Start with Audio & Video Production for an interest in film or sound. For an interest in visual design, Mt. Hope offers a separate Graphic Communication Design pathway. Bristol Warren lists both among its state-approved career programs and links the admissions standards, so a student can compare the choices before applying.",
+    "source_label": "Bristol Warren Regional School District career pathways",
+    "source_url": "https://www.bwrsd.org/teaching-and-learning1/curriculum-instruction-assessments/k-12-career-pathway"
+  },
+  "rhode-island/cumberland": {
+    "heading": "Is a place in a Cumberland High career academy final as soon as a student gets an acceptance?",
+    "text": "Cumberland describes the initial offer as conditional. Students have to remain in good academic and behavioral standing through the start of their placement. If your child receives an offer and then has difficulty in a class, contact the pathway team before the program begins to understand how that affects their place.",
+    "source_label": "Cumberland High School academy eligibility requirements",
+    "source_url": "https://cte.cumberlandschools.org/requirements/"
+  },
+  "rhode-island/johnston": {
+    "heading": "What would a Johnston student who likes building robots study in pre-engineering?",
+    "text": "At Johnston Senior High, robotics is part of a broader Project Lead The Way program. Students also work on engineering design, computer-aided design and manufacturing in team projects. If you enjoy assembling a robot and want to learn how its parts are designed, ask the instructor which upcoming project includes that work.",
+    "source_label": "Johnston Senior High pre-engineering program",
+    "source_url": "https://jhs.johnstonschools.org/preengineering"
+  },
+  "maine/lewiston": {
+    "heading": "Who handles a school record request at Lewiston High?",
+    "text": "Start with Student Services. The high school lists a secretary who handles record requests alongside enrollment, registration and work permits. Use the staff directory to reach that office directly when a college, employer or new school asks for a record.",
+    "source_label": "Lewiston High School Student Services directory",
+    "source_url": "https://lhs.lewistonpublicschools.org/en-US/student-services-ddffa731/lewiston-high-school-student-services-staff-f5e646bf"
+  },
+  "maine/skowhegan": {
+    "heading": "Where can a Skowhegan student compare EMT and firefighting training?",
+    "text": "Somerset Career & Technical Center lists Emergency Medical Technician and Firefighting as separate programs. Its program directory also lists Certified Nursing Assistant training. Use those names when talking with your school counselor about whether you’re more interested in emergency response or direct patient care.",
+    "source_label": "Somerset Career & Technical Center program list",
+    "source_url": "https://www.msad54.org/o/skowhegancte/page/programs-list"
+  },
+  "maine/westbrook": {
+    "heading": "Does Congin’s pre-K day run on the same schedule as kindergarten?",
+    "text": "Congin’s posted pre-K hours are 9:30 a.m. to 1:15 p.m. Its kindergarten through fourth-grade day runs from 8:25 a.m. to 3:20 p.m. If you have siblings at the Bridge Street school, check both rows on the district schedule before arranging pickup.",
+    "source_label": "Westbrook School Department school hours",
+    "source_url": "https://www.westbrookschools.org/page/school-information"
+  },
+  "maine/brunswick": {
+    "heading": "Do all Brunswick students ride on the same morning bus run?",
+    "text": "Brunswick’s transportation department describes separate runs for elementary and middle or high school students. It operates four runs daily and covers extracurricular trips as well. If you’re juggling drop-off for siblings at different grade levels, confirm each child’s route with the department.",
+    "source_label": "Brunswick School Department transportation",
+    "source_url": "https://www.brunswicksd.org/page/transportation"
+  },
+  "new-hampshire/salem": {
+    "heading": "Where can a Salem High junior ask about an internship tied to a career interest?",
+    "text": "Start with the Career Connected Learning Office through Salem High’s CTE center. The center’s 2026–27 internship application was for Salem High juniors and seniors, and the office works with students individually on opportunities that fit their goals. Check the CTE page for the form for your year.",
+    "source_label": "Salem High School CTE internship information",
+    "source_url": "https://shs.sau57.org/ctehome"
+  },
+  "new-hampshire/exeter": {
+    "heading": "When do Exeter students move from town elementary schools to the regional district?",
+    "text": "The regional district takes over at sixth grade. Exeter oversees local education through fifth grade, alongside the other five towns in SAU 16. The Exeter Region Cooperative School District handles grades six through twelve and adult education. That change matters if you’re looking up the school board or planning the move to middle school.",
+    "source_label": "Town of Exeter SAU 16 school overview",
+    "source_url": "https://www.exeternh.gov/community/school-administrative-unit-16"
+  },
+  "new-hampshire/merrimack": {
+    "heading": "Who can confirm whether a Merrimack school bus stop or pickup time changed?",
+    "text": "Check the district transportation page for the route list for your child’s school, then contact the bus dispatcher with questions about a stop or pickup time. Merrimack directs those questions to Student Transportation of America at 603-424-7880. The posted school-level lists give you the route name to have ready when you call.",
+    "source_label": "Merrimack School District transportation",
+    "source_url": "https://www.sau26.org/departments/transportation/transportation"
+  },
+  "vermont/bennington": {
+    "heading": "What is the kindergarten screening visit for in Bennington?",
+    "text": "The Southwest Vermont Supervisory Union says the visit gives families and children a chance to meet the staff who will work with them in the fall. Check the screening notice for Bennington Elementary or your child’s school before you make plans. Sessions are organized by elementary school.",
+    "source_label": "Southwest Vermont Supervisory Union kindergarten screenings",
+    "source_url": "https://www.svsu.org/apps/news/article/2191032?categoryId=14734"
+  },
+  "vermont/essex-junction": {
+    "heading": "Can someone other than a parent meet an Essex Elementary kindergartner at the bus stop?",
+    "text": "Yes. Essex Elementary’s family-night guidance says a parent or someone authorized in writing must be there at pickup and drop-off. It also says families may authorize an older sibling at their discretion. Complete the transportation form and put the alternate person in writing before counting on them for the school run.",
+    "source_label": "Essex Westford School District kindergarten family-night transportation slides",
+    "source_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3564/Ees/e929dbe3-b293-40cf-b860-59fef1ef6cbe/K-Family-Night-2026-slides.pdf?disposition=inline#page=18"
+  },
+  "vermont/white-river-junction": {
+    "heading": "Do you have to attend Hartford High to apply for technical training in White River Junction?",
+    "text": "No. Hartford Area Career and Technology Center serves students from several Upper Valley schools. The Hartford district report lists sending schools including Hanover, Lebanon, Mascoma, Windsor and Woodstock as well as Hartford. Ask your home school counselor how to apply and fit a program into your schedule.",
+    "source_label": "Hartford School District annual report, Hartford Area Career and Technology Center",
+    "source_url": "https://hsdvt.com/uploads/AnnualReports/Annual%20Report%20-%202024-2025.pdf#page=25"
+  },
+  "vermont/colchester": {
+    "heading": "Do I register for preschool at Malletts Bay School before hearing back?",
+    "text": "Wait for the Early Education Program’s Letter of Intent confirming acceptance before using the Colchester district registration link. The program offers half-day sessions in the morning and afternoon. Check your placement paperwork before working out drop-off and pickup.",
+    "source_label": "Colchester School District Early Education registration",
+    "source_url": "https://www.csdvt.org/district/registration/prek-eep.php"
+  },
+  "massachusetts/lawrence": {
+    "heading": "Where is the Lawrence Family Resource Center for in-person school enrollment help?",
+    "text": "Go to the Lawlor School building at 41 Lexington Street. Lawrence Public Schools announced the move in August 2026. Its enrollment contact directory lists staff for preschool through eighth grade, so check there for a direct contact if you want to call before visiting.",
+    "source_label": "Lawrence Public Schools enrollment contacts",
+    "source_url": "https://www.test.lawrence.k12.ma.us/about/departments/office-of-student%2C-family-community-engagement/enrollment/enrollment-contact"
+  },
+  "massachusetts/framingham": {
+    "heading": "When can a new Framingham student enter Spanish or Portuguese dual language?",
+    "text": "Framingham’s assignment page lists Spanish and Portuguese dual language entry for new kindergarten and first-grade students. If you’re enrolling an older child, ask the district about the language services available for that grade. Use the assignment page to reach enrollment staff and confirm options for your family.",
+    "source_label": "Framingham Public Schools school assignment guidance",
+    "source_url": "https://www.framingham.k12.ma.us/56075_3"
+  },
+  "massachusetts/chicopee": {
+    "heading": "Can a Chicopee student study metal fabrication or machining through a state-approved program?",
+    "text": "Chicopee’s state district profile lists both Metal Fabrication and Joining Technologies and Advanced Manufacturing Technology as approved Chapter 74 programs. If your student is deciding between fabrication and machining, bring those two program names to a counselor and ask about the coursework, campus and application process.",
+    "source_label": "Massachusetts education department Chicopee district profile",
+    "source_url": "https://profiles.doe.mass.edu/profiles/general.aspx?dropDownOrgCode=2&orgcode=00610000&orgtypecode=25&topNavId=7001"
+  },
+  "massachusetts/beverly": {
+    "heading": "Where can I compare Beverly after-school providers before arranging pickup?",
+    "text": "Beverly Public Schools links to the Beverly Children’s Learning Center, Beverly YMCA, HomeStretch Kids Club and Pathways on its after-school page. Use the district’s list as a starting point, then ask each provider about your school, pickup arrangements and openings.",
+    "source_label": "Beverly Public Schools after-school programs",
+    "source_url": "https://www.beverlyschools.org/apps/pages/index.jsp?pREC_ID=2561746&type=d&uREC_ID=2083048"
+  },
+  "connecticut/fairfield": {
+    "heading": "Who updates my child’s school address if we move within Fairfield?",
+    "text": "Contact Fairfield Public Schools’ Registration Office at 203-255-8398 to arrange the address update in Infinite Campus. The district asks for proof of residency. Its Find Your School page also links separate attendance boundaries for elementary, middle and high school, so check the map for your child’s grade.",
+    "source_label": "Fairfield Public Schools Find Your School guide",
+    "source_url": "https://www.fairfieldschools.org/parents/find-your-school"
+  },
+  "connecticut/manchester": {
+    "heading": "Can Manchester Transition Center students practice job skills out in the community?",
+    "text": "Manchester Public Schools lists community partners including Manchester Public Library and local businesses that provide vocational and recreational opportunities. A student’s Planning and Placement Team can discuss which setting fits. The district also describes transition-focused services some students receive directly at Manchester High.",
+    "source_label": "Manchester Public Schools Manchester Transition Center",
+    "source_url": "https://www.mpspride.org/departments/pupil-services/manchester-transition-center"
+  },
+  "connecticut/hamden": {
+    "heading": "Can a Hamden family ask for help with Early Learning Program tuition?",
+    "text": "Yes. Hamden Public Schools says family size and household income determine rates or available help. It also describes state-funded preschool opportunities for qualifying families. If you’re comparing costs for a child age three to five, ask the Hamden Early Learning Program about both options before budgeting for the standard rate.",
+    "source_label": "Hamden Public Schools pre-K programs",
+    "source_url": "https://hamden.org/pre-k-programs"
+  },
+  "connecticut/milford": {
+    "heading": "Where can Milford families check the rules before high school sports tryouts?",
+    "text": "Use the athletics section of Milford Public Schools’ parent and student handbook. It explains participation requirements, including Milford and CIAC academic eligibility rules. Look over those requirements before tryouts and ask the athletic office at your child’s school to clarify anything that affects eligibility.",
+    "source_label": "Milford Public Schools parent and student handbook, extracurricular activities",
+    "source_url": "https://sites.google.com/milforded.org/mpsparentstudenthandbook/extra-curricular-activities"
+  },
+  "rhode-island/north-kingstown": {
+    "heading": "Which birthday cutoff did North Kingstown use for fall 2026 kindergarten?",
+    "text": "The school department’s 2026–27 notice asked families to register children who would turn five by September 1, 2026. The notice links to the registration site. If you’re planning for a later fall, check the new school-year announcement before you submit the form.",
+    "source_label": "North Kingstown School Department kindergarten registration notice",
+    "source_url": "https://www.nksd.net/article/2645841"
+  },
+  "rhode-island/north-providence": {
+    "heading": "Can a North Providence High student take a college-credit class without leaving campus?",
+    "text": "The early-college policy describes one option taught at the high school by an approved teacher and another held on the college campus with a college instructor. Ask North Providence High’s counseling office which classes are available and where they meet before you build next year’s schedule.",
+    "source_label": "North Providence High School early-college access policy",
+    "source_url": "https://nprovschools.org/wp-content/uploads/2021/10/NPHS-Early-College-Access-Policy-5.28.21.pdf#page=1"
+  },
+  "rhode-island/west-warwick": {
+    "heading": "Can I use my current Aspen account to register a younger sibling for kindergarten?",
+    "text": "Yes. West Warwick Public Schools directs families with an existing Aspen account to use it for kindergarten registration. The district says to complete the form on a computer. If this is your first child in the district, use the account setup instructions on the registration page.",
+    "source_label": "West Warwick Public Schools kindergarten registration",
+    "source_url": "https://www.westwarwickpublicschools.com/student-registration/kindergarten-registration-begins-march-1-for-upcoming-fall"
+  },
+  "rhode-island/westerly": {
+    "heading": "Does Westerly High offer a maritime manufacturing pathway?",
+    "text": "Yes. Westerly High lists PTECH Maritime Manufacturing among its state-approved career and technical programs. The school’s career education page also links its application. If you’re comparing maritime manufacturing with construction or software design, ask the CTE office how each pathway fits with graduation requirements.",
+    "source_label": "Westerly High School career and technical education",
+    "source_url": "https://whs.wpsri.org/our-school/whs-career-education"
+  },
+  "new-york/mount-vernon": {
+    "heading": "Where do current Mount Vernon students take the STEAM Academy entrance exam?",
+    "text": "The district’s November 2026 letter says the PreACT was scheduled at students’ respective schools for sixth and eighth graders and interested ninth graders. Use the entrance-exam page to confirm the testing arrangements for your child’s school and application cycle.",
+    "source_label": "Mount Vernon City School District November 2026 STEAM Academy notice",
+    "source_url": "https://resources.finalsite.net/images/v1795523534/mtvernoncsdorg/e4p61lfadggftgarbbsu/26-27MVSTEAMAcademyLetterEnglish.pdf#page=1"
+  },
+  "new-york/valley-stream": {
+    "heading": "Which district should Valley Stream families contact as a child enters seventh grade?",
+    "text": "Start with Valley Stream Central High School District. It covers grades seven through twelve and receives students from Elementary Districts 13, 24 and 30. Memorial Junior High covers grades seven to nine, while North and South both serve grades seven through twelve. Verify the right building with the secondary district before planning the transition.",
+    "source_label": "Valley Stream Central High School District overview",
+    "source_url": "https://vschsd.org/district/district-information/"
+  },
+  "new-york/suffern": {
+    "heading": "How does Suffern Central divide English and Spanish instruction in dual language?",
+    "text": "Suffern Central uses a 50/50 model that alternates a full day in English with a full day in Spanish. Classes bring together children who are stronger in English, stronger in Spanish or already bilingual. Check the program page for the entry process if that day-by-day approach fits your child.",
+    "source_label": "Suffern Central School District two-way dual language program",
+    "source_url": "https://www.sufferncentral.org/departments/multilingualbilingual-education-department/two-way-dual-language"
+  },
+  "new-york/cheektowaga": {
+    "heading": "Does Cheektowaga Central offer transportation to charter and nonpublic schools?",
+    "text": "The district offers it to residents attending charter and nonpublic schools within 15 miles. It asks families to renew transportation requests each year and provides a separate nonpublic form. Verify that your address is in Cheektowaga Central, then look up the correct form and deadline for the year you need.",
+    "source_label": "Cheektowaga Central School District transportation",
+    "source_url": "https://www.cheektowagak12.org/district/district-departments/transportation"
+  },
+  "new-jersey/edison": {
+    "heading": "Who handles enrollment questions for an Edison preschool special education evaluation?",
+    "text": "Start with Edison Township Public Schools’ Enrollment and Data office on Pierson Avenue. Its registration page has a separate section for incoming preschool children being evaluated for special education services. Use that section before starting a general school-age registration, and contact the enrollment office if you need help finding the right form.",
+    "source_label": "Edison Township Public Schools Office of Enrollment and Data",
+    "source_url": "https://www.edison.k12.nj.us/page/office-of-enrollment-and-data"
+  },
+  "new-jersey/paramus": {
+    "heading": "Do Paramus preschool classes for three- and four-year-olds meet in the same building?",
+    "text": "The district lists the three-year-old program at the Parkway Elementary Early Childhood Center and the four-year-old program at the Paramus High School Early Childhood Center. The FAQ gives morning and afternoon hours for both ages and also lists a full-day option for four-year-olds. Check the building before arranging a visit or pickup.",
+    "source_label": "Paramus School District preschool FAQ",
+    "source_url": "https://www.paramus.k12.nj.us/faq"
+  },
+  "new-jersey/passaic": {
+    "heading": "Which Passaic academy should a student interested in aerospace engineering look at?",
+    "text": "Start with Passaic Academy for Science and Engineering. The district pathways page lists aerospace engineering at PASE alongside biomedical science and biotechnology. The same comparison page shows other programs, such as theater arts and digital animation at Passaic Preparatory Academy.",
+    "source_label": "Passaic Public Schools academy pathways",
+    "source_url": "https://old.passaicschools.org/academies/"
+  },
+  "new-jersey/east-orange": {
+    "heading": "When does East Orange’s 2027–28 preschool registration begin?",
+    "text": "East Orange School District announced early registration for December 21, 2026, followed by general registration on February 1, 2027. The notice is for residents whose child will be three or four by October 1, 2027. For in-person help, the district lists the Enrollment Center at 135 Glenwood Avenue.",
+    "source_label": "East Orange School District 2027–28 preschool registration",
+    "source_url": "https://www.eastorange.k12.nj.us/article/3651472"
+  },
+  "pennsylvania/west-chester": {
+    "heading": "How do I check which West Chester Area schools serve a specific address?",
+    "text": "Open the district boundary map and type the full address into the search box beside the magnifying glass. The district uses that search to show the school feeder pattern. Check before planning a move or school commute, and call the transportation department if you need help reading the result.",
+    "source_label": "West Chester Area School District attendance boundary map",
+    "source_url": "https://www.wcasd.net/our-team/departments/transportation/school-boundary-maps"
+  },
+  "pennsylvania/chambersburg": {
+    "heading": "How can a private or cyber school student apply to Chambersburg Career Magnet School?",
+    "text": "The school’s application page says those families can mail or drop off the application at the Career Magnet School office on Loop Road. Include a current midyear report card. The school requires applicants to live in Chambersburg Area School District and posts the timing for each application cycle.",
+    "source_label": "Chambersburg Area Career Magnet School application instructions",
+    "source_url": "https://cms.casdonline.org/resources/application"
+  },
+  "pennsylvania/easton": {
+    "heading": "Can Easton Cyber Academy students still join district sports or clubs?",
+    "text": "Yes. Easton Area School District says students in its tuition-free K–12 cyber academy can participate in district clubs and sports. Before switching to virtual classes, check with the district about participation rules and where an activity meets so you can plan for trips back to campus.",
+    "source_label": "Easton Area School District Easton Cyber Academy information",
+    "source_url": "https://www.eastonsd.org/"
+  },
+  "pennsylvania/mechanicsburg": {
+    "heading": "Where do Mechanicsburg Area School District kindergarten students go?",
+    "text": "The district runs a full-day kindergarten program at Kindergarten Academy on South Norway Street in Mechanicsburg. Start with the academy’s registration announcement, then confirm the entry requirements for the fall your child will start. The academy is the school to look up when planning the first drop-off.",
+    "source_label": "Mechanicsburg Area School District Kindergarten Academy registration",
+    "source_url": "https://kindergartenacademy.mbgsd.org/o/kas/article/2596439"
+  },
+  "connecticut/andover": {
+    "heading": "Where should Andover families look when a child finishes sixth grade?",
+    "text": "Andover Elementary on School Road serves pre-K through sixth grade. The town directs families to RHAM Middle School and RHAM High School, which serve Andover alongside Hebron and Marlborough. Look for RHAM transition notices as your child finishes the last year at Andover Elementary.",
+    "source_label": "Town of Andover school directory",
+    "source_url": "https://www.andoverconnecticut.org/about/pages/schools"
+  },
+  "connecticut/barkhamsted": {
+    "heading": "Do Barkhamsted middle school students stay at the Pleasant Valley elementary campus?",
+    "text": "The town’s elementary school is in Pleasant Valley. For middle and high school, Barkhamsted students attend Northwestern Regional 7 with students from three neighboring towns. Use the town’s schools page to find the regional district before planning an older sibling’s drop-off.",
+    "source_label": "Town of Barkhamsted schools",
+    "source_url": "https://www.barkhamsted.us/subpages/schools"
+  },
+  "connecticut/chester": {
+    "heading": "Where can Chester families check the pickup time on a shortened school day?",
+    "text": "Use the Chester Elementary column on the Region 4 school-hours page. It lists Chester separately from Deep River, Essex, John Winthrop and Valley Regional. Match the day’s notice to the right campus and schedule before planning pickups for siblings in different buildings.",
+    "source_label": "Region 4 public schools school hours",
+    "source_url": "https://reg4.k12.ct.us/school-hours"
+  },
+  "connecticut/eastford": {
+    "heading": "Where can Eastford eighth graders compare their high school choices?",
+    "text": "Start with Eastford Elementary’s High School Choices page. It links options including Woodstock Academy and encourages eighth graders to compare what each school offers. Bring a shortlist to the school counselor and ask which forms, deadlines and transportation arrangements apply to each one.",
+    "source_label": "Eastford Elementary School high school transition",
+    "source_url": "https://www.eastfordct.org/for-families/high-school-choices/"
+  },
+  "connecticut/hampton": {
+    "heading": "Which school should Hampton families look up after sixth grade?",
+    "text": "The town’s planning document identifies Parish Hill Middle/High School on Parish Hill Road in Chaplin as the regional school for Hampton, Chaplin and Scotland in grades seven through twelve. Use the Regional District 11 school information when checking orientation or bus arrangements for seventh grade.",
+    "source_label": "Town of Hampton school facilities overview",
+    "source_url": "https://www.hamptonct.org/wp-content/uploads/2026/11/Hampton-PoCD-2027-2037-Full-PUBLIC-HEARING-Draft-112026-1.pdf#page=60"
+  },
+  "connecticut/mansfield": {
+    "heading": "Does a Mansfield fifth grader move to middle school?",
+    "text": "Yes. The town’s community-life plan lists Mansfield Elementary for pre-K through fourth grade and Mansfield Middle for fifth through eighth. If you are comparing school calendars for siblings, use the middle school schedule starting in fifth grade.",
+    "source_label": "Town of Mansfield community life planning document",
+    "source_url": "https://www.mansfieldct.gov/DocumentCenter/View/28449/MansfieldPOCD_DRAFT_260423_web#page=110"
+  },
+  "connecticut/north-canaan": {
+    "heading": "Does North Canaan have its own regional high school route?",
+    "text": "North Canaan is one of the towns served by Housatonic Valley Regional High School. The school’s Region 1 directory lists it alongside neighboring towns. Begin high school planning with the regional school’s counseling and enrollment information while keeping elementary matters with the local school.",
+    "source_label": "Housatonic Valley Regional High School Region 1 directory",
+    "source_url": "https://www.hvrhs.org/region-1-district/"
+  },
+  "connecticut/salem": {
+    "heading": "Where can Salem families read the high school cooperative agreement with East Lyme?",
+    "text": "Open Salem School District’s Board of Education page and look for the East Lyme and Salem High School Cooperative Agreement. The district keeps the agreement with its board resources. If you are planning the move from Salem School, use that resource and confirm the enrollment steps with the district.",
+    "source_label": "Salem School District Board of Education cooperative agreement",
+    "source_url": "https://www.salemschools.org/board-of-education"
+  },
+  "connecticut/scotland": {
+    "heading": "Do Scotland students switch districts in seventh grade?",
+    "text": "Scotland Elementary serves pre-K through sixth grade. The town’s new resident guide says seventh through twelfth graders are served by Regional District 11 at Parish Hill Middle/High School. Use the regional school’s information for the seventh-grade school day and contact the town school for elementary questions.",
+    "source_label": "Town of Scotland new resident guide",
+    "source_url": "https://www.scotlandct.org/new-resident-guide"
+  },
+  "connecticut/voluntown": {
+    "heading": "Who helps a high school student moving to Voluntown register?",
+    "text": "Voluntown Elementary’s high school choice page directs residents in grades nine through twelve who aren’t enrolled at the elementary school to call Central Office. The same page helps families begin comparing options as early as seventh grade. Contact the office with the student’s grade and plans before assuming a placement.",
+    "source_label": "Voluntown Elementary School high school choices",
+    "source_url": "https://www.voluntownct.org/high_school_choices"
+  },
+  "connecticut/canterbury": {
+    "heading": "What should a Canterbury family gather before registering for an out-of-town high school?",
+    "text": "Follow Canterbury Public Schools’ high school registration procedure for tuition and registration. The district lists Canterbury residency evidence, a Connecticut driver’s license showing the address, and the student’s birth certificate. Start with its checklist before trying to register at the chosen school.",
+    "source_label": "Canterbury Public Schools high school registration process",
+    "source_url": "https://www.canterburypublicschools.org/district/high-school-options/"
+  },
+  "connecticut/chaplin": {
+    "heading": "Which office should a family call for a visit to Chaplin Elementary?",
+    "text": "Call Chaplin Elementary on Palmer Road at 860-455-9593. The school lists its address and office contact on its homepage. Use the elementary school’s contact information to arrange the visit and ask what a new family needs to bring.",
+    "source_label": "Chaplin Elementary School contact information",
+    "source_url": "https://chaplinschool.org/"
+  },
+  "connecticut/deep-river": {
+    "heading": "Which bus route list should a Deep River family check after a child moves to John Winthrop?",
+    "text": "Use the John Winthrop Middle School and Valley Regional High School route list on the Region 4 transportation page. Deep River Elementary has a separate list. The district posts revised routes as available during the first weeks of school, so check the posted date as well as the stop.",
+    "source_label": "Region 4 public schools bus route lists",
+    "source_url": "https://sites.google.com/reg4.k12.ct.us/busroutes/home"
+  },
+  "connecticut/griswold": {
+    "heading": "When should a Griswold High student talk to a counselor about a career pathway?",
+    "text": "Bring the question to your annual course planning meeting. Griswold High’s counseling page encourages students to choose a pathway and explains that counselors help align classes with student interests and graduation requirements. Ask which course would start the pathway and what needs to come before it.",
+    "source_label": "Griswold High School courses and pathways",
+    "source_url": "https://ghs.griswoldpublicschools.org/school-counseling/courses-and-pathways"
+  },
+  "connecticut/lebanon": {
+    "heading": "What goes into an incoming application to Lebanon Regional Agri-Science?",
+    "text": "The program’s checklist asks for an agriculture interest essay and teacher and personal recommendations. It tells applicants to submit the packet through their school counselor before the interview. The incoming-student page lists January 8, 2027, for 2027–28 applicants.",
+    "source_label": "Lebanon Regional Agricultural Science and Technology Education incoming students",
+    "source_url": "https://sites.google.com/lebanonct.org/lebanonagscience/incoming-students"
+  },
+  "connecticut/new-fairfield": {
+    "heading": "Why do old New Fairfield school documents use Consolidated and Meeting House Hill?",
+    "text": "New Fairfield Public Schools combined its two elementary schools under the name New Fairfield Elementary. The district describes a single pre-K through fifth-grade school. Use the current school name when searching for elementary notices, then check the event or office location before you visit.",
+    "source_label": "New Fairfield Public Schools elementary school update",
+    "source_url": "https://www.newfairfieldschools.org/article/1717144"
+  },
+  "connecticut/pomfret": {
+    "heading": "Which high school does Pomfret Community School point families toward?",
+    "text": "Pomfret Community School identifies Woodstock Academy as Pomfret’s designated high school. Use the academy link in the community school’s local resources when starting transition planning, and check with Pomfret staff about the steps and dates for your eighth grader.",
+    "source_label": "Pomfret Community School local resources",
+    "source_url": "https://www.pomfretcommunityschool.org/parents/local-links"
+  },
+  "connecticut/salisbury": {
+    "heading": "Where can a Salisbury parent arrange a Region 1 preschool screening?",
+    "text": "Contact your town’s elementary school. Region 1 encourages families of children ages three to five, particularly when they have developmental or special education concerns, to call their local school for a brief screening. The preschool page explains the purpose and how to start.",
+    "source_label": "Regional School District 1 preschool screening",
+    "source_url": "https://region1schools.org/departments/pupil-services/preschool/"
+  },
+  "connecticut/south-kent": {
+    "heading": "How long should I allow for a South Kent School admissions visit?",
+    "text": "South Kent School says to allow about two hours. The appointment includes a student-led tour and an admissions interview. Its visit page recommends arranging your visit early if you are coming during a busy fall or spring weekend.",
+    "source_label": "South Kent School admissions visit information",
+    "source_url": "https://southkentschool.org/visit-us/"
+  },
+  "connecticut/berlin": {
+    "heading": "What names should I look for when comparing Berlin’s public elementary schools?",
+    "text": "The state’s district report lists Emma Hart Willard, Griswold and Hubbard under Berlin School District. Use those names to distinguish Berlin’s schools from similarly named campuses in other towns, and ask Berlin’s registration office to verify which serves your street.",
+    "source_label": "Connecticut State Department of Education Berlin school listings",
+    "source_url": "https://portal.ct.gov/-/media/sde/legal/racial-imbalance-2025-26-by-district.pdf?rev=7fa82f588c594298bfe505bae1bc7ff6#page=6"
+  },
+  "connecticut/darien": {
+    "heading": "Where do I ask Darien Public Schools about preschool through the Early Learning Program?",
+    "text": "Start with the Early Learning Program at Ox Ridge Elementary. The district describes it as a play-based preschool program and lists a dedicated early childhood contact. Use the program phone or email on the district page to ask about the application process and available placements.",
+    "source_label": "Darien Public Schools Early Learning Program",
+    "source_url": "https://www.darienps.org/teaching-learning/early-learning-program"
+  },
+  "connecticut/east-lyme": {
+    "heading": "Where does East Lyme Middle School post information for incoming fifth graders?",
+    "text": "Open the middle school’s Our School page and select 4th to 5th Grade Transition. The school also links its own calendar there. Use those pages for orientation and middle school dates while your student is still finishing fourth grade at an elementary campus.",
+    "source_label": "East Lyme Middle School transition resources",
+    "source_url": "https://middleschool.eastlymeschools.org/our-school"
+  },
+  "new-hampshire/campton": {
+    "heading": "Where is the Campton Elementary family handbook?",
+    "text": "Open the school’s For Families section and choose Handbook. Student Services has its own link alongside the family resources, so use the handbook for schoolwide routines and the service pages when you need the right contact for your child.",
+    "source_label": "Campton Elementary School family resources",
+    "source_url": "https://ces.pemibaker.org/for-families"
+  },
+  "new-hampshire/cornish": {
+    "heading": "Does Cornish’s high school choice cover the full cost of Hanover High?",
+    "text": "The Cornish School District says families choosing Hanover High pay the amount above the district’s set tuition rate. Its high school choice page lists Hanover along with Claremont, Hartford, Lebanon and Windsor. Check the cost and transportation details for each option before deciding.",
+    "source_label": "Cornish School District high school choice",
+    "source_url": "https://www.cornishschool.org/apps/pages/index.jsp?type=d&uREC_ID=597058"
+  },
+  "new-hampshire/freedom": {
+    "heading": "Where can Freedom Elementary families find an older newsletter?",
+    "text": "Start with the Principal’s page. Freedom Elementary’s homepage directs families there for past newsletters and important notices. The home page also links the current family handbook and school meal menus, which are useful if you’re new to the school.",
+    "source_label": "Freedom Elementary School family information",
+    "source_url": "https://www.freedomelschool.com/"
+  },
+  "new-hampshire/kensington": {
+    "heading": "Where is the SAU 16 office for Kensington families?",
+    "text": "The town’s Schools page lists the SAU 16 office at 30 Linden Street in Exeter and links the district website. If you have a district-level question, use that location for the superintendent or business office. Check the separate Kensington Elementary listing for matters handled at the school.",
+    "source_label": "Town of Kensington school and SAU contacts",
+    "source_url": "https://www.kensingtonnh.gov/1211/Schools"
+  },
+  "new-hampshire/madison": {
+    "heading": "Where do I send a new student packet for Madison Elementary?",
+    "text": "SAU 13 asks families to submit the new student packet to the appropriate school. Its registration page has a Madison Elementary section for kindergarten through sixth grade and a separate preschool reference. Use the Madison contact if your child is entering an elementary grade.",
+    "source_label": "SAU 13 student registration",
+    "source_url": "https://www.sau13.org/home/student-registration"
+  },
+  "new-hampshire/middleton": {
+    "heading": "When do Middleton students move on to Governor Wentworth schools?",
+    "text": "Middleton’s latest town report lists the local district through sixth grade and says students in grades seven through twelve are tuitioned to the Governor Wentworth district. As sixth grade ends, ask Middleton staff to confirm the receiving campus and enrollment process.",
+    "source_label": "Town of Middleton report, education and child care",
+    "source_url": "https://middletonnh.gov/uploads/town_report_final2025.pdf#page=10"
+  },
+  "new-hampshire/nottingham": {
+    "heading": "Which high schools does Nottingham have tuition contracts with?",
+    "text": "Nottingham School lists Coe-Brown and Dover High School as its two contracted high school options. Nottingham School itself runs from pre-K through eighth grade. Ask the school about the current selection and registration process before turning in any high school paperwork.",
+    "source_label": "Nottingham School district overview",
+    "source_url": "https://www.nottingham.k12.nh.us/about/index"
+  },
+  "new-hampshire/seabrook": {
+    "heading": "Where is the official link to Winnacunnet High for a Seabrook family?",
+    "text": "SAU 21 lists Winnacunnet High alongside separate Seabrook Elementary and Seabrook Middle entries. Use the high school link when you’re planning ninth grade and the middle school site for current eighth-grade notices. The district page also gives the SAU office contact.",
+    "source_label": "SAU 21 school directory",
+    "source_url": "https://www.sau21.nh.gov/schools"
+  },
+  "new-hampshire/dunbarton": {
+    "heading": "Where can Dunbarton families compare local elementary and Bow campus grade ranges?",
+    "text": "Use the Bow and Dunbarton Schools directory. It lists Dunbarton Elementary separately and labels Bow Memorial as the middle school and Bow High as grades nine through twelve. When your child approaches a campus change, use the directory to contact the school district about the transition.",
+    "source_label": "Bow and Dunbarton School Districts school directory",
+    "source_url": "https://sau67nh.gov/en-US/schools"
+  },
+  "new-hampshire/east-kingston": {
+    "heading": "What time does an East Kingston Elementary early-release day end?",
+    "text": "The school lists noon for early release and 3:05 p.m. for regular dismissal. Use the school calendar to check which days are shortened, then make sure the afternoon pickup plan matches that schedule at the Andrews Lane campus.",
+    "source_label": "East Kingston Elementary school hours",
+    "source_url": "https://www.eks.sau16.org/en-US"
+  },
+  "new-hampshire/nelson": {
+    "heading": "When do Nelson Elementary students move to Keene Middle School?",
+    "text": "Nelson Elementary says it serves kindergarten through fifth grade and directs students to Keene Middle after fifth grade. The elementary school also serves Sullivan families. Ask the school about fifth-grade transition information before figuring out a new bus or pickup routine.",
+    "source_label": "Nelson Elementary School overview",
+    "source_url": "https://nel.sau29.org/about/departments/overview"
+  },
+  "new-hampshire/washington": {
+    "heading": "Where can I see the next campus options after Washington Elementary?",
+    "text": "Use SAU 34’s school directory. It lists Washington Elementary separately from Hillsboro-Deering Middle and High School and shows the grades each serves. Contact the SAU to confirm the next placement for your child before planning a trip to a different building.",
+    "source_label": "School Administrative Unit 34 school directory",
+    "source_url": "https://sau34.org/en-US/schools"
+  },
+  "new-hampshire/wentworth": {
+    "heading": "How do parents of Wentworth Elementary third through eighth graders check grades online?",
+    "text": "Use the ALMA parent portal. Wentworth Elementary’s grading page says families can find grades there for students in grades three through eight. The page also explains report card timing and notes dates can move when school is canceled.",
+    "source_label": "Wentworth Elementary School grading and homework",
+    "source_url": "https://wes.pemibaker.org/families-students/grading-homework"
+  },
+  "new-hampshire/chesterfield": {
+    "heading": "Where do most Chesterfield students go after eighth grade?",
+    "text": "Chesterfield School says most of its students continue to Keene High School for ninth through twelfth grade. Chesterfield’s own campus serves kindergarten through eighth. Ask the school which enrollment or transition information applies before comparing high school courses.",
+    "source_label": "Chesterfield School transition overview",
+    "source_url": "https://che.sau29.org/about"
+  },
+  "new-hampshire/chichester": {
+    "heading": "Is there a separate registration route for a Chichester Central transfer from another SAU 53 school?",
+    "text": "Yes. Chichester Central’s registration page gives transfers from Pembroke, Allenstown, Deerfield and Epsom their own link. It also separates returning students from other new enrollments. Choose the link for your child’s current school before you begin the form.",
+    "source_label": "Chichester Central School registration",
+    "source_url": "https://sites.google.com/sau53.org/ccs-enrollment/welcome"
+  },
+  "new-hampshire/epsom": {
+    "heading": "Which high school does Epsom Central list for students moving on after eighth grade?",
+    "text": "Epsom Central says its students attend Pembroke Academy for high school. When course selection or orientation comes up, look for Pembroke Academy information and confirm the paperwork with Epsom Central before the end of eighth grade.",
+    "source_label": "Epsom Central School district overview",
+    "source_url": "https://ecs.sau53.org/en-US/about-us-81f5337d"
+  },
+  "new-hampshire/greenland": {
+    "heading": "Where can Greenland eighth graders planning for Portsmouth High find course selection help?",
+    "text": "Use Portsmouth High’s eighth-grade transition materials. The counseling site has a separate Course Selection page to help families prepare for ninth grade. Compare it with notices from Greenland Central School and reach out to a counselor with questions about a specific class.",
+    "source_label": "Portsmouth High School counseling course selection",
+    "source_url": "https://sites.google.com/sau52.org/phs-school-counseling/8th-grade-transition/course-selection"
+  },
+  "new-hampshire/thornton": {
+    "heading": "Where can Thornton Central families find the after-school program information?",
+    "text": "Check the Thornton Central School homepage. It links the after-school program document along with the school calendar and handbook. Open the program document before planning a pickup arrangement so you can confirm the current schedule and registration steps.",
+    "source_label": "Thornton Central School family resources",
+    "source_url": "https://tcs.pemibaker.org/"
+  },
+  "vermont/marlboro": {
+    "heading": "Where does Marlboro School post the form for preschool or kindergarten entry?",
+    "text": "Open Marlboro School’s preschool page for its combined Pre-K and Kindergarten School Entry Form. The page also lists the preschool contact and the Route 9 campus address. Use that contact if you’re switching programs or need to confirm which parts of the form to complete.",
+    "source_label": "Marlboro School preschool and school entry forms",
+    "source_url": "https://www.marlboroschool.net/our-school/pre-school"
+  },
+  "vermont/rutland-town": {
+    "heading": "Can I see Rutland Town School’s proficiency grading presentation if I missed open house?",
+    "text": "Yes. The school’s Academics page links the presentation recording and slides. If the slides raise a question about one assignment or score, the school directs parents to the child’s teacher or the building principal for an explanation.",
+    "source_label": "Rutland Town School academics and grading resources",
+    "source_url": "https://rts.grcsu.org/academics/"
+  },
+  "vermont/vernon": {
+    "heading": "Does Vernon let families choose a secondary school starting in seventh grade?",
+    "text": "The town’s resident guide describes secondary school choice for grades seven through twelve, including options outside Vermont. Contact Vernon’s school office about the school you’re considering, since admission, tuition and travel arrangements can depend on the destination.",
+    "source_label": "Town of Vernon schools and secondary school choice",
+    "source_url": "https://vernonvt.org/come-live-in-vernon/"
+  },
+  "pennsylvania/abington": {
+    "heading": "How does a Penn State Abington student start a disability-accommodation request?",
+    "text": "Start with Abington’s Student Disability Resources office, which reviews disability documentation, certifies eligibility and develops an individual accommodation plan. Use the campus Apply for Services link rather than asking an instructor to approve an adjustment on their own.",
+    "source_label": "Penn State Abington Student Disability Resources",
+    "source_url": "https://www.abington.psu.edu/academics/academic-support/disability-services"
+  },
+  "pennsylvania/annville": {
+    "heading": "What happens after an Annville student applies for accommodations at Lebanon Valley College?",
+    "text": "After the Accommodate portal application, the Center for Accessibility Resources contacts the student for a collaborative intake. Bring current documentation to that meeting; if approved, the student receives a semester letter to discuss with each professor.",
+    "source_label": "Lebanon Valley College accessibility resources for students",
+    "source_url": "https://www.lvc.edu/offices/accessibility-resources/students/"
+  },
+  "pennsylvania/aston": {
+    "heading": "Must a Neumann student renew an accommodation request each semester?",
+    "text": "Yes. Neumann asks students to file current documentation first and then communicate their needs to the Accessibility Services Director before every semester by completing a Request for Accommodations. Do not assume a prior-term arrangement activates automatically.",
+    "source_label": "Neumann University Accessibility Services Center",
+    "source_url": "https://www.neumann.edu/academics/ssc/accessibility-services-center"
+  },
+  "pennsylvania/beaver-falls": {
+    "heading": "When should a Geneva College student discuss disability accommodations?",
+    "text": "Geneva encourages students to contact the Student Success Center early in college planning. If you are visiting Beaver Falls, tell the admissions counselor or schedule an office appointment, and bring documentation of the diagnosed disability when requesting accommodations.",
+    "source_label": "Geneva College disability resources",
+    "source_url": "https://www.geneva.edu/student-life/academic-support/services/disability-resources"
+  },
+  "pennsylvania/bloomsburg": {
+    "heading": "How does a Commonwealth University student at Bloomsburg register for accommodations?",
+    "text": "Complete the initial request in the Accommodate portal and upload documentation early. University Disability Services then contacts the student for an interactive meeting. Bloomsburg’s office is in Warren Student Services Center, so choose that campus contact.",
+    "source_label": "Commonwealth University Disability Services",
+    "source_url": "https://www.commonwealthu.edu/offices-directory/disability-services"
+  },
+  "pennsylvania/blue-bell": {
+    "heading": "Where should a Montco student report an inaccessible classroom or furniture problem?",
+    "text": "Contact Montgomery County Community College Disability Services for the Blue Bell campus rather than waiting for the problem to resolve. The office handles access barriers and accommodation registration and lists weekday service hours from 9 a.m. to 5 p.m.",
+    "source_label": "Montgomery County Community College Disability Services",
+    "source_url": "https://www.mc3.edu/choosing-montco/academic-support/disability-services"
+  },
+  "pennsylvania/bradford": {
+    "heading": "What are the first steps for disability services at Pitt-Bradford?",
+    "text": "After admission, submit the Equity and Accessibility application and disability documentation, then schedule an initial review with the campus coordinator. Begin before the semester starts, especially for housing, so the office has time to evaluate the request.",
+    "source_label": "Pitt-Bradford Equity and Accessibility",
+    "source_url": "https://www.upb.pitt.edu/administrative-offices/inclusion-belonging/equity-and-accessibility"
+  },
+  "pennsylvania/bryn-athyn": {
+    "heading": "Does Bryn Athyn College require an intake meeting for accommodations?",
+    "text": "Yes. The Office of Disability Resources requires documentation and an intake appointment before developing an accommodation plan with the student. Approved students also follow the college’s procedures each semester and discuss issued accommodation letters with professors.",
+    "source_label": "Bryn Athyn College Office of Disability Resources",
+    "source_url": "https://www.brynathyn.edu/student-life/office-of-disability-resources/"
+  },
+  "pennsylvania/bryn-mawr": {
+    "heading": "Where can a Bryn Mawr student report an access barrier?",
+    "text": "Bryn Mawr’s Access Services page includes a direct Report a Barrier form for structural, instructional or attitudinal obstacles. For an individual accommodation, contact Access Services in Guild Hall so staff can begin the interactive process with the student.",
+    "source_label": "Bryn Mawr College Access Services",
+    "source_url": "https://www.brynmawr.edu/inside/offices-services/access-services"
+  },
+  "pennsylvania/butler": {
+    "heading": "How quickly does BC3 respond after a disability self-disclosure form?",
+    "text": "Butler County Community College says its access office emails within three business days with a link to schedule an intake. The meeting reviews barriers, past experience and documentation if needed, then produces an accommodation memo and support plan.",
+    "source_label": "Butler County Community College Access and Disability Resources",
+    "source_url": "https://www.bc3.edu/pioneer-life/student-success/academic-support/disability-services.html"
+  },
+  "pennsylvania/california": {
+    "heading": "Which accommodation form should a PennWest California student use?",
+    "text": "Use the California campus request link on PennWest’s Accessibility and Disability Services page. Submit supporting documentation directly to the Office for Students with Disabilities; the California contact is separate from Clarion and Edinboro campus contacts.",
+    "source_label": "PennWest Accessibility and Disability Services",
+    "source_url": "https://www.pennwest.edu/success/accessibility-disability-services.php"
+  },
+  "pennsylvania/carlisle": {
+    "heading": "How far ahead should a Dickinson student request accommodations?",
+    "text": "Dickinson says the review can take six weeks after necessary documentation arrives. For next-semester access, it recommends submitting by the end of June for fall, November for spring and April for summer rather than waiting for classes.",
+    "source_label": "Dickinson College Access and Disability Services",
+    "source_url": "https://www.dickinson.edu/homepage/71/disability_services"
+  },
+  "pennsylvania/center-valley": {
+    "heading": "Can a Penn State Lehigh Valley student use a high-school IEP by itself?",
+    "text": "No. The campus says students complete intake forms, attend an interview and provide disability-specific documentation; a high-school IEP alone is not accepted. Contact the Lehigh Valley disability coordinator before assuming earlier school supports will transfer.",
+    "source_label": "Penn State Lehigh Valley Disability Services",
+    "source_url": "https://lehighvalley.psu.edu/student-life/student-support-services/disability-services"
+  },
+  "pennsylvania/chester": {
+    "heading": "Can a Widener student request help for a temporary disability?",
+    "text": "Yes. Widener says Student Accessibility Services supports ongoing and temporary needs and reviews both documentation and requests. Start through the official request portal; academic and housing considerations are handled through the same accessibility support system.",
+    "source_label": "Widener University accessibility services",
+    "source_url": "https://www.widener.edu/academics/academic-resources-success/accessibility"
+  },
+  "pennsylvania/cheyney": {
+    "heading": "Does a Cheyney student need a new accommodation letter every semester?",
+    "text": "Yes. Cheyney instructs students to request accommodations each term, collect the resulting letter and give it to individual instructors. Housing requests should reach the Office for Student Accessibility early, ideally during summer when possible.",
+    "source_label": "Cheyney University accessibility services",
+    "source_url": "https://cheyney.edu/campus-experience/holistic-student-support/ada/"
+  },
+  "pennsylvania/collegeville": {
+    "heading": "Does Ursinus charge students for disability accommodations?",
+    "text": "No. Ursinus describes its individualized accommodations and holistic disability support as available without an additional charge. Begin with the Office of Disability and Access request process, then choose the documentation type matching the barrier being addressed.",
+    "source_label": "Ursinus College Office of Disability and Access",
+    "source_url": "https://www.ursinus.edu/offices/disability-and-access/"
+  },
+  "pennsylvania/cresson": {
+    "heading": "Can a Mount Aloysius student walk in for accessibility help?",
+    "text": "Yes, walk-ins are welcome, though the college recommends an appointment. Students requesting accommodations must provide documentation of a current disability. Early appointments are available before normal business hours, which can help around a Cresson class schedule.",
+    "source_label": "Mount Aloysius College Accessibility Services",
+    "source_url": "https://www.mtaloy.edu/student-life/health-wellness-services/accommodation-services/"
+  },
+  "pennsylvania/dallas": {
+    "heading": "What does Misericordia issue after approving disability accommodations?",
+    "text": "Eligible students receive an Accommodation Plan after submitting the request form, supporting documentation and completing the office’s interactive review. Start with the Office for Students with Disabilities rather than asking a professor to interpret medical paperwork.",
+    "source_label": "Misericordia University Disability Services",
+    "source_url": "https://www.misericordia.edu/life-at-mu/student-services/disability-services"
+  },
+  "pennsylvania/doylestown": {
+    "heading": "How long can a Delaware Valley University accommodation request take?",
+    "text": "DelVal says the individualized process can take two to three weeks after it receives the pre-intake form and adequate documentation. Academic letters must be renewed each semester, so students should not wait until an exam is near.",
+    "source_label": "Delaware Valley University Accessibility Services",
+    "source_url": "https://delval.edu/life-at-delval/health-services/accessibility-services/about-accessibility-services"
+  },
+  "pennsylvania/dubois": {
+    "heading": "Must a Penn State DuBois student register before receiving academic adjustments?",
+    "text": "Yes. Penn State DuBois says students must register with its Office for Student Disability Resources before receiving adjustments, aids or services. That office reviews documents, determines eligibility and develops the plan, while keeping disability information confidential.",
+    "source_label": "Penn State DuBois disability resources",
+    "source_url": "https://dubois.psu.edu/OSDR-Home"
+  },
+  "pennsylvania/dunmore": {
+    "heading": "When should a Penn State Scranton student request accommodations?",
+    "text": "Penn State Scranton encourages students to request accommodations early in the semester. The campus disability specialist reviews needs and documentation, coordinates reasonable supports and works from the Hawk Student Success Center rather than through individual instructors.",
+    "source_label": "Penn State Scranton Disability Services",
+    "source_url": "https://scranton.psu.edu/student-services/disability"
+  },
+  "pennsylvania/east-stroudsburg": {
+    "heading": "What extra support do new OASIS students receive at East Stroudsburg?",
+    "text": "New OASIS students are automatically enrolled in a first-semester support program with individual staff meetings, help understanding accommodations and connections to campus resources. Apply through the Accommodate portal to begin the disability-support process.",
+    "source_label": "East Stroudsburg University OASIS",
+    "source_url": "https://www.esu.edu/current-students/oasis/index.php"
+  },
+  "pennsylvania/elizabethtown": {
+    "heading": "Can Elizabethtown Disability Services help with dining or campus-job barriers?",
+    "text": "Yes. Etown says the office coordinates academic, housing, dining and campus-job accommodations. For a physical barrier that needs immediate attention, use Campus Safety; longer-term classroom or residence access concerns go to Disability Services.",
+    "source_label": "Elizabethtown College Disability Services",
+    "source_url": "https://www.etown.edu/offices/disability/"
+  },
+  "pennsylvania/elkins-park": {
+    "heading": "Must an Elkins Park health-professions student meet with accessibility staff each term?",
+    "text": "Yes. The campus says students meet with the Office for Academic Success coordinator before every enrolled term, though previously approved accommodations do not require new documentation each time unless the student asks for a different adjustment.",
+    "source_label": "Elkins Park campus ADA accommodations",
+    "source_url": "https://www.salus.edu/life/student-services/oas/adaadaaa-accommodations.html"
+  },
+  "pennsylvania/exton": {
+    "heading": "When do UTI Exton classroom accommodations take effect?",
+    "text": "They take effect only after approval and after the student gives the accommodation plan to each instructor; they are not retroactive. Start with Exton Student Services, submit the request and documentation, and meet to review the plan.",
+    "source_label": "Universal Technical Institute Disability Services",
+    "source_url": "https://www.uti.edu/support-services/disability-services"
+  },
+  "pennsylvania/gettysburg": {
+    "heading": "Does Gettysburg College use one process for academic, dining and housing accommodations?",
+    "text": "The Center for Student Success evaluates requests across all three areas after meeting with the student and reviewing required documentation. Early disclosure matters because the college uses that review to develop arrangements before the semester begins.",
+    "source_label": "Gettysburg College accessibility support",
+    "source_url": "https://www.gettysburg.edu/experience/support/center-student-success/accessibility"
+  },
+  "pennsylvania/glenside": {
+    "heading": "Where should an Arcadia student begin a disability-support request?",
+    "text": "Begin with Arcadia’s Disability Support Services office, the campus resource responsible for accommodation requests and documentation. Use the official office page and request process rather than relying on a private conversation with a professor to establish support.",
+    "source_label": "Arcadia University Disability Support Services",
+    "source_url": "https://www.arcadia.edu/academics/resources/disability-support-services/"
+  },
+  "pennsylvania/greensburg": {
+    "heading": "Can Pitt-Greensburg use a high-school IEP as accommodation documentation?",
+    "text": "Possibly, if the IEP includes test results and supports the requested accommodation. Otherwise the Learning Resources Center asks for additional documentation. Contact the disability coordinator early, especially before summer office availability becomes limited.",
+    "source_label": "Pitt-Greensburg Disability Resources",
+    "source_url": "https://www.greensburg.pitt.edu/academics/resources/disability-resources"
+  },
+  "pennsylvania/greenville": {
+    "heading": "What is Thiel College’s fall housing-accommodation paperwork deadline?",
+    "text": "Thiel lists June 15 for full consideration of first-year and returning-student fall housing requests, and the same date for emotional-support-animal paperwork. Start with the Accessibility Resource Center’s self-disclosure form and keep that deadline separate from academic requests.",
+    "source_label": "Thiel College Accessibility Resource Center",
+    "source_url": "https://www.thiel.edu/campus_life/campus-resources/accessibility-services"
+  },
+  "pennsylvania/grove-city": {
+    "heading": "Where does a Grove City College student submit a disability request?",
+    "text": "Use the Office of Disability Services, the college’s designated place to disclose a disability, submit documentation and request accommodations. The office is in the Academic Resource Center on the lower level of Henry Buhl Library.",
+    "source_label": "Grove City College Disability Services",
+    "source_url": "https://www.gcc.edu/Home/Experience-the-Grove/Campus-Life/Disability-Services"
+  },
+  "pennsylvania/gwynedd-valley": {
+    "heading": "Where can a Gwynedd Mercy student find the accommodation application?",
+    "text": "The Office of Accessibility Services page links to Student Accessibility Services, where the application and documentation process are collected. Use that student section rather than the separate faculty resources, which focus on implementation and universal design.",
+    "source_label": "Gwynedd Mercy University Accessibility Services",
+    "source_url": "https://www.gmercyu.edu/student-life/campus-resources/accessibility-services/"
+  },
+  "pennsylvania/haverford": {
+    "heading": "Can a Haverford student convert a document into an accessible format?",
+    "text": "Yes. Access and Disability Services provides a self-service file converter for anyone with a Haverford account, with the result delivered by email. The same page also has a form for reporting physical, electronic or programmatic barriers.",
+    "source_label": "Haverford College Access and Disability Services",
+    "source_url": "https://www.haverford.edu/access-and-disability-services"
+  },
+  "pennsylvania/hazleton": {
+    "heading": "Who should complete Penn State Hazleton’s disability registration forms?",
+    "text": "The student should complete the steps and forms, not a parent or other concerned person. Hazleton’s Student Disability Resources office asks students to self-disclose and use the process as part of building college-level self-advocacy.",
+    "source_label": "Penn State Hazleton Student Disability Resources",
+    "source_url": "https://hazleton.psu.edu/student-success-center/student-disability-resources"
+  },
+  "pennsylvania/hermitage": {
+    "heading": "Where can a Laurel Technical Institute student verify current Hermitage policies?",
+    "text": "Use Laurel’s consumer-information page and open the Hermitage-specific catalog rather than a catalog for Uniontown or another location. The page also links the July 2026 comprehensive consumer guide and offers paper copies by email.",
+    "source_label": "Laurel Institutes consumer information",
+    "source_url": "https://laurel.edu/about-us/consumer-information"
+  },
+  "pennsylvania/huntingdon": {
+    "heading": "Can a Juniata student request accessibility help without already choosing an accommodation?",
+    "text": "Yes. Juniata invites students to connect with Student Accessibility Services to identify as disabled or neurodivergent, learn what support is available, or make a request. The office’s portal is the practical first step for any of those paths.",
+    "source_label": "Juniata College Student Accessibility Services",
+    "source_url": "https://www.juniata.edu/student-accessibility-services/"
+  },
+  "pennsylvania/immaculata": {
+    "heading": "Where should an Immaculata student begin a disability-support conversation?",
+    "text": "Start with Disability Services within Learning Support Services, the office responsible for accommodation coordination and documentation guidance. Use the university’s current support page rather than assuming earlier school arrangements carry forward unchanged into college.",
+    "source_label": "Immaculata University Disability Services",
+    "source_url": "https://www.immaculata.edu/academics/advising-support/learning-support-services/disability-services/"
+  },
+  "pennsylvania/indiana": {
+    "heading": "How long can IUP take to process a new accommodation registration?",
+    "text": "IUP says to allow up to two weeks, with timing affected by documentation complexity and request volume. Register before the semester when possible so Disability Access and Advising can review the request before classes begin.",
+    "source_label": "IUP Disability Access and Advising",
+    "source_url": "https://www.iup.edu/disabilitysupport/"
+  },
+  "pennsylvania/jenkintown": {
+    "heading": "Must Manor College students renew academic accommodations every term?",
+    "text": "Yes. Manor says accommodations last one semester and students reapply each term. Submit the signed request and supporting documentation two to three weeks before the semester, then use the renewal form for later terms.",
+    "source_label": "Manor College accommodations",
+    "source_url": "https://manor.edu/academics/academic-resources-support/accommodations/"
+  },
+  "pennsylvania/johnstown": {
+    "heading": "Where does a Pitt-Johnstown student register for disability accommodations?",
+    "text": "Schedule an appointment with Disability Services in G-4 Student Union, bring current documentation and discuss the requested academic, environmental or housing support. Students are expected to return for reviews and report any problem with an arrangement.",
+    "source_label": "Pitt-Johnstown Disability Services",
+    "source_url": "https://www.johnstown.pitt.edu/student-life/living/health-and-counseling-services/disability-services"
+  },
+  "pennsylvania/king-of-prussia": {
+    "heading": "How early must an American College student request disability testing accommodations?",
+    "text": "The American College of Financial Services says to submit its accommodation form with medical documentation at least one month before the desired testing appointment. That deadline differs from the two-week window listed for English-language extra-time requests.",
+    "source_label": "American College of Financial Services student FAQs",
+    "source_url": "https://www.theamericancollege.edu/learn/faqs"
+  }
+}

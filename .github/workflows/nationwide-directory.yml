@@ -1,0 +1,131 @@
+name: Build nationwide school directory
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/nationwide-directory.yml'
+      - 'scripts/cities*.py'
+      - 'scripts/colleges.py'
+      - 'scripts/k12*.py'
+      - 'scripts/render*'
+      - 'scripts/verify_directory.py'
+      - 'scripts/editorial_coverage.py'
+      - 'scripts/school_*.py'
+      - 'content/school-commons.json'
+      - 'content/*-status-review.json'
+      - 'assets/commons/**'
+      - 'content/*-local.json'
+      - 'content/city-college-topics.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nationwide-directory-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  directory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Prepare site and dataset directories
+        run: |
+          mkdir -p "$RUNNER_TEMP/site" "$RUNNER_TEMP/inventory" "$RUNNER_TEMP/delivery"
+          rsync -a --exclude='/.git/' --exclude='/.github/' --exclude='/scripts/' ./ "$RUNNER_TEMP/site/"
+
+      - name: Read Census places and NCES school directories
+        run: |
+          python scripts/cities.py --output "$RUNNER_TEMP/inventory/cities.json"
+          python scripts/k12_directory.py --output "$RUNNER_TEMP/inventory/k12.json"
+
+      - name: Import IPEDS institutions and generate college profiles
+        run: |
+          archive="$RUNNER_TEMP/inventory/HD2024.zip"
+          for base in https://nces.ed.gov/ipeds/datacenter/data https://nces.ed.gov/ipeds/data/zip; do
+            if curl --fail --silent --show-error --location --retry 3 --max-time 300 "$base/HD2024.zip" -o "$archive" && unzip -tq "$archive"; then
+              break
+            fi
+            rm -f "$archive"
+          done
+          test -s "$archive"
+          python scripts/colleges.py --archive "$archive" --root . --out "$RUNNER_TEMP/site"
+
+      - name: Render state and city directories
+        run: |
+          python scripts/render_directory.py --root . --output "$RUNNER_TEMP/site" \
+            --cities "$RUNNER_TEMP/inventory/cities.json" --schools "$RUNNER_TEMP/inventory/k12.json" \
+            --colleges "$RUNNER_TEMP/site/content/college_inventory_nationwide.json"
+
+      - name: Render approved School Commons activities
+        run: python scripts/school_commons.py --site "$RUNNER_TEMP/site" --registry content/school-commons.json
+
+      - name: Verify coverage and search discovery
+        run: |
+          python scripts/verify_directory.py --site "$RUNNER_TEMP/site" \
+            --cities "$RUNNER_TEMP/inventory/cities.json" --schools "$RUNNER_TEMP/inventory/k12.json" \
+            --report "$RUNNER_TEMP/delivery/coverage.json" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Reconcile individual editorial and remaining research
+        run: |
+          python scripts/editorial_coverage.py --root . --site "$RUNNER_TEMP/site" \
+            --cities "$RUNNER_TEMP/inventory/cities.json" --schools "$RUNNER_TEMP/inventory/k12.json" \
+            --verified-coverage "$RUNNER_TEMP/delivery/coverage.json" \
+            --output "$RUNNER_TEMP/editorial-coverage" | tee -a "$GITHUB_STEP_SUMMARY"
+          cp "$RUNNER_TEMP/delivery/coverage.json" "$RUNNER_TEMP/editorial-coverage/"
+
+      - name: Upload editorial inventory and research queues
+        id: editorial_queue
+        uses: actions/upload-artifact@v4
+        with:
+          name: nationwide-editorial-coverage
+          path: ${{ runner.temp }}/editorial-coverage/
+          if-no-files-found: error
+          retention-days: 90
+          overwrite: true
+
+      - name: Link the editorial inventory for the next research batch
+        env:
+          EDITORIAL_ARTIFACT_URL: ${{ steps.editorial_queue.outputs.artifact-url }}
+        run: echo "[Download editorial coverage and remaining research queues]($EDITORIAL_ARTIFACT_URL)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Package verified site
+        run: tar -C "$RUNNER_TEMP/site" -czf "$RUNNER_TEMP/delivery/site.tar.gz" .
+
+      - name: Upload site and coverage report
+        uses: actions/upload-artifact@v4
+        with:
+          name: nationwide-school-directory-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/delivery/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
+
+      - name: Crawl the exact packaged directory and show search and accessibility findings
+        run: |
+          python scripts/audit_seo_aeo.py --site "$RUNNER_TEMP/site" \
+            --output "$RUNNER_TEMP/audit" --phase baseline --artifact "$GITHUB_SHA"
+          cat "$RUNNER_TEMP/audit/summary.md" | tee -a "$GITHUB_STEP_SUMMARY"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          for key, check in json.loads((Path(os.environ['RUNNER_TEMP'])/'audit/summary.json').read_text())['checks'].items():
+              print(key, str(check['examples'][:3])[:1000])
+          PY
+
+      - name: Save integrated crawl report
+        uses: actions/upload-artifact@v4
+        with:
+          name: nationwide-search-audit
+          path: ${{ runner.temp }}/audit/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true

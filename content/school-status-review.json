@@ -1,0 +1,208 @@
+{
+  "public-410198001871": {
+    "name": "Realms High School",
+    "status": "pending_successor_id",
+    "effective_school_year": "2026–27",
+    "successor_name": "Deschutes River High School",
+    "reason": "Deschutes River High School identifies Realms High School and Bend Tech Academy as its predecessors. The district opened the successor in fall 2026. The successor NCES ID and the statuses of the two older records remain unresolved.",
+    "source_urls": [
+      "https://deschutesriver.blschools.org/about-our-school/school-welcome",
+      "https://www.bend.k12.or.us/download_file/view/20860/25006#page=2",
+      "https://www.oregon.gov/ode/about-us/Documents/CombinedDirectory_20260922_034305.pdf#page=27"
+    ],
+    "successor_oregon_institution_id": "5951"
+  },
+  "public-410198000688": {
+    "name": "Bend Tech Academy",
+    "status": "pending_successor_id",
+    "effective_school_year": "2026–27",
+    "successor_name": "Deschutes River High School",
+    "reason": "Deschutes River High School identifies Realms High School and Bend Tech Academy as its predecessors. The district opened the successor in fall 2026. The successor NCES ID and the statuses of the two older records remain unresolved.",
+    "source_urls": [
+      "https://deschutesriver.blschools.org/about-our-school/school-welcome",
+      "https://www.bend.k12.or.us/download_file/view/20860/25006#page=2",
+      "https://www.oregon.gov/ode/about-us/Documents/CombinedDirectory_20260922_034305.pdf#page=27"
+    ],
+    "successor_oregon_institution_id": "5951"
+  },
+  "public-080336000424": {
+    "name": "Castro Elementary School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "DPS records a board-approved closure and a split of the former Castro attendance boundary.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336000329": {
+    "name": "Columbian Elementary School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The district names Columbian among the elementary closures and describes the replacement Far Northwest enrollment zone.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336000362": {
+    "name": "International Academy of Denver at Harrington",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The district retired the school and added the area to the Greater Five Points/Central zone.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336000390": {
+    "name": "Palmer Elementary School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "DPS closed the elementary school. Its June 2025 follow-up describes the building’s conversion into an early childhood center serving three- and four-year-olds.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336000401": {
+    "name": "Schmitt Elementary School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The district voted to close Schmitt and establish a Southwest/Central enrollment zone.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336006640": {
+    "name": "Denver School of Innovation and Sustainable Design",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The superintendent identifies this high school by name among the secondary schools approved for closure.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "public-080336006547": {
+    "name": "West Middle School",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "DPS distinguishes the closed West Middle School campus from the continuing West Middle School Enrollment Zone.",
+    "source_urls": [
+      "https://www.dpsk12.org/article/1889496/",
+      "https://www.dpsk12.org/o/dps/article/2288999"
+    ]
+  },
+  "private-00699844": {
+    "name": "ST ALPHONSUS CATHOLIC School",
+    "status": "closed",
+    "effective_school_year": "2024–25",
+    "reason": "Brooklyn Center’s 2026 planning documents describe the campus as a former Catholic school that closed in May 2024. Staff give May 31, 2024 as the closure announcement date and discuss a different school’s proposed reuse of the building.",
+    "source_urls": [
+      "https://www.brooklyncentermn.gov/home/showpublisheddocument/7135/639113009678375802#page=28",
+      "https://www.brooklyncentermn.gov/home/showpublisheddocument/7133/639112973136653514#page=3"
+    ]
+  },
+  "public-465982001421": {
+    "name": "Rapid City Online High School - 92",
+    "status": "closed",
+    "effective_school_year": "2025–26",
+    "reason": "The board approved its consent agenda on April 1, 2025. The educational structure change directs closure of the standalone Online High School because the state now requires virtual student data to be reported within a regular school. This concerns the independent school record and does not establish that online instruction ended.",
+    "source_urls": [
+      "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5207/Rcas/1673bb57-8794-4014-bb77-b3754f6fae3a/2025-04-01_Board_of_Education_Minutes.pdf?disposition=inline#page=22",
+      "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5207/Rcas/1673bb57-8794-4014-bb77-b3754f6fae3a/2025-04-01_Board_of_Education_Minutes.pdf?disposition=inline#page=10"
+    ]
+  },
+  "public-120156001612": {
+    "name": "Cross Bayou Elementary School",
+    "status": "closed",
+    "effective_school_year": "2026–27",
+    "reason": "Cross Bayou Elementary confirms it closed after 2025–26. The district approved moving its Deaf/Hard of Hearing program to Walsingham Oaks K-8.",
+    "source_urls": [
+      "https://crossbayou-es.pcsb.org/",
+      "https://www.pcsb.org/about-us/planning-for-progress/planning-for-progress-january-2026"
+    ]
+  },
+  "public-120156002788": {
+    "name": "DISSTON Academy",
+    "status": "closed",
+    "effective_school_year": "2026–27",
+    "reason": "Disston Academy confirms it closed at the end of 2025–26. Pinellas County approved relocating the alternative programs and students to other sites.",
+    "source_urls": [
+      "https://disston.pcsb.org/",
+      "https://www.pcsb.org/about-us/planning-for-progress/planning-for-progress-january-2026"
+    ]
+  },
+  "public-250279000304": {
+    "name": "Dever Elementary School",
+    "status": "closed",
+    "reason": "The Boston School Committee approved closure of Paul A. Dever Elementary in March 2025. The district confirms that the school closed in June 2026.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures/dever",
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279001617": {
+    "name": "Community Academy",
+    "status": "closed",
+    "reason": "Boston ended Community Academy as a diploma-granting school in June 2026. The successor LifeXDesign opened that fall as a temporary placement and re-entry program.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures/community-academy",
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279002016": {
+    "name": "Excel High School",
+    "status": "closed",
+    "reason": "Boston Public Schools confirms Excel High School closed in June 2026 after the School Committee approved its closure in March 2025.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures/excel",
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279002674": {
+    "name": "Lyon High School",
+    "status": "closed",
+    "reason": "The district confirms Mary Lyon Pilot High School closed in June 2026. This decision applies to the high school record, distinct from Mary Lyon’s elementary program.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures/mary-lyon",
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279002514": {
+    "name": "West Zone Early Learning Center",
+    "status": "closed",
+    "reason": "The district’s closure timeline records that West Zone Early Learning Center closed on June 30, 2025.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279002013": {
+    "name": "Frederick Pilot Middle School",
+    "status": "closed",
+    "reason": "Boston records that Lilla G. Frederick Pilot Middle School closed on June 30, 2025. Its later timeline names a Frederick Elementary School formed through the Winthrop and Clap merger in June 2026.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-120144001418": {
+    "name": "Chickasaw Elementary",
+    "status": "closed",
+    "effective_school_year": "2026–27",
+    "reason": "Orange County Public Schools reports that this campus was consolidated with another district location effective June 30, 2026. The official notice does not name the receiving campus.",
+    "source_urls": [
+      "https://chickasawes.ocps.net/site_map"
+    ]
+  },
+  "public-120144001422": {
+    "name": "Bonneville Elementary",
+    "status": "closed",
+    "effective_school_year": "2026–27",
+    "reason": "Orange County Public Schools reports that this campus was consolidated with another district location effective June 30, 2026. The official notice does not name the receiving campus.",
+    "source_urls": [
+      "https://bonnevillees.ocps.net/extended-day"
+    ]
+  }
+}

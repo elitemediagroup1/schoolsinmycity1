@@ -1,0 +1,115 @@
+# Nationwide release checkpoint · 2026-12-11
+
+## Preview verification and editorial corrections
+
+At d9b2d25, [nationwide run 48913981572](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913981572), [mobile checks](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913981529) and the Netlify preview passed. The packaged sitemap matched the preview byte for byte. It retained all 415 live URLs in 3,916 destinations. Preview checks found production canonicals on the state index, K–12, college, New York college and Commons pages and an iframe on each of six activities. Embedded playback was not retested.
+
+The crawl covered 321,448 pages. This revision addresses the two duplicate Triangle Tech descriptions and 110 flagged openings across city college directories, service guides and five university profiles. Local checks found 110 distinct normalized openings after applying the template landmark transformations, with links, IDs, titles, canonicals and H1s preserved. Repeat the full crawl and preview comparison on the new head before release. Production remains separate.
+
+[Coverage queues](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913981572/artifacts/16590391872) confirm 4,677 sourced guides and 87 status exceptions. Continue with 33,519 city records, 121,784 schools and 2,562 colleges. These copy edits do not count as new guides.
+
+## First production release preparation
+
+The indexing candidate at `1b1d4c1` rendered and reconciled 4,680 individually sourced guides. Newly generated city directories without sourced guidance and new college profiles without an authored answer or verified status get `noindex,follow` and stay available through directory links. Existing routes and 50 state hubs remain available. [Nationwide build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913011997) · [Coverage and research queues](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913011997/artifacts/16589089265) · [School Commons mobile and draft checks](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913012021)
+
+The packaged indexing candidate included all 415 current live sitemap URLs in its 3,982 destinations. The check confirmed an intentionally unindexed listing route and all six approved Commons embeds. [Packaged site](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913011997/artifacts/16589312229)
+
+Prelaunch review returned 94 city notes to the research queue. Ninety repeated the main answer and source of an existing college profile, and four lacked a substantive city-specific answer. The college profiles retain their guidance. This checkpoint adds 91 school-specific guides from Orange County Public Schools and Issaquah, Bellingham and Bellevue, Washington. It records two district-confirmed consolidations and 22 IPEDS closures with exact UNITID matches, documented closure dates and consistent status codes. These 24 records retain their historical routes and receive no editorial credit. [IPEDS directory](https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip) · [IPEDS codebook](https://nces.ed.gov/ipeds/complete-data-files/HD2025_Dict.zip) · [Chickasaw notice](https://chickasawes.ocps.net/site_map) · [Bonneville notice](https://bonnevillees.ocps.net/extended-day)
+
+Expected totals after reconciliation are 4,677 individual guides, 87 documented status exceptions and 157,865 records awaiting research. Before releasing this revision, repeat the packaged sitemap comparison, test the matching deploy preview, and review the integrated crawl and mobile checks. The full national editorial audit remains due at completion.
+
+## Verified 4,340-guide checkpoint and next 340 guides
+
+Commit `66a837f` passed the nationwide build and School Commons mobile workflow. It reconciled 1,711 city, 1,362 K–12, 1,217 college and all 50 state guides: 4,340 individually sourced entries, with 63 evidence-backed exceptions and 158,226 records remaining. [Coverage and queues](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48908781780/artifacts/16588250714) · [Mobile and draft visibility](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48908781810)
+
+The complete crawl again reached all 321,448 staged pages, aligned all 25,616 indexable pages with the sitemap and found no error- or warning-level issue. Moving authored city answers to the top of K–12 directories reduced review-only repeated openings from 266 to 202. The remaining groups are predominantly city templates that still await original editorial. [Crawl report](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48908781780/artifacts/16587644117)
+
+This checkpoint adds 340 verified guides: 50 Midwest and 50 Southeast cities; 40 campus-specific LAUSD, 50 San Diego Unified and 50 Montgomery County schools; 50 Georgia colleges; and 50 colleges across Alabama, Mississippi and Tennessee. Every ID remained in the latest queues. The three school batches use 140 distinct official campus pages rather than a shared district announcement. Expected next totals are 1,811 city, 1,502 school, 1,317 college and 50 state guides, leaving 157,886 records for individual research.
+
+## Verified 4,140-guide checkpoint and exact-ID research tools
+
+Commit `1c80f8e` passed the nationwide build and mobile School Commons workflow. Its artifact reconciled 4,140 individually sourced guides: all 50 states, 1,631 cities, 1,322 K–12 schools and 1,137 colleges. It records 63 evidence-backed historical or administrative exceptions separately and leaves 158,426 in-scope records for individual research. [Coverage and remaining IDs](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48907113247/artifacts/16586789255) · [Mobile and draft-visibility verification](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48907113245)
+
+The complete staged crawl inspected 321,448 pages. All were reachable from the homepage; all 25,611 statically indexable pages were in the sitemap and had an early explanatory paragraph. There were no error- or warning-level findings. The only remaining static finding was 266 review-only repeated normalized openings on K–12 city directories. [Packaged crawl report](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48907113247/artifacts/16587825726)
+
+This checkpoint adds 200 individually sourced answers from official sources: 80 cities in New England and Pennsylvania, 40 Philadelphia schools and 80 colleges in North Carolina and Ohio. The expected next reconciliation is 1,711 city, 1,362 school and 1,217 college guides, plus 50 states, leaving 158,226 records. A proposed group that repeated one district award across multiple schools was rejected rather than counted as complete.
+
+The renderer now leads each generated K–12 city directory with its authored local question, answer and source while retaining the directory explanation below it. A 1,372-city fixture preserved the three legacy pages' H1 and local copy, kept one main landmark and placed every authored source inside main. The research queue also retains exact state school and district IDs from the NCES CCD. These are research leads and receive zero editorial credit. The included NYC selector requires exact DBN-to-BEDS-to-NCES joins, passed five ambiguity and conflict tests and selected 393 still-uncovered high schools in the December 11 source snapshot. Each proposed guide still requires a current official school-specific source.
+
+## Individually sourced coverage and search review
+
+The build of `ef6c718` reconciled 3,053 original guides: 50 states, 1,220 cities, 976 K–12 schools and 807 colleges. It recorded 48 historical exceptions separately and left 159,528 records in the writing queue. The mobile check passed with the six approved activities and the Pratt still-life placement. [Coverage by state and remaining IDs](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48888679207/artifacts/16575018758) · [Mobile and draft-visibility verification](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48888679237)
+
+This checkpoint adds 473 independently sourced, preflighted answers: 164 cities, 156 K–12 schools and 153 colleges. All 473 IDs were in the remaining queues from that build. Expected totals are 1,384 city guides, 1,132 school guides and 960 college guides, in addition to all 50 states. This leaves 159,054 records for research after the separate East Georgia State College consolidation. Georgia Southern confirms the January 2026 merger. Review the Swainsboro campus under its successor and retain the predecessor record and source at its original route. [University consolidation notice](https://www.georgiasouthern.edu/consolidation)
+
+Examples include sibling entrances at St. Joseph Hill Elementary, physics prerequisites at the separately modeled high school, the Northwestern student leadership stipend in Detroit, Highland Mill’s grade groupings in Charlotte, and where UMass Chan medical students do their PURCH clerkships. A four-state sample of incoming sources included checking the dual-enrollment rules against Mitchell Tech’s current 2025–27 catalog. [Mitchell Tech catalog](https://mitchelltech.smartcatalogiq.com/en/2025-2027/catalog-and-student-handbook/admissions/dual-enrollment/) · [UMass Chan PURCH track](https://www.umassmed.edu/PURCH)
+
+The staged audit had recorded 177 source-link, 27 landmark, four structured-data and 270 repeated-opening review items. In this batch the existing city and state templates place their headings and appended sources in the main landmark. Tests on 156 real templates retained original wording and links, restored 24 missing landmarks and consolidated 15 pages that had two main elements. The actual renderer added an IPEDS citation inside the main content on all 165 previously flagged college-city pages. Of these, 127 had one operating institution and received a direct College Navigator link by UNITID. Four pages received structured data consistent with their visible content. These fixture checks precede the new complete packaged crawl. [Full earlier crawl](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48885343333/artifacts/16572959766)
+
+Research queues now expose IPEDS-reported pages for admissions, financial aid, net price and accessibility, where supplied. These fields are leads for primary-source research and carry zero editorial credit. Continue checking operating changes at Chief Paul Memorial School in Kipnuk and Kwigillingok School. The district issued a facilities announcement in August, and the school-year update requires corroboration before changing either record’s status. [District notice](https://kwigillingok.lksd.org/index.php?articleID=85065656&pageID=smartSiteFeed&psqFeed=true)
+
+## December 11 evening checkpoint
+
+The nationwide build at `e851f5e` passed. Its coverage artifact reconciled 50 state guides, 980 city guides, 789 K–12 guides and 669 college guides. It separately recorded 39 historical exceptions and 160,102 records awaiting research. [Verified inventory and remaining IDs](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48885343333/artifacts/16573078308) · [Packaged crawl](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48885343333/artifacts/16572959766) · [Mobile and draft visibility](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48885343472)
+
+This checkpoint adds 565 individually sourced answers. The 240 city guides cover the Midwest, Alaska, Washington and Oregon. The 187 school answers include Pinellas, Baltimore, Dallas, Houston and San Antonio. The 138 college answers cover campuses in the West and Northeast. Examples include Coldfoot’s offline learning trail, IB classes at Largo Middle, what to draw from observation for a Pratt portfolio and how to reserve printing time at SVA’s RisoLAB. The Pratt guide also points to Eric Gibbons’s related still-life exercise. All six approved creator embeds retain their original asset IDs. External playback progress remains unconfirmed in the browser that showed the cartoon skeleton player at 0:00.
+
+This batch also records nine additional historical exceptions. On successful reconciliation the expected totals are 50 state, 1,220 city, 976 K–12 and 807 college guides, with 48 confirmed exceptions and 159,528 outstanding. Keep New Song Academy in Baltimore under review until the effective closure is corroborated. The July closure described in the board report preceded the date of this check. [Baltimore City board report](https://go.boarddocs.com/mabe/bcpss/Board.nsf/files/DRMPY766D882/%24file/New%20Song%20Academy%20Termination%20Acknowledgement%20Recommendation%2003032026.pdf#page=4)
+
+The earlier full crawl reached all 321,448 staged pages, matched 25,573 indexable pages to the sitemap and flagged 478 items for review with zero warning- or error-level findings. This batch groups the content of the Guides, Rori and Blueprint pages into main landmarks and strengthens verification that an authored school answer and its source appear within the correct school card. Remaining reviews include repeated openings, external source placement, markup, mobile performance and representative reading across states and page types. Reconcile the next successful build's remaining-ID files before drafting. The production merge and final nationwide SEO/AEO audit are still pending. [Baseline crawl](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48882980010/artifacts/16574776944)
+
+## December 11 editorial expansion and verification
+
+The branch build at `6eafe55` reconciled 50 state guides, 754 city guides, 561 K–12 school guides and 482 college guides. Its 528 new entries passed the inventory and source-placement checks. Two school records overlapped another editor’s work and were excluded before committing. All six approved School Commons activities were present. On the Netlify preview, Eric Gibbons’s cartoon skeleton activity opened with the original YouTube player, source links, materials and written steps. Playback advancement was unconfirmed in the browser check. [Coverage artifact](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48882980010/artifacts/16573205835) · [Mobile checks](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48882980072) · [School Commons preview](https://deploy-preview-1--schoolsinmycity.netlify.app/school-commons/)
+
+The following batch adds 641 individually sourced entries. It also documents 39 confirmed historical exceptions with institution, district, government or accreditor evidence. The new coverage format keeps those IDs in the directory inventory, displays the evidence on their original pages and assigns zero editorial credit to the exception. The projected counts below are reconciled by the next nationwide build.
+
+| Entity | Individually sourced | Confirmed historical exceptions | Remaining research | Historical inventory |
+|---|---:|---:|---:|---:|
+| State | 50 | 0 | 0 | 50 |
+| City | 980 | 0 | 34,256 | 35,236 |
+| K–12 | 789 | 9 | 122,598 | 123,396 |
+| College | 669 | 30 | 3,248 | 3,947 |
+
+Two Oregon predecessor school IDs remain in the research queue pending a federal successor match. Saint Augustine’s University in Raleigh (IPEDS 199582) also remains outstanding. Its registrar provides student-record services, while reporting on the fall 2026 class suspension leaves future instruction unresolved. California College of the Arts (110370) now has a sourced student transition guide. Recheck its operating status in June 2027, the closure date announced by its president. [Saint Augustine’s registrar](https://st-aug.edu/office-of-the-registrar/) · [Raleigh court reporting](https://abc11.com/post/saint-augustines-university-provides-bankruptcy-update-during-court-hearing/19739194/) · [CCA transition update](https://portal.cca.edu/transition/students/student-communications/end-of-semester-message-from-president-howse/)
+
+For the next batch, download the latest successful nationwide coverage artifact. Run `python scripts/editorial_batch.py school --coverage coverage --list-districts --limit 25` from the current checkout to find districts with uncovered schools and official website leads. Select a district with `--district`, or a private-school cohort with `--sector Private --state XX`. For cities or colleges, select the matching entity and state. Before integration, run the same command with `--validate` and the proposed batch files. This checks current registry occupancy, reviewed records, stable queue IDs, sources and repeated answer text. Confirm school-specific facts on the cited pages before crediting original editorial.
+
+The final SEO/AEO and accessibility review is pending nationwide editorial coverage. The technical baseline found no error-level flags in 321,448 staged pages. A separate verification of all 96 affected service pages in the packaged build confirmed removal of the unsupported FAQ markup while retaining the visible heading, canonical and remaining structured data. Current automatic crawl findings and artifacts are attached to each nationwide run. [Technical baseline](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48878622097/artifacts/16570024604) · [Packaged build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48870810679)
+
+## Earlier release checkpoints
+
+Work on editorial/nationwide-schools, PR #1. Production main 7356e40. Preserve the Loop tracker.
+Run 48877651156 at 970ae4b passed directory checks and uploaded editorial inventory before cancellation during final packaging with 25,573 sitemap destinations. Mobile preview 48877651113 passed. Six approved School Commons activities use Hope Holcer and Eric Gibbons embeds. Keep unapproved media out of the site.
+
+|Inventory|Total|Individually sourced|Remaining|
+|---|---:|---:|---:|
+|States|50|50|0|
+|Localities|35,236|544|34,692|
+|K–12|123,396|338|123,058|
+|Colleges|3,947|362|3,585|
+
+All 453 distinct IDs in the recovered JSON batches, including the final 36, already exist. Do not count generated directory facts as researched notes.
+Production homepage and States loaded. Production and PR preview /school-commons/ returned Page not found before dcbda76. Netlify now configured to stage and verify the generated site. Netlify built dcbda76 and began uploading 321,489 preview files. Production was still 7356e40. Check current deployment before claiming release.
+
+## Changes through 2c69391
+- Added Geneseo, IL city and three NY/IL school notes. Remaining individually researched entries total 161,335.
+- K–12 grade navigation and School microdata tested on 100,937 public records and 91,723 matching fragment links. Full directory verification passed at 970ae4b.
+- College visitor questions use directory fields and exclude individual guides. Rebuilt 3,998 college pages in isolated test including one closure record. Duplicate titles, descriptions, repeated opening groups, landmark, heading and missing schema flags cleared on that fixture. Missing global links and sitemap in isolated test require integrated crawl.
+- Audit checks include viewport and zoom. Full crawl, deployed performance, and manual accessibility checks outstanding.
+
+## Next sourced batch, through 04ceec3
+Branch editorial/next-sourced-guides descends from ee64638. Six additional New York localities, seven Staten Island schools and twelve colleges are keyed to the Census, NCES and IPEDS inventories. All 25 passed the batch checker. The local build rendered all 374 college notes and the seven new K–12 notes. The 345 school and 374 college records have unique headings and bodies within each registry. Expected after integration: 550 locality, 345 school, 374 college and 50 state notes, pending reconciliation. Remaining expected 34,686 localities, 123,051 schools and 3,573 colleges.
+Homepage copy and navigation revised. Six classroom prompts and linked LearningResource data added. Seven Commons pages tested both public and private; drafts excluded from structured data.
+
+## Integrated checkpoint · 2026-12-11
+PR #2 merged into PR #1 at 0de568a. All 25 new answers included. Mobile controls passed at 320, 375, 390, 430, 768 and 1280 CSS pixels on the batch branch. Current release gate is the latest PR #1 build, not an earlier preview.
+
+- Baseline [48878622097](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48878622097) inspected 321,448 pages, 25,573 indexable and 25,573 sitemap destinations, no error-level findings. There were 94 title warnings and 624 review flags. These included 317 similar openings, 227 source checks, 39 short introductions, 30 landmark and 11 structured data checks. Recheck after state title, introduction, landmark, guide and Commons changes. Do not equate directory comparisons with researched entries.
+- Netlify preview dcbda76 passed: 50 state links, six Commons activities with embeds at 390px, Tottenville primary record link, Geneseo and Stanford search results. This is an earlier build. Subsequent rebuilds found a cached dist directory. Stage the site on the same filesystem and swap only after verification.
+- Production last observed 7356e40. No nationwide production release verified as of this checkpoint.
+
+## Restart
+1. Read the head of editorial/nationwide-schools and check the matching Netlify preview, mobile and directory workflows. Inspect the last crawl summary and its examples. Use the latest successful nationwide-editorial-coverage artifact or [16571081707](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48878622097/artifacts/16571081707) as fallback, excluding already committed IDs. Rebuild with bash scripts/build_netlify.sh.
+2. Continue remaining-cities.jsonl, remaining-k12-schools.jsonl and remaining-colleges.jsonl at the first unmatched entry in each. Skip status holds. Verify primary sources and reconcile by stable IDs. Projected remaining 161,310 overall pending the combined run.
+3. Check /states/, /school-commons/, /colleges/new-york/, /k12 and /college in preview, plus robots, canonicals and representative sitemap destinations. Verify mobile, actual load performance and accessibility. Recheck all after publication and update this checkpoint.
