@@ -1,3 +1,27 @@
+# 385 verified full guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [College registry](content/college-profiles-local.json) · [First 25 after 336](https://github.com/elitemediagroup1/schoolsinmycity1/commit/3b04728d9a1f9d39551a834da756dc8834d59262) · [336-profile coverage](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48981972051/artifacts/16619949854) · [336-profile search audit](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48981972051/artifacts/16620809345)
+
+**135 full guides in 28 states since 91c6b47**, including 109 first-time guides and 26 upgrades. This includes the previous checkpoint of 86. Seven city answers and 11 K–12 answers were added in New Jersey and New York. No production release.
+
+| Staged editorial coverage | Authored | Remaining | Status review |
+| --- | ---: | ---: | ---: |
+| College full profiles | 385 | 3,487 | 75 |
+| College guidance of any depth | 1,617 | 2,255 | 75 |
+| States | 50 | 0 | 0 |
+| Cities | 1,737 | 33,499 | 0 |
+| K–12 | 1,626 | 121,751 | 19 |
+
+Of 3,487 outstanding colleges, 1,232 have only short answers. The University of Providence in Great Falls remains separate after [announcing an August 2027 end to instruction](https://www.uprovidence.edu/about/news/university-of-providence-announces-closure-at-the-conclusion-of-the-2026-2027-academic-year/). The new status distinguishes a planned shutdown from a completed closure. Recheck the university’s [teach-out notice](https://www.uprovidence.edu/teach-out-information/) for individual agreements.
+
+## Verification and handoff
+
+- The [336-profile build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48981972051) passed. All 321,448 pages were reachable. Its 4,167 statically indexable pages matched the sitemap count. The crawl recognized sources on 3,940. The 227 exceptions were in service and other pages. All indexable college profiles had a recognized source. Review the exceptions manually during the final audit. No Search Console or production indexing claims.
+- The local 385-profile rerun found no duplicate titles or other focused audit issues. Canonical and schema checks passed, along with two passes of the menu check. All 135 additions passed directory journeys at 375 and 1,280 pixels. All 1,318 earlier college notes matched rendered headings and links. All 75 status notices matched their official citations.
+- For 1,035 source references, 1,018 reached HTTP 200 including redirects. University of Alabama, Auburn Montgomery and SUNY Orange accounted for 17 automation challenges. Official text was reviewed separately. Mobile access to these sources needs a further check. The SUNY Broome clinic PDF returned 404 and was replaced with the live clinic page. Updated the KVCC map, College of Central Florida farm link and Flathead Valley dinner dates. Warner 138275 remains queued after 403 responses.
+- Review [LaGuardia](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-york/cuny-laguardia-community-college/), [Cumberland](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-jersey/rowan-college-of-south-jersey-cumberland-campus/), [Salem](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-jersey/salem-community-college/) or [Gulf Coast](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/florida/gulf-coast-state-college/). All four contained the expected guide and UNITID on preview at b8abaac. The preview can lag later commits.
+- Next groups include Arizona, Connecticut, Hawaii, Kansas, New Mexico and North Dakota. Reconcile 104708, 105145, 141574, 141981, 154952, 155098, 187620, 187994, 200192, 200217, 129020 and 129215 against fresh HEAD and the latest successful export. Earlier work held for access checks is listed below. Full national editorial coverage and final review are still pending.
+
 # 336 verified college guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Full profiles](content/college-profiles-local.json) · [Status reviews](content/college-status-review.json) · [Successful 259-profile export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48980665517/artifacts/16618634035) · [Baseline crawl](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48980665517/artifacts/16620175799)

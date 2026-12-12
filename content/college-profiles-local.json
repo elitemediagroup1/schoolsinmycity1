@@ -35288,5 +35288,2382 @@
       ]
     },
     "template_sha256": "239e2cd3960f941fb5a7d5558a786988029f434031433ae614814cc20156b01c"
+  },
+  "191986": {
+    "name": "Jamestown Community College",
+    "route": "/colleges/new-york/jamestown-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan the Occupational Therapy Assistant AAS at SUNY Jamestown. Check selective admission, fieldwork scheduling, residence costs and transfer options.",
+    "question": "Can I take daytime psychology during my final occupational therapy assistant semester at Jamestown?",
+    "answer": "Choose an evening or online section of PSY 2510. Jamestown Community College reserves daytime availability for fieldwork in the fourth semester of its Occupational Therapy Assistant AAS. The sequence matters too. You need a C or better in Fieldwork IIA before starting Fieldwork IIB.",
+    "sections": {
+      "path": [
+        "Do you want the assistant credential or further study?",
+        "JCC’s program prepares graduates to take the national occupational therapy assistant certification exam. If your aim is to become an occupational therapist, ask about the college’s transfer agreements. Have an advisor show where the routes diverge, how the receiving school treats clinical coursework and which additional science classes you might need.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check how the department will read your transcript",
+        "The selective program requires eligibility for ENG 1510 and MAT 1500 without support courses and at least a C in biology, chemistry or physics. With 15 or more completed letter-graded college credits, you need a cumulative college GPA of at least 2.5. Prepare the application essay around a specific professional goal and a skill you still need to develop.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the placement separately from tuition",
+        "The OTA department’s two-year expense table covers 2024–26. Request an updated list for your entering class, including possible agency charges for background checks or health clearances. Eligible New York adults can explore SUNY Reconnect for this degree. Ask which placement expenses you would still pay yourself and when they come due.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where should you look for housing?",
+        "The program is registered at the Jamestown Campus. Most Hillside Suites residents have their own bedroom and share a kitchen and common spaces. A meal plan comes with the 2026–27 housing bundles. Compare dining hours with likely fieldwork shifts and ask how far previous placements took students from campus.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Find a student who has completed the first year",
+        "JCC lists the Student Occupational Therapy Association among its Jamestown clubs. Ask members how they organize practice sessions and which assignments benefit from a study partner. Some classes use Zoom or online work. If a computer or reliable connection is a concern, discuss access with your advisor early.",
+        [
+          5,
+          3
+        ]
+      ],
+      "career": [
+        "Test your interest in adapting everyday routines",
+        "An occupational therapy practitioner might change an activity or a person’s surroundings to make it easier to participate independently. Ask fieldwork faculty how a student learns to identify the barrier, explain a proposed change and assess whether it helps. Which of those skills does a supervisor expect before the second placement?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring a work calendar to the department",
+        "Ask to see a recent final-semester schedule with both fieldwork blocks marked. How much notice do students receive about placement locations? What happens to the psychology course and graduation date if the second placement must move? Compare that answer with the flexibility your employer can offer.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "JCC Occupational Therapy Assistant degree and semester sequence",
+        "https://www.sunyjcc.edu/programs/occupational-therapy-assistant-aas"
+      ],
+      [
+        "Selective admission criteria and essay",
+        "https://www.sunyjcc.edu/programs/occupational-therapy-assistant-aas/apply"
+      ],
+      [
+        "Program costs and SUNY Reconnect",
+        "https://www.sunyjcc.edu/programs/occupational-therapy-assistant-aas/cost"
+      ],
+      [
+        "Placement clearances and technology needs",
+        "https://www.sunyjcc.edu/programs/occupational-therapy-assistant-aas/responsibilities"
+      ],
+      [
+        "Hillside Suites housing and meal costs",
+        "https://www.sunyjcc.edu/support/financial-aid-billing/tuition"
+      ],
+      [
+        "Jamestown Campus student organizations",
+        "https://www.sunyjcc.edu/experience/campus-life/clubs"
+      ]
+    ]
+  },
+  "194028": {
+    "name": "North Country Community College",
+    "route": "/colleges/new-york/north-country-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Wilderness Recreation Leadership at North Country in Saranac Lake. Plan for Adirondack fieldwork, housing, equipment and time away from work.",
+    "question": "How long would I be away from work for North Country’s fall wilderness practicum?",
+    "answer": "Allow for up to four weeks before committing to shifts. North Country’s January 2026 report describes a 28-day fall expedition, but the practicum page also mentions 20 days. Request the departure and return dates for your group in writing and include any preparation days in your leave request.",
+    "sections": {
+      "path": [
+        "Are you interested in leading the group?",
+        "Wilderness Recreation Leadership combines outdoor skills with the work that happens before an Adirondack trip. The fall practicum covers planning meals and itineraries, navigating and managing group dynamics. Picture a day when the group falls behind schedule. Would you enjoy helping others decide what to change as much as you enjoy paddling?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Gather the academic record and the field paperwork",
+        "Students seeking a credential apply to North Country and submit official records of previous study. ACT and SAT results are optional for admission. The Wilderness Recreation Leadership page links to separate forms and equipment lists. Ask which documents you need before registering for a practicum and which can wait until departure approaches.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Choose the Saranac Lake fee sheet",
+        "North Country posts separate 2026–27 schedules. Use the one labeled SL for Saranac Lake. Bring the program’s equipment list and a rough estimate of missed wages to an individual financial aid session. Ask which purchases students typically make before aid arrives and whether loaner equipment is available for either expedition.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Can you keep your room during a lighter term?",
+        "Saranac Lake residence halls have four-bedroom suites with shared living space and a kitchenette. Residents normally need at least 12 credits and must arrange exceptions in advance. If you plan to take fewer courses around fieldwork, check the practicum’s credit value and your housing eligibility before dropping a class.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Set up coursework before heading into the field",
+        "North Country’s orientation options include live online meetings and a self-paced Brightspace course. Practice locating assignments and sending questions before the first expedition. Ask classmates how they handle deadlines in other courses during extended trips, then confirm arrangements with each instructor before you leave.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Compare a ski area with a guide shop",
+        "The program lists internships and apprenticeships in both settings. In January 2026, students completed a nine-day winter expedition in the eastern High Peaks that included backcountry skiing. Ask which placements give you practice explaining an activity to a beginner and how a supervisor evaluates your leadership.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask for two calendars and a packing list",
+        "Review a recent fall expedition schedule alongside a winter one. Where do students meet in Saranac Lake, how much preparation happens on campus and who provides group equipment? Ask to see a sample meal plan and learn how students budget for food across several weeks.",
+        [
+          1,
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Wilderness Recreation Leadership and industry placements",
+        "https://www.nccc.edu/wilderness/index.html"
+      ],
+      [
+        "Fall practicum itinerary and skills",
+        "https://www.nccc.edu/wilderness/fall-practicum.html"
+      ],
+      [
+        "North Country application procedures",
+        "https://www.nccc.edu/policies/admissions_policies/app-procedures.html"
+      ],
+      [
+        "Tuition and fees by campus",
+        "https://www.nccc.edu/tuition_fees_schedules/tution_fees_schedules.html"
+      ],
+      [
+        "Individual financial aid appointments",
+        "https://www.nccc.edu/financial-aid/"
+      ],
+      [
+        "Saranac Lake housing and credit rules",
+        "https://www.nccc.edu/housing/"
+      ],
+      [
+        "Student engagement and Brightspace orientation",
+        "https://www.nccc.edu/student-support/activities.html"
+      ],
+      [
+        "January 2026 Adirondack expedition report",
+        "https://www.nccc.edu/news-events/winter-practicum-2026.html"
+      ]
+    ]
+  },
+  "194240": {
+    "name": "Orange County Community College",
+    "route": "/colleges/new-york/orange-county-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare architectural drafting jobs and bachelor’s transfer options at SUNY Orange. Plan for Middletown labs, the Newburgh shuttle, tuition and portfolio work.",
+    "question": "Can SUNY Orange’s Architectural Technology degree lead to a bachelor’s program in architecture?",
+    "answer": "Yes, with careful course selection. The Middletown AAS prepares students for drafting work and identifies design, visualization and history sequences for transfer. Ask the architecture school you want to attend how it evaluates studio credits and portfolios before choosing your second-year electives.",
+    "sections": {
+      "path": [
+        "Which drawing would you want to finish?",
+        "If you enjoy turning a design into instructions a builder can use, look at the four-course sequence in building materials and working drawings that SUNY Orange highlights for employment. If you prefer developing and revising the concept, look at ARC 111 through ARC 212 on the design sequence. Ask to compare student projects from both.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring a prior CAD syllabus to advising",
+        "Apply as a transfer student if you earned college credit after high school. Submit the required secondary school records and official college transcripts. Since the Middletown plan places Introduction to CAD and Architectural Graphics in the first semester, ask which prerequisite an earlier drafting class would meet and whether you need to submit sample drawings.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Will an elective for the next school count here?",
+        "In 2026–27, full-time New York resident tuition is $3,084 per semester before fees. Before registering for a class a future architecture school recommends, verify that it also counts toward your current degree for financial aid. Ask about program fees and the cost of printing a portfolio or building models.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Leave time for a late lab in Middletown",
+        "The free shuttle between Newburgh and Middletown requires a current student ID and runs in fall and spring, with no service in summer or during holiday breaks. Check the last return trip against the time you expect to finish working on drawings. The department warns that projects require substantial time outside class.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Use the gap before the return bus",
+        "The Middletown Math Lab is in Harriman Hall 309. For a project explanation, bring a draft to the Reading/Writing Center in Library 213. Ask another reader whether the text makes your design decisions clear without you pointing to the plan. Online tutoring is another option on days you stay in Newburgh.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Show how you handled a revision",
+        "SUNY Orange describes work that includes documenting an existing building and coordinating architectural drawings with other professionals. Select a drawing that changed after someone caught a conflict. Take both versions to a career appointment and practice explaining the correction before asking about a job shadow with a local firm.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to see a project from start to finish",
+        "In Middletown, request an example of an early sketch, a CAD file and the corresponding construction drawing. When can students use the lab outside class? Ask how faculty help students choose work for a transfer portfolio while finishing the technical drawings an employer may request.",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Architectural Technology AAS in Middletown",
+        "https://catalog.sunyorange.edu/current/architectural-technology/index.html"
+      ],
+      [
+        "Design and employment course sequences",
+        "https://catalog.sunyorange.edu/current/architectural-technology/course-sequence.html"
+      ],
+      [
+        "SUNY Orange transfer application",
+        "https://sunyorange.edu/admissions/transfer_student.html"
+      ],
+      [
+        "Tuition and fees for 2026–27",
+        "https://sunyorange.edu/studentaccounts/tuition_fees.html"
+      ],
+      [
+        "Degree-applicable credit and aid",
+        "https://sunyorange.edu/financialaid/affect/degree-applicable-credits.html"
+      ],
+      [
+        "Newburgh and Middletown shuttle service",
+        "https://sunyorange.edu/newburgh/shuttlebus.html"
+      ],
+      [
+        "Student Success tutoring locations",
+        "https://sunyorange.edu/css/faq.html"
+      ],
+      [
+        "Career and Internship Services",
+        "https://sunyorange.edu/careers/index.html"
+      ]
+    ]
+  },
+  "195058": {
+    "name": "Rockland Community College",
+    "route": "/colleges/new-york/rockland-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find Rockland Community College’s Nyack teaching kitchen. Compare culinary and hospitality tracks, Suffern travel, county tuition rules and internships.",
+    "question": "Should I go to Suffern or Nyack to see Rockland Community College’s teaching kitchen?",
+    "answer": "Go to 70 Main Street in downtown Nyack for the Hospitality and Culinary Arts Center. Rockland’s main campus is at 145 College Road in Suffern. Request the kitchen visit specifically and check where your other courses meet before you build a weekly schedule.",
+    "sections": {
+      "path": [
+        "Would you rather plan the event or prepare the meal?",
+        "Rockland offers Hospitality and Culinary Arts tracks within one applied associate degree. Choose Hospitality to explore hotel, travel and tourism operations. The Culinary Arts track puts you in a kitchen lab with restaurant equipment. If baking alone interests you, compare the Baking Fundamentals microcredential with the broader Culinary Arts certificate.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Will previous college work shorten the program?",
+        "RCC Records evaluates courses against your intended credential. In hospitality and culinary arts, plan to complete at least half of the required credits at Rockland. The transfer ceiling is 32 credits for an associate degree and 15 for a certificate. Ask whether a previous food preparation class covers the same lab work before skipping a course.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Does your home county change the bill?",
+        "For 2026–27, a full-time New York student from outside Rockland County pays $2,832 in semester tuition with a valid Certificate of Residency or $5,664 without one. Request a new certificate annually from your home county treasurer. For help filing a separate FAFSA, RCC lists a walk-in lab in Technology Center room 8141.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Test the commute after cleanup",
+        "A kitchen class in Nyack and a lecture in Suffern can look close together on a timetable. Confirm when each room opens, when students finish cleaning their stations and where you can park or catch a bus. Try the trip at the hour you would actually leave Main Street before taking both classes on one day.",
+        [
+          6,
+          1
+        ]
+      ],
+      "support": [
+        "Get a second look at the math behind a menu",
+        "Rockland offers enrolled students free math tutoring in the Technology Center and live online. If a recipe serves eight but a catering order needs 50 portions, try the conversion first and take your work to a tutor. Ask a classmate to check whether the rounded quantities still fit the order.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Compare two kinds of hospitality experience",
+        "The college’s internship program connects students with faculty mentors and offers experience for credit. Ask whether an available placement would let you compare preparing for a banquet with coordinating guest arrivals. Which tasks could you document for a portfolio, and who would give you feedback after the event?",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "Identify the credit-bearing kitchen classes",
+        "The Nyack center hosts both degree coursework and noncredit programming. When you visit, request a demonstration or sample assignment from the track you are considering. How much of a lab does each student spend at a station? Which supplies come with the class, and what must you bring?",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Hospitality and Culinary Arts tracks and credentials",
+        "https://sunyrockland.edu/programs/hospitality-culinary-arts/"
+      ],
+      [
+        "Nyack teaching kitchen and programs",
+        "https://sunyrockland.edu/about/campustour/hospitality-and-culinary-arts-center/"
+      ],
+      [
+        "RCC transfer credit limits",
+        "https://sunyrockland.edu/admission/enrollment/incoming-transfers/"
+      ],
+      [
+        "Student Accounts tuition by residency",
+        "https://sunyrockland.edu/financial-aid/tuition/"
+      ],
+      [
+        "Annual county certificate instructions",
+        "https://sunyrockland.edu/financial-aid/tuition/certificate-of-residency/"
+      ],
+      [
+        "Financial aid and FAFSA lab",
+        "https://sunyrockland.edu/financial-aid/financial-aid-dept/"
+      ],
+      [
+        "Suffern and Nyack addresses",
+        "https://sunyrockland.edu/about/campustour/"
+      ],
+      [
+        "Technology Center and online tutoring",
+        "https://sunyrockland.edu/services/tutoring/"
+      ],
+      [
+        "Credit internships and faculty mentors",
+        "https://sunyrockland.edu/services/career-advising/internships/"
+      ]
+    ]
+  },
+  "161077": {
+    "name": "Central Maine Community College",
+    "route": "/colleges/maine/central-maine-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare game design and esports event courses at Central Maine Community College in Auburn. Check rolling admission, housing, Maine tuition and project ideas.",
+    "question": "Do I need to play on a Central Maine Community College team to study game design?",
+    "answer": "No. Game Design is an advising pathway in Computer Information Systems. It includes courses on building game levels and understanding the esports industry. If you’d rather organize a tournament, compare the business program’s event management coursework before choosing a major.",
+    "sections": {
+      "path": [
+        "Build the level or run the event?",
+        "The 2026–27 catalog recommends CPT 256 and CPT 257 for introductory and advanced level design. Business students can consider BUS 228, Esports Event Management, alongside facilities management and social media marketing. Ask an advisor to map each set of electives into its degree and flag which courses run only once a year.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Will a spring start put you behind?",
+        "CMCC starts all programs in fall and admits to most on a rolling basis. Spring and summer can work for general education classes. Bring the game design sequence to admissions and check the first available technical class. Applicants with an associate degree or at least 60 credits toward a bachelor’s can supply college transcripts instead of high school records.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Count the courses that fit your degree",
+        "At the 2026–27 Maine resident rate of $96 per credit, 30 credits cost $2,880 in tuition before fees, equipment or housing. CMCC directs aid applicants to the FAFSA and requires an eligible degree or certificate program. Check with Student Financial Services before adding an elective from the other department.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Ask about the dorm network before bringing a desktop",
+        "New residents submit a $100 deposit with the housing application. Read the included computer and internet policy before deciding what equipment to bring to Auburn. If two roommates expect to work on projects at night, agree on a plan for headset use, lighting and video calls.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "How much time can you commit to a team?",
+        "Full-time degree seekers can try out for intercollegiate sports. If you’re weighing competition against part-time work, ask Athletics for the current practice schedule and academic requirements. Take both to advising and check how tournament travel would fit alongside a group project with a fixed deadline.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Explain what you changed after testing",
+        "CMCC’s placement staff review résumés and cover letters for students and graduates. Bring a draft describing one project. A level designer might show where players got stuck and how a change helped. An event organizer could explain a scheduling conflict and how the revised plan kept participants informed.",
+        [
+          7,
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask for a student walkthrough",
+        "See if an instructor can show a project from each level design course. What could a beginner build independently, and what would classmates test together? If event planning appeals more, ask which parts of a competition a student might coordinate for a class assignment. Would that project include setting a budget or finding a venue?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CMCC Computer Information Systems pathways, page 66",
+        "https://www.cmcc.edu/wp-content/uploads/2026/11/2026-2027-Academic-Catalog_082826-1.pdf#page=66"
+      ],
+      [
+        "Business advising electives, page 58",
+        "https://www.cmcc.edu/wp-content/uploads/2026/11/2026-2027-Academic-Catalog_082826-1.pdf#page=58"
+      ],
+      [
+        "Rolling admissions and transcript requirements",
+        "https://www.cmcc.edu/admissions/enrollment-support/info-on-applying/"
+      ],
+      [
+        "2026–27 student charges, page 13",
+        "https://www.cmcc.edu/wp-content/uploads/2026/11/2026-2027-Academic-Catalog_082826-1.pdf#page=13"
+      ],
+      [
+        "Financial aid application requirements",
+        "https://www.cmcc.edu/admissions/admissions-aid/applying-for-financial-aid/"
+      ],
+      [
+        "Residence hall deposit and internet policy",
+        "https://www.cmcc.edu/student-life/residence-life/apply-for-housing/"
+      ],
+      [
+        "Intercollegiate eligibility, page 18",
+        "https://www.cmcc.edu/wp-content/uploads/2026/11/2026-2027-Academic-Catalog_082826-1.pdf#page=18"
+      ],
+      [
+        "Placement and résumé services",
+        "https://www.cmcc.edu/student-life/career-resources/"
+      ]
+    ]
+  },
+  "161138": {
+    "name": "Eastern Maine Community College",
+    "route": "/colleges/maine/eastern-maine-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Eastern Maine Community College’s cabinetmaking certificate and associate degree in Bangor. Check when CNC coursework begins, course fees and shop time.",
+    "question": "When does Eastern Maine Community College teach CNC cabinetmaking?",
+    "answer": "In the 2026–27 associate degree plan, Basic Cabinetmaking and CNC appears in semester three. The 32-credit certificate shares earlier woodworking and drafting classes but leaves out that seven-credit course. If you want supervised time on computer-controlled equipment, ask what access certificate students have before deciding.",
+    "sections": {
+      "path": [
+        "Compare the drawings you’ll make each year",
+        "Both plans start with two semesters of drafting for woodworking. The 61- to 62-credit applied science degree continues through Drafting IV, Advanced Cabinetmaking and Business and Technical Writing. Imagine a customer asking for a change after seeing a drawing. Would you like more practice revising the plans and explaining how the change affects the work?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Could a portfolio shorten your program?",
+        "EMCC accepts requests for prior learning assessment during admission or early in your studies. A portfolio is one method. Gather a shop drawing, a finished project photo and notes about your role. Ask which skills the department can evaluate and whether any approved credit would change your place in the sequence.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Price the first 16 credits",
+        "The certificate’s first term totals 16 credits. Maine residents pay $96 per credit in tuition, plus $29 for the comprehensive fee and $13 for student services. That comes to $2,208 before insurance, books and other costs. Ask about materials and contact financial aid if you need help getting the required laptop.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Where will a project stay overnight?",
+        "Acadia and Kineo are the residence hall options in Bangor. Before planning to carry work back to your room, ask what can stay in the shop and how students retrieve it between classes. Compare the five-day and seven-day meal plans against the weekends you expect to spend on campus. Check dining hours against your longest afternoon workshop before choosing a plan.",
+        [
+          4,
+          3
+        ]
+      ],
+      "support": [
+        "Get a second look at technical math",
+        "Technical Mathematics I comes in the certificate’s first semester. Request a tutor online or stop on the second floor of Katahdin Hall at the Learning Commons. EMCC requires a tutoring contract. Bring a dimensioned sketch and ask where an error in scale would change the finished cabinet.",
+        [
+          1,
+          5
+        ]
+      ],
+      "career": [
+        "Take a sample to two different employers",
+        "The program identifies custom cabinetry, yacht building, furniture and architectural millwork as possible workplaces. Ask an instructor which project could demonstrate your attention to fit and finish in more than one setting. Show how you read specifications and resolved a mismatch before assembling the final piece.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Ask for a comparison in the shop",
+        "Could you see a cabinet made during the first year beside one from Advanced Cabinetmaking? Ask the instructor which parts students planned by hand, where software entered the process and how the instructor checks a student’s ability to work independently.",
+        [
+          0,
+          1,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "EMCC 2026–27 associate sequence, page 122",
+        "https://www.emcc.edu/wp-content/uploads/2026/09/2026-2027-College-Catalog-09082026.pdf#page=122"
+      ],
+      [
+        "Certificate requirements, page 123",
+        "https://www.emcc.edu/wp-content/uploads/2026/09/2026-2027-College-Catalog-09082026.pdf#page=123"
+      ],
+      [
+        "Credit for prior learning at EMCC",
+        "https://www.emcc.edu/admissions/admissions/explore/credit-for-prior-learning/"
+      ],
+      [
+        "Tuition, fees, meal plans and laptop assistance",
+        "https://www.emcc.edu/admissions/paying-for-college/tuition-fees/"
+      ],
+      [
+        "Bangor residence halls, page 54",
+        "https://www.emcc.edu/wp-content/uploads/2026/09/2026-2027-College-Catalog-09082026.pdf#page=54"
+      ],
+      [
+        "Learning Commons tutoring",
+        "https://www.emcc.edu/academics/support/student-success-center/tutoring/"
+      ],
+      [
+        "Woodworking projects and career settings",
+        "https://www.emcc.edu/academics/programs/programs-of-study/fine-woodworking-cabinet-making/"
+      ]
+    ]
+  },
+  "161192": {
+    "name": "Kennebec Valley Community College",
+    "route": "/colleges/maine/kennebec-valley-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Kennebec Valley Community College’s Cooking Skills certificate with its culinary degree. Plan for classes at Alfond, tuition, travel and kitchen work.",
+    "question": "Can I take baking at Kennebec Valley Community College without committing to a two-year culinary degree?",
+    "answer": "Yes. The 18-credit Cooking Skills certificate includes five credits of baking and pastry alongside culinary fundamentals. The 62-credit Culinary Arts associate degree goes further with Advanced Pastry Skills, purchasing and food service management. Compare the two if you’d like to run a bakery someday.",
+    "sections": {
+      "path": [
+        "Think beyond the first batch",
+        "The 2026–27 certificate plan includes Culinary Arts I and II, food safety and an introduction to the field. The degree adds nutrition, sustainable food systems and management. Ask an advisor to show which credits carry over if you start with the certificate and decide later that you want to price a menu or supervise a kitchen.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Ask for a seat in the right program",
+        "KVCC reviews applications on a rolling basis and admits students to specific programs as space allows. Request your high school transcript and arrange official records from any previous colleges. Before choosing a start date, check when both culinary courses run and whether your baking class can fit around a work shift. Ask about openings in the certificate and the degree separately.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What do 18 credits cost in Maine?",
+        "At $96 per credit, Maine resident tuition for the certificate is $1,728. The $29 comprehensive fee and $13 student services fee per credit add $756. Ask for an estimate including insurance and any kitchen supplies. Check with financial aid about certificate eligibility for grants before counting on a reduced bill.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Double-check the destination from Waterville",
+        "KVCC lists the Kennebec Explorer stop outside Carter Hall on the Fairfield Campus. Culinary Arts is on the Alfond Campus at 677 Skowhegan Road. Both addresses can say Fairfield. Confirm the last part of your trip and the return after cleanup before relying on a bus schedule.",
+        [
+          5,
+          6,
+          8
+        ]
+      ],
+      "support": [
+        "Plan a stop beside the kitchen",
+        "Averill Hall houses the food cupboard and student services as well as the demonstration kitchen. TRiO also has a presence there. Ask about eligibility and an intake interview if you could use sustained academic support, especially before taking Quantitative Reasoning in the associate program’s first semester.",
+        [
+          7,
+          8,
+          0
+        ]
+      ],
+      "career": [
+        "A bakery counter or a catering crew?",
+        "The college lists bakeries, resorts and catering among the employment settings. Ask instructors how a student would show an employer that they can adjust quantities and control food costs. Compare preparing one item consistently each morning with coordinating several dishes for an event that has a fixed service time.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask about one local ingredient",
+        "During an Alfond visit, ask faculty to trace a seasonal ingredient from purchase to service. What would students do if the harvest arrived late or the price changed? Find out where the certificate covers preparation and when degree students begin making purchasing decisions.",
+        [
+          0,
+          1,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "2026–27 cooking certificate and degree, page 78",
+        "https://www.kvcc.me.edu/wp-content/uploads/2026/10/KVCC-2026-2027-CourseCatalog-v14.pdf#page=78"
+      ],
+      [
+        "Culinary careers and outcomes, page 77",
+        "https://www.kvcc.me.edu/wp-content/uploads/2026/10/KVCC-2026-2027-CourseCatalog-v14.pdf#page=77"
+      ],
+      [
+        "KVCC application and records",
+        "https://www.kvcc.me.edu/admissions-financial-aid/apply/"
+      ],
+      [
+        "Published tuition and mandatory fees",
+        "https://www.kvcc.me.edu/admissions-financial-aid/tuition-aid/tuition-fees/"
+      ],
+      [
+        "Kennebec Valley aid programs",
+        "https://www.kvcc.me.edu/admissions-financial-aid/tuition-aid/aid-programs/"
+      ],
+      [
+        "Public transportation to Fairfield",
+        "https://www.kvcc.me.edu/life-at-kvcc/transportation-services/"
+      ],
+      [
+        "Alfond Campus address",
+        "https://www.kvcc.me.edu/about-kvcc/locations/alfond/"
+      ],
+      [
+        "TRiO academic support, page 51",
+        "https://www.kvcc.me.edu/wp-content/uploads/2026/10/KVCC-2026-2027-CourseCatalog-v14.pdf#page=51"
+      ],
+      [
+        "2026–27 Alfond Campus map, page 232",
+        "https://www.kvcc.me.edu/wp-content/uploads/2026/10/KVCC-2026-2027-CourseCatalog-v14.pdf#page=232"
+      ]
+    ]
+  },
+  "161217": {
+    "name": "University of Maine at Augusta",
+    "route": "/colleges/maine/university-of-maine-at-augusta/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Build a University of Maine at Augusta architecture portfolio. Check application timing, per-credit studio fees and the trip to Handley Hall on Water Street.",
+    "question": "What does the University of Maine at Augusta want in an architecture application portfolio?",
+    "answer": "Submit a single PDF of creative work that shows how you understand space, make things and communicate visually. UMA calls this the Design Document Submission. A sequence of sketches, a model and a revision can help someone follow a decision that a polished final image alone might hide.",
+    "sections": {
+      "path": [
+        "Look at a thesis before choosing a topic",
+        "The five-year Bachelor of Architecture emphasizes collaboration with communities. Browse the portfolio sites of current thesis students and recent graduates. Pick a space you know well, such as a town library, and imagine interviewing the people who use it. Would you enjoy revising a design to account for several different needs?",
+        [
+          1,
+          2,
+          8
+        ]
+      ],
+      "admission": [
+        "Work backward from February 15",
+        "UMA lists February 15 as the first due date and considers applications afterward if space remains. An entering class has room for 15 students. Arrange two recommendations, preferably including one from a teacher, and request the required transcripts. Use the architecture page’s email instructions for the portfolio in addition to submitting the university application.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Use the current rate for architecture credits",
+        "UMA’s fiscal 2027 schedule lists $279 per undergraduate credit for Maine residents plus $210 per ARC credit. That makes a three-credit ARC course $1,467 before other fees. Tuition waivers exclude the program fee. The department’s sample budget uses an older base rate, so request a current estimate and file the FAFSA annually for scholarship consideration.",
+        [
+          3,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "There are three locations to map",
+        "Architecture is based in Handley Hall on Water Street in downtown Augusta. Main campus classes may mean another trip, and UMA’s limited housing for full-time Augusta undergraduates is at Stevens Commons in Hallowell. Test the route with a model in mind. Where would you unload it, and how would you get back after studio?",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Talk to someone who has presented a design",
+        "UMA lists an American Institute of Architecture Students chapter on the Augusta campus. Ask members how they prepare for a review, where they work together and what they wish they’d known about buying supplies. See whether you could observe a presentation before investing in materials for your own portfolio.",
+        [
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "Learn how a public project changes",
+        "UMA describes work with city managers on Lewiston’s riverfront master plan. Ask faculty how students gathered input and explained alternatives to people outside the profession. A useful interview example would show a change you made after feedback and how you communicated it to a community partner.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Get directions to the studio itself",
+        "When scheduling a tour, confirm that it includes Handley Hall. Ask to compare an applicant’s early spatial studies with a fifth-year portfolio. How often do students get individual feedback, and how do they document their own contributions to a project developed by a group?",
+        [
+          5,
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Architecture application and design documents",
+        "https://www.uma.edu/academics/programs/architecture/details/"
+      ],
+      [
+        "UMA Bachelor of Architecture",
+        "https://www.uma.edu/academics/programs/architecture/"
+      ],
+      [
+        "Student and graduate portfolios",
+        "https://www.uma.edu/academics/programs/architecture/portfolios/"
+      ],
+      [
+        "FY 2027 tuition and ARC program fees",
+        "https://www.uma.edu/financial/costs/tuition/"
+      ],
+      [
+        "Scholarship and FAFSA requirements",
+        "https://www.uma.edu/financial/scholarships/"
+      ],
+      [
+        "Augusta locations and Handley Hall",
+        "https://www.uma.edu/locations/augusta/"
+      ],
+      [
+        "Stevens Commons housing",
+        "https://www.uma.edu/student-life/housing/"
+      ],
+      [
+        "Augusta student organizations",
+        "https://www.uma.edu/student-life/clubs/"
+      ],
+      [
+        "Community design partnerships",
+        "https://www.uma.edu/academics/programs/architecture/community/"
+      ]
+    ]
+  },
+  "180179": {
+    "name": "Montana State University Billings",
+    "route": "/colleges/montana/montana-state-university-billings/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a transfer into Outdoor Adventure Leadership at MSU Billings. Check prerequisites, weekend field courses, added fees and internship credit.",
+    "question": "Does transferring to MSU Billings put me directly into the Outdoor Adventure Leadership major?",
+    "answer": "No. The BS has its own application and restricts access to some upper-level classes until the department admits you. Ask a faculty advisor to compare your transcript with both the required general education list and the outdoor leadership prerequisites before choosing your first Billings semester.",
+    "sections": {
+      "path": [
+        "Would you enjoy teaching a group outdoors?",
+        "This degree asks students to design and lead activities for people with different abilities and goals. Environmental ecology and developmental psychology both appear in the core. You also choose a recommended minor or an approved group of related courses totaling at least 24 credits. Consider who you hope to teach before picking that focus.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How many skills credits count?",
+        "The major calls for 15 specified general education credits and at least 18 prerequisite credits. Check the 2.75 GPA rules for both groups. Four skills credits must count toward the 18, and only four can count. Have each previous college send official transcripts to Admissions. The department also requests a letter explaining your goals and contribution.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Which field expenses will I pay separately?",
+        "The 2026–27 university budget estimates $8,040 in annual tuition and fees for Montana residents in the on-campus category taking at least 12 credits. Some recreation courses have additional charges for items such as transport, gear or lift tickets. Request a term-specific list before buying equipment. Transfer students should also check the financial aid transcript rules.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "daily": [
+        "Will a weekday class calendar cover all my travel?",
+        "Many recreation classes meet away from the main campus, sometimes on weekends or during breaks. Before agreeing to weekend work, ask where the group assembles and when it usually gets back. If you leave a vehicle on campus for a field day, check permit options with Parking Services in the garage’s southwest corner.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Make a plan for the day you get back",
+        "On the University Campus, the Academic Support Center has study space and computers on the first floor of the Student Union Building. Check tutoring and supplemental instruction times before an off-campus block. If a session overlaps your return trip, ask a peer mentor how to catch up before the next assignment.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Do I have to find my own internship?",
+        "The degree includes six internship or cooperative education credits. Students apply and interview for positions. Career & Employment Services in Library 100 can review your résumé and help with registration. Compare a municipal recreation department with an outdoor education center. Which role lets you plan an activity and evaluate how it went?",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Start in the Physical Education Building",
+        "Ask in Room 120 for the current application and a chance to meet a faculty advisor. Bring descriptions of any outdoor courses you’ve already completed. If one falls outside the skills list, when could you take a replacement without delaying the first restricted class?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Outdoor Adventure Leadership admission and BS plan",
+        "https://catalog.msubillings.edu/undergraduate/college-health-professions-science/department-health-sciences-and-human-performance/bs-outdoor-adventure-leadership/"
+      ],
+      [
+        "MSU Billings transfer and financial aid checklist",
+        "https://www.msubillings.edu/future/apply/transferapply.htm"
+      ],
+      [
+        "University campus budget by enrollment level",
+        "https://www.msubillings.edu/finaid/COA-University.htm"
+      ],
+      [
+        "MSU Billings parking office and permits",
+        "https://www.msubillings.edu/parking/index.htm"
+      ],
+      [
+        "University Campus Academic Support Center",
+        "https://catalog.msubillings.edu/undergraduate/academic-support-center/"
+      ],
+      [
+        "Internship search and registration",
+        "https://catalog.msubillings.edu/undergraduate/career-employment/"
+      ]
+    ]
+  },
+  "180197": {
+    "name": "Flathead Valley Community College",
+    "route": "/colleges/montana/flathead-valley-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Prepare for Flathead Valley Community College’s culinary interview. Plan around the August deadline, Kalispell housing and a student-run restaurant.",
+    "question": "Is applying to Flathead Valley Community College enough to start the culinary degree in the fall?",
+    "answer": "No. After applying to FVCC, have advising review your math and writing placement scores and complete an interview with Culinary Arts and Catering staff. The program lists August 1 as the deadline for finishing the process. Allow two to six weeks, so don’t wait until the end of July to start.",
+    "sections": {
+      "path": [
+        "Would you enjoy planning an event as much as cooking?",
+        "The Culinary Institute of Montana’s two-year associate degree in Kalispell includes guest relations, staffing and budgets alongside cooking and baking. Imagine a customer increasing the head count after you’ve bought supplies. Would you enjoy working out who needs to come in early, how the menu should change and what to charge?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should I have ready for the interview?",
+        "FVCC’s general application is free. Gather your academic records and contact advising about placement before the culinary appointment. Take a question about the three-credit Keys to the Kitchen course. What should you already know when you arrive, and how does the course prepare someone who has never worked in a restaurant?",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Is a student from Lincoln County in district?",
+        "Yes. Legal residents of Lincoln and Flathead counties qualify for the in-district rate. At the Flathead County campus, the 2026–27 table lists $2,600.94 for 12 credits including the listed fees. Get a separate estimate for culinary supplies. Complete the FAFSA for federal grants and look at FVCC’s donor-funded scholarship application for additional help.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I practice in my own kitchen?",
+        "Founders Hall units include full kitchens. Ask about the counter space in a shared apartment and compare the walk to the instructional kitchen with a drive from off campus. Housing assignments follow application completion order. A completed application initially puts you on the waitlist while the college determines space.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Work through the portions before pricing a menu",
+        "The Math & Science Tutoring Center offers free drop-in help in SC 148 and SC 134. Bring a calculation from class and show how you converted quantities for a larger group. Where does rounding change the order size, and how much difference does that make to the cost per plate?",
+        [
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "What did students actually run?",
+        "In April 2026, second-year students operated Mezze!, a Mediterranean lunch pop-up in the Arts & Technology Building. The capstone included developing the business plan and marketing materials. Ask how a team divides responsibility for food costs, service and promotion, and what evidence of that work graduates can share with an employer.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Compare a dinner with the lunch capstone",
+        "The 2026 Chef’s Table series gave first-year students a chance to work on regional American dinners in their second semester. Check the institute’s current event calendar before traveling. If no service coincides with your visit, ask how the instructors assess a student’s first dinner compared with the later restaurant project.",
+        [
+          6,
+          1,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Culinary AAS curriculum, interview and August deadline",
+        "https://www.fvcc.edu/program/culinary-arts-and-catering-aas"
+      ],
+      [
+        "Culinary Institute of Montana events",
+        "https://www.fvcc.edu/academics/academic-areas/culinary-arts"
+      ],
+      [
+        "FVCC admission and documents",
+        "https://www.fvcc.edu/admissions-financial-aid/apply-now"
+      ],
+      [
+        "2026–27 Kalispell tuition by residency",
+        "https://www.fvcc.edu/admissions-financial-aid/tuition-fees/tuition-fees-2026-2027"
+      ],
+      [
+        "FVCC scholarships and grant applications",
+        "https://www.fvcc.edu/admissions-financial-aid/financial-aid-scholarships"
+      ],
+      [
+        "Founders Hall units and waitlist",
+        "https://www.fvcc.edu/campus-life/student-housing"
+      ],
+      [
+        "January 2026 Chef’s Table series",
+        "https://www.fvcc.edu/news/fvccs-culinary-institute-of-montana-holds-chefs-table-dining-experiences"
+      ],
+      [
+        "Math and science tutoring labs",
+        "https://www.fvcc.edu/student-services/tutoring-centers-labs"
+      ],
+      [
+        "April 2026 student capstone in Kalispell",
+        "https://www.fvcc.edu/news/mezze-flathead-valley-community-college-culinary-students-host-lunch-pop-up"
+      ]
+    ]
+  },
+  "180416": {
+    "name": "Montana Technological University",
+    "route": "/colleges/montana/montana-technological-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore which students use Montana Tech’s underground mine in Butte. Compare engineering paths, North Campus costs, tutoring and internship choices.",
+    "question": "Do you have to major in mining engineering to study at Montana Tech’s Underground Mine Education Center?",
+    "answer": "No. The Butte center also supports geological, environmental and metallurgical engineering courses, along with occupational safety and health. The work you do depends on the class or research team. Ask your department which undergraduate courses actually meet at the center and when you could take them.",
+    "sections": {
+      "path": [
+        "Start with one question about the Orphan Boy Mine",
+        "Researchers have studied whether warm mine water could heat Montana Tech’s Natural Resources Building. If that question catches your attention, compare environmental and geological engineering projects. The Mining Engineering BS takes a broader look at planning and managing mines, including restoring land afterward. Ask which projects bring students from several departments together.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Do test scores matter for a first-year engineer?",
+        "Montana Tech makes ACT and SAT scores optional for admission but uses them for placement and some scholarships. Applications open the summer before senior year. Review the math proficiency options before finalizing your last high school schedule. Ask how your starting math class affects the sequence of engineering courses you can take.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Which budget belongs to the bachelor’s program?",
+        "Choose the North Campus calculator. As checked in December 2026, Montana Tech’s annual estimate for in-state bachelor’s students taking at least 12 credits per semester includes $9,200 for tuition and fees. Verify additional program and lab charges. If you drop below full time, ask how the census date affects your financial aid calculation.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Can a Butte student live with family?",
+        "New first-year students under 21 with 30 semester credits or fewer generally live on campus for the first year. Those living at home or with immediate family within commuting distance can seek an exception. Get written permission before counting on it. Ask Financial Aid to estimate your costs using the correct living arrangement.",
+        [
+          4,
+          3
+        ]
+      ],
+      "support": [
+        "Schedule a second look at the math",
+        "North Campus offers free drop-in tutoring through the Academic Center for Excellence. Check the schedule for the exact course number. If an engineering class is missing, the center can help you look for a tutor in a related subject. Take an example from class and show how you chose the equation.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Stay in Butte or travel for an internship?",
+        "The mining program describes opportunities in Butte and farther afield. Ask Career Services for examples of summer roles involving land reclamation and compare them with mine planning assignments. What would you be asked to produce by August? If you relocate, ask whether the employer provides housing or transportation.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask what comes after seeing the mine",
+        "The university acquired the former silver mine site west of campus in 2010. Request a conversation with a faculty member who uses the center. Could you see a class assignment and a research project side by side? Ask what preparation a student needs to move from the first to the second.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Underground Mine Education Center disciplines and research",
+        "https://www.mtech.edu/research/umec/index.html"
+      ],
+      [
+        "Mining Engineering BS and internship locations",
+        "https://www.mtech.edu/academics/programs/mining-engineering/index.html"
+      ],
+      [
+        "First-year application and math proficiency",
+        "https://www.mtech.edu/admissions-aid/undergraduate-admission/first-year/index.html"
+      ],
+      [
+        "North Campus net price and aid estimates",
+        "https://www.mtech.edu/financial-aid/cost/index.html"
+      ],
+      [
+        "First-year residence contract and exceptions",
+        "https://www.mtech.edu/student-life/housing-dining/housing/apply/terms/index.html"
+      ],
+      [
+        "North Campus tutoring by subject",
+        "https://www.mtech.edu/academics/services/ace/tutoring/north/index.html"
+      ]
+    ]
+  },
+  "180522": {
+    "name": "Montana State University-Northern",
+    "route": "/colleges/montana/montana-state-university-northern/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare the diesel technology certificate, associate degree and bachelor’s at MSU-Northern in Havre. Include tool costs, co-ops and commuting rules.",
+    "question": "Which MSU-Northern diesel program fits a student who wants to manage a fleet eventually?",
+    "answer": "Look first at the Diesel Technology BS, which combines technical study with options in equipment management and field maintenance. For a quicker start as a technician, compare the associate degree. Ask a Havre advisor which courses would carry forward if you worked between credentials.",
+    "sections": {
+      "path": [
+        "How much of a degree do you need?",
+        "The Certificate of Applied Science covers entry-level mechanical skills. The AAS goes into engines, powertrains, hydraulics and electrical systems. Someone already pursuing business or automotive technology could also consider a diesel minor. Ask to see how much time each option puts you in the Diesel Technology Center during the first year.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Do the two degree routes have different entry rules?",
+        "Yes. The two-year application calls for an accredited high school credential or recognized equivalent. Recent graduates entering a four-year degree as first-time full-time students also need to check academic standards and the college preparatory curriculum. Send a final transcript showing graduation. Out-of-state applicants should allow for a $30 nonrefundable fee.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Wait for the tool list before shopping",
+        "In 2026–27, Havre tuition and mandatory fees for a Montana resident taking 12 to 18 undergraduate credits total $3,924.27 per semester. Program charges and supplies come separately. Several diesel courses require tools and a toolbox. Ask about registered student discounts, then have Financial Aid check whether a tuition waiver applies to your situation.",
+        [
+          2,
+          3,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Can a student from the Hi-Line commute?",
+        "Students younger than 21 with fewer than 30 attempted credits generally live in campus housing. Living with a parent or guardian in Havre or within a 50-mile radius can qualify you for an official exemption. Get the decision before assuming room and board will come off the bill. Test the drive against your earliest lab.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Who can help with the electrical courses?",
+        "Northern’s tutoring roster includes peer tutors in diesel technology and electrical coursework. Use the tutoring request form to check current availability. Bring the assignment and identify which part of the explanation confused you. For a week crowded with shop time and written work, ask about time management support as well.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Look beyond the local shop for a summer co-op",
+        "Northern highlights a student who spent a summer working out of Fort Lauderdale. Ask which employers are taking students this year and what a move would cost. If fleet management is the goal, look for a supervisor who can explain how the shop prioritizes competing requests and schedules staff.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Follow a student through the Diesel Technology Center",
+        "Ask where students store their tools, how lab groups share equipment and when instructors evaluate individual work. Have someone show you a project from the associate route and a later management assignment. Would you enjoy explaining the business consequences of a technical decision as much as doing the shop work?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Northern diesel routes, student co-ops and tools",
+        "https://www.msun.edu/academics/cots/program-Diesel.aspx"
+      ],
+      [
+        "Havre first-year entry standards",
+        "https://www.msun.edu/admissions/freshman.aspx"
+      ],
+      [
+        "2026–27 Havre undergraduate charges by credit",
+        "https://www.msun.edu/busserv/feetables/FY27-Fees-UG-PB-Havre.pdf"
+      ],
+      [
+        "Northern course and program fees",
+        "https://www.msun.edu/finaid/tuitfees.aspx"
+      ],
+      [
+        "Financial Aid tuition waivers",
+        "https://www.msun.edu/finaid/waivers.aspx"
+      ],
+      [
+        "Northern housing exemptions",
+        "https://www.msun.edu/admin/policies/600/603-1.aspx"
+      ],
+      [
+        "Peer tutor subjects and requests",
+        "https://www.msun.edu/tutoring/index.aspx"
+      ]
+    ]
+  },
+  "188438": {
+    "name": "SUNY Adirondack",
+    "route": "/colleges/new-york/suny-adirondack/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare SUNY Adirondack’s two culinary degrees, the trip between Queensbury and Glens Falls, tuition and the restaurant work students do at Seasoned.",
+    "question": "Do I have to choose Culinary Arts to work at SUNY Adirondack’s restaurant?",
+    "answer": "Students in both Culinary Arts and Culinary and Baking Arts get hands-on experience at Seasoned in downtown Glens Falls. Choose between the programs by comparing the skills you’d most like to practice and whether you want to continue to a bachelor’s degree after your time in the kitchen.",
+    "sections": {
+      "path": [
+        "Which program leaves more room for pastry?",
+        "The 61-credit Culinary and Baking Arts occupational degree specifically calls out pastry and dessert preparation. Culinary Arts includes baking too, along with purchasing, sanitation and classic cooking. Ask each instructor for a typical week. How much of it would you spend developing a dessert compared with ordering ingredients for an entire menu?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "If you plan to transfer, say so when you apply",
+        "SUNY Adirondack has a free first-time student application and offers meetings with its College Access staff. Culinary Arts lists SUNY Delhi and SUNY Cobleskill among past transfer destinations. Bring the bachelor’s requirements from one of those colleges and ask which of your kitchen courses would meet a requirement there. Would any count only as electives?",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Will your county affect the price?",
+        "On the schedule checked in December 2026, full-time tuition is $2,916 per semester for sponsor-area New Yorkers. Other New York residents pay that rate with a Certificate of Residency or $4,374 without one. File for federal and state aid separately and request a list of required kitchen clothing and supplies before estimating your share.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan for the end of dinner service",
+        "The Culinary Center sits at 14 Hudson Avenue in Glens Falls, away from the Queensbury campus. Try the trip in both directions on a weekday. An evening seating time tells you when a guest arrives. Ask how much earlier students start preparing and how late the last team stays to clean up.",
+        [
+          5,
+          2
+        ]
+      ],
+      "support": [
+        "Use the Math Lab for a recipe problem",
+        "SUNY Adirondack offers free tutoring and a Math Lab in Scoville Library in Queensbury. Bring an ingredient invoice and a recipe that serves fewer guests than you expect. Practice converting package sizes to portions, then compare the cost per serving with what you originally budgeted.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Who gets to make the service decisions?",
+        "Seasoned’s farm-to-table dinners pair menu work by Healthy Cooking students with front-of-house responsibilities for the Dining Room Service class. Ask how the two groups share information about ingredient changes. Could you leave the program with a costed menu and an example of how you communicated a last-minute substitution?",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Make two plans for a visit",
+        "Book a college tour, then check the restaurant calendar separately. If service is scheduled, follow the instructions for that particular event. Some dinners use a nonprofit partner for reservations. Ask whether you can also see the bake shop and speak with someone who teaches first-year students.",
+        [
+          7,
+          5,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Culinary and Baking Arts occupational degree",
+        "https://www.sunyacc.edu/programs-courses/degrees-certificates/culinary-and-baking-arts"
+      ],
+      [
+        "Culinary Arts courses and transfer options",
+        "https://www.sunyacc.edu/programs-courses/degrees-certificates/culinary-arts"
+      ],
+      [
+        "First-time application and College Access",
+        "https://sunyacc.edu/admissions-aid/admissions-process/first-time-students"
+      ],
+      [
+        "SUNY Adirondack tuition by residency",
+        "https://sunyacc.edu/admissions-aid/tuition-and-fees"
+      ],
+      [
+        "Federal and New York aid",
+        "https://www.sunyacc.edu/admissions-aid/financial-aid-and-scholarships/federal-and-state-aid"
+      ],
+      [
+        "Seasoned menus and event reservations",
+        "https://www.sunyacc.edu/campus-life/our-campus/additional-facilities/seasoned"
+      ],
+      [
+        "Queensbury tutoring and Math Lab",
+        "https://www.sunyacc.edu/student-success/academic-support/tutoring"
+      ],
+      [
+        "Admissions visit calendar",
+        "https://sunyacc.edu/admissions-aid/visit-and-tour"
+      ]
+    ]
+  },
+  "189547": {
+    "name": "SUNY Broome Community College",
+    "route": "/colleges/new-york/suny-broome-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check SUNY Broome’s fall 2027 Dental Hygiene application, prerequisite grades, clinic schedule and costs before choosing a term to start in Binghamton.",
+    "question": "Will SUNY Broome count a science prerequisite I’m still taking when it reviews my Dental Hygiene application?",
+    "answer": "No. Broome’s competitive health sciences review excludes courses still in progress. The college lists February 1, 2027 as the deadline for fall 2027 Dental Hygiene applications and materials. If a required science grade won’t post until May, ask Admissions which completed courses could satisfy that requirement before you apply.",
+    "sections": {
+      "path": [
+        "Are you comfortable teaching as well as working with equipment?",
+        "The Dental Hygiene associate program has a campus clinic with digital imaging and computerized records. Students also explain home care to patients. When comparing health programs, consider how you’d feel moving between technical work and a conversation with someone who might be nervous or unfamiliar with the terminology.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which transcript should you check first?",
+        "Broome considers relevant math and science prerequisites with grades of at least 74 in high school or C at college level. The exact courses depend on the program. Review the Dental Hygiene row of the competitive requirements with Admissions. Ask how to document a repeated class if the grade appears on another transcript. Confirm when Admissions needs to receive the updated record directly from that school.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Set aside money for registration and equipment",
+        "For 2026–27, SUNY Broome lists $2,988 per full-time semester for New York residents with a residency certificate and a $75 competitive-program deposit credited toward tuition. Get updated figures for your own entering class. After applying for aid, ask which equipment costs, including magnifying loupes, come due before your first clinic session.",
+        [
+          3,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you get to the clinic on weekdays?",
+        "The Binghamton teaching clinic sees patients during fall and spring daytime hours. Ask for the student schedule, including time before and after appointments. If you’re considering Student Village to simplify the commute, budget for the required meal plan even though residents also have a kitchen in their apartment.",
+        [
+          1,
+          5
+        ]
+      ],
+      "support": [
+        "Where can you get science help after hours?",
+        "The Student Success Center offers scheduled drop-in tutoring and lists ThinkingStorm for round-the-clock help in math, statistics and most science courses. Before a tutoring session, mark the exact point where a concept stopped making sense. Ask which support is available for the science course on your admission checklist.",
+        [
+          6,
+          2
+        ]
+      ],
+      "career": [
+        "What does an instructor observe in clinic?",
+        "Broome describes students working directly with instructors during patient appointments. Its program prepares students for national board and ADEX examinations. Ask faculty how they assess communication alongside technical skills and how a student receives feedback before the next patient arrives. Which skills require additional practice outside scheduled clinic time?",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Separate a campus tour from a patient appointment",
+        "Reserve a SUNY Broome visit through Admissions. Ask whether a faculty member can show the labs outside patient hours and walk you through a first-year schedule. If a family member wants to receive care, contact the teaching clinic directly to arrange a separate appointment.",
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Dental Hygiene degree and equipment",
+        "https://sunybroome.edu/program/dental/"
+      ],
+      [
+        "Binghamton teaching clinic",
+        "https://sunybroome.edu/healthsciences/clinic/"
+      ],
+      [
+        "Competitive programs and fall 2027 deadlines",
+        "https://sunybroome.edu/admissions/admission-for-competitive-health-sciences-programs/"
+      ],
+      [
+        "2026–27 tuition and deposits",
+        "https://sunybroome.edu/financialaid/tuition-and-fees/"
+      ],
+      [
+        "Financial aid questions",
+        "https://sunybroome.edu/financialaid/financial-aid-faq/"
+      ],
+      [
+        "Student Village kitchen and meal plan",
+        "https://sunybroome.edu/housing/questions/"
+      ],
+      [
+        "Student Success Center tutoring",
+        "https://sunybroome.edu/studentsuccesscenter/tutoring/"
+      ],
+      [
+        "SUNY Broome visits",
+        "https://connect.sunybroome.edu/portal/campus_visit"
+      ]
+    ]
+  },
+  "189839": {
+    "name": "Cayuga County Community College",
+    "route": "/colleges/new-york/cayuga-county-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore student radio in Auburn at Cayuga’s WDWN, compare broadcasting with the technical degree and calculate media students’ per-credit fees.",
+    "question": "Can I work on Cayuga’s WDWN radio station without majoring in telecommunications?",
+    "answer": "Yes. Cayuga opens WDWN broadcasting and programming opportunities to interested students across majors. The telecommunications program coordinates the station and students operate it. If you’re curious about the equipment that keeps a show on the air, compare the Media Arts telecommunications degree with simply joining the station.",
+    "sections": {
+      "path": [
+        "Which part of a show interests you?",
+        "Choosing music and planning interviews exercise different skills from finding the source of a sound problem. The Telecommunications Technology AAS uses electronics labs, a radio lab and video studio diagnostic stations. Ask how much of a typical week students spend testing equipment compared with recording or editing a show for an audience.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Do your high school media credits appear on a college transcript?",
+        "Cayuga accepts official electronic high school transcripts as well as sealed records sent directly from the school. If you earned credit through a college other than Cayuga while still in high school, have that college send its own record to Auburn Admissions. Ask which technical requirements the credit would cover.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What would a fifteenth credit add?",
+        "Cayuga’s 2026–27 full-time semester tuition is $2,808 for Cayuga County residents and other New Yorkers with a Certificate of Residence. In a regular fall or spring term the $17 activity fee and $32 technology fee add $49 per credit. Check your financial aid estimate with your actual course load and any equipment expenses.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you fit a station shift around your commute?",
+        "Use the Auburn campus at 197 Franklin Street as the starting point for a visit. Ask which activities require a trip to the station and which can be prepared at home. If a show ends after your last class, test the return trip at that hour before agreeing to a weekly slot.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Get a second ear on an introduction",
+        "The Learning Commons offers free writing and math help on campus and online. Take a short interview introduction to a writing appointment. Have someone read it aloud and mark the places where a listener might lose track of the guest’s name or why the subject matters in Auburn.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What would you show a broadcast engineer?",
+        "Cayuga identifies radio and television engineering among the technical career paths. Ask whether you can document a class project from the first sign of a fault through the checks that confirmed the fix. If you apply for a technical role, that explanation gives an employer something different to evaluate alongside a polished recording.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Request the radio lab and the live station",
+        "Book an Auburn tour and ask if both spaces are available to visitors. How does a beginner move from a practice session to a live broadcast? Ask who trains students from other majors and whether the station has a project you could try before requesting airtime.",
+        [
+          5,
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "WDWN student radio participation",
+        "https://cayuga-cc.edu/students/student-life/wdwn/"
+      ],
+      [
+        "2026–27 Telecommunications Technology AAS",
+        "https://catalog.cayuga-cc.edu/2026-2027/degree-programs/media-arts-telecommunications-technology-aas/"
+      ],
+      [
+        "Auburn application and transcripts",
+        "https://www.cayuga-cc.edu/admissions/process/new-students/"
+      ],
+      [
+        "2026–27 tuition and credit-based fees",
+        "https://www.cayuga-cc.edu/admissions/tuition-and-fees/"
+      ],
+      [
+        "Applying for financial aid",
+        "https://www.cayuga-cc.edu/financial-aid/process/apply/"
+      ],
+      [
+        "Cayuga campus tours",
+        "https://www.cayuga-cc.edu/admissions/visit-our-campus/tours/"
+      ],
+      [
+        "Learning Commons tutoring",
+        "https://www.cayuga-cc.edu/cas/"
+      ]
+    ]
+  },
+  "190442": {
+    "name": "SUNY Corning Community College",
+    "route": "/colleges/new-york/suny-corning-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Considering astrophysics after SUNY Corning? Map calculus and chemistry, compare a Spencer Hill commute with Perry Hall and plan a visit to the observatory.",
+    "question": "What should I take first at SUNY Corning if I want to transfer into astrophysics?",
+    "answer": "Start by checking your placement for Calculus I. Corning’s sample physics track puts MATH 1610 and General Chemistry I in the first semester. Physics I follows in the second semester alongside Calculus II. Have your intended transfer university review that sequence before you choose electives.",
+    "sections": {
+      "path": [
+        "Will you start physics in the first term?",
+        "The published plan builds the math foundation first. It then runs through Physics I, II and III, with Calculus III appearing alongside Physics II. Corning’s Mathematics and Science AS is designed for transfer in fields including astronomy. If you need precalculus first, ask when the next physics sequence begins and how that affects graduation.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring records from any college that awarded credit",
+        "If you took a college course in high school outside SUNY Corning’s ACE program, request an official transcript from the institution that awarded the credit. A previous calculus class could affect several terms. Ask whether it meets MATH 1610 and when you can register for the next math class. Check whether the receiving university accepts the same credit.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Separate tuition from the cost of living on campus",
+        "Corning’s full-time example reviewed in December 2026 lists $2,988 per semester in tuition for New York residents with a county certificate. A double room in Perry Hall and the required meal plan add separate charges. Check the certificate window against your registration date and use FAFSA code 002863 when applying for federal aid.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Can you get back down the hill after dark?",
+        "The College Store sells semester bus passes. Compare the last departure with your lab schedule, then check transportation separately for an evening at the observatory. If you drive to an observing event, use the Digital Dome lot. Parking at the observatory itself is reserved for visitors who need accessible parking.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Ask a tutor to follow your reasoning",
+        "The Learning Center has peer and professional tutors for math and science, with individual and small-group help. Bring the diagram you drew before starting a physics problem. Ask where the assumptions in the drawing stop matching the equation, especially if your units look right but the result seems implausible.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Which kind of physics would you like to keep doing?",
+        "Corning names astrophysics, engineering physics and medical physics among possible directions after transfer. Compare a course plan for two of those fields. Ask a faculty member which math or science elective would let you try analyzing observational data and which would give you more time designing experiments.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Plan a daytime tour and an evening look at the instruments",
+        "Reserve a campus tour and check the observatory’s separate public calendar. Ask how its 20-inch reflector models the Hale Telescope at one-tenth scale. Could you see an image made on campus and learn how students might use observations like it in their coursework?",
+        [
+          7,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Physics track semester plan",
+        "https://www.corning-cc.edu/academics/math-science-tracks/physics-track.php"
+      ],
+      [
+        "Mathematics and Science AS",
+        "https://www.corning-cc.edu/programs/math-sciences/index.php"
+      ],
+      [
+        "Corning application, transcripts and aid codes",
+        "https://corning-cc.edu/admissions/start-here.php"
+      ],
+      [
+        "Tuition, residence certificate and housing",
+        "https://corning-cc.edu/financial-aid/cost.php"
+      ],
+      [
+        "Bus passes and routes",
+        "https://corning-cc.edu/student-resources/transportation.php"
+      ],
+      [
+        "Observatory instruments and parking",
+        "https://www.corning-cc.edu/observatory/index.php"
+      ],
+      [
+        "Corning Learning Center tutoring",
+        "https://corning.libguides.com/learningcenter"
+      ],
+      [
+        "Campus tours",
+        "https://corning-cc.edu/visit/tour.php"
+      ]
+    ]
+  },
+  "206835": {
+    "name": "Oklahoma Wesleyan University",
+    "route": "/colleges/oklahoma/oklahoma-wesleyan-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find out when classroom visits start in Oklahoma Wesleyan’s Elementary Education BS and how a Bartlesville tutoring job might fit around student teaching.",
+    "question": "How soon can I work with elementary students at Oklahoma Wesleyan University?",
+    "answer": "OKWU’s Elementary Education BS begins classroom field experience in the first semester. Supervised work builds toward full-time student teaching in the final fall semester. If you’d also like paid work with children, check the university’s separate work-study listings for after-school openings in Bartlesville.",
+    "sections": {
+      "path": [
+        "Would you enjoy teaching across subjects?",
+        "OKWU prepares elementary education students for certification in grades one through eight. You’ll work on reading, lesson design and ways to assess learning. Pick a story you remember from school and try two explanations of the same scene. What would you ask a beginning reader, and how would you challenge an older student to support an interpretation?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What does the first application cover?",
+        "For high school graduates, OKWU asks for an official transcript and lists a 2.3 GPA for full university acceptance. The first-year guide describes test scores as optional for admission and useful for placement and scholarships. Ask an education adviser which steps come later for teacher preparation and what to complete before your first field visit.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for a year with fewer paid shifts",
+        "OKWU’s fall 2027 scholarship page describes automatic consideration for GPA-based awards. It lists academic awards from $3,000 to $6,000 per year for eligible students. Compare the award letter with your tuition and housing quote. Then work out how much you’d need to save if full-time student teaching cuts into your regular paycheck.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Check the route after class",
+        "OKWU lists an off-campus tutoring role at the Boys & Girls Club of Bartlesville on South Seminole Avenue. Check the trip from your last class against the shift start. Work-study placements carry an academic-year commitment, so look at your spring schedule before accepting a job that fits in fall.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Plan for a possible third roommate",
+        "OKWU says rooms outside Wesley Hall can have three occupants. If you’re applying with a friend, each of you needs to request the other for consideration. Ask where you could practice reading a lesson aloud if your roommates are studying or have an early start the next morning.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Separate paid tutoring from field requirements",
+        "The club position involves reading, math and homework help alongside staff. Ask Financial Aid whether the position is still open and what eligibility rules apply. Talk separately to your education adviser about which experiences count toward your degree. That way you can budget the hours for both commitments.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Follow a lesson from draft to classroom",
+        "Ask to compare a first-semester observation assignment with a lesson a student teacher prepared for the final fall. How does a supervisor help a new teacher adjust when a child already knows the material or needs another way into the topic?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Elementary Education degree and fieldwork",
+        "https://www.okwu.edu/academics/undergraduate/bachelor-elementary-education/"
+      ],
+      [
+        "First-time application steps",
+        "https://www.okwu.edu/admissions/first-time-steps/"
+      ],
+      [
+        "OKWU scholarship eligibility and amounts",
+        "https://www.okwu.edu/admissions/financial-aid/scholarships/"
+      ],
+      [
+        "Work-study roles in Bartlesville",
+        "https://www.okwu.edu/admissions/financial-aid/work-study/"
+      ],
+      [
+        "Residence hall occupancy",
+        "https://www.okwu.edu/campus-life/campus-housing/"
+      ],
+      [
+        "Roommate requests",
+        "https://www.okwu.edu/admissions/faq/"
+      ]
+    ]
+  },
+  "206862": {
+    "name": "Southern Nazarene University",
+    "route": "/colleges/oklahoma/southern-nazarene-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Pair Southern Nazarene University’s Equine Studies minor with another major in Bethany. Check the riding options, travel to the barn and tuition block.",
+    "question": "Can I study horses at Southern Nazarene University without changing my major?",
+    "answer": "Yes. SNU’s 2026–27 undergraduate catalog allows students in any major to add the 18-credit Equine Studies minor. If you mainly want time in the saddle, ask about the equestrian team’s recreational and competitive options before adding an academic commitment.",
+    "sections": {
+      "path": [
+        "Choose between riding and studying the operation",
+        "The minor includes horsemanship, anatomy, physiology and equine nutrition. It also lists facilities management. If you’re drawn to the work behind a riding program, ask how a business major might pair that class with budgeting or marketing. Have an adviser mark which courses would fill electives and which would add credits to your degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What do you send while still in high school?",
+        "SNU’s undergraduate application is free. Submit a high school transcript covering six semesters for acceptance and a final transcript for enrollment. Include records from any college attended. SNU allows applications without test scores, though top scholarships may require them. Contact the equestrian program separately about joining the team.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Can the minor fit inside block tuition?",
+        "SNU estimates 2026–27 tuition at $31,950 for the year for students taking 12 to 17 hours per semester. Try fitting an equine course into your heaviest major term. Check charges above the block and ask about individual course expenses. Bring the schedule to Financial Assistance to compare costs after scholarships.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the extra mile from Bethany",
+        "The Equestrian Center is about a mile west of the main campus. Check how students get to the barn and how much time they need to change before returning for class. Commuters can use the lounge on the lower level of the Commons for a break between campus and barn commitments.",
+        [
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "What if you’re more interested in riding than showing?",
+        "SNU offers recreational riding through its team as well as opportunities to compete at local and regional events. Ask how riders get matched with horses and what beginners can expect during the first few weeks. The center has horses with experience in both English and Western disciplines.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "Look at the barn as a workplace",
+        "Start with the course on equine facilities management. Ask whether students can observe how staff organize the arena, manage access to the tack room and schedule the horses’ workload. What project could you show an employer to demonstrate that you understand both the animals’ needs and the practical limits of the facility? Who reviews the plan before you present it?",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "Arrange two stops on your visit",
+        "Request time at the equestrian center when arranging an undergraduate tour. Could you see both the classroom and arena? Ask the coach and an adviser how a competition weekend fits into the academic schedule, especially during a semester with a required lab in your major.",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "2026–27 catalog, Equine Studies minor on page 180 (PDF)",
+        "https://www.snu.edu/hubfs/2026-27%20Undergraduate%20Catalog%20-%20FINAL%20Updated%2011-10-26.pdf"
+      ],
+      [
+        "SNU undergraduate admission and visits",
+        "https://www.snu.edu/undergraduate-admissions/"
+      ],
+      [
+        "Equestrian Center and team",
+        "https://www.snu.edu/equestrian"
+      ],
+      [
+        "2026–27 tuition estimates",
+        "https://www.snu.edu/financial-services/tuition-fees-and-other-costs/"
+      ],
+      [
+        "Undergraduate financial assistance",
+        "https://www.snu.edu/financial-services/financial-aid-for-undergraduates/"
+      ],
+      [
+        "Commuter lounge and meetups",
+        "https://www.snu.edu/snu-life/commuters"
+      ]
+    ]
+  },
+  "207324": {
+    "name": "Oklahoma Christian University",
+    "route": "/colleges/oklahoma/oklahoma-christian-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Oklahoma Christian’s Gaming and Animation BS and BFA in Edmond. Check the minor, senior project, transfer scholarships and esports opportunities.",
+    "question": "Do I need the BFA to take Oklahoma Christian’s Gaming and Animation capstone?",
+    "answer": "No. Both the BS and BFA include ARTS 4663, the Gaming and Animation Capstone. The BS pairs a 54-hour major with a required minor. The BFA puts 72 hours into the major. Each plan requires at least 122 total hours for graduation.",
+    "sections": {
+      "path": [
+        "Start with a character you’d like to animate",
+        "The BS offers a choice between fundamentals of drawing and figure drawing in its foundation. The BFA lists both and includes work on rigging and animating models. Ask to see how a drawing changes as students turn it into a moving character. Would you want more studio work or time for a second subject?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How much of a previous art program will fit?",
+        "Use the undergraduate application whether you’re finishing high school or transferring. For scholarship consideration, OC asks students transferring more than 15 hours earned after senior year to submit all college transcripts. Ask design faculty to compare your prior drawing and modeling courses with the foundation requirements of both degrees.",
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Match the estimate to your entry year",
+        "OC’s net price calculator reflects 2026–27 tuition. Its incoming freshman merit table for 2027–28 uses unweighted high school GPA alongside ACT, SAT or CLT scores, with no extra scholarship application. If you’re entering in the later year, ask for an updated quote that includes any computer or software costs for studio work.",
+        [
+          4,
+          3
+        ]
+      ],
+      "daily": [
+        "Where will you work after studio closes?",
+        "OC lists standard dorms for freshmen and sophomores and apartments for juniors and seniors. Tour a shared room and check whether the desk has space for a drawing tablet alongside a laptop. Compare that arrangement with using campus computers and ask when students can access them during a project deadline.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Playing competitively takes its own time",
+        "OC’s esports program has a dedicated training space and offers scholarships. If you want to compete as well as build games, ask about team practices and travel before picking a studio section. For a difficult class, Student Success recommends asking the instructor about a departmental tutor. Bring a specific piece of work so the tutor can follow your process.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "What will your portfolio prove?",
+        "Both degrees include Gaming and Animation Studio before the capstone in their course listings. Ask how students document individual contributions to a shared project. A future employer looking at a finished scene may want to see the separate model, lighting tests or motion studies that explain your part.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Compare the same assignment twice",
+        "Request one BS and one BFA project from the same course. What did each student revise after critique? Ask how a BS student used a minor in the final piece and which additional techniques a BFA student had time to demonstrate.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Gaming and Animation BS",
+        "https://www.oc.edu/academics/college-of-liberal-arts/art-design/gaming-and-animation-b-s"
+      ],
+      [
+        "Gaming and Animation BFA",
+        "https://www.oc.edu/academics/college-of-liberal-arts/art-design/gaming-and-animation-b-f-a"
+      ],
+      [
+        "OC application options",
+        "https://www.oc.edu/apply"
+      ],
+      [
+        "Undergraduate scholarship criteria",
+        "https://www.oc.edu/admissions/financial-services/scholarships"
+      ],
+      [
+        "Net price calculator year",
+        "https://www.oc.edu/admissions/financial-services/net-price-calculator"
+      ],
+      [
+        "Residence halls and apartments",
+        "https://www.oc.edu/student-life/housing"
+      ],
+      [
+        "Esports training and awards",
+        "https://www.oc.edu/student-life/clubs-organizations/club-sports/esports"
+      ],
+      [
+        "Student Success tutoring",
+        "https://www.oc.edu/academics/student-success/tutoring"
+      ]
+    ]
+  },
+  "207351": {
+    "name": "Oklahoma Panhandle State University",
+    "route": "/colleges/oklahoma/oklahoma-panhandle-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore the Crops Judging Team at Oklahoma Panhandle State in Goodwell. Compare agriculture courses, scholarship tests, housing and the cost of 15 credits.",
+    "question": "What do students compete in on Oklahoma Panhandle State University’s Crops Judging Team?",
+    "answer": "The contest has four parts. Students take math and general knowledge tests, identify plants and seeds, and complete a lab practical. OPSU competes at regional and national events. Ask the team contact about practice times if you want to try a session while visiting Goodwell.",
+    "sections": {
+      "path": [
+        "Which side of the farm interests you?",
+        "OPSU’s agriculture department describes crop and soil coursework on plants, soils and the environment. Its business option adds a marketing perspective. Consider a grower weighing two possible crops for the same ground. Would you rather study the field conditions or compare what buyers might pay? Ask how the agronomy minor could complement the business route.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What if I took a few classes after high school?",
+        "OPSU directs applicants who attempted fewer than seven college hours after graduation to freshman admission. That wording matters if you started a class and withdrew. Check how admissions will treat your record. Test scores are optional for admission, but the university says most of its scholarships require official ACT or SAT results.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price a full course load",
+        "In the 2026–27 estimate, 15 hours cost $2,685 in tuition alone. Mandatory fees add $1,737.75 by credit hour plus another $57 for the semester, before course charges and supplies. Freshman applications include consideration for competitive academic scholarships. Ask whether any award would cover field expenses and travel to contests.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What do you need to reserve a room?",
+        "OPSU lists a $200 deposit to secure campus housing. Compare traditional halls with other options only after checking which buildings are available to first-year students. If you already live near Goodwell, review the freshman campus housing policy before deciding whether driving from home will save money.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Make practice a way to find study partners",
+        "Students compete both individually and as a team. Ask how experienced members help newcomers with the part they find hardest. If you need a steadier weekly routine alongside travel, the Academic Resource Center lists peer mentoring and accountability groups among its options for building support.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Connect a contest task to paid work",
+        "OPSU says the contest draws on the Certified Crop Adviser program. Ask a faculty member where the math and identification skills show up in entry-level jobs. Bring those examples to the early fall Majors Fair to compare advice from agriculture faculty with other departments’ perspectives on careers. Which local employers look for that experience when hiring students for summer work?",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "Try a practice round during your visit",
+        "Ask whether you can see a sample identification exercise and a scoring sheet. How does the team decide who travels, and which course would help you prepare for the lab practical? Ask how far ahead students know when contests will take them away from Goodwell.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Agriculture pathways and agronomy minor",
+        "https://opsu.edu/agriculture-science-nursing/agriculture/"
+      ],
+      [
+        "Freshman admission criteria",
+        "https://opsu.edu/admissions-and-academic-records/freshman-admission/"
+      ],
+      [
+        "2026–27 charges by credit load",
+        "https://opsu.edu/tuition-fees/"
+      ],
+      [
+        "Scholarship consideration",
+        "https://opsu.edu/scholarships/"
+      ],
+      [
+        "Housing deposit and freshman policy",
+        "https://opsu.edu/university-student-housing/"
+      ],
+      [
+        "Crops Judging Team events and contacts",
+        "https://opsu.edu/campus-organizations/crops-judging-team/"
+      ],
+      [
+        "Academic Resource Center mentoring",
+        "https://opsu.edu/academic-resource-center/"
+      ],
+      [
+        "Career Services and Majors Fair",
+        "https://opsu.edu/academic-resource-center/career-services/"
+      ]
+    ]
+  },
+  "132408": {
+    "name": "Baptist University of Florida",
+    "route": "/colleges/florida/baptist-university-of-florida/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Baptist University of Florida’s Music Education and Music degrees in Graceville. Plan for practicum courses, internship costs and rehearsal days.",
+    "question": "How long does it take to earn Baptist University of Florida’s Music Education degree in Graceville?",
+    "answer": "BUF estimates four and a half years of full-time study for its 133-credit Bachelor of Music Education. The plan includes a full semester of supervised teaching. If you expect to finish in eight semesters, ask an advisor to show exactly where that internship would fit.",
+    "sections": {
+      "path": [
+        "Compare the two music degrees side by side",
+        "The 120-credit Music BA includes a senior recital and field practicum. Music Education adds specific preparation for school classrooms, including methods for strings, percussion, brass and woodwinds. Its curriculum also includes 12 credits of biblical and theological study. Think about whether you’d enjoy teaching the first lesson on an instrument you rarely play yourself.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Name the campus and the start term",
+        "The Graceville program list includes both degrees. Music Education lists August and January starts, while the BA also lists May. Use the undergraduate application and ask Admissions which documents to submit for your intended term. Before choosing January, ask the music faculty to map out all four semesters of harmony and sight-singing for that start.",
+        [
+          2,
+          3,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What would a 15-credit term cost?",
+        "At the published 2026–27 Graceville undergraduate rate of $495 per credit, 15 credits come to $7,425 in tuition before fees or housing. BUF lists a higher part-time rate. Ask whether a lighter term changes your bill and check availability of the limited Cloer scholarships for incoming Graceville students across majors.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Can you commute from home on ensemble days?",
+        "BUF says single students who don’t commute from home live on campus. Compare a home commute with a residence hall day that includes an early lesson and a late rehearsal. During the housing tour, ask where residents store large instruments and what practice spaces are available between classes.",
+        [
+          6,
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Make a connection beyond the rehearsal room",
+        "Residence halls have resident assistants and dorm advisors. Ask how they help students work out quiet hours before recitals and morning field placements. The Wellness Center also offers a change of pace, with basketball and volleyball facilities and intramural opportunities. Check which activities fit around your ensemble commitments.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How does classroom responsibility grow?",
+        "The education plan lists two practica, MUE 300 and 301, before the 12-credit MUE 490 internship. Ask which experiences involve teaching a whole class and who evaluates your conducting. If you’re considering elementary general music and secondary band, find out how to observe both before choosing a placement.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring one piece you know well",
+        "Ask the Graceville tour team about meeting a music education instructor. How might you adapt your piece for a beginning ensemble? Ask to see a sample lesson plan and compare the feedback a student receives on teaching with what the student hears after a solo recital. Which part would you most want to practice again?",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Music Education degree, methods and internship",
+        "https://admissions.buf.edu/programs/bachelor-of-music-education/"
+      ],
+      [
+        "BA in Music and start terms",
+        "https://admissions.buf.edu/programs/bachelor-of-arts-in-music/"
+      ],
+      [
+        "Degree choices at Graceville",
+        "https://graceville.buf.edu/programs/"
+      ],
+      [
+        "Undergraduate application and campus visits",
+        "https://admissions.buf.edu/"
+      ],
+      [
+        "2026–27 Graceville tuition rates",
+        "https://admissions.buf.edu/financialaid/tuition/"
+      ],
+      [
+        "Cloer scholarships and eligibility",
+        "https://admissions.buf.edu/financialaid/scholarships/"
+      ],
+      [
+        "Housing and residence staff",
+        "https://buf.edu/life/housing/"
+      ],
+      [
+        "Wellness Center and intramurals",
+        "https://buf.edu/life/wellness/"
+      ]
+    ]
+  },
+  "132851": {
+    "name": "College of Central Florida",
+    "route": "/colleges/florida/college-of-central-florida/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare the online Equine Technician certificate with the Ocala associate degree. Plan Vintage Farm labs, local work hours and a College of Central Florida budget.",
+    "question": "Can I start College of Central Florida’s Equine Studies program online and finish in Ocala?",
+    "answer": "Yes. CF says the five online core courses in its Equine Technician certificate can count toward the Equine Studies associate degree. Finishing that degree requires additional coursework in person. If you’re moving to Ocala, ask which semester you’ll first need to travel to Vintage Farm.",
+    "sections": {
+      "path": [
+        "Do you want to manage a stable or spend your time riding?",
+        "Equine Studies covers the care and behavior of horses, with labs and visits to farms and veterinary clinics. Riding lessons sit outside the curriculum. The Equine Business Management specialization adds sales and management to the science. Think about whether you’d enjoy working out what a stable needs to charge as much as working with the horses.",
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "admission": [
+        "Match the application to the credential",
+        "CF directs most first-time college students and those finishing an earlier degree to its General Application. Send official transcripts to Admissions and Records for evaluation if you’ve studied elsewhere. If the business bachelor’s is your goal, ask which associate courses meet its requirements before you choose your first online classes.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Calculate the cost of a split schedule",
+        "CF’s 2026–27 budget for an in-state associate student living at home includes $2,712 for tuition and fees and $3,132 for transportation. Those are planning estimates. Price your own trips to campus and the farm separately. Ask Financial Aid to compare a certificate-only start with enrollment in the full associate program.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Plan around afternoon classes",
+        "The department lists Monday through Thursday afternoon and evening options to accommodate local horse work. Before accepting a morning shift, get the lab meeting locations and allow time to change and travel. College Square Apartments has limited space, so check availability early if you’ll be moving to Ocala.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Give yourself a reason to stay between classes",
+        "Ocala offers free tutoring and counseling. Try arranging a tutoring appointment for an anatomy class before heading to the next lab. For a change of pace, stop in Building 11 to find out which campus organizations meet when your farm schedule leaves you free. Ask about weekend service projects if weeknights are full.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Practice pitching a service to a farm owner",
+        "CF lists equine photography and transportation among possible businesses. Pick one and draft a proposal explaining what a customer gets, how long the job takes and what you charge. Bring it to the Ocala Talent Center for a mock interview and ask which parts of the pitch need evidence.",
+        [
+          1,
+          5
+        ]
+      ],
+      "visit": [
+        "Test the route between the two locations",
+        "Start at 3001 SW College Road and time the drive to County Road 475 on a scheduled farm tour day. Ask to see where a first-year lab meets. How often would you need to get back to the Ocala campus for a second class that day?",
+        [
+          7,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Online certificate, schedule and transfer FAQ",
+        "https://www.cf.edu/academics/areas-of-study/business-and-technology/equine-studies/equine-studies-frequently-asked-questions/"
+      ],
+      [
+        "Equine Business Management AS",
+        "https://www.cf.edu/academics/areas-of-study/business-and-technology/equine-studies/business-management-specialization/"
+      ],
+      [
+        "CF admission application options",
+        "https://www.cf.edu/admissions/apply/"
+      ],
+      [
+        "Equine Studies labs and local housing",
+        "https://www.cf.edu/academics/areas-of-study/business-and-technology/equine-studies/"
+      ],
+      [
+        "2026–27 financial aid budgets",
+        "https://www.cf.edu/admissions/paying-for-college/cost-of-attendance/"
+      ],
+      [
+        "Ocala services and Talent Center",
+        "https://www.cf.edu/about-cf/locations/ocala-campus/"
+      ],
+      [
+        "Clubs and organizations by campus",
+        "https://www.cf.edu/student-life/clubs-and-organizations/"
+      ],
+      [
+        "Vintage Farm access and programs",
+        "https://www.cf.edu/about-cf/locations/vintage-farm-campus/"
+      ]
+    ]
+  },
+  "133021": {
+    "name": "Chipola College",
+    "route": "/colleges/florida/chipola-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Prepare for Chipola’s technical theatre scholarship interview in Marianna. Compare backstage degree options, portfolio materials and summer work plans.",
+    "question": "What belongs in a Chipola College technical theatre scholarship portfolio?",
+    "answer": "Bring your own sketches, design renderings, photos or samples and explain how each piece came together. Chipola also asks for a résumé and two recommendation letters at the interview. Include relevant art, construction or costuming experience even if your school never staged a play.",
+    "sections": {
+      "path": [
+        "Which theatre degree fits a backstage role?",
+        "Chipola offers an AA in Theatre Technical Production and an AS in Theatre and Entertainment Technology. The technical program includes lighting, stage sound, scenic painting and stage management. If you want to continue at a four-year school, compare its first two years with both plans. Ask how much space each leaves for the production work you most want to try.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Request an interview for the technical award",
+        "Start with college admission and the Fine Arts Scholarship Interest Form. Applicants need acceptance or enrollment, a declared eligible major and at least a 2.00 GPA in high school and any completed college coursework. Technical applicants interview with the director. Students pursuing the performance scholarship audition before a faculty committee. Check which event you’ve booked.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "How much of the semester could a scholarship cover?",
+        "Chipola considers academic record and talent for technical production awards that can reach full tuition and fees. Ask for the actual amount before signing a lease. The fee table puts Alabama and Georgia residents in their own rate group. Have the Business Office confirm your classification and any course-specific charges for the sections you chose.",
+        [
+          1,
+          4
+        ]
+      ],
+      "daily": [
+        "Try the drive after a performance",
+        "Student Services points housing seekers toward local real estate offices and the Chamber of Commerce on Lafayette Street in Marianna. For a concrete example, Chipola scheduled 7 p.m. performances of Footloose for February 18–20, 2027 at the Center for the Arts Theatre. Check whether your ride home would still work on a night when the crew stays to clear the stage.",
+        [
+          5,
+          0,
+          8
+        ]
+      ],
+      "support": [
+        "Who can help you plan a transfer?",
+        "Chipola’s fall 2026 TRiO Student Support Services notice describes advising, peer mentoring, tutoring and university tours for eligible students. Ask about the next application period. Take a transfer school’s course list to an advisor and identify a tutoring time that remains open during technical rehearsals.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Start the summer search in year one",
+        "The technical program encourages students to pursue summer theatre work from the beginning. Book a résumé or interview appointment in Student Services Room A156. Take one project photo and practice explaining what you personally built, the deadline you faced and how you coordinated with the rest of the crew.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Bring a rough draft and a finished piece",
+        "Ask the director whether a sketch and a photo showing the same set piece would make a useful pairing. Then ask to see how students move from interpreting a script to building scenery. When do first-year students get responsibility for part of an actual production?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Technical theatre paths and summer work",
+        "https://www.chipola.edu/theatretech/"
+      ],
+      [
+        "Portfolio interview and scholarship criteria",
+        "https://www.chipola.edu/fineartsscholarships/technical-production-scholarships/"
+      ],
+      [
+        "College admissions and program entry",
+        "https://www.chipola.edu/admissions/"
+      ],
+      [
+        "Performance audition requirements",
+        "https://www.chipola.edu/fineartsscholarships/theatre-performance-scholarships/"
+      ],
+      [
+        "Student fees by residency",
+        "https://www.chipola.edu/about/administrative-offices/business-office/student-fees/"
+      ],
+      [
+        "Marianna housing contacts",
+        "https://www.chipola.edu/studentservices/student-resources/housing/"
+      ],
+      [
+        "Fall 2026 TRiO services",
+        "https://www.chipola.edu/news/all/apply-now-chipola-trio-student-support-services-sss-program--fall-2026.html"
+      ],
+      [
+        "Career Resource Center appointments",
+        "https://www.chipola.edu/studentservices/career-resource-center/"
+      ],
+      [
+        "Chipola’s December 2026 Footloose announcement",
+        "https://www.chipola.edu/news/all/chipola-theatre-announces-cast-for-footloose-the-musical.html"
+      ]
+    ]
+  },
+  "133960": {
+    "name": "The College of the Florida Keys",
+    "route": "/colleges/florida/the-college-of-the-florida-keys/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare the 17-credit diving certificate with the 62-credit applied degree at The College of the Florida Keys. Plan for lab fees, housing and internship credit.",
+    "question": "Can I start with a diving certificate at The College of the Florida Keys and use those courses toward a degree?",
+    "answer": "Yes, potentially. The 2026–27 catalog says certificate coursework may apply toward the Diving Business and Technology AAS. CFK recommends starting with Fundamentals of Professional Diving before choosing a specialty. Ask for a written course match before committing to a second certificate.",
+    "sections": {
+      "path": [
+        "What does the longer route add?",
+        "Fundamentals covers 17 credits and includes equipment maintenance and underwater photography. The 62-credit applied degree leaves room for electives such as coral reef restoration, advanced photography or an internship. Compare what you’d learn from a season working in a dive shop with the additional field courses you could take through the degree.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Ask about the college success requirement",
+        "Use CFK’s credit application and arrange registration with an advisor. Alongside its listed credits, the AAS requires evidence of college success skills. A student life skills course can satisfy that requirement, and the college considers alternatives. Bring any previous college transcript and ask how to document equivalent preparation before adding another course.",
+        [
+          3,
+          2
+        ]
+      ],
+      "cost": [
+        "Build the estimate one lab at a time",
+        "CFK lists $109.22 per lower-division credit for residents and $438.73 for nonresidents. Check the separate 2026–27 diving lab fees before estimating your total. Show Financial Aid your proposed electives and ask which ones count toward your primary program. Get a separate eligibility decision if you plan to enroll only in a certificate.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "How close is your room to the start of class?",
+        "Lagoon Landing is the college’s waterfront residence hall in Key West. Ask about availability before making plans around a short walk to class. Look up the actual meeting point for each field session and check transportation for early starts. If you’ll commute, compare that trip with the drive to a classroom lecture.",
+        [
+          6,
+          0
+        ]
+      ],
+      "support": [
+        "Where can you study after fieldwork?",
+        "The Learning Resource Center includes the library and Tutoring Center. CFK also makes free Brainfuse tutoring available through Canvas around the clock. Try bringing a draft to a writing tutor and asking whether a reader can distinguish what you observed from what you inferred in the report.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "How much of the degree can an internship occupy?",
+        "The catalog lists PEN 2942 for one to four elective credits. Ask which positions qualify, how the college determines the credit amount and whether a current employer can host you. A student interested in retail management might look for a supervisor who can explain rental demand and inventory decisions.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "Test your plan against the course calendar",
+        "Take a list of the certificate classes you want to keep. Ask an advisor to add prerequisites and mark when a preferred elective next runs in Key West. If two field classes overlap, which substitute would still move you toward the degree without an extra semester?",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CFK 2026–27 catalog, diving degree and certificates (PDF)",
+        "https://www.cfk.edu/forms/26-27%20CFK%20College%20Catalog%20-%20%28V5%29%2010282026.pdf"
+      ],
+      [
+        "Fundamentals certificate requirements",
+        "https://www.cfk.edu/academics/academic-departments/james-e-lockwood-jr-school-of-diving-and-underwater-technology/certificate-fundamentals-of-professional-diving/"
+      ],
+      [
+        "Diving Business and Technology AAS",
+        "https://www.cfk.edu/academics/academic-departments/james-e-lockwood-jr-school-of-diving-and-underwater-technology/aas-diving-business-technology/"
+      ],
+      [
+        "Application types and advising",
+        "https://www.cfk.edu/admissions/apply-now/"
+      ],
+      [
+        "Credit rates and 2026–27 lab fees",
+        "https://www.cfk.edu/paying-for-college/tuition-estimated-costs/tuition-fees/"
+      ],
+      [
+        "Financial aid and applicable courses",
+        "https://www.cfk.edu/paying-for-college/financial-aid/"
+      ],
+      [
+        "Student life and Lagoon Landing",
+        "https://www.cfk.edu/studentlife/"
+      ],
+      [
+        "Tutoring Center and Brainfuse",
+        "https://www.cfk.edu/academics/learning-support/"
+      ]
+    ]
   }
 }
