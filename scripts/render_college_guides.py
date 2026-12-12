@@ -144,6 +144,19 @@ def render_guide(output, row, profile, original, *, namesake=False):
 
 
 def verify_guide(markup, uid, profile):
+    if "visit_address" in profile:
+        address = profile["visit_address"]
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', markup, re.S)
+        campus = [obj for obj in map(json.loads, blocks)
+                  if isinstance(obj, dict) and obj.get("@type") == "CollegeOrUniversity"]
+        values = {"streetAddress": address["street"], "addressLocality": address["city"],
+                  "postalCode": address["zip"]}
+        facts = re.search(r'<section [^>]*id="campus-facts"[^>]*>(.*?)</section>', markup, re.S)
+        if (len(campus) != 1 or not facts or
+                any(campus[0].get("address", {}).get(key) != value or esc(value) not in facts[1]
+                    for key, value in values.items()) or
+                f'href="{esc(address["source"])}"' not in facts[1]):
+            raise ValueError(f'Campus visit address, citation or schema mismatch for {uid}')
     # Require visible sections, in-page navigation and the actual source hrefs in final output.
     if isinstance(profile['sections'], list):
         required = ['/blueprint.html', '/rori.html', 'href="https://schoolsinmycity.com'+profile['route']+'"']

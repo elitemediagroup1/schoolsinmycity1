@@ -1,3 +1,33 @@
+# 600 full college profiles · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Prior 581 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/faee182649dfc729391d47ae2c77a4540067627c) · [Full profiles by UNITID](content/college-profiles-local.json) · [Status evidence](content/college-status-review.json)
+
+The run beginning at [4636cbd](https://github.com/elitemediagroup1/schoolsinmycity1/commit/4636cbdfe034dce4e4532b34b78e5cde6772e7a0) added **140 full profiles across 29 states**, including 105 first guides and 35 upgrades. Florida gained 18, New York 17 and New Jersey four. There were also five new city answers, 11 individual school answers and 16 separate college status reviews. The latest group of 19 includes 18 first guides and an upgrade for Delaware State. No production change.
+
+| Type | Authored answers or full guides | Remaining | Separate status review |
+| --- | ---: | ---: | ---: |
+| States | 50 | 0 | 0 |
+| Cities | 1,747 | 33,489 | 0 |
+| K–12 | 1,645 | 121,732 | 19 |
+| Colleges | 600 | 3,256 | 91 |
+
+The college queue reconciles to 3,947 records. Of the 3,256 outstanding, 1,160 have only short answers and 2,096 have neither form of campus guidance. This count uses the [576 inventory](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48995186637/artifacts/16625259569) and the current registry and holds.
+
+## Checks and findings
+
+- **High priority, fixed locally.** Metropolitan College of New York moved to the Bronx. The [college](https://www.mcny.edu/blog/faq-items/where-is-metropolitan-college-of-new-york-located/) and [accreditor](https://www.msche.org/institution/0706/) support the new address. The profile and structured data now show 463 East 149th Street. Historical IPEDS fields, canonical and city routes remain intact. The renderer requires a cited visit address and checks the visible address against the schema. Five invalid test cases were rejected.
+- **High priority, guidance updated.** [Delaware State](https://www.desu.edu/academics/academic-affairs/aviation) reports Professional Pilot is currently closed to new students. The guide distinguishes this from admission to the university. Keep the accurate flight-fee note.
+- **Browser checks.** All 140 additions opened from their directories at 320, 375, 390 and 1,280 pixels. Verified 3,613 internal links including fragments. At 375 and 1,280 pixels, 94 priority links opened 58 distinct guides. The 50-state selector counts reconciled. School Commons navigation appeared once before Blueprint on all 600 guides after two passes.
+- **Local search checks.** The focused scan of all 3,947 college pages raised no automated findings. All 600 guides had visible answers, recognized sources and typed structured data. Of 1,939 indexable college records, 1,848 had a detected question and answer. The 91 status cases are separate.
+- **Source access.** Of 1,049 guide citations, 1,004 resolved to HTTP 200 including redirects. Direct checks returned HTTP 403 on 45 citations across Oklahoma State–Oklahoma City, Warner, Michigan–Ann Arbor, Marymount, Southern Virginia and Wake Forest. The research team read those official pages separately. All 35 original short-answer links on the upgraded guides returned HTTP 200 when retested. Check access again from the deployed environment.
+- **Hosted scope.** [AIMS](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-jersey/american-institute-of-medical-sciences-and-education/), [Albany Medical](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-york/albany-medical-college/) and [Concorde Miramar](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/florida/concorde-career-institute-miramar/) were sampled at 514. Eight more passed at 576, including [Athens State](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/alabama/athens-state-university/) and [Vaughn](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-york/vaughn-college-of-aeronautics-and-technology/). Verify the newest 24 on the next hosted preview.
+
+## Next research
+
+Recheck 188517, 189565, 189583 and 189592 as distinct Bryant & Stratton locations. Reserves include 189811, 244279, 366553 and 434441. Confirm campus operation and identity first. Keep 190576 and 169798 open after access issues, and investigate 232885 given [Sentara’s transition notice](https://www.sentara.com/en/health-care/campaigns/batten-university). There are 72 federal identity flags and 126 original HTML pages among the outstanding records. These categories may overlap. Preserve bespoke content.
+
+The [576 build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48995186637) is the last hosted checkpoint for this review. Full national editorial review, the final staged audit, source quality and originality checks, live accessibility and performance, external video playback and Search Console verification remain open.
+
 # 581 guides · December 12, 2026
 
 [576 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/1d4be434a2f866135841c5536aa69948a613a27b) · [Coverage snapshot](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48995186637/artifacts/16625259569)

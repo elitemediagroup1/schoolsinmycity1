@@ -178,6 +178,20 @@ def college_schema(r):
         schema["sameAs"] = r["resources"]["website"]
     return metadata(schema)
 
+def campus_location(record, guide):
+    """Use a cited same-state move for visits and schema, keeping IPEDS keys intact."""
+    if "visit_address" not in guide:
+        return record
+    addr = guide["visit_address"]
+    if (not isinstance(addr, dict) or set(addr) != {"street", "city", "zip", "source"}
+            or not all(isinstance(v, str) and v.strip() for v in addr.values())
+            or not re.fullmatch(r"[0-9]{5}(?:-[0-9]{4})?", addr["zip"])
+            or addr["source"] not in {url for _, url in guide["sources"]}):
+        raise ValueError(f'Invalid campus address or citation for {record["unitid"]}')
+    return {**record, **{key: addr[key] for key in ("city","street","zip")},
+            "location_source": addr["source"]}
+
+
 def render_profile(r, distinguish=False, *, guide=False, question=None):
     name, city, state, code = (r[k] for k in ("name","city","state","stateCode"))
     address = ", ".join(x for x in (r["street"], city, (code+" "+r["zip"]).strip()) if x)
@@ -201,7 +215,7 @@ def render_profile(r, distinguish=False, *, guide=False, question=None):
     intro = f'{name} is in {city}, {state}.'
     if r["control"]:
         intro = f'{name} is a {r["control"]} institution in {city}, {state}.'
-    if r["size"] and r["street"]:
+    if r["size"] and r["street"] and not r.get("location_source"):
         intro += f' The 2024–25 IPEDS directory lists {" ".join(r["street"].split())} and reports enrollment of {r["size"]} students.'
     description = intro
     title = f"{name} in {city}, {code}"
@@ -248,7 +262,12 @@ def render_profile(r, distinguish=False, *, guide=False, question=None):
       </div>
     </section>'''
     county = f' · {esc(r["county"])}' if r["county"] else ""
-    body += (f'<section class="wrap" id="campus-facts"><span class="pill">2024–25 IPEDS{county}</span>'
+    label = f'<span class="pill">2024–25 IPEDS{county}</span>'
+    if "location_source" in r:
+        label = '<span class="pill">Campus visit</span>'
+        label += f'<p>{link(r["location_source"], "Current campus directions")}</p>'
+        fact_list = f'<p>2024–25 IPEDS data</p>{fact_list}'
+    body += (f'<section class="wrap" id="campus-facts">{label}'
              f'<h2>Where is {esc(name)}?</h2><p><strong>{esc(address)}</strong></p>'
              '<p>Confirm the building and entrance with the school before you visit.</p>'
              '<h2>Campus at a glance</h2>' + fact_list + '</section>')
@@ -384,7 +403,8 @@ def main():
     cities = defaultdict(list)
     campus_names = Counter(r["name"].casefold() for r in records)
     for record in records:
-        cities[(record["stateCode"],record["city"].casefold())].append(record)
+        location = campus_location(record, profiles.get(record["unitid"], {}))
+        cities[(location["stateCode"],location["city"].casefold())].append(location)
     for r in records:
         p = args.out/r["path"]
         p.parent.mkdir(parents=True,exist_ok=True)
@@ -401,7 +421,8 @@ def main():
             guide = profiles.get(r["unitid"], {})
             has_guide = isinstance(guide.get("sections"), dict)
             question = guide["question"] if has_guide else editorial.get(r["unitid"], {}).get("heading")
-            output = render_profile(r, namesake, guide=has_guide, question=question)
+            location = campus_location(r, guide)
+            output = render_profile(location, namesake, guide=has_guide, question=question)
         profile = profiles.get(r["unitid"])
         original_guide = profile and isinstance(profile["sections"], list)
         if original_guide and r["unitid"] not in editorial:
@@ -437,7 +458,8 @@ def main():
             questions = visit_questions(r)
             if questions:
                 output = insert_college_section(output, questions)
-        peers = nearby_section(r, cities[(r["stateCode"],r["city"].casefold())])
+        local = campus_location(r, profile or {})
+        peers = nearby_section(local, cities[(local["stateCode"],local["city"].casefold())])
         if peers:
             output = insert_college_section(output, peers)
         if not profile and not original.is_file() and r["unitid"] not in editorial and not r.get("status_review"):

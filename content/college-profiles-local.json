@@ -56705,5 +56705,1899 @@
         ]
       ]
     }
+  },
+  "170639": {
+    "name": "Lake Superior State University",
+    "route": "/colleges/michigan/lake-superior-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "CFRE Fish Hatchery opportunities and tours",
+        "https://www.lssu.edu/centers/cfre/students/hatchery/"
+      ],
+      [
+        "Fisheries and Wildlife Management",
+        "https://www.lssu.edu/school-of-natural-resources/school-of-natural-resources/all-academic-programs/fisheries-and-wildlife-management/"
+      ],
+      [
+        "Undergraduate application steps",
+        "https://www.lssu.edu/admissions/how-to-apply/"
+      ],
+      [
+        "Tuition and fees",
+        "https://www.lssu.edu/resources/about-lssu/contact-lssu/business-operations/finances-tuition/tuition-and-fees/"
+      ],
+      [
+        "Financial aid questions",
+        "https://www.lssu.edu/admissions/financial-aid/faq/"
+      ],
+      [
+        "Residence halls and exemptions",
+        "https://www.lssu.edu/life-at-lssu/housing/residence/living-areas-residency-policy/"
+      ],
+      [
+        "Student organization directory",
+        "https://www.lssu.edu/life-at-lssu/student-life/get-involved/"
+      ],
+      [
+        "Academic Success Center tutoring",
+        "https://www.lssu.edu/academics/academic-services/academic-success-center/tutoring-services/"
+      ]
+    ],
+    "description": "Explore the Lake Superior State salmon hatchery, compare assistant roles with a lab apprenticeship and plan a fisheries degree in Sault Ste. Marie.",
+    "question": "Can I work with Atlantic salmon as an undergraduate at Lake Superior State?",
+    "answer": "Yes. The student-run hatchery on the St. Marys River lists assistant roles by season and a lab apprenticeship through NRES 450. Ask the Center for Freshwater Research and Education about eligibility for each option. A place in the major alone does not guarantee a position.",
+    "sections": {
+      "path": [
+        "Would I rather raise fish or study a population?",
+        "You can explore both in Sault Ste. Marie. The hatchery offers a close look at raising Atlantic salmon throughout the year. The Fisheries Management concentration also takes students into the field to sample fish. Consider whether you prefer following one group over time or comparing populations across different habitats.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How should I handle a dual enrollment biology class?",
+        "Start the free online application and request official transcripts. LSSU makes admission test scores optional. If you earned dual enrollment credit, have the issuing college document your work. Ask the department whether the course covers a required lab before you drop a science class from your first term.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Will one more course increase tuition?",
+        "For fall 2026 and spring 2027, the undergraduate flat rate is $7,848 per semester for 12 through 16 credits. Moving from 12 to 15 stays within that band. Allow for course charges and living expenses separately. File the FAFSA each year you need federal aid using school code 002293.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I commute from home in Chippewa County?",
+        "County residents can request a housing exemption. Get approval from Housing and Residence Life before assuming you can commute. The usual campus requirement applies to students taking at least 12 credits within 27 months of high school graduation. Ask about summer housing separately if you want a hatchery position.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I meet other aquaculture students?",
+        "The spring 2026 organization directory listed an Aquaculture Club. Check when members next meet and ask whether they welcome beginners interested in fall egg collection. For help turning field observations into a lab report, try the Writing Center or schedule peer tutoring through LSSU Brainfuse.",
+        [
+          6,
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "What could I take to a fisheries job interview?",
+        "The natural resources capstone offers a senior thesis or a service project. Ask a faculty member which questions you could investigate over a single field season. Aim to leave with a sampling plan, a graph you can explain and an example of how you handled missing observations. A prospective supervisor may also want to hear how you decided where to sample.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Which building should I visit to see the fish?",
+        "Call 906-635-2231 to arrange a prospective student tour. The hatchery is inside the east wing of the Cloverland hydroelectric plant at the end of Salmon Run Way. Ask who trains new assistants, which duties change in winter and how the apprenticeship differs from a summer job.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "170976": {
+    "name": "University of Michigan-Ann Arbor",
+    "route": "/colleges/michigan/university-of-michigan-ann-arbor/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Traditional Undergraduate Research Opportunity Program",
+        "https://lsa.umich.edu/urop/prospective-students/fall-winter-programs/traditional-urop.html"
+      ],
+      [
+        "Residential and traditional research compared",
+        "https://lsa.umich.edu/mrads/students/urop.html"
+      ],
+      [
+        "First-year admissions checklist",
+        "https://admissions.umich.edu/apply/first-year-applicants/requirements-deadlines"
+      ],
+      [
+        "Research work-study rules",
+        "https://lsa.umich.edu/urop/current-urop-students/urop-resources/work-study0.html"
+      ],
+      [
+        "UROP credit and compensation FAQ",
+        "https://lsa.umich.edu/urop/prospective-students/frequently-asked-questions.html"
+      ],
+      [
+        "Ann Arbor aid filing dates",
+        "https://finaid.umich.edu/apply-aid/key-information"
+      ],
+      [
+        "Michigan Housing research community",
+        "https://housing.umich.edu/mlc/michigan-research-community/"
+      ],
+      [
+        "Residential seminars and peer facilitators",
+        "https://lsa.umich.edu/urop/prospective-students/fall-winter-programs/mrads-program.html"
+      ]
+    ],
+    "description": "Compare first-year research options at Michigan in Ann Arbor, from choosing housing in Mosher-Jordan Hall to balancing lab hours, work-study and seminars.",
+    "question": "Do I have to live in Mosher-Jordan Hall to do undergraduate research at Michigan?",
+    "answer": "No. Traditional UROP lets Ann Arbor undergraduates join research projects without a residential commitment. Choose Michigan Research and Discovery Scholars (MRADS) if you also want to live with other researchers in Mosher-Jordan, take courses together and attend a separate spring symposium.",
+    "sections": {
+      "path": [
+        "Can I try research before picking a major?",
+        "Yes. Traditional UROP welcomes students across disciplines and gives priority to those with little or no previous research experience. Picture what you would actually do for six to twelve hours each week across fall and winter. Working with a community partner may appeal more than spending those hours in a laboratory.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Does applying to Michigan put me in UROP?",
+        "The university application and research selection are separate. First-year candidates use the Common Application and arrange for school materials. Incoming first-year and transfer students must be admitted and matriculated at Ann Arbor to qualify for Traditional UROP. Space is limited, so have a backup plan for those weekly hours.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Will I earn money or credits?",
+        "Traditional UROP offers two to four elective credits per term on the academic route. Eligible work-study students earn wages for project hours and one credit for mandatory seminars. Seminar time is unpaid. For 2027–28 aid, check the Ann Arbor FAFSA and CSS Profile filing dates for your admission plan before budgeting wages.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "How would a research project change my commute?",
+        "Start with a possible project location and the route from there to your next class. Traditional UROP also lists a required Tuesday seminar from 4 to 5:30 p.m. Verify the schedule for your year. Living at Mosher-Jordan puts other MRADS students nearby, but your project might take you elsewhere.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "Who can help if I feel lost in my first month?",
+        "Traditional participants meet monthly with a peer facilitator. MRADS students work with facilitators in their building through ALA 104 and can meet other scholars at social events. Bring a specific question about a task you have tried, including what you expected and what happened instead.",
+        [
+          0,
+          7,
+          6
+        ]
+      ],
+      "career": [
+        "How can this help me decide on a career?",
+        "Ask a mentor to show you how one small assignment changes a larger decision. Keep track of the tasks you would choose to repeat and those you found frustrating. Use the spring symposium to practice explaining a result to someone who has never worked in your field. Notice which follow-up questions you want to pursue next year.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask at Mosher-Jordan on a visit?",
+        "Ask a student leader to describe a week when research, a shared course and an exam all competed for time. Which activities brought students together outside class? If your housing plans change, who can explain how that affects your research application and seminar registration?",
+        [
+          6,
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "170675": {
+    "name": "Lawrence Technological University",
+    "route": "/colleges/michigan/lawrence-technological-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Architecture BS and master’s entry",
+        "https://ltu.edu/programs/undergrad-architecture/"
+      ],
+      [
+        "First-year application requirements",
+        "https://ltu.edu/admissions/first-year-students/"
+      ],
+      [
+        "Tuition and fees",
+        "https://ltu.edu/admissions/tuition-and-fees/"
+      ],
+      [
+        "Scholarship conditions",
+        "https://ltu.edu/admissions/financial-aid/scholarships/"
+      ],
+      [
+        "Housing applications and meal plans",
+        "https://ltu.edu/student-life/campus/housing/apply/"
+      ],
+      [
+        "Campus organization directory",
+        "https://ltu.edu/student-life/student-organizations/"
+      ],
+      [
+        "Student Success Center",
+        "https://ltu.edu/student-life/student-support/ssc/"
+      ],
+      [
+        "Integrated Path to Architectural Licensure",
+        "https://ltu.edu/architecture-design/ipal/"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://ltu.edu/student-life/student-support/career-services/"
+      ]
+    ],
+    "description": "Plan the architecture sequence at Lawrence Tech in Southfield, including portfolio rules, scholarship credit loads and how internships fit around studio work.",
+    "question": "Does the architecture bachelor’s at Lawrence Tech include the professional master’s?",
+    "answer": "No. LTU lists 133 credits for the Bachelor of Science in Architecture and at least 36 more for its accredited Master of Architecture. BS graduates with a GPA of 3.0 or higher are eligible for direct entry. Plan the graduate years separately when comparing tuition and time to completion.",
+    "sections": {
+      "path": [
+        "What kind of design work would I do?",
+        "The Southfield program brings design and building technology together. Try drawing an entrance to a public building and then revising it for winter weather, visibility and the way people actually arrive. If you enjoy explaining those changes as much as making the drawing, ask to see how a studio project develops.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Do I need a portfolio to apply?",
+        "Architecture requires a portfolio from transfer applicants. First-year students should prepare official high school transcripts and a 500-word essay. LTU treats dual enrollment and early college graduates as first-year applicants, so having some college credit alone does not put you in the transfer category. Confirm where that credit fits before registering.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Will a lighter studio semester affect my scholarship?",
+        "Check your award first. As of December 2026, LTU describes 15 credits each fall and spring as the load for a full scholarship payment. Its freshman estimate assumes 30 credits annually. Compare that with your architecture schedule and ask which awards, if any, continue when you start graduate work.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What needs cash before move-in?",
+        "LTU lists a $250 housing deposit due when you apply that financial aid cannot cover. First-year residents must also choose an unlimited meal plan. If you could commute instead, time the trip home after an evening in studio and compare transportation and food costs with the residential bill.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How do I find help beyond the studio?",
+        "Go to the fall or spring organization fair and ask the architectural engineering clubs how they approach lighting or building systems. For help with a course, start at the LTU Library, where tutoring has moved. Check subject coverage before making a trip on a day without classes.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Who finds the internship on the integrated path?",
+        "You do. Students pursuing the Integrated Path to Architectural Licensure must secure qualifying employment. The undergraduate schedule starts with full-time summer work after third-year courses and continues with part-time work during school terms. Use Handshake to find firms, then check the proposed role with the program coordinator.",
+        [
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I ask in Southfield?",
+        "Ask to compare a third-year studio calendar with the schedule of a student already working at a firm. When do design reviews happen? How does the employer handle those weeks? Ask the coordinator to explain what happens to the licensure plan if a qualifying job ends early.",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "233611": {
+    "name": "Southern Virginia University",
+    "route": "/colleges/virginia/southern-virginia-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Music teaching tracks and the Rockbridge consortium",
+        "https://svu.edu/academics/professional-tracks/teacher-licensure/"
+      ],
+      [
+        "Music major and first-year coursework",
+        "https://svu.edu/academics/majors-minors/music/"
+      ],
+      [
+        "Application and transcript requirements",
+        "https://svu.edu/admissions/"
+      ],
+      [
+        "Tuition for 2026–27",
+        "https://svu.edu/admissions/tuition/"
+      ],
+      [
+        "Academic and music performance scholarships",
+        "https://svu.edu/financial-aid/scholarships/"
+      ],
+      [
+        "Housing options in Buena Vista",
+        "https://svu.edu/student-life/housing/"
+      ],
+      [
+        "Student support and accommodations",
+        "https://svu.edu/student-life/services/"
+      ],
+      [
+        "Career coaching",
+        "https://svu.edu/about/mission/launch/"
+      ]
+    ],
+    "description": "Plan a music teaching path at Southern Virginia University in Buena Vista, from the first music course to two-campus coursework and field experience.",
+    "question": "Can I prepare to teach both choir and band at Southern Virginia University?",
+    "answer": "Yes. Southern Virginia offers a Virginia PreK–12 music licensure track with vocal and instrumental options that can be combined. Ask for both course plans early. Education coursework through the Rockbridge Teacher Education Consortium can take you to Washington and Lee as well as the Buena Vista campus.",
+    "sections": {
+      "path": [
+        "Build a first semester around your instrument",
+        "The music department recommends Music in Civilization, MUS 215, in the first year. Balance the history and theory you’ll study with time to develop technique on your instrument. If you want to direct a choir as well, ask which vocal instruction and ensemble experience to start alongside those instrumental commitments.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which forms get you started?",
+        "Unofficial transcripts can support an admissions decision, but Southern Virginia needs official copies before classes start. Use the time between those steps to contact a music advisor. Declaring the music major and adding a teacher licensure track each involve the Registrar’s Office. Find out when to submit each declaration.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Two kinds of scholarship review",
+        "For 2026–27, full-time tuition is $11,220 per semester, with a separate $325 student fee. Your admissions application and transcripts start academic scholarship consideration. For a performance award in choir, orchestra or band, use the separate music scholarship application. The university lists the first day of classes as the deadline.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "From a residence hall to rehearsal",
+        "The Lofts offers on-site parking and group study areas. Craton Hall has common rooms and shared bathrooms on each floor. Visit both if you can. Time the walk with an instrument case, then ask how students make the trip to Washington and Lee when an education course meets there.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Support across two campuses",
+        "Southern Virginia posts an accommodation request form through Student Support Services. If you use accommodations, take a sample week with lectures, rehearsals and a consortium class to the accessibility staff. Ask who coordinates arrangements for the second campus and how far ahead to contact a field placement supervisor.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "A teaching résumé needs more than a concert list",
+        "Ask your advisor when classroom fieldwork begins. Keep a record of the age groups you worked with and what you taught. Southern Virginia’s career coaches offer individual résumé and interview help. Practice explaining how you would help a beginning player hear an ensemble’s balance or correct an intonation problem.",
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Compare the two checklists in person",
+        "Take the vocal and instrumental licensure sheets to a meeting with teacher education faculty. Where do the courses overlap? Which fieldwork hours would you need for each? Then ask a music student to show you how rehearsals and recital preparation fit into a week with a class on the other campus.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "232706": {
+    "name": "Marymount University",
+    "route": "/colleges/virginia/marymount-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Fashion design courses and prerequisites",
+        "https://marymount.edu/academics/college-of-business-innovation-leadership-and-technology/school-of-design-and-art/undergraduate-programs/fashion-design-b-a/course-descriptions/"
+      ],
+      [
+        "Marymount’s 2026 Portfolio in Motion show",
+        "https://marymount.edu/blog/marymount-students-embrace-spirit-of-punk-at-2026-portfolio-in-motion-fashion-show/"
+      ],
+      [
+        "First-year admissions checklist",
+        "https://marymount.edu/admissions/undergraduate-students/admission-reqirements/"
+      ],
+      [
+        "Undergraduate tuition and fees for 2026–27",
+        "https://marymount.edu/admissions/student-accounts/tuition-fees/2026-2027/"
+      ],
+      [
+        "First-year aid and tuition calculator",
+        "https://marymount.edu/admissions/undergraduate-students/scholarship-opportunities/financial-aid/"
+      ],
+      [
+        "Ballston Express routes and tracking",
+        "https://marymount.edu/Student-Life/Auxiliary-Services/Transportation/Shuttle-Service/"
+      ],
+      [
+        "Student Academic Hub tutoring",
+        "https://marymount.edu/Academics/Services-Resources/Student-Academic-Hub/Tutoring-Writing-Assistance/"
+      ],
+      [
+        "Fashion internships and career support",
+        "https://marymount.edu/academics/college-of-business-innovation-leadership-and-technology/school-of-design-and-art/undergraduate-programs/fashion-design-b-a/internships-careers/"
+      ]
+    ],
+    "description": "Follow a Marymount fashion design project from patternmaking to the Arlington runway, then plan for studio costs, Ballston transit and a senior internship.",
+    "question": "Can a Marymount University fashion design student show work before senior year?",
+    "answer": "Yes. Marymount’s 2026 Portfolio in Motion show included a junior’s gown alongside senior collections. Students also modeled and coordinated the production. Ask how work is selected for the next show and which roles are open to students just starting to sew.",
+    "sections": {
+      "path": [
+        "From a flat pattern to a finished garment",
+        "Sample Room Techniques covers garment construction with different fabrics. A C or better there is a prerequisite for Apparel Design I, where you begin flat pattern work and draping. If arranging a window display sounds more appealing than adjusting the fit of a sleeve, compare those projects with Visual Merchandising before choosing your focus.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When does the admissions clock start?",
+        "First-year students can use Marymount’s application or Common App. Arrange for your high school transcript early. The university generally gives a decision within four to six weeks of receiving a complete file. The optional essay could explain how you solved a construction problem that a photograph of your finished work would leave out.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Leave room for materials",
+        "Marymount lists 2026–27 undergraduate tuition of $21,339 per semester for 12 to 18 credits. Technology and student activity fees are separate. Use the university’s tuition calculator to estimate aid, then ask for a first-year supply list. Which fabrics and tools would you need to purchase for Sample Room Techniques?",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Getting back to Ballston Metro with a project",
+        "The Ballston Express B schedule includes Ballston Center, the Admin Building and Ballston Metro. The A schedule lists the Admin Building and Ballston Center. If you’ll be carrying a garment bag to the train, check the B departures for your day and use Passio GO! to locate the shuttle.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Getting words to match the design",
+        "For a written explanation of a collection, test whether a reader can follow your choices without seeing the garments. The Student Academic Hub offers writing help and lists Brainfuse in Canvas for paper feedback. Stop by Rowley 1005 to ask about tutoring hours that fit around studio work.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Would you prefer a costume shop or a design house?",
+        "Marymount places the fashion internship in senior year and lists both Washington Opera and Oscar de la Renta among past hosts. Bring two versions of your résumé to the Center for Career Development. Practice describing a fitting or fabric choice to each audience and ask which sites currently take interns.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Look for the material before the runway photo",
+        "For the 2026 Lee Center show, students turned recycled materials from a collaboration with IKEA Woodbridge into garments. Ask a faculty member to trace one piece back to its first sample. What failed during construction, what did the designer change and how much studio time went into that change?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "233356": {
+    "name": "Bon Secours Memorial College of Nursing",
+    "route": "/colleges/virginia/bon-secours-memorial-college-of-nursing/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Traditional BSN prerequisites and transfer documents",
+        "https://www.bsmcon.edu/node/28"
+      ],
+      [
+        "Choosing a nursing pathway",
+        "https://www.bsmcon.edu/index.php/admission-requirements"
+      ],
+      [
+        "Online and in-person formats",
+        "https://www.bsmcon.edu/admissions"
+      ],
+      [
+        "Financial aid and foundation scholarships",
+        "https://www.bsmcon.edu/financial-aid"
+      ],
+      [
+        "Richmond locations and visitor check-in",
+        "https://www.bsmcon.edu/locations-hours-directions"
+      ],
+      [
+        "Clinical Simulation and Learning Center",
+        "https://www.bsmcon.edu/index.php/clinical-simulation-learning-center"
+      ],
+      [
+        "Peer Academic Support Service",
+        "https://www.bsmcon.edu/node/232"
+      ],
+      [
+        "Career Services and hospital externships",
+        "https://www.bsmcon.edu/career-services"
+      ]
+    ],
+    "description": "Count prerequisites for the traditional Bon Secours Memorial College of Nursing BSN and plan for lab days at two Magellan Parkway addresses in Richmond.",
+    "question": "Can I start the five-semester Bon Secours nursing program straight from high school?",
+    "answer": "Only if you meet the college prerequisites as well. Bon Secours Memorial College of Nursing requires 46 of its 52 general education credits before entering the traditional BSN. Ask admissions which dual enrollment or exam credits count before you choose a start term.",
+    "sections": {
+      "path": [
+        "Match the degree to your starting point",
+        "If you’re working toward your first nursing license, the traditional BSN combines on-site and online study. Already a registered nurse? The RN-to-BSN option is fully online. With a bachelor’s in another field and no nursing license, compare the direct-entry master’s program with the BSN before taking more undergraduate classes.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "A high school transcript can leave out a key record",
+        "For dual enrollment, request a transcript from the college that awarded the credit. For AP work, request the official record from the College Board. The traditional BSN lists a 2.5 prerequisite GPA. Have admissions mark which courses went into that calculation and which simply filled general education credits.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for the work before nursing school",
+        "Price any remaining prerequisite courses at the institution where you’ll take them. Then add the $75 nonrefundable BSN application fee. Bon Secours uses the FAFSA in determining institutional aid and lists school code 010043. Once enrolled, watch for the spring notice about the Master Scholarship Application for Richmond foundation awards.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Which Magellan Parkway address is on your schedule?",
+        "The fall 2026 directions list the Richmond main campus at 8550 Magellan Parkway and simulation instruction at 8570. Skills labs are in the main building. Put both locations on your calendar, check the room assignment before leaving home and allow separate travel time for clinical placements away from campus.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Turn a practice test into a tutoring plan",
+        "The Peer Academic Support Service pairs students with peers for scheduled 45-minute appointments. A virtual session uses a Zoom link from your tutor. Pick a topic you keep missing and bring your reasoning for a practice question. Ask whether to change how you review the content or how you read the question.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "When to approach a hospital recruiter",
+        "Career Services describes a summer externship opportunity between junior and senior years. Ask where that falls in your five-semester sequence and when applications open. Before the new graduate interviews, use a mock session to practice describing what you learned under supervision without sharing identifying details about a patient.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to follow a simulation from start to finish",
+        "Visitors check in at Suite 1100 on the main campus. Arrange an escorted visit ahead of time and ask whether you can see the home health suite as well as the simulated acute care unit. How does an instructor use a debriefing room to help students compare the two settings?",
+        [
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "240107": {
+    "name": "Viterbo University",
+    "route": "/colleges/wisconsin/viterbo-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Nutrition Sciences major and practice hours",
+        "https://www.viterbo.edu/academics/undergraduate/nutrition-science"
+      ],
+      [
+        "Coordinated dietetics admission options",
+        "https://www.viterbo.edu/academics/college-nursing-health/nutrition-and-dietetics-department/nutrition-and-dietetics-admission-and-cost-information/admission-requirements"
+      ],
+      [
+        "Graduate and undergraduate nutrition pathways",
+        "https://www.viterbo.edu/academics/college-nursing-health/nutrition-and-dietetics-department/nutrition-and-dietetics-programs"
+      ],
+      [
+        "First-year academic requirements",
+        "https://www.viterbo.edu/admissions-and-aid/first-year-admissions/first-year-admissions-requirements"
+      ],
+      [
+        "Undergraduate charges for 2026–27",
+        "https://www.viterbo.edu/first-year-admissions/undergraduate-tuition-and-fees"
+      ],
+      [
+        "First-year aid examples and merit awards",
+        "https://www.viterbo.edu/first-year-admissions/first-year-cost-and-aid"
+      ],
+      [
+        "Housing eligibility and required meals",
+        "https://www.viterbo.edu/campus-life/residence-life/housing-costs-and-eligibility"
+      ],
+      [
+        "Marian Hall layout",
+        "https://www.viterbo.edu/campus-life/residence-life/housing-options/marian-hall"
+      ],
+      [
+        "HUB tutoring and supplemental instruction",
+        "https://www.viterbo.edu/academics/hub-student-success/academic-resources/tutoring"
+      ],
+      [
+        "Handshake and internship registration",
+        "https://www.viterbo.edu/academics/hub-student-success/career-development/internships-and-jobs"
+      ]
+    ],
+    "description": "Explore Viterbo’s five-year dietetics route in La Crosse, including supervised practice, chemistry prerequisites, Marian Hall costs and academic support.",
+    "question": "Does Viterbo’s five-year dietetics program include supervised practice?",
+    "answer": "Yes. Viterbo incorporates 1,152 hours of professional practice into its accelerated bachelor’s and master’s route. Successful completion makes graduates eligible for the dietitian registration exam. A clinical coordinator helps arrange placements.",
+    "sections": {
+      "path": [
+        "What does the fifth year add?",
+        "Qualified Nutrition Sciences students can enter Viterbo’s Community Medical Dietetics master’s program early. If you’re deciding between that route and the nutrition minor, consider whether you want supervised experience working with clients. Graduate coursework is online, but you still need time for practice at assigned sites. Ask where you could complete those hours near La Crosse.",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "What should I check before senior year of high school?",
+        "Look at the names of the classes on your transcript. Viterbo requires chemistry and two years of algebra for dietetics applicants. If your school combines math subjects, have Admissions review the sequence while you can still change classes. Already have a bachelor’s in another field? Explore the direct-entry coordinated master’s option.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Can I use the first-year aid estimate for all five years?",
+        "Build a separate graduate budget. Viterbo’s 2026–27 undergraduate figures put full-time tuition and regular fees at $37,520 a year before housing and meals. Ask Financial Aid when graduate billing begins in the accelerated program and how long any GO VITERBO merit award applies. Separate grants from work-study earnings in your comparison.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "What would living in Marian Hall change?",
+        "Marian connects to the Student Union and dining facilities. In 2026–27 a double there costs $400 less per academic year than a Bonaventure double. First-year residents still need the Tier 1 meal plan. Submit the housing application and deposit together because both determine your place in the assignment order.",
+        [
+          4,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "How soon can I get a chemistry tutor?",
+        "Submit a request to the HUB early. Sessions start in the second week of classes and matching you with a tutor can take up to two weeks. Check Starfish for supplemental instruction in your section while you wait. You can also visit Murphy Center 332 for help organizing lab reports.",
+        [
+          8
+        ]
+      ],
+      "career": [
+        "How can I explore sports nutrition before choosing a placement?",
+        "Look for related work on Handshake and ask the clinical coordinator how sports nutrition placements differ from community food service assignments. A paid job can help you learn which setting you prefer. Confirm which activities count toward the coordinated practice requirement before treating employment hours as part of that total.",
+        [
+          0,
+          9
+        ]
+      ],
+      "visit": [
+        "Which labs should I ask to see in La Crosse?",
+        "Ask to visit both the Simulation Lab and the food science teaching space. How would students take what they learn in an assessment exercise and use it to plan an affordable meal? Ask to see a sample project showing how a student explains those choices to someone who cooks at home.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "240125": {
+    "name": "Waukesha County Technical College",
+    "route": "/colleges/wisconsin/waukesha-county-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Culinary Management degree and equipment list",
+        "https://www.wctc.edu/WCTC/Academics/Program-List/Culinary-Management"
+      ],
+      [
+        "Classic Room and Classic Bistro service",
+        "https://www.wctc.edu/WCTC/Community/Student-Provided-Services/The-Classic-Room-and-Classic-Bistro"
+      ],
+      [
+        "Degree and individual course applications",
+        "https://www.wctc.edu/WCTC/Admissions"
+      ],
+      [
+        "Tuition rates and financial aid",
+        "https://www.wctc.edu/WCTC/Admissions/Tuition-and-Aid"
+      ],
+      [
+        "WCTC Foundation scholarships",
+        "https://www.wctc.edu/WCTC/Admissions/Tuition-and-Aid/Financial-Aid/Scholarships"
+      ],
+      [
+        "Pewaukee and Waukesha maps",
+        "https://www.wctc.edu/WCTC/Admissions/Visit-WCTC/Campus-Maps"
+      ],
+      [
+        "Academic Assistance Center and Math Center",
+        "https://www.wctc.edu/WCTC/Academics/Academic-Resources/Academic-Support"
+      ],
+      [
+        "Career Connections appointments",
+        "https://www.wctc.edu/WCTC/Campus-Life/Career-Connections"
+      ]
+    ],
+    "description": "Plan a visit to WCTC’s Pewaukee training restaurant, estimate culinary equipment costs and compare the two-year degree with an individual course.",
+    "question": "Can I see Waukesha County Technical College culinary students at work before I apply?",
+    "answer": "Yes. Reserve lunch at the Classic Room and ask for the Chef’s Table for a kitchen view. For a shorter visit, the Classic Bistro takes walk-ins on service days. Both are in Building A on the Pewaukee campus.",
+    "sections": {
+      "path": [
+        "How much of Culinary Management takes place in a kitchen?",
+        "WCTC lists more than 1,000 lab hours for its 61-credit applied associate degree. You’ll plan and serve meals as well as cook them. The Classic Room shifts from American cooking to international menus halfway through each semester. That rotation makes this a good place to test whether you enjoy adapting a menu for paying guests.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can I apply while I’m still in high school?",
+        "Yes. Qualified high school students can apply for the August or January start. One way to show academic preparation is a transcript with your GPA and completed work through grade 11. Use the degree application for Culinary Management. WCTC handles registration for a single course separately, so check which labs allow individual enrollment.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "What should I budget before my first lab?",
+        "Start with $780 in estimated equipment and clothing costs. WCTC lists $530 for a knife set, $200 for uniforms and $50 for shoes. Its May 2026 standard Wisconsin tuition rate is $157.45 per credit before fees. Ask Financial Aid whether a Foundation scholarship can help with the initial purchases.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Which WCTC location should I drive to?",
+        "For the training restaurant, take the Pewaukee route to 800 Main Street. The downtown Waukesha location has a different address. Visitors can park free beside Building A and head for A-161. If you’re planning a commute around a restaurant job, check how early student prep begins before the public lunch service.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Who can help with kitchen math?",
+        "Try the Math Center for help with ratios before scaling a recipe for a dining room. Bring both the original yield and the number of portions you need. To meet classmates beyond your own lab section, ask the Hospitality, Baking and Culinary Club when students from the different programs next get together.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "What would prepare me for a kitchen manager role?",
+        "At Career Connections in C-019, ask about internships where you could observe ordering and staffing alongside food preparation. Take a menu you worked on and practice explaining how a change in ingredient prices would affect a serving. That example can make your management interests clear in an interview.",
+        [
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I watch over lunch?",
+        "Compare the pace at the Bistro’s wood-fired oven with table service in the dining room. Who coordinates orders when several parties arrive together? Ask faculty how students rotate between guest service and the kitchen, and whether the same team plans the menu and evaluates the results after lunch.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "240426": {
+    "name": "University of Wisconsin-Superior",
+    "route": "/colleges/wisconsin/university-of-wisconsin-superior/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Transportation and Logistics Management plans",
+        "https://uwsuper.edu/program/transportation-and-logistics-management/"
+      ],
+      [
+        "First-year application steps",
+        "https://uwsuper.edu/admissions/undergraduate-admissions/first-year-student/"
+      ],
+      [
+        "Undergraduate tuition and business fees",
+        "https://uwsuper.edu/paying-for-college/undergraduate-tuition/"
+      ],
+      [
+        "Grant applications",
+        "https://uwsuper.edu/paying-for-college/financial-aid/types-of-aid/grants/"
+      ],
+      [
+        "Housing and meal plan exemptions",
+        "https://uwsuper.edu/student-life/living-on-campus/residence-life/residency-requirement/"
+      ],
+      [
+        "Curran, McNeill and Ostrander halls",
+        "https://uwsuper.edu/student-life/living-on-campus/residence-life/curran-mcneill-and-ostrander-halls/"
+      ],
+      [
+        "Educational Success Center tutoring",
+        "https://uwsuper.edu/academics/academic-support/educational-success-center/services-and-programs/tutoring/"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://uwsuper.edu/student-life/support-and-services/career-services/"
+      ]
+    ],
+    "description": "Explore UW–Superior’s on-campus and online logistics major, including Duluth–Superior port connections, business course fees and internship options.",
+    "question": "Can I earn UW–Superior’s transportation and logistics degree online and still learn about the port?",
+    "answer": "Yes. The major is available entirely online and covers how freight moves between modes such as rail and marine shipping. Ask which Duluth–Superior facility tours you can join from a distance before counting on a particular visit.",
+    "sections": {
+      "path": [
+        "What makes Superior useful for studying freight?",
+        "At the Port of Duluth–Superior, a rail shipment can become a maritime one. If the handoff interests you, compare the program’s two four-year plans. Look for where you’ll study international trade alongside environmental regulation and business decisions. Someone drawn to managing a supply chain may enjoy that combination more than someone interested chiefly in operating a vessel.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How do I get an application moving before graduation?",
+        "High school seniors can use the free Universities of Wisconsin Admission Pathway Portal and start with an unofficial transcript. UW–Superior lists ACT and SAT scores as optional. If you’ve taken college courses since finishing high school, check your applicant category with Admissions in Yellowjacket Union before selecting the first-year form.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Does adding a business class cost extra?",
+        "It can. For 2026–27, Wisconsin residents taking 12 to 18 on-campus credits pay $4,738.62 per semester in tuition and segregated fees. Business and Economics courses carry a separate $16.07 per credit. Price the extra class before adding it, check the online table for distance courses and file the FAFSA annually for grant consideration.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Should I sign a lease across the state line?",
+        "Check with Residence Life first. The housing and meal plan requirement can extend through sophomore year for students under 20. If you’ll live with a parent in Duluth, ask what documentation the office needs. For an on-campus option, tour Curran and McNeill, where each floor has its own lounge.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I take a stubborn freight cost calculation?",
+        "Bring your spreadsheet and the point where the units stopped making sense to the Educational Success Center in Swenson Hall 1025. Check peer tutor coverage for the class before arriving. Online students also have free tutoring access, including virtual drop-ins through NetTutor when coming to campus is impractical.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Which internship would show me both sides of a shipment?",
+        "Search Handshake for openings with a private carrier and a government agency. Ask each supervisor who works with the other party when a delivery falls behind. The Transportation and Logistics/SCM Student Club offers another way to meet people in the field before choosing where to apply.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask about the case competition?",
+        "Ask faculty to walk you through a previous intercollegiate transportation case. Did students have to choose a route, defend a price or respond to a delay? Find out how teams form, whether remote students can participate and which facility tour would help a beginner understand the problem.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "190114": {
+    "name": "Metropolitan College of New York",
+    "route": "/colleges/new-york/metropolitan-college-of-new-york/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "MCNY Human Services degree and fieldwork",
+        "https://www.mcny.edu/academics/audrey-cohen-school-human-services-education/bachelor-professional-studies-human-services/"
+      ],
+      [
+        "Human Services course sequence and projects",
+        "https://www.mcny.edu/academics/audrey-cohen-school-human-services-education/bachelor-professional-studies-human-services/course-offerings/"
+      ],
+      [
+        "MCNY transfer credit requirements",
+        "https://www.mcny.edu/admissions-aid/admission/transfer-students/"
+      ],
+      [
+        "Undergraduate tuition and fees by semester",
+        "https://www.mcny.edu/admissions-aid/admission/tuition-fees/"
+      ],
+      [
+        "Financial aid, scholarships and grants",
+        "https://www.mcny.edu/admissions-aid/financial-aid/"
+      ],
+      [
+        "Current Bronx campus address and subway lines",
+        "https://www.mcny.edu/blog/faq-items/where-is-metropolitan-college-of-new-york-located/"
+      ],
+      [
+        "Learning Enhancement Center writing and math help",
+        "https://www.mcny.edu/current-students/academic-support/learning-enhancement/"
+      ],
+      [
+        "Career development and document review",
+        "https://www.mcny.edu/current-students/career-development/"
+      ]
+    ],
+    "description": "Plan a Human Services degree around your job at Metropolitan College of New York, including transfer credit, project work and travel to the Bronx campus.",
+    "question": "Can I use my current job for Human Services projects at Metropolitan College of New York?",
+    "answer": "Yes, if your work gives you a suitable problem to tackle. MCNY’s Bachelor of Professional Studies in Human Services allows students to apply course ideas at their current workplace or through an internship. Ask the program to review a specific project before promising your employer a result.",
+    "sections": {
+      "path": [
+        "What would a Constructive Action project look like?",
+        "The sequence moves from examining your own practice to work with groups, community partners and organizational change. Suppose your agency refers families to another organization but rarely hears back. You might propose a follow-up process and track whether it helps. Check that your idea fits the purpose of the semester and respects client privacy.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can I transfer straight into a later project?",
+        "MCNY allows up to 90 transfer credits for bachelor’s work, subject to program requirements. Its transfer page specifies a five-year limit on prior coursework and generally requires at least a C for relevant undergraduate classes. Send official transcripts and ask for a semester map showing which projects you still need in sequence.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Which tuition figure fits my schedule?",
+        "The spring and fall 2027 table quotes $10,817 per 12-credit undergraduate semester including listed fees. The Human Services course outline describes 15-credit semesters. Ask the bursar to price your actual registration before multiplying the published amount by the number of terms left. Have Financial Aid show where grants and scholarships reduce that bill.",
+        [
+          3,
+          1,
+          4
+        ]
+      ],
+      "daily": [
+        "Where do I go for classes in person?",
+        "MCNY lists its campus at 463 East 149th Street in the Bronx, near the 2 and 5 trains. For a class after work, time the journey from the site where you finish your shift. If you split your day between agencies, test the trip from the more distant one too.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Where can I get help explaining my results?",
+        "The Learning Enhancement Center offers both math and writing help. For a referral project, bring a table of anonymous counts to a math session and check which cases belong in the comparison. Then take a draft to a writing specialist and see whether your conclusion makes sense without a verbal explanation.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "How can the fieldwork help me change roles?",
+        "Career Development reviews résumés and other professional documents. Take a project summary and a posting for a role you want, such as a community liaison position. Ask which details show you can coordinate across agencies and how to describe your part without claiming credit for an entire team’s work.",
+        [
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask a faculty member in the Bronx?",
+        "Bring a short description of your job and ask which upcoming project would be hardest to complete there. Would you need permission to work with another team, or time at a second site? Find out how the college would help arrange an internship if your responsibilities change halfway through the degree.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "visit_address": {
+      "street": "463 East 149th Street",
+      "city": "Bronx",
+      "zip": "10455",
+      "source": "https://www.mcny.edu/blog/faq-items/where-is-metropolitan-college-of-new-york-located/"
+    }
+  },
+  "190655": {
+    "name": "CUNY New York City College of Technology",
+    "route": "/colleges/new-york/cuny-new-york-city-college-of-technology/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "City Tech B.Arch admission and supplemental review",
+        "https://www.citytech.cuny.edu/architecture/barch-admissions.aspx"
+      ],
+      [
+        "Architecture degrees and department location",
+        "https://www.citytech.cuny.edu/architecture/degrees.aspx"
+      ],
+      [
+        "Architecture transfer credit evaluation",
+        "https://www.citytech.cuny.edu/architecture/transfer-students.aspx"
+      ],
+      [
+        "Tuition for resident and nonresident students",
+        "https://citytech.cuny.edu/admissions/tuition-general.aspx"
+      ],
+      [
+        "City Tech financial aid office",
+        "https://www.citytech.cuny.edu/financial-aid/"
+      ],
+      [
+        "Directions to City Tech",
+        "https://www.citytech.cuny.edu/about-us/directions.aspx"
+      ],
+      [
+        "Student Success Center coaching",
+        "https://www.citytech.cuny.edu/ssc/student-success-services.aspx"
+      ],
+      [
+        "Professional Development Center career services",
+        "https://citytech.cuny.edu/pdc/"
+      ],
+      [
+        "Brooklyn campus tours",
+        "https://citytech.cuny.edu/campus-tours/"
+      ]
+    ],
+    "description": "Compare architecture degrees at City Tech in Brooklyn, from supplemental applications and transfer portfolios to studio schedules and tuition.",
+    "question": "Does a provisional offer from City Tech mean I have a seat in the Bachelor of Architecture program?",
+    "answer": "No. First-year applicants still need to submit the architecture department’s supplement and pass its review. City Tech says students who skip the supplement enter Architectural Technology’s B.Tech program instead. The professional Bachelor of Architecture admits students for fall entry only.",
+    "sections": {
+      "path": [
+        "Which degree matches the work I want to do?",
+        "The five-year Bachelor of Architecture is a 160-credit professional degree. Architectural Technology offers a four-year B.Tech focused on using technology across the phases of a building project. There is also an associate route covering design and construction documents. Compare the drawings students produce in each before you decide how long to spend in school.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should I save if I might transfer into architecture?",
+        "Keep your syllabi, course descriptions and a portfolio for technical and design studio credit evaluation. Show how you worked through a structural problem or put together construction documents alongside your finished designs. A reviewer needs to see what each course covered to judge where you might enter City Tech’s sequence.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much difference does another year make?",
+        "City Tech lists full-time resident degree tuition at $3,465 a semester. At that rate, two additional semesters would mean $6,930 in tuition alone. Nonresident degree students generally pay by the credit. Ask Financial Aid to map your FAFSA and any eligible New York TAP assistance across the full length of your program.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where should I go for an architecture appointment?",
+        "City Tech lists 300 Jay Street as its Brooklyn address, but the architecture department gives Voorhees Hall, room V-818, as its office. Confirm the building for your appointment and try the walk from your usual train exit carrying the kind of portfolio or model you expect to bring to class.",
+        [
+          1,
+          5
+        ]
+      ],
+      "support": [
+        "Who can help if a studio deadline conflicts with work?",
+        "The Student Success Center offers individual coaching on competing responsibilities and communicating with professors. Bring a calendar showing your shifts, studio hours and the steps left before a review. Ask the coach to help you identify the first point where you need an instructor’s input and draft a clear request.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "When should I show my work to a career adviser?",
+        "The Professional Development Center encourages students to connect in their first year. Try taking two examples from one project, an early sketch and a technical drawing. Ask which skills each demonstrates to an employer and how to explain your own contribution if several classmates worked on the design.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask on a Downtown Brooklyn tour?",
+        "Ask whether the general campus tour includes architecture spaces and whether you can arrange a department visit around it. Find out where students build models between classes, how late they can use those spaces and where they leave oversized work overnight. Those answers can change the practicality of commuting by subway.",
+        [
+          8,
+          1
+        ]
+      ]
+    }
+  },
+  "191597": {
+    "name": "Helene Fuld College of Nursing",
+    "route": "/colleges/new-york/helene-fuld-college-of-nursing/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Helene Fuld AAS curriculum and prerequisite semester",
+        "https://www.helenefuld.edu/curriculum-plan-aas/"
+      ],
+      [
+        "LPN to RN admissions and enrollment expenses",
+        "https://www.helenefuld.edu/admission-information-lpn-to-rn/"
+      ],
+      [
+        "Financial aid and 1199 reimbursement rules",
+        "https://www.helenefuld.edu/financial-aid/"
+      ],
+      [
+        "College tuition and fee schedules",
+        "https://www.helenefuld.edu/tuition-and-fees/"
+      ],
+      [
+        "Helene Fuld contact information and address",
+        "https://www.helenefuld.edu/contact-us/"
+      ],
+      [
+        "Registration calendar and prerequisite dates",
+        "https://www.helenefuld.edu/academic-calendar/"
+      ],
+      [
+        "Student counseling and wellbeing services",
+        "https://www.helenefuld.edu/wellbeing-services/"
+      ],
+      [
+        "Associate degree nursing learning outcomes",
+        "https://www.helenefuld.edu/student-learning-outcomes-aas/"
+      ]
+    ],
+    "description": "Plan the Helene Fuld LPN to RN route in Harlem, including the prerequisite semester, NursingCAS application, early expenses and work shifts.",
+    "question": "Can I plan on four semesters from my first class to the LPN to RN degree at Helene Fuld?",
+    "answer": "Allow time for prerequisites first. Helene Fuld lists a separate prerequisite semester before the four 15-week semesters in its associate degree plan. Ask admissions to mark your first prerequisite date and projected graduation on the same calendar before changing your work schedule.",
+    "sections": {
+      "path": [
+        "Which part of the program could take the most time away from work?",
+        "For cohorts entering from fall 2025 onward, the second semester carries 16 credits compared with 12 in each of the other three. Parent-Child Health Nursing and the second anatomy and physiology course share that term with English and human development. Compare clinical and lab hours before committing to extra shifts.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What do I need before applying as a practical nurse?",
+        "Helene Fuld requires a current US jurisdiction’s LPN license and registration. Submit through NursingCAS and have official transcripts sent directly, including records from the school where you trained as an LPN. Admission is rolling. Check whether an articulation agreement exempts you from the TEAS before you plan your test date.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Will my employer benefit cover the first classes?",
+        "The college says nursing prerequisites fall outside 1199 tuition reimbursement and financial aid. Clinical Nursing Skills tuition is due in full at registration. Ask for the current prerequisite bill, including the nonrefundable $100 enrollment deposit, and confirm when that deposit can be applied toward tuition after completing the required courses.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Which trip should I practice before rearranging my shifts?",
+        "Start with the Harlem campus at 24 East 120th Street. Check the registration calendar for the prerequisite period and time a trip from your workplace to campus at the hour you expect to leave. Ask separately where clinical assignments might take you and how far ahead you will know the reporting time.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "What if a rotating shift makes it hard to stay organized?",
+        "The college counselor offers short- and longer-term help with concerns including stress and disorganization. Bring a week that includes a shift change and a major assignment. The prerequisite semester also includes Pathways to Nursing Success. Ask which study strategies you can practice there before the heavier second term.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "How does the program build on my practical nursing experience?",
+        "Helene Fuld identifies clinical judgment and communication with patients, families and other professionals among its graduate outcomes. Ask a faculty member to describe how feedback on those skills changes between the two medical-surgical courses. A sample evaluation can help you see which responsibilities to develop before interviewing for a new role.",
+        [
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask at a Harlem admissions appointment?",
+        "Bring the expiration dates for your LPN registration and basic life support certification. Ask when to upload records through CastleBranch, who checks them and how to follow up if an item is still pending before classes. Find out which documents you will need to renew during the program.",
+        [
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "406024": {
+    "name": "Galen College of Nursing-Tampa Bay",
+    "route": "/colleges/florida/galen-college-of-nursing-tampa-bay/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Tampa Bay campus and directions",
+        "https://galencollege.edu/campuses/tampa-bay"
+      ],
+      [
+        "Tampa Bay LPN/LVN bridge",
+        "https://galencollege.edu/campuses/tampa-bay/lpn-lvn-adn-bridge"
+      ],
+      [
+        "Campus tuition and entry requirements",
+        "https://galencollege.edu/campuses/tampa-bay/tuition-admission"
+      ],
+      [
+        "Three-year BSN in Tampa Bay",
+        "https://galencollege.edu/campuses/tampa-bay/bsn"
+      ],
+      [
+        "Academic and personal support",
+        "https://galencollege.edu/experience/support"
+      ],
+      [
+        "Career support services",
+        "https://galencollege.edu/experience/support/career/services"
+      ],
+      [
+        "Tampa Bay curriculum and calendar",
+        "https://galencollege.edu/campuses/tampa-bay/catalog-resources"
+      ]
+    ],
+    "description": "Plan an LPN-to-ADN bridge at Galen’s Tampa Bay campus in St. Petersburg. Compare entry rules, lab fees and clinical travel before changing your work hours.",
+    "question": "Can an LPN complete Galen’s Tampa Bay bridge online while working?",
+    "answer": "The Tampa Bay bridge combines online work with required time in St. Petersburg. Galen lists it as a full-time, primarily on-campus option that can take as little as 18 months. Get a clinical schedule before committing to regular shifts.",
+    "sections": {
+      "path": [
+        "Which route builds on practical nursing?",
+        "The bridge builds on practical or vocational nursing training with courses in complex care and leadership. If you are coming straight from high school, compare the regular associate degree with the three-year BSN. The latter runs year-round, an important consideration if you depend on a summer job to cover tuition.",
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "admission": [
+        "Can I use a previous entrance test?",
+        "Check the bridge section of the Tampa Bay admissions table. It lists qualifying exams taken within five years, including a minimum TEAS score of 52. Ask admissions to review your practical nursing GPA and confirm when you need to show proof of an active, unencumbered license. Recent Galen graduates should ask about timing.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Why does the bill change by quarter?",
+        "In December 2026, Galen lists $452 per general education quarter credit and $497 per nursing quarter credit. Price each category after your transfer review. Then add fees for labs, clinicals and online sections. Ask your employer when tuition reimbursement arrives relative to Galen’s payment deadline. Does the policy cover supplies as well as tuition?",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "Where will you actually drive?",
+        "The Tampa Bay classroom address is 10200 Dr. Martin Luther King Jr. Street N in St. Petersburg. If you live across the bay, try that trip at class time. Find out which days are spent at clinical locations and how far ahead you learn the address for each assignment.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Fit tutoring into the work roster",
+        "Galen offers free tutoring from nursing educators, weekly supplemental sessions and academic advising by chat or appointment. Check when a session for your first nursing course meets. Ask classmates how they form study groups around shift changes and whether the same group can meet online during clinical weeks.",
+        [
+          4,
+          1
+        ]
+      ],
+      "career": [
+        "Show employers what changed after the bridge",
+        "Ask the Tampa Bay team about résumé and interview help, which can vary by campus. Bring one example of teamwork from your time as an LPN and one from a leadership course. Ask how to explain the new responsibilities you practiced while accurately describing your current license.",
+        [
+          5,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I bring on a visit?",
+        "Print the Tampa Bay bridge curriculum and academic calendar. Ask a staff member to mark the first simulation lab, the first clinical block and the weeks when both land together. Compare those dates with your work calendar and ask what happens if your employer changes a shift after registration.",
+        [
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  "408844": {
+    "name": "Florida National University-Main Campus",
+    "route": "/colleges/florida/florida-national-university-main-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Main campus and day care",
+        "https://www.fnu.edu/prospective-students/admissions/hialeah-campus/"
+      ],
+      [
+        "FNU campus locations",
+        "https://www.fnu.edu/campus-locations/"
+      ],
+      [
+        "Associate of Arts in Accounting",
+        "https://www.fnu.edu/programs/aa-accounting/"
+      ],
+      [
+        "Bachelor of Science in Accounting",
+        "https://www.fnu.edu/programs/bs-accounting-ac/"
+      ],
+      [
+        "Prior education documentation",
+        "https://catalog.fnu.edu/admission-financial-aid/admission-requirements"
+      ],
+      [
+        "Financial aid and expenses",
+        "https://www.fnu.edu/prospective-students/financial-aid/"
+      ],
+      [
+        "Hialeah advising offices",
+        "https://www.fnu.edu/academic-advising/"
+      ],
+      [
+        "Career Services",
+        "https://www.fnu.edu/career-services/"
+      ],
+      [
+        "Hialeah programs and campus visits",
+        "https://www.fnu.edu/fnu-hialeah-campus-programs-student-experience/"
+      ]
+    ],
+    "description": "Find Florida National University’s Hialeah main campus, compare accounting degrees and plan a visit around work, advising, parking and child care.",
+    "question": "Which Hialeah address should I use for Florida National University’s main campus?",
+    "answer": "Use 4425 W. Jose Regueiro (20th) Avenue, Hialeah. The main campus has a parking garage and hosts Little Angels Day Care. FNU’s separate Training Center at 4206 W. 12th Avenue also has a Hialeah address.",
+    "sections": {
+      "path": [
+        "Which accounting degree fits your first job?",
+        "FNU’s 61-credit accounting AA covers automated accounting and prepares students for bookkeeping or clerk positions. The 120-credit BS includes 34 credits of upper-level accounting. If you expect to continue after the AA, ask an adviser to show exactly which requirements carry forward and confirm the next Hialeah start for each program.",
+        [
+          2,
+          3,
+          8
+        ]
+      ],
+      "admission": [
+        "Who evaluates a diploma earned abroad?",
+        "FNU’s catalog separates two cases for international secondary school records. For federal aid applicants, Financial Aid requests an evaluation after Admissions receives the official document. Other applicants submit a document-by-document evaluation with their records. Ask which evaluators FNU accepts before ordering a report, especially if you also have college credits to review.",
+        [
+          4
+        ]
+      ],
+      "cost": [
+        "Build a budget around the actual commute",
+        "Hialeah has a Financial Aid Office that can walk through your FAFSA and award letter. Bring the proposed class days for each accounting plan. Calculate the added cost of parking, transportation and child care for each trip, then compare what you would owe after grants with what you would need to borrow.",
+        [
+          0,
+          5
+        ]
+      ],
+      "daily": [
+        "Can one stop cover class and child care?",
+        "Little Angels Day Care serves the community from the main campus. Before building your work schedule around it, check openings, age limits, fees and pickup hours. Walk from the garage to the center and on to the classroom. Allow time for that same walk after your last class lets out.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Where can I review my first schedule?",
+        "The main campus lists academic advising in MB122 and Allied Health advising in JR302. For business classes, start at MB122 with a list of your fixed work hours. Ask which required subjects tend to fill first and when you could meet classmates on campus between work and school.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Practice explaining your accounting work",
+        "FNU offers interview coaching and résumé help to students and alumni. Bring a sample bookkeeping assignment to Career Services and explain how you found a discrepancy. Ask which software skills to highlight for a clerk opening and which qualifications local employers look for when hiring for more advanced positions.",
+        [
+          2,
+          7
+        ]
+      ],
+      "visit": [
+        "What should you verify before leaving Hialeah?",
+        "Have Admissions mark the building and campus next to every class on a sample schedule. Which accounting requirements can you finish on 20th Avenue? If a section moves online or another location has an earlier opening, how would that affect the time you spend away from work and family?",
+        [
+          1,
+          8
+        ]
+      ]
+    }
+  },
+  "426314": {
+    "name": "Embry-Riddle Aeronautical University-Worldwide",
+    "route": "/colleges/florida/embry-riddle-aeronautical-university-worldwide/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Aviation Business Administration BS",
+        "https://erau.edu/degrees/bachelor/aviation-business-administration/"
+      ],
+      [
+        "Worldwide application and document delivery",
+        "https://erau.edu/apply"
+      ],
+      [
+        "Worldwide transfer portal",
+        "https://erau.edu/admissions/estimate-your-transfer-credit"
+      ],
+      [
+        "Worldwide tuition and living expenses",
+        "https://erau.edu/admissions/tuition-and-costs"
+      ],
+      [
+        "Online classes and virtual visits",
+        "https://erau.edu/student-experience/online-learning?campus=WW"
+      ],
+      [
+        "Worldwide student organizations and eUnion",
+        "https://erau.edu/about/news-and-stories/news/new-worldwide-campus-group-helps-students-lock-in-leadership-skills-and-professional-connections"
+      ],
+      [
+        "Online career advising",
+        "https://erau.edu/about/news-and-stories/hub-spoke/stories/resources-available-to-embry-riddle-students"
+      ]
+    ],
+    "description": "Compare Embry-Riddle Worldwide with the residential Daytona Beach campus. See how to estimate FAA credit, price an online class and plan for live meetings.",
+    "question": "Does Embry-Riddle Worldwide require a move to Daytona Beach?",
+    "answer": "You can study online through Worldwide without moving to Daytona Beach. The university uses a Daytona Beach mailing address for Worldwide records. Choose Worldwide & Online on the application for this route. The residential Daytona Beach campus has separate options.",
+    "sections": {
+      "path": [
+        "Which business decisions interest you?",
+        "Worldwide offers the aviation business administration bachelor’s with a management focus and an Aviation Marketing option. The latter includes consumer behavior, public relations and strategic marketing. If you are interested in why travelers choose one airline over another, ask how much of the marketing coursework involves analyzing passenger decisions.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Where can I check FAA or military credit?",
+        "Use the Worldwide transfer portal to compare up to three majors. Enter college courses, FAA credentials, military learning and exam credit, then see which requirements appear satisfied in each plan. Bring the estimate to Admissions for review. Worldwide advises applying at least 30 days before your intended start. Ask which official records you still need to send for a final decision.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What does one online course cost?",
+        "For 2026–27, Worldwide lists standard civilian undergraduate tuition at $542 per credit for online study. A three-credit class at that rate comes to $1,626 before fees or materials. Its annual aid budget assumes four full-time terms. Ask Financial Aid to model your actual load if you plan one class at a time. Check military rate eligibility separately.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "How does the schedule fit around shifts?",
+        "Worldwide has no university-operated housing. If you study from home, check the time zone on each live session before committing to a course. Canvas holds assignments and discussions, and flexible coursework still has weekly deadlines. Set aside a second study window for weeks when a shift runs long.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Find a study group across time zones",
+        "Use your ERNIE credentials to explore eUnion and look for a group with meetings during your waking hours. Ask whether members work on projects between meetings. For help with a difficult class, Worldwide also provides online access to tutoring, academic advising and the Hunt Library.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Make an online career appointment count",
+        "Worldwide students can review résumés and rehearse interview scenarios with Career Services online. Bring an airline job description and one class project. Ask how to describe a decision you made from customer data in terms that would make sense to both an operations manager and a marketing recruiter.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during a virtual visit?",
+        "Join a Worldwide virtual information session with your transfer estimate and next work roster handy. Which remaining course has a live meeting? When does it run again if you miss this start? Ask an adviser to show where you would see those details before you register for a section.",
+        [
+          4,
+          2
+        ]
+      ]
+    }
+  },
+  "199847": {
+    "name": "Wake Forest University",
+    "route": "/colleges/north-carolina/wake-forest-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Programs and labs at Wake Downtown",
+        "https://admissions.wfu.edu/academics/wake-downtown/"
+      ],
+      [
+        "Wake Downtown shuttle and parking guidance",
+        "https://wakedowntown.wfu.edu/students/"
+      ],
+      [
+        "First-year application plans",
+        "https://admissions.wfu.edu/become-a-deacon/first-year/"
+      ],
+      [
+        "Undergraduate attendance costs for 2026–27",
+        "https://financialaid.wfu.edu/cost-of-attendance/undergraduate/"
+      ],
+      [
+        "Peer and subject tutoring",
+        "https://class.wfu.edu/find-a-tutor/"
+      ],
+      [
+        "Engineering student projects and showcases",
+        "https://engineering.wfu.edu/category/student-projects/"
+      ]
+    ],
+    "question": "How much time should Wake Forest students allow between Reynolda and Wake Downtown classes?",
+    "answer": "Leave at least 30 minutes between classes on the two sites. Wake Forest estimates a 15-minute shuttle ride, but getting out of class, reaching a stop and walking to a lab also take time. This matters for students combining engineering or biochemistry courses downtown with classes on the Reynolda campus.",
+    "description": "Plan a Wake Forest engineering schedule across two Winston-Salem locations, compare admission plans and see how students present senior design projects.",
+    "sections": {
+      "path": [
+        "Which subjects would take me downtown?",
+        "Wake Downtown houses engineering, biochemistry and molecular biology, and the medicinal chemistry concentration. Its project studios and research labs share a building with the medical school. If you like the idea of designing something for patients, compare the engineering work involved in building a device with the chemistry involved in developing a drug.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I apply early and still compare aid offers?",
+        "Wake Forest offers a nonbinding Early Action option specifically for first-generation college students. Check how admissions defines eligibility before picking that plan. Regular Decision also leaves room to compare offers. Both Early Decision rounds involve a commitment to enroll if admitted, so talk through a realistic family budget before selecting either one.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What belongs in the first semester budget?",
+        "For 2026–27, Wake Forest lists a $380 first-semester orientation fee for new students in addition to standard fees. Separate billed items like campus housing and meals from estimates for books, equipment and travel. Compare your grant and scholarship offer with both groups of expenses before deciding how much you can spend on trips home.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Could I just drive to my lab?",
+        "Check parking eligibility first. Wake Downtown allows certain off-campus students in the downtown majors to apply for a paid space in lot P4. Students living on campus can look at nearby decks or take the shuttle. If a studio runs late, check the return schedule before committing to a meeting on Reynolda.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Who could help with a technical report?",
+        "Start by identifying where the argument breaks down. If the problem is explaining what your group learned, the Writing Center offers live and asynchronous feedback. For a calculation from a mathematics or statistics class, the Math & Stats Center has peer tutors. Ask about availability before a major project comes due.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How do engineering students show employers what they built?",
+        "At the April 2026 Engineering Design Showcase downtown, seniors demonstrated capstone projects and presented posters. Look through examples with a particular job in mind. Would you be able to talk through a design choice, show the test that changed it and distinguish your own contribution from the work of the team?",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I try on a Winston-Salem visit?",
+        "Make the trip between campuses at a time you might actually have class. Then ask an engineering student how often a group returns downtown outside scheduled studio hours, where teammates meet to revise a prototype and what they can take back to Reynolda to work on independently.",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    }
+  },
+  "199999": {
+    "name": "Winston-Salem State University",
+    "route": "/colleges/north-carolina/winston-salem-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Motorsport Management BS and internship hours",
+        "https://www.wssu.edu/admissions/programs/motorsport-management.html"
+      ],
+      [
+        "WSSU first-year admission checklist",
+        "https://www.wssu.edu/admissions/apply/freshman-applicants.html"
+      ],
+      [
+        "Net price calculator and aid application guidance",
+        "https://www.wssu.edu/admissions/scholarships-and-financial-aid/resources/"
+      ],
+      [
+        "Residence requirements and housing confirmation",
+        "https://www.wssu.edu/student-life/housing-and-residence-life/apply-for-housing.html"
+      ],
+      [
+        "Learning Support Services at Hill Hall",
+        "https://www.wssu.edu/academics/colleges-and-departments/university-college-and-lifelong-learning/learning-support-services/index.html"
+      ],
+      [
+        "Campus activities and student organizations",
+        "https://www.wssu.edu/student-life/university-student-activities-and-engagement/index.html"
+      ],
+      [
+        "April 2026 NASCAR Campus Lab marketing event",
+        "https://www.wssu.edu/about/news/articles/2026/04/wssus-nascar-program-brings-rising-star-rajah-caruth-back-to-campus-for-marketing-event.html"
+      ]
+    ],
+    "question": "How much internship experience will I get in Winston-Salem State’s motorsport management degree?",
+    "answer": "Winston-Salem State University specifies at least 480 hours of internship experience in motorsport management. That works out to 12 weeks at 40 hours a week if completed full time. Ask how students divide those hours among terms and how far they travel from campus for shifts.",
+    "description": "Explore Winston-Salem State’s motorsport management degree, internship schedule, housing rules and opportunities to try event marketing on campus.",
+    "sections": {
+      "path": [
+        "Would I enjoy the business side of racing?",
+        "Picture a race at Bowman Gray Stadium. Who gets the sponsors in place, briefs the media and makes sure spectators know where to go? WSSU combines business courses with experience at the stadium. If you would rather design a component for the car, compare the course list with an engineering curriculum before choosing this major.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What needs to reach admissions?",
+        "Have your school send an official transcript and check the freshman checklist for the application fee and testing rules tied to your weighted GPA. If you apply while still in high school, plan to send a final transcript after graduation if admitted. Ask the department when you can formally enter the major.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How do I estimate costs before I have an offer?",
+        "WSSU advises first-time freshmen to select on-campus housing in its net price calculator. It estimates what comparable students paid in an earlier year after grants and scholarships. Complete the FAFSA for federal aid consideration. Add a separate line for trips to an internship once you know where you might work.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Can I commute from home in Winston-Salem?",
+        "Students entering as first-time freshmen have a four-semester campus residency requirement. To request an exception, complete the housing exemption form and wait for a decision before budgeting as a commuter. For a room on campus, look for separate emails confirming payment and submission of the application in your WSSU inbox.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where could I try organizing events as a new student?",
+        "At the Student and Community Involvement Fair, ask about the Campus Activities Board and the Campus Life Marketing Committee. Find out who handles promotion for the next event. If project deadlines start competing with coursework, Learning Support Services in Hill Hall offers both individual and group tutoring.",
+        [
+          5,
+          4
+        ]
+      ],
+      "career": [
+        "How does the NASCAR Campus Lab select students?",
+        "WSSU’s account of the April 2026 campus event describes a fall selection process run by NASCAR that included videos and interviews. The students planned a celebration featuring driver and alumnus Rajah Caruth. Ask about the next selection cycle and whether any work in the lab could count toward an internship.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask about past placements?",
+        "Charlotte Motor Speedway is one of the department’s examples of a previous internship site. Ask an advisor to compare a recent race weekend shift there with a weekday marketing assignment closer to campus. Who supervised each student, and what work could they share later with a prospective employer?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "200004": {
+    "name": "Western Carolina University",
+    "route": "/colleges/north-carolina/western-carolina-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Anthropology at Western Carolina",
+        "https://www.wcu.edu/learn/programs/anthropology/index.aspx"
+      ],
+      [
+        "First-year admission requirements",
+        "https://www.wcu.edu/apply/undergraduate-admissions/first-year-students/admission-requirements.aspx"
+      ],
+      [
+        "NC Promise and 2026–27 residential costs",
+        "https://www.wcu.edu/apply/undergraduate-admissions/costs-and-aid/ncpromise-faq.aspx"
+      ],
+      [
+        "Housing requirements and local exceptions",
+        "https://www.wcu.edu/experience/life-on-campus/housing-residence-life/about/faq.aspx"
+      ],
+      [
+        "Writing and Learning Commons course tutoring",
+        "https://www.wcu.edu/learn/academic-success/tutoring-services/services-resources/course-tutoring.aspx"
+      ],
+      [
+        "Research station mission and tour policy",
+        "https://www.wcu.edu/learn/departments-schools-colleges/cas/social-sciences/anthsoc/foranth/forensic-anthro-facilities.aspx"
+      ],
+      [
+        "2026–27 undergraduate catalog, forensic anthropology",
+        "https://www.wcu.edu/_files/Undergraduate_Catalog_2026-27.pdf#page=180"
+      ]
+    ],
+    "question": "Can prospective Western Carolina students tour the forensic anthropology research station?",
+    "answer": "No. Western Carolina University excludes public and school tours of its Forensic Osteology Research Station in Cullowhee out of respect for donors. You can still explore the forensic anthropology concentration by discussing coursework, research opportunities and the responsibilities students take on before working with donated remains.",
+    "description": "Explore Western Carolina’s forensic anthropology concentration, plan a Cullowhee visit and compare NC Promise tuition with residential expenses.",
+    "sections": {
+      "path": [
+        "How much of the degree focuses on forensics?",
+        "The 2026–27 catalog lists nine credits for the forensic anthropology concentration, covering an introduction to the field, human osteology, and forensic methods and theory. The larger anthropology program also explores language, culture and archaeology. That breadth could suit someone interested in both the biology of the skeleton and the cultural context of human remains.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Which high school courses should I check first?",
+        "WCU’s first-year admission requirements include three science units covering life science, physical science and a lab course. Review how your school records laboratory work with a counselor. Also check your senior math plan against the requirement for an advanced unit beyond Algebra II, especially if an elective would take its place.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What does $500 tuition leave out?",
+        "WCU’s 2026–27 NC Promise example lists $500 in tuition per fall or spring semester for a full-time North Carolina undergraduate. Add fees, a residence hall, the basic unlimited meal plan and residential technology charges, and the example comes to $8,226.10 to $8,748.10 per semester. Compare that with your aid offer and budget separately for personal expenses.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Could I live with family near Cullowhee?",
+        "WCU generally requires freshmen to live on campus for two academic years. If you live with a parent or legal guardian in Jackson County or a county that borders it, you can request an exemption through the Housing Portal. Confirm approval before relying on a commuting budget or declining a room.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "How can I meet people studying the same material?",
+        "Start with the Anthropology Club to find students who have taken courses you are considering. For structured help, the Writing and Learning Commons offers free small-group tutoring for selected courses. Look up the class first and reserve a place at least 24 hours ahead, especially before an exam.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "What kind of work could I explore before graduate school?",
+        "WCU’s Ethnography Laboratory documents cultural life in the Southern Mountains, while the Human Identification Laboratory focuses on human remains. Ask faculty how students contribute to each setting. Comparing an interview project with a skeletal analysis assignment could help you decide whether to pursue community research or further training in forensic anthropology.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask an advisor on campus?",
+        "Bring the catalog description of Human Osteology. Ask how students prepare for that course, which assignments teach ethical handling of donated material and how faculty decide who can join a supervised research project. If you are uncertain about working with remains, ask how early you can explore another concentration.",
+        [
+          5,
+          6,
+          0
+        ]
+      ]
+    }
+  },
+  "130934": {
+    "name": "Delaware State University",
+    "route": "/colleges/delaware/delaware-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "question": "Can I start in Professional Pilot at Delaware State University?",
+    "answer": "No. As of December 12, 2026, Delaware State says Professional Pilot is closed to new students. The university also lists Aviation Management and Professional Helicopter Pilot. Ask about availability in each before applying. Neither listing guarantees a later switch into Professional Pilot.",
+    "description": "Check Delaware State’s pilot admissions notice, compare aviation paths and budget for flight costs, housing and the trip to class in Dover.",
+    "sections": {
+      "path": [
+        "Would I be happy running an airport instead of flying into it?",
+        "Aviation Management prepares students for further training in areas such as airport operations and corporate flight departments. DSU describes a different sequence of certifications for Professional Pilot. If your goal is to fly commercially, ask for the list of flight courses you could actually take under the major on your offer letter.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When should I ask about a place in flight training?",
+        "Before you pay a deposit, send admissions your intended concentration and starting term. The undergraduate application instructions ask high school students to submit an unofficial transcript first and mail the official one after graduation. Get separate confirmation of the aviation track you can enter before turning down another offer.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What if my scholarship covers tuition?",
+        "You could still face a substantial bill. DSU excludes nonrefundable flight labs from its university scholarships, including Inspire. Flight physicals, knowledge exams and certification flight tests are also student expenses. Start with the aviation cost estimate for your residency category, then ask financial aid to mark the expenses your particular award covers.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "What would a room at Living and Learning Commons be like?",
+        "The former Dover Sheraton has double rooms and study space. In the housing portal, your credits and classification determine whether you see the apartment or traditional application. Check the required deposit before you begin. If you plan to live at the Commons, time a trip to your earliest class before settling on a schedule.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Where can I get help with a quantitative class?",
+        "Look up the tutoring and Supplemental Instruction schedule through Integrated Academic Support Services. Take an attempted problem to the session so you can identify exactly where the calculation went off course. If your class has a study group, compare its meeting time with your commute.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I try the management side before senior year?",
+        "The Hornet Career Roadmap calls for internship or work experience by the junior stage. Ask a career adviser to help you compare an airport operations internship with a campus leadership project where you coordinate people and schedules. Keep a concrete example of a decision you made for your first interview.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should a high school senior do on Hornet Days?",
+        "Visit a class and talk with current students about activities they can fit between courses. Then take your sample schedule to aviation staff. Ask where each class meets and whether an ordinary campus tour includes any training facilities you want to see.",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Aviation concentrations and flight costs",
+        "https://www.desu.edu/academics/academic-affairs/aviation"
+      ],
+      [
+        "Undergraduate application instructions",
+        "https://www.desu.edu/admissions/apply-now"
+      ],
+      [
+        "Aviation cost of attendance",
+        "https://www.desu.edu/admissions/financial-aid/cost-attendance"
+      ],
+      [
+        "Living and Learning Commons",
+        "https://www.desu.edu/student-life/housing-dining/residential-halls/living-learning-commons"
+      ],
+      [
+        "Housing application and deposit",
+        "https://www.desu.edu/student-life/housing-dining/apply-housing"
+      ],
+      [
+        "Tutoring and Supplemental Instruction",
+        "https://www.desu.edu/academics/student-success/integrated-academic-support-services"
+      ],
+      [
+        "Hornet Career Roadmap",
+        "https://www.desu.edu/student-life/career-services/student-services/hornet-career-roadmap"
+      ],
+      [
+        "Hornet Days and campus tours",
+        "https://www.desu.edu/admissions/visit-dsu/admissions-events"
+      ]
+    ]
   }
 }
