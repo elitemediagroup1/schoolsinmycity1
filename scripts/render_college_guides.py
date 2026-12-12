@@ -108,7 +108,7 @@ def render_guide(output, row, profile, original):
         pulse = re.search(r'<section id="pulse">.*?</section>', output[start:end], re.S)
         # Retain verified media when present. Never imply a stock image depicts the campus.
         media = pulse[0] if pulse and re.search(r'data-youtube-channel-id="[^"]+"', pulse[0]) else ''
-        hero = (f'<p class="advisor-lede">{esc(profile["question"])}</p>{actions}</div>'
+        hero = (f'<h2 class="advisor-lede">{esc(profile["question"])}</h2>{actions}</div>'
                 '<div class="campus-intro"><span class="pill">College guide</span>'
                 f'<p>{esc(profile["answer"])}</p><a class="btn" href="#school-story">Explore the guide</a></div>'
                 '</div></section>')

@@ -5457,5 +5457,1763 @@
       ]
     ],
     "template_sha256": "8127fc33958e09bb37244a99fa672cc089abe1e2820569318b3ff1114f599381"
+  },
+  "104151": {
+    "name": "Arizona State University Campus Immersion",
+    "route": "/colleges/arizona/arizona-state-university-campus-immersion/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare ASU’s mechanical engineering options in Tempe and at Polytechnic, including transfer requirements, the Gold shuttle and engineering career fairs.",
+    "question": "Should I visit Tempe or Polytechnic for mechanical engineering at Arizona State?",
+    "answer": "Visit Tempe for ASU’s campus-based Mechanical Engineering BSE. At Polytechnic, the degree is Engineering with a concentration in Mechanical Engineering Systems. If both interest you, leave room in your tour schedule for a shuttle ride of about 50 minutes between campuses.",
+    "sections": {
+      "path": [
+        "Two ways to study how machines work",
+        "At Tempe, the mechanical engineering curriculum connects energy transfer and mechanical design with sensors and controls. At Polytechnic, students take on a design project every semester, working across disciplines while developing a mechanical specialty. Imagine a team building a cooling system. Would you want to spend the term investigating how heat moves or figuring out how several teams’ contributions fit together? Ask to see a first-year assignment from each program.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How the Tempe program reviews transfer grades",
+        "With at least 24 transferable credits, Mechanical Engineering offers two routes for meeting its additional admission standards. One starts with a 3.00 transfer GPA and includes a math and science competency check if ASU requires a high school transcript. The other calls for a 2.50 transfer GPA and a 2.75 GPA across MAT 265, MAT 266, PHY 121 and PHY 122. Have ASU match your courses before calculating that average.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Price the exact program",
+        "ASU’s 2026–27 first-year estimate averages $14,814 in tuition and mandatory fees for Arizona residents. Run the tuition calculator for the major and campus you plan to attend. If you qualify for a Pell Grant, check Arizona Promise eligibility and ask how much tuition would remain after other scholarships and grants.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Leave a gap around the Gold shuttle",
+        "In Tempe, the Gold route stops by the light rail station at Rural Road and University Drive. Polytechnic stops include the SIM Building and Lot 37. Add time for the walk, the wait and the ride before promising to make a meeting on the other campus after class.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where to meet other engineering students",
+        "Stop by the Fulton Difference Student Center in Engineering Center G, Room 133, in Tempe. Peer mentors also hold office hours on both campuses. Ask which student groups welcome beginners and how to join a study group for your first math class.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Plan for the right career fair",
+        "Fulton schedules recruiting events at both campuses. Its spring 2027 calendar lists undergraduate fairs at Tempe’s Memorial Union and a multi-level fair at Polytechnic’s Sun Devil Fitness Complex. Check the employer lists and come ready to explain a design choice you made on a team.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to see a project that changed direction",
+        "What was the first thing the team tested? Who spotted the problem, and which course gave them time to try again? Ask how students divide tasks when everyone wants experience building the prototype.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Mechanical Engineering at Tempe",
+        "https://degrees.asu.edu/bachelors/major/ASU00/ESMAEMBSE/mechanical-engineering/"
+      ],
+      [
+        "Mechanical Engineering Systems at Polytechnic",
+        "https://degrees.asu.edu/bachelors/major/ASU00/TSEGRMEBSE/engineering-mechanical-engineering-systems/"
+      ],
+      [
+        "Fulton entry requirements by credit count",
+        "https://engineering.asu.edu/admission-requirements/"
+      ],
+      [
+        "Resident tuition and aid for 2026–27",
+        "https://admission.asu.edu/cost-aid/resident-first-year"
+      ],
+      [
+        "Gold route travel times and stops",
+        "https://cfo.asu.edu/gold-route"
+      ],
+      [
+        "Fulton Difference Student Center",
+        "https://students.engineering.asu.edu/fdsc/"
+      ],
+      [
+        "Fulton peer mentors",
+        "https://students.engineering.asu.edu/peer-mentors/"
+      ],
+      [
+        "Engineering career fairs",
+        "https://career.engineering.asu.edu/career-fairs/"
+      ]
+    ]
+  },
+  "104160": {
+    "name": "Arizona Western College",
+    "route": "/colleges/arizona/arizona-western-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Follow Arizona Western College’s crop production pathway in Yuma, from agriculture advising and transfer plans to tuition, bus passes and local mentors.",
+    "question": "Can I start an agriculture degree at Arizona Western College and stay in Yuma for a bachelor’s?",
+    "answer": "Yes. Arizona Western lists Crop Production as a transfer degree with a local route to the University of Arizona in Yuma. Start with an AWC agriculture faculty advisor and confirm the current bachelor’s program and course schedule with the university before you register.",
+    "sections": {
+      "path": [
+        "What would you look for in a Yuma field?",
+        "Take two rows of the same crop that grow at different rates. If you’d like to know how the soil holds water and which nutrients the plants can use, look at the Crop Production course plan. If you’re more interested in why a farm struggles to get its harvest to market, ask the agriculture department about its business and distribution coursework before choosing a degree.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Get a plan from both colleges",
+        "Bring the Crop Production checklist to your first advising session. Mark the math and science courses you can take immediately and circle those with prerequisites. Then meet with the University of Arizona’s Yuma team. Which classes count toward the bachelor’s major, when should you apply to transfer and which upper-level courses can you take locally in your intended start term?",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What would one more course cost?",
+        "For 2026–27 the standard Arizona resident rate in Yuma puts 12 credits at $1,260 and 15 credits at $1,575, a $315 difference before additional fees. Check lab costs separately. AWC requires admission before it can award aid and offers in-person or Zoom help with applications. Ask how adding three credits would affect your award.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Get the sticker before your first bus ride",
+        "Students living in the transit service area pay a transportation fee at registration. Bring your AWC ID to the Business Office in the 3C Building for a YCAT sticker. Renew it each semester for unlimited rides. Check the return timetable against your latest lab and ask whether any field visits leave from another location.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Make the most of a gap between labs",
+        "The Yuma campus has separate Math and Writing centers. Try bringing a table of measurements to one session and a draft explaining what the numbers mean to another. For a chance to meet students who share your career interests, ask about the Agricultural Mentorship Academy’s monthly gatherings.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Meet someone who works in local agriculture",
+        "The academy matches selected students with industry mentors and organizes tours of local agricultural businesses. Before applying, ask about eligibility and the time commitment. On a tour, find out which decisions a new hire can make independently and which call for a supervisor’s review.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask for an example from the desert Southwest",
+        "How do students compare soil and water conditions across growing sites? Ask an instructor to show you a sample assignment and explain where students gather the data. How much time do teams spend outdoors, in a lab and writing up recommendations?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Agriculture at Arizona Western",
+        "https://www.azwestern.edu/degrees-and-certificates/agriculture"
+      ],
+      [
+        "Crop Production transfer degree",
+        "https://www.azwestern.edu/degrees-and-certificates/transfer-degree/crop-production"
+      ],
+      [
+        "University of Arizona partnership in Yuma",
+        "https://www.azwestern.edu/student-support/transfer-services/transfer-from-awc/ua"
+      ],
+      [
+        "AWC tuition for 2026–27",
+        "https://www.azwestern.edu/admissions/tuition-and-fees"
+      ],
+      [
+        "Financial aid application help",
+        "https://www.azwestern.edu/financial-aid"
+      ],
+      [
+        "YCAT student passes",
+        "https://www.azwestern.edu/ycat"
+      ],
+      [
+        "Yuma tutoring centers",
+        "https://www.azwestern.edu/student-success-center/locations"
+      ],
+      [
+        "Agricultural Mentorship Academy",
+        "https://www.azwestern.edu/continuing-ed/Agricultural-Mentorship-Academy"
+      ]
+    ]
+  },
+  "105330": {
+    "name": "Northern Arizona University",
+    "route": "/colleges/arizona/northern-arizona-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Understand Northern Arizona University’s forestry application in Flagstaff, including preprofessional courses, transfer credit, fees and field experience.",
+    "question": "Does admission to Northern Arizona University give me a place in the professional forestry program?",
+    "answer": "NAU admission lets you begin the preprofessional forestry courses. You’ll apply separately for the professional program in the spring before you want to start it. The 2026–27 catalog lets you apply after completing at least 36 of the 50 preprofessional units.",
+    "sections": {
+      "path": [
+        "Which decisions about a forest interest you?",
+        "Imagine a trail through a forest that needs restoration. You could study how the trees respond, what changes for wildlife or how nearby communities use the land. NAU combines a common professional curriculum with a choice of focus. Compare the Forest Resilience and Adaptation, Wildlife Ecology and Management, and Human Dimensions of Forestry certificates by asking what evidence each student would collect along that trail.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will your science labs count toward the 50 units?",
+        "The forestry school publishes course matches for Arizona colleges, including Coconino Community College and Arizona Western. Check biology and chemistry lectures and labs separately. The professional program requires a 2.75 GPA in specified preprofessional coursework and at least a C in listed courses. Conditional admission still requires finishing the remaining coursework and meeting the grade rules before professional classes begin.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Which Flagstaff price applies to you?",
+        "NAU estimates 2026–27 undergraduate tuition and fees of $14,377 for Arizona residents in Flagstaff. Its Western Undergraduate Exchange estimate is $20,757. Confirm which rate applies to your offer and use the net price calculator to estimate aid. Ask the forestry school about scholarships and whether you’ll need to budget for field clothing or equipment before classes start.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "Do you need a car for field days?",
+        "The free Lumberjack Loop shuttle covers campus and Mountain Line serves Flagstaff. Try mapping a trip from your proposed housing to your first classroom. For an off-campus project, ask where students meet, who arranges transportation and what time you’d return before committing to an afternoon shift at work.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Get to know the forestry community early",
+        "NAU’s Forestry Club doubles as the student chapter of the Society of American Foresters. Ask about its next social event while you’re still taking introductory science classes. If a prerequisite gets difficult, the Academic Success Centers offer free tutoring and coaching both online and in person.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Learn what a local agency needs",
+        "The club works with local agencies on land management projects. Ask whether you can follow a project from its first site visit through the final report. Use the school’s conservation job board to compare the work you did with the skills employers request for seasonal roles.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "Bring a calendar to forestry advising",
+        "If you finish your 36th unit in May, can you still meet that spring’s application deadline? Which classes could you take if you had to wait another year? Ask the advisor to mark the next available start for each remaining prerequisite.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "NAU forestry requirements for 2026–27",
+        "https://catalog.nau.edu/Catalog/details?plan=FORBSFX"
+      ],
+      [
+        "Forestry transfer equivalencies",
+        "https://in.nau.edu/school-forestry/resources/advising/transfer-students/"
+      ],
+      [
+        "Flagstaff tuition and aid estimates",
+        "https://nau.edu/fees/upcoming-tuition/"
+      ],
+      [
+        "Campus and Flagstaff transit",
+        "https://nau.edu/flagstaff-campus/transportation/"
+      ],
+      [
+        "Academic Success Centers",
+        "https://nau.edu/flagstaff-campus/academic-success-centers/"
+      ],
+      [
+        "Forestry Club activities",
+        "https://in.nau.edu/school-forestry/resources/clubs-organizations/forestry-club/"
+      ],
+      [
+        "School of Forestry scholarships and career resources",
+        "https://in.nau.edu/school-forestry/student-resources/"
+      ]
+    ]
+  },
+  "104586": {
+    "name": "Embry-Riddle Aeronautical University-Prescott",
+    "route": "/colleges/arizona/embry-riddle-aeronautical-university-prescott/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Study applied meteorology at Embry-Riddle in Prescott. Compare transfer credit, residence halls, financial aid and hands-on weather forecasting.",
+    "question": "Can I study weather forecasting at Embry-Riddle in Prescott without training as a pilot?",
+    "answer": "Yes. The Prescott campus offers an in-person, 120-credit B.S. in Applied Meteorology. Flight is one of several possible minors. You can focus on reading weather data and testing forecasts, then work with a faculty member on a capstone research project.",
+    "sections": {
+      "path": [
+        "Try forecasting a storm twice",
+        "In Prescott’s Meteorology Lab, students can compare current observations from two weather stations and rooftop radar with computer models. Imagine predicting when a storm will reach town, then using archived data to check your call. If you enjoy figuring out where a model went wrong, ask how students turn those investigations into research.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Find out where your math credits land",
+        "Use the Residential Transfer Portal for Prescott and Daytona Beach to enter previous coursework and exam credits. You can compare up to three degree options at once. Take the estimate to advising and ask which classes let you move ahead in the science sequence and which count toward electives.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Price the program you intend to take",
+        "First-year applicants can select Prescott in Embry-Riddle’s net price calculator to estimate costs and aid. Save that estimate and request an itemized comparison if you’re considering the Flight minor or a certification in airline dispatching. Check whether training, testing and equipment would add expenses beyond your meteorology plan.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Compare a shared suite with an apartment",
+        "Mingus Mountain near Earhart’s Dining Hall houses first-year and transfer students in suites with double bedrooms and shared kitchenettes. Transfers can also ask about Thumb Butte’s T3 apartments, where bedrooms and bathrooms are private. On a tour, check where you could record a weather briefing without disturbing roommates.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Take a forecast to two different tutors",
+        "The Prescott Tutoring Center in STEM Building 76 offers drop-ins and individual appointments. Bring the calculation that changed your prediction. For the presentation itself, try the Writing & Design Lab in the library. Ask a classmate to read your map first and explain what they think will happen.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Build a sample for two audiences",
+        "The degree lists aviation forecasting and broadcast meteorology as career paths. Try making two versions of one capstone finding. Explain the timing and uncertainty of a storm to an airport operations team, then make a short public forecast for people planning an outdoor event.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to see yesterday’s forecast",
+        "Can a student pull up the model output and compare it with what the Prescott stations recorded? When do undergraduates first get access to the archive? How does a student find a faculty mentor for a project on Arizona thunderstorms?",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Prescott Applied Meteorology B.S.",
+        "https://erau.edu/degrees/bachelor/applied-meteorology"
+      ],
+      [
+        "Prescott Meteorology Lab",
+        "https://erau.edu/research-and-innovation/labs/meteorology-lab"
+      ],
+      [
+        "Residential transfer credit estimates",
+        "https://erau.edu/admissions/estimate-your-transfer-credit"
+      ],
+      [
+        "Embry-Riddle net price calculators",
+        "https://erau.edu/admissions/financial-aid/getting-started/net-price-calculator"
+      ],
+      [
+        "Prescott residence halls",
+        "https://erau.edu/student-experience/campus-community/housing/prescott-residence-halls"
+      ],
+      [
+        "Prescott tutoring and writing support",
+        "https://erau.edu/student-experience/student-services/support-and-tutoring"
+      ],
+      [
+        "Student government campus resource guide",
+        "https://eaglelife.erau.edu/sga/experience-erau/"
+      ]
+    ]
+  },
+  "127200": {
+    "name": "Front Range Community College",
+    "route": "/colleges/colorado/front-range-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Front Range landscape design certificate across Larimer and Westminster. Check transfer credits, Colorado tuition discounts and internship options.",
+    "question": "Can I finish Front Range Community College’s landscape design certificate entirely at Larimer?",
+    "answer": "Plan on traveling to Westminster. Front Range lets students start the 18-credit Landscape Design certificate at Larimer, but everyone finishes at Westminster. Check which of the three semesters requires that trip before arranging work hours or transportation.",
+    "sections": {
+      "path": [
+        "Do you want to design yards or manage a horticulture business?",
+        "The certificate focuses on residential design, including digital drawing tools and sustainable landscapes. For a broader route into contracting, compare the 60-credit Horticulture and Landscape Technologies A.A.S. If your goal is a bachelor’s at Colorado State in Fort Collins, ask about the Horticulture Business Management A.S. and its transfer path.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the credential before sending transcripts",
+        "After admission, have each previous college send an official transcript directly to FRCC. Since summer 2025, FRCC generally accepts coursework that applies to your declared program, with an exception for Guaranteed Transfer Pathways credits. A class that fits the associate degree may have no place in an 18-credit certificate. Check your student email for the evaluation.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Take the extra step in eWOLF",
+        "For 2026–27 the College Opportunity Fund offsets $116 per eligible credit for qualifying students. That’s $696 on six eligible credits. After registering, verify your COF account and authorize the stipend through Student Finance in eWOLF. Separately, check FRCC Foundation scholarships for horticulture students and ask whether certificate students qualify.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Read the location codes before driving",
+        "Look for campus code FWC and location FWSTMR on your schedule. That’s Westminster at 3645 West 112th Avenue. If you’re coming from Fort Collins, price the weekly trip and ask if the required Westminster classes can fit on one day. Check each section individually before counting on a single commute.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Put a garden drawing to work",
+        "If a scale conversion keeps throwing off your plan, check the Westminster Math Center schedule. Its fall 2026 sessions met in library room L0280. For practice sketching shapes and textures away from the computer, contact the Westminster Art Club and ask what members are working on this term.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Follow a design into the field",
+        "FRCC includes internships in its horticulture degrees and many certificates. Confirm the requirement for your exact plan. For a credit-bearing internship, an industry professional and FRCC faculty supervise your work. Ask whether you could follow a residential design from the first site measurements through revisions after an installer reviews it.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to see a project that changed",
+        "What did the first sketch look like before the student considered the site’s water needs? Which software will I use at Westminster? Can I reserve time there to finish a drawing between classes if I’m commuting from Larimer?",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "FRCC horticulture certificates and degrees",
+        "https://www.frontrange.edu/programs-courses/program-list/horticulture-landscape-technologies.html"
+      ],
+      [
+        "Transfer credit procedures",
+        "https://www.frontrange.edu/student-experience/registrar/transfer-credits.html"
+      ],
+      [
+        "College Opportunity Fund eligibility and authorization",
+        "https://www.frontrange.edu/admissions-aid/paying-for-college/tuition-discount-programs/cof.html"
+      ],
+      [
+        "FRCC campus location codes",
+        "https://www.frontrange.edu/programs-courses/register/location-codes.html"
+      ],
+      [
+        "Westminster Math Center schedule",
+        "https://www.frontrange.edu/student-experience/academic-support/academic-success-centers/math-center/wc-math-center-schedule.html"
+      ],
+      [
+        "FRCC campus clubs",
+        "https://www.frontrange.edu/student-experience/student-life/student-clubs/"
+      ],
+      [
+        "Internship supervision and credit",
+        "https://www.frontrange.edu/programs-courses/internships.html"
+      ]
+    ]
+  },
+  "428392": {
+    "name": "Klamath Community College",
+    "route": "/colleges/oregon/klamath-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Klamath Community College’s online and on-campus accounting options, transcript timing, tuition, Basin Transit rides and work experience.",
+    "question": "Can I study accounting at Klamath Community College around rotating shifts?",
+    "answer": "Yes. KCC offers accounting entirely online with no fixed class meeting times. You can also combine online study with scheduled classes in Klamath Falls. Ask an instructor for a typical week of assignments so you know which deadlines might collide with a shift change.",
+    "sections": {
+      "path": [
+        "Start with the job you want to try",
+        "KCC lists a one-year Accounting Certificate and an Accounting A.A.S. Compare both with a payroll clerk or bookkeeper posting. Highlight the skills you would need on day one. If you’re also interested in supervising staff or marketing a small business, compare the management and marketing work in Business Administration before settling on a credential.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Leave room for a transcript review",
+        "Returning to school after a few college courses? Apply to KCC, declare your certificate or degree and arrange for official transcripts to go directly to the registrar. KCC estimates four to six weeks for evaluation after confirming receipt by email. Ask an adviser for a backup schedule while you wait, especially if a previous course might satisfy a prerequisite.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Ask for the part-time numbers",
+        "KCC’s 2026–27 general-rate estimate puts resident tuition and fees at $6,607.50 for students taking 15 credits per term. If you’re planning one or two classes at a time, use the course cost estimator and ask financial aid how that load would affect your award. KCC provides no housing, so include your own rent in the comparison.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Check the bus home before choosing a section",
+        "KCC students can ride Basin Transit Service free with a student ID. The college lists hourly campus stops from 8:55 a.m. through 3:55 p.m. Check the current route for the day you plan to attend. If class ends at four, arrange a ride home before committing to that section.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Make a campus afternoon count",
+        "Consider scheduling a math or computer tutoring appointment before class. The Tutoring Center also takes drop-ins. If you want to meet people beyond your online cohort, check the Science Club or Soccer Club schedule and see whether a meeting fits the day you’re already on campus.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Practice the explanation behind the numbers",
+        "KCC’s Career Services Center links to cooperative work experience resources and résumé guidance. Ask about a placement where you could reconcile sample records. In a practice interview, explain how you would investigate a discrepancy and describe the fix to someone outside the accounting department.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "Bring a work calendar to Founders Hall",
+        "Student Success Advisors meet in Founders Hall, by phone or on Zoom. Which certificate courses would count toward the A.A.S.? Could prior bookkeeping experience earn credit? When should you meet again to get cleared for registration before your next shift rotation?",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Accounting credentials and online study",
+        "https://www.klamathcc.edu/en-US/academics/academic-programs/business-tech-management/accounting.html"
+      ],
+      [
+        "KCC Business Administration",
+        "https://www.klamathcc.edu/en-US/academics/academic-programs/business-tech-management/business-administration.html"
+      ],
+      [
+        "Transfer student transcript review",
+        "https://www.klamathcc.edu/en-US/admissions/transfer-student-admissions.html"
+      ],
+      [
+        "KCC advising and registration clearance",
+        "https://www.klamathcc.edu/en-US/academics/advising/index.html"
+      ],
+      [
+        "KCC cost of attendance",
+        "https://www.klamathcc.edu/en-US/admissions/financial-aid/cost-of-attendance.html"
+      ],
+      [
+        "Basin Transit and other commute options",
+        "https://www.klamathcc.edu/en-US/students/student-life/student-resources/getting-to-campus-transportation.html"
+      ],
+      [
+        "KCC tutoring resources",
+        "https://www.klamathcc.edu/en-US/admissions/first-year-experience/academic-success.html"
+      ],
+      [
+        "KCC recognized clubs",
+        "https://www.klamathcc.edu/en-US/students/student-life/get-involved/clubs.html"
+      ],
+      [
+        "Career Services student resources",
+        "https://www.klamathcc.edu/en-US/students/career-services-center/student-resources/index.html"
+      ]
+    ]
+  },
+  "235431": {
+    "name": "Highline College",
+    "route": "/colleges/washington/highline-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Map Highline College’s respiratory care pathway in Des Moines, Washington, from prerequisite credits and BAS tuition to travel for clinical placements.",
+    "question": "How soon can I apply to Highline College’s respiratory care program?",
+    "answer": "Highline lets you apply once you’ve completed 30 of the 45 prerequisite credits. You need the remaining credits before acceptance. Since a new group starts each fall in Des Moines, check when your last course will post to your transcript before picking an entry year.",
+    "sections": {
+      "path": [
+        "How far does the associate degree take you?",
+        "Highline starts with the Respiratory Care (Pre) AAS-T and continues into the Bachelor of Applied Science. The college identifies the bachelor’s as the point of entry into the profession on this route. If you need to start earning in the field after two years, have an advisor walk through the whole sequence before you choose it.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Count completed classes and classes in progress separately",
+        "Take two lists to the department. Mark grades on the completed list and the last day of each quarter on the other. Highline specifies a 2.0 GPA or better on prerequisites and requests official transcripts for transferred courses. In the bachelor’s application, look for the respiratory care option marked ‘entry to profession.’",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What changes when upper-division classes begin?",
+        "Highline charges a mix of lower- and upper-division rates when a BAS student takes both levels together. Mark each course numbered 300 or higher and ask for a quarter-by-quarter estimate. Check your residency in ctcLink, then ask financial aid which grants can continue through the bachelor’s portion. Include travel to clinical sites in that conversation.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "One trip to class, another to clinicals",
+        "The respiratory care department is in Building 26 on the Des Moines campus at South 240th Street and Pacific Highway South. Highline also lists Seattle clinical sites, including Harborview and Seattle Children’s. Try the trip to campus and one possible hospital at the hours a student might need to arrive. Placements can vary.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Compare two kinds of patient care",
+        "If you’re weighing respiratory care against nursing, Highline’s Nursing Club welcomes people still considering that field. Ask students how they chose. For help explaining a complicated topic aloud, practice a class presentation at the Public Speaking Center. The Tutoring Center offers both in-person and Zoom help in a range of subjects.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Look beyond the intensive care unit",
+        "Highline points to pediatric care and pulmonary rehabilitation as possible directions. Ask a clinical instructor to describe a day in each setting. How often would you get to work with the same person over time, and how much of the day involves teaching families?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Take your final prerequisite schedule to Building 26",
+        "When must grades arrive for the next fall group? Who reviews a transferred science course? How far ahead will I know my clinical location, and can I see an example of a week that includes both campus classes and hospital hours?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Highline respiratory care degree and clinical sites",
+        "https://www.highline.edu/academics-pathways/respiratory-care/index.html"
+      ],
+      [
+        "BAS application and eligibility",
+        "https://highline.edu/academics-pathways/respiratory-care/application.html"
+      ],
+      [
+        "Highline tuition by course level",
+        "https://highline.edu/apply-enroll/registration/tuition-fees/index.html"
+      ],
+      [
+        "Des Moines campus map and directions",
+        "https://www.highline.edu/student-life/location-directions.html"
+      ],
+      [
+        "Highline student club directory",
+        "https://cls.highline.edu/get-involved/clubs/directory/"
+      ],
+      [
+        "Academic Success Centers",
+        "https://highline.edu/services-support/academic-support/academic-success-centers.html"
+      ]
+    ]
+  },
+  "236072": {
+    "name": "North Seattle College",
+    "route": "/colleges/washington/north-seattle-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare North Seattle College’s watchmaking certificate and AAS. Plan for the bench test, required tools, Northgate commute and certification exams.",
+    "question": "Do I need watch repair experience to apply to North Seattle College?",
+    "answer": "Beginners can apply to the Watch Technology Institute. You’ll take a mechanical comprehension exam online and a bench test in Seattle, where instructors demonstrate the practical tasks. The bigger hurdle for many schedules is the time commitment. Classes run about 40 hours a week, Monday through Friday.",
+    "sections": {
+      "path": [
+        "Certificate or associate degree at the same bench?",
+        "Both routes include 164 credits of watch technology. The AAS adds 20 credits of general education, including math and business communications. North lets you complete those before, during or after the watchmaking work. If you have a previous degree, submit transcripts for review and compare the remaining general education requirements with the certificate timeline.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Leave time for a trip to Seattle",
+        "Apply to North first to get a ctcLink ID. The institute lists January 31, 2027, as the deadline for its application and personal statement. The in-person test includes written work and tasks such as handling fine wire. An applicant coming from out of town should ask when to expect a bench date before booking travel.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Find out when the tool bill arrives",
+        "Even students who own watchmaking tools buy the standard kit. North splits that charge between the first fall and winter quarters, and students keep the tools. Get a current price before calculating those first two payments. The FAQ still shows older program estimates. Look for watchmaking awards through the Seattle Colleges Foundation as well as industry scholarships.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "Walk the last stretch from Northgate",
+        "The John Lewis Memorial Bridge connects the transit center to North Seattle College for people walking or cycling. Take Link to Northgate on a weekday and time the trip all the way to your bench. Compare the walk with a Metro connection, especially if you’ll be going straight to work after class.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Fit campus life around shop hours",
+        "If you’re taking composition or math alongside watchmaking, check the Student Learning Center’s Canvas schedules for a tutor outside lab hours. North’s club directory also lets you contact a group for a meeting room or Zoom link. Ask which groups meet after the workday before committing to a weekly activity.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Separate the college award from industry certification",
+        "North teaches the customer side of service, including estimates, alongside work on mechanical and quartz watches. The Swiss-American Watchmakers Training Alliance has its own certification process. Students take three intermediate exams and a final, each with written and practical work. Ask which credentials local service centers request from new hires.",
+        [
+          2,
+          1
+        ]
+      ],
+      "visit": [
+        "Watch a repair change hands",
+        "Can I see the estimate, finished watch and quality checks for one service job? How does an instructor help a student explain an unexpected delay to a customer? When can students practice timed work before the first certification exam?",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Watch Technology AAS and certificate comparison",
+        "https://northseattle.edu/programs/watch-technology-institute/watch-technology-institute-aas"
+      ],
+      [
+        "Institute FAQ on testing, tools and aid",
+        "https://northseattle.edu/programs/watch-technology-institute/faq"
+      ],
+      [
+        "Watch Technology Institute application and training",
+        "https://northseattle.edu/programs/watch-technology-institute"
+      ],
+      [
+        "Link and Metro access to North Seattle",
+        "https://northseattle.edu/parking-transportation/buses-and-link-light-rail"
+      ],
+      [
+        "Student Learning Center tutoring",
+        "https://northseattle.edu/tutoring"
+      ],
+      [
+        "North Seattle clubs and community collectives",
+        "https://northseattle.edu/student-leadership-engagement/clubs-community-collectives/clubs"
+      ]
+    ]
+  },
+  "236188": {
+    "name": "Olympic College",
+    "route": "/colleges/washington/olympic-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Build a filmmaking portfolio for Olympic College in Bremerton. Explore the BAS application, equipment checkout, student crews and Kitsap ferry options.",
+    "question": "Can I apply to Olympic College’s filmmaking bachelor’s program without a demo reel?",
+    "answer": "Yes. The Bremerton film school accepts portfolio material such as scripts, photography and production schedules. Applicants with fewer than 25 filmmaking credits must submit a portfolio. If you helped plan a shoot, those planning documents can show exactly what you contributed.",
+    "sections": {
+      "path": [
+        "How much of a production do you want to try?",
+        "A student starting from scratch can follow Olympic’s filmmaking AAS-T into the applied bachelor’s program. The film school also offers a shorter documentary certificate. Imagine making a portrait of a neighbor who works on the waterfront. Would you rather concentrate on that nonfiction story or also spend time staging scenes and directing actors? Ask to compare projects from the two routes.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get the paperwork moving before the online form opens",
+        "For the fall 2027 group, Olympic says the final application step opens in January 2027. You can already request official transcripts from other colleges and start the credit evaluation. The personal statement asks for at least three examples. Pick moments when a decision you made changed a project, and point to the matching evidence in your portfolio.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check the gear desk before buying a laptop",
+        "Olympic makes production equipment available to film students and offers specialized laptops on request. Find out how long you can keep one during editing and what storage you’ll need to supply. Ask the cashier for current upper-division tuition when planning the BAS years. The Olympic College Foundation considers factors including field of study and financial need for scholarships.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Does the OC pass cover the Port Orchard foot ferry?",
+        "The free 2026–27 OC student pass covers Kitsap Transit buses and local foot ferries, including Port Orchard and Annapolis. Fast ferries are excluded. Students can show ID at Haselwood Library in Building 6 to collect a pass valid through June 30, 2027. Check the last return sailing before scheduling night scenes.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Get two different reads on a story",
+        "Film Club welcomes beginners and experienced students to make original work together. Try reading a scene aloud with the group to hear where dialogue drags. For a written class assignment, the online Writing Lab lets you attach the instructor’s rubric and receive comments on the draft.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Show a producer how you made the day work",
+        "Olympic’s Bremerton facilities include a sound stage, a multicamera studio and editing suites. For a first production job, save a shot list and schedule alongside a finished scene you have permission to show. Explain one choice that saved setup time and what the editor gained or lost as a result.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Follow a project through Building 7",
+        "Can a student reserve the stage and an editing suite in the same week? Who signs out equipment for a group shoot? Ask how a student who worked behind the scenes can document that role at a screening.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Olympic College Film School programs and equipment",
+        "https://www.olympic.edu/academics/academic-pathways/arts-humanities-communication/filmmaking"
+      ],
+      [
+        "Filmmaking BAS application checklist",
+        "https://www.olympic.edu/academics/academic-pathways/arts-humanities-communication/filmmaking/bachelor-applied-science-1"
+      ],
+      [
+        "Olympic tuition by course level",
+        "https://www.olympic.edu/fund-your-education/tuition-fees"
+      ],
+      [
+        "Olympic College Foundation scholarships",
+        "https://www.olympic.edu/fund-your-education/scholarships"
+      ],
+      [
+        "OC student bus and foot ferry pass",
+        "https://www.olympic.edu/student-life-support/olympic-college-bus-pass"
+      ],
+      [
+        "Olympic student clubs",
+        "https://www.olympic.edu/student-life-support/student-government/student-clubs"
+      ],
+      [
+        "Olympic Writing Center and online feedback",
+        "https://www.olympic.edu/academics/academic-support-services/tutoring-services/writing-center"
+      ]
+    ]
+  },
+  "105154": {
+    "name": "Mesa Community College",
+    "route": "/colleges/arizona/mesa-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Visit Mesa Community College’s teaching gardens at Southern and Dobson, compare horticulture credentials and plan for lab travel and tuition.",
+    "question": "Which Mesa Community College campus has a working farm for horticulture students?",
+    "answer": "Go to Southern and Dobson. Mesa’s Center for Urban Agriculture brings an organic farm, teaching gardens, a greenhouse and a vertical farm together on that campus. Ask the program director for a tour if you’re choosing between growing crops and designing landscapes.",
+    "sections": {
+      "path": [
+        "What would you like to grow in the East Valley?",
+        "If you want to work with plants outdoors, look at Southwest Landscape Plants and Irrigation Design. If you’d rather run a nursery, ask about Plant Propagation and time in the greenhouse. Compare the Landscape Technology certificate with the Sustainable Horticulture associate degree to see how much of each schedule matches the work you want to do.",
+        [
+          0,
+          8
+        ]
+      ],
+      "admission": [
+        "Transferring a soils class into Mesa",
+        "MCC requires admission and enrollment in classes before it evaluates an official transcript. Request one from each previous institution. If a course you took elsewhere might cover Soils or another prerequisite, ask an adviser which classes you can safely start while that evaluation is pending.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Price a lighter first semester",
+        "For a Maricopa County resident in 2026–27, six lower-division credits at $97 each plus the $15 semester registration fee come to $597 before course fees. Check individual lab charges. Since MCC considers enrollment level when determining aid, ask how a six-credit plan would affect your offer after filing the FAFSA.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Time the trip from the bus stop to the greenhouse",
+        "Valley Metro runs north and south on Dobson Road and east and west on Southern Avenue. Walk from your stop to the agriculture center before choosing an early lab. Student Life and Leadership handles a limited supply of discount vouchers, so check eligibility early.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Keep a garden project going outside class",
+        "Mesa lists pollinator and community garden projects through the Net Impact Student Club. For a written project, take your field notes to the Writing Center. Complete the intake form and add your name to the queue when you’re ready for help.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Bring a design problem to a nursery interview",
+        "MCC identifies nurseries and landscape firms as possible destinations for graduates. Ask an instructor which assignments you can save to show how you selected plants, chose an irrigation layout and responded to a site’s soil conditions.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Questions for the farm tour",
+        "Which crops can students follow from propagation to harvest in one term? How do greenhouse duties change during breaks? Can students compare water use in the vertical farm and outdoor beds?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Center for Urban Agriculture and tours",
+        "https://www.mesacc.edu/departments/applied-sciences-and-technology/sustainable-horticulture/center-urban-agriculture"
+      ],
+      [
+        "Horticulture careers and transfer options",
+        "https://www.mesacc.edu/departments/applied-sciences-technology/sustainable-horticulture"
+      ],
+      [
+        "MCC transcript evaluation steps",
+        "https://www.mesacc.edu/admissions-records/transferring-course-credits/transcript-evaluation-steps"
+      ],
+      [
+        "Maricopa district tuition rates and registration fee",
+        "https://www.maricopa.edu/students/tuition-payment-information/tuition-fees"
+      ],
+      [
+        "Enrollment status and aid eligibility",
+        "https://www.mesacc.edu/financial-aid/apply/determining-financial-aid-eligibility"
+      ],
+      [
+        "MCC bus routes and vouchers",
+        "https://www.mesacc.edu/student-life/bus-passes"
+      ],
+      [
+        "Campus sustainability projects",
+        "https://www.mesacc.edu/about/sustainability/get-connected-sustainability"
+      ],
+      [
+        "In-person tutoring in Mesa",
+        "https://www.mesacc.edu/students/tutoring/tutoring-person-hours-locations"
+      ],
+      [
+        "Sustainable Horticulture credentials",
+        "https://www.mesacc.edu/programs/sustainable-horticulture"
+      ]
+    ]
+  },
+  "105428": {
+    "name": "Phoenix College",
+    "route": "/colleges/arizona/phoenix-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan the path from Deaf Studies to Phoenix College’s Interpreter Preparation program, including application timing, ASL lab access and internships.",
+    "question": "Can I take ASL at Phoenix College before applying to Interpreter Preparation?",
+    "answer": "Yes. You can start American Sign Language and Deaf Studies courses before applying to the selective Interpreter Preparation Program. The department accepts applications from students who have finished the Deaf Studies certificate or are completing its final semester.",
+    "sections": {
+      "path": [
+        "How long is the interpreting sequence?",
+        "After the Deaf Studies coursework, Phoenix College describes a one-year full-time or two-year part-time interpreting sequence. The 2026–27 associate degree lists 60 credits and 200 hours of community involvement as defined by the program director. If you plan to study around a job, put those hours on your calendar alongside the classes.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Two forms to check in spring",
+        "Confirm that you’ve applied to receive the Deaf Studies certificate, numbered 5333, through Admissions and Records. The Interpreter Preparation application is separate. Look for it at the start of February and confirm the March deadline with the ASL office. Students admitted to the program begin in the fall.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What does extra practice cost?",
+        "The ASL lab lists a $25 registration fee per semester. For comparison, Phoenix College lists $97 per lower-division credit for Maricopa County residents. Ask at a financial aid open session how the lab charge appears on your account and get help resolving any outstanding FAFSA verification tasks.",
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Leave room for daytime work",
+        "Start your visit at the main campus on West Thomas Road. If you work weekdays, talk to the department before choosing the part-time sequence. The final semester includes internships that require daytime availability. Ask which days you might need to reserve and how far students travel between sites.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Get into the lab and meet other signers",
+        "The lab and program application pages show different registration codes. Confirm the current section with the Hannelly Center and bring a receipt showing a zero balance on your first visit. For conversation practice outside lab hours, look for the ASL SuperSigners Club.",
+        [
+          0,
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Prepare for the internship seminar",
+        "The degree map pairs internship IPP230AA with seminar IPP229. Both list a B or higher in IPP215, IPP218 and IPP220 among their prerequisites. Ask an adviser how a repeat in one of those courses would affect the start of your placement.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask how community hours count",
+        "Which Deaf community events can count toward the 200 hours, and who documents them? Ask how students get feedback on signing before they begin an internship.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Interpreter Preparation application instructions",
+        "https://www.phoenixcollege.edu/degrees-certificates/american-sign-language-deaf-studies-and-interpreter-preparation/ipp-program-application"
+      ],
+      [
+        "2026–27 degree requirements and internship courses",
+        "https://www.phoenixcollege.edu/degrees-certificates/culture-and-society/interpreter-preparation-3332-aas"
+      ],
+      [
+        "Phoenix College tuition by residency",
+        "https://www.phoenixcollege.edu/paying-college/tuition-and-fees"
+      ],
+      [
+        "Financial aid open sessions",
+        "https://www.phoenixcollege.edu/paying-college/financial-aid/open-sessions"
+      ],
+      [
+        "Phoenix College campus locations",
+        "https://www.phoenixcollege.edu/about/locations"
+      ],
+      [
+        "ASL lab registration and access",
+        "https://www.phoenixcollege.edu/degrees-certificates/american-sign-language-deaf-studies-and-interpreter-preparation/aslipp-lab"
+      ],
+      [
+        "ASL SuperSigners and other clubs",
+        "https://www.phoenixcollege.edu/current-students/student-life-and-leadership/clubs-and-organizations"
+      ]
+    ]
+  },
+  "105747": {
+    "name": "Scottsdale Community College",
+    "route": "/colleges/arizona/scottsdale-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Scottsdale Community College’s editing and screenwriting certificates with the production degree, from first courses to the student showcase.",
+    "question": "Can I study film editing at Scottsdale Community College without completing the production degree?",
+    "answer": "Yes. Scottsdale offers a 41-credit editing certificate. The 2026–27 production associate degree takes 61 to 75 credits. If you want to work in post-production, compare the editing projects in both plans before choosing how much time to spend on the wider production process.",
+    "sections": {
+      "path": [
+        "What kind of work would go in your reel?",
+        "The editing certificate includes compositing and title animation. A student more interested in story development could compare the 41- to 43-credit screenwriting certificate, which offers options such as a television writers room and a feature draft. The associate degree’s suggested first term puts Introduction to Production alongside Story Theory and Career Pathways in the Media.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "admission": [
+        "Put the film sequence on your first advising agenda",
+        "After admission, check the Student Center for placement tasks. Send official transcripts if you have college English, reading or math credits. Bring the production map to advising and ask how completing FMT100 affects entry to the 16mm workshop sequence, especially if you can attend only in the evenings.",
+        [
+          4,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for a three-course start",
+        "The three introductory film courses on the degree map total nine credits. At Scottsdale’s July 2026 Maricopa County rate of $97 per lower-division credit, that is $873 in tuition before fees and supplies. Use school code 008304 on the FAFSA and ask what your aid would cover at nine credits.",
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "daily": [
+        "Getting home after an edit",
+        "Campus parking is free. Students registered for at least six credits can request a discounted Valley Metro pass through Student Experience and Leadership in SC-185. If you depend on the bus, compare the last trip home with the end of an evening class and any extra time needed to finish an export.",
+        [
+          7,
+          0
+        ]
+      ],
+      "support": [
+        "Get another reader before you shoot",
+        "Scottsdale’s Writing Center helps students with writing for their current courses. You can submit a paragraph through Canvas for review. For a film assignment, try sending a synopsis and asking where the reader first understands what the main character wants.",
+        [
+          8
+        ]
+      ],
+      "career": [
+        "Who sees student work?",
+        "Working professionals outside the program evaluate student work toward the end of the program. Students can also enter work in the annual Student Film Showcase Festival. Ask how an editor on a group project can document their individual contribution for employers.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to compare two cuts of a scene",
+        "What changed after the first critique? Which editing stations are available outside class? Ask whether the team can show the original footage alongside the final version so you can see how the pacing changed.",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Film instruction and Student Film Showcase Festival",
+        "https://www.scottsdalecc.edu/degrees-certificates/film"
+      ],
+      [
+        "Motion Picture, Television, and New Media Production degree",
+        "https://www.scottsdalecc.edu/degrees-certificates/visual-and-performing-arts/motion-picture-television-and-new-media-production-3572-aas"
+      ],
+      [
+        "Editing certificate curriculum",
+        "https://www.scottsdalecc.edu/degrees-certificates/visual-and-performing-arts/editing-5981-ccl"
+      ],
+      [
+        "Screenwriting certificate options",
+        "https://www.scottsdalecc.edu/degrees-certificates/visual-and-performing-arts/screenwriting-5993-ccl"
+      ],
+      [
+        "Placement and initial advising",
+        "https://www.scottsdalecc.edu/students/enrollment-steps"
+      ],
+      [
+        "Scottsdale tuition by credit hour",
+        "https://www.scottsdalecc.edu/students/paying-college/tuition-and-fees"
+      ],
+      [
+        "SCC financial aid applications",
+        "https://www.scottsdalecc.edu/students/financial-aid/how-apply-financial-aid"
+      ],
+      [
+        "Parking and transit subsidies",
+        "https://www.scottsdalecc.edu/students/student-experience-leadership/services-resources"
+      ],
+      [
+        "Writing Center consultations and Canvas review",
+        "https://www.scottsdalecc.edu/students/tutoring/writing-center"
+      ]
+    ]
+  },
+  "126711": {
+    "name": "Colorado Mountain College",
+    "route": "/colleges/colorado/colorado-mountain-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan veterinary technology at Colorado Mountain College’s Spring Valley campus around fall entry, weekend animal care, housing and district tuition.",
+    "question": "Can I keep a weekend job while studying veterinary technology at Colorado Mountain College?",
+    "answer": "You’ll need some flexibility. At Spring Valley near Glenwood Springs, veterinary technology students have two weeks of animal care duty each semester, weekends included. Ask when the duty roster comes out before promising an employer every Saturday and Sunday.",
+    "sections": {
+      "path": [
+        "Choose a pace that leaves time for the farm",
+        "The associate degree has a four-semester plan and a three-year option for students balancing school and work. The setting matters here. Spring Valley has an equine teaching barn and a small animal hospital, and students work with animals ranging from cattle to reptiles. Consider how you feel about learning to handle species you’ve never lived with.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What can I start in January?",
+        "The veterinary course sequence begins in fall. A spring start can give you time for general education classes such as English composition or communication. Ask Spring Valley admissions to check your reading level and readiness for ENG 1021 and either MAT 1240 or MAT 1340 before you set a graduation date.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check which Colorado rate applies",
+        "For 2026–27, CMC lists $110 per credit for its standard in-district associate rate and $220 for the standard in-state rate outside the district. Use the district map to check your address. Add program fees and supplies to the estimate, then use CMC’s guidance to choose between the FAFSA and CASFA.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where would I start an early care shift?",
+        "Sopris Hall is on the Spring Valley campus outside Glenwood Springs. If you’re comparing a room there with a rental in town, time both trips to the farm. Ask where you’d check in on a weekend and whether the dining schedule would work around your assigned duties.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Build a study routine close to the labs",
+        "CMC lists biology tutoring at Spring Valley. Check the current schedule before planning a review session around lab time. For a break with classmates, look for open mic nights or a game on the campus disc golf course. Ask residence staff which events commuters can join.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Explore shelter work as well as private practice",
+        "Colorado Animal Rescue is next to the teaching farm. Ask what opportunities students have to work with shelter animals and how those experiences compare with a private clinic. A useful question for an instructor is how a student learns to document an animal’s care when several people share the work.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Request a closer look at Spring Valley",
+        "Ask for an individual tour if a campus visit day won’t fit. Can I see the distance between the teaching barn and the small animal hospital? What would change in my weekly schedule on the three-year track?",
+        [
+          0,
+          1,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Spring Valley veterinary facilities and animals",
+        "https://coloradomtn.edu/programs/veterinary-technology/"
+      ],
+      [
+        "Veterinary technology entry, schedules and animal care",
+        "https://coloradomtn.edu/programs/veterinary-technology/faq/"
+      ],
+      [
+        "CMC tuition rates and district boundaries",
+        "https://coloradomtn.edu/tuition-costs/"
+      ],
+      [
+        "Colorado Mountain College financial aid applications",
+        "https://coloradomtn.edu/financial-aid/"
+      ],
+      [
+        "Sopris Hall and campus life",
+        "https://coloradomtn.edu/residence-halls/spring-valley/"
+      ],
+      [
+        "CMC campus tutoring schedules",
+        "https://coloradomtn.edu/student-services/academic-support/tutoring/"
+      ],
+      [
+        "Spring Valley tours",
+        "https://coloradomtn.edu/campuses/spring-valley/visit/"
+      ]
+    ]
+  },
+  "126863": {
+    "name": "Community College of Aurora",
+    "route": "/colleges/colorado/community-college-of-aurora/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare the Community College of Aurora’s new film certificates, deadlines for students in older programs and travel to Lowry Studios in Denver.",
+    "question": "Can I still study filmmaking at the Community College of Aurora?",
+    "answer": "Yes. CCA announced four new Cinematic Arts certificates at Lowry Studios for spring 2027. Fall 2026 was the last intake for the outgoing Film Video Media degrees and certificates. Your next step depends on whether you already declared one of those programs.",
+    "sections": {
+      "path": [
+        "Decide which side of the edit you prefer",
+        "CCA’s new options include Digital Filmmaking, Content Creator, Cinematography/Videography and Digital Post-Production. If you want to shoot footage and cut it yourself, the last two overlap. CCA says 15 credits from the 27-credit camera program also count toward the 30-credit post-production certificate. Ask which shared courses you can try first.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which course plan applies to me?",
+        "New students can complete orientation through MyCCA, then arrange advising at CentreTech. Students already in an outgoing film program have through summer 2028 to finish under CCA’s transition plan. Bring your individual course schedule to advising and ask which completed classes would count if you switched to a new certificate.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Price the classes you still need",
+        "For spring 2027, CCA lists resident on-campus tuition of $183.75 per credit after the College Opportunity Fund stipend, before fees. The Colorado Online rate is higher. Ask financial aid which courses in your chosen certificate qualify for assistance and check the CCA Foundation’s shared scholarship application.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Use the Denver address on production days",
+        "Lowry Studios is at 9075 East Lowry Boulevard in Denver. That’s a different trip from a CentreTech advising appointment in Aurora. Check each class location before stacking appointments on either side of a shoot. Leave time to return gear and ask when the equipment desk closes.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Hear a scene before you film it",
+        "CCA’s Fade IN club holds table reads and gives screenwriters feedback. Bring a short scene and listen for the moment a reader gets lost. For written classwork, CCA also offers campus and online tutoring, with Tutor.com access through the resources menu in MyCourses.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Give a potential employer two versions of the same story",
+        "Lowry students work on narrative and documentary projects. Ask your team’s permission to show a short sequence alongside a second cut that changes its rhythm. Use CCA’s career resources to match the work you actually did, such as recording sound or editing, to an internship posting.",
+        [
+          4,
+          7
+        ]
+      ],
+      "visit": [
+        "Bring the production calendar",
+        "Which course would let me try camera work and editing before choosing a second certificate? If I’m completing an older degree, when is the last planned offering of each required production course?",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CCA’s November 2026 film program changes and completion dates",
+        "https://ccaurora.edu/news-press/press-release/redesigned-programs-for-creative-workforce/"
+      ],
+      [
+        "New CCA student checklist and advising",
+        "https://ccaurora.edu/academics/getting-started/"
+      ],
+      [
+        "CCA tuition by course format",
+        "https://ccaurora.edu/admission-aid/financial-aid/office-of-the-cashier/"
+      ],
+      [
+        "CCA Foundation scholarships",
+        "https://ccaurora.edu/admission-aid/financial-aid/scholarships/"
+      ],
+      [
+        "Lowry Studios location and facilities",
+        "https://ccaurora.edu/about-cca/campus-locations/lowry-studios/"
+      ],
+      [
+        "CCA student groups and Fade IN",
+        "https://ccaurora.edu/students/division-of-student-success/student-leadership-development/"
+      ],
+      [
+        "CCA tutoring options",
+        "https://ccaurora.edu/academics/tutoring-and-academic-support/academic-learning-center/"
+      ],
+      [
+        "Career Services job and internship resources",
+        "https://ccaurora.edu/students/career-services/"
+      ]
+    ]
+  },
+  "126942": {
+    "name": "Community College of Denver",
+    "route": "/colleges/colorado/community-college-of-denver/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find Community College of Denver’s machining labs, compare basic and CNC credentials, and budget for course fees and trips between two Denver campuses.",
+    "question": "Are Community College of Denver’s machining labs on the Auraria campus?",
+    "answer": "CCD teaches machining at its Advanced Manufacturing Center, 2570 31st Street in Denver, about four miles from Auraria. If you plan to take general education classes at Auraria, check both locations before choosing a lab that starts right after another class.",
+    "sections": {
+      "path": [
+        "How much machining do you want to study first?",
+        "CCD lists a 10-credit Basic Machining certificate, a 29-credit CNC Machine Tool Operator certificate and a 60-credit applied associate degree in CNC Manufacturing. If you like turning a drawing into a physical part, ask which classes let you try manual equipment before you move into computer-controlled production. Get a course map showing how the first certificate fits the longer programs.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring the certificate name to advising",
+        "First-time students receive CCDConnect instructions with their acceptance email. Work through math and English placement and the SOAR orientation, then bring your preferred credential to advising. Ask whether a change from the basic certificate to the degree would alter the math course you should take first.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Look for lab charges on the bill",
+        "CCD flags several machining courses, including MAC 1001 and MAC 1010, for extra costs. Have the cashier price the exact sections you’re considering. Eligible Colorado residents should also apply for the College Opportunity Fund stipend and authorize its use. Check the posted bill to see whether the credit appeared.",
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Try the trip after a lab",
+        "Start on 31st Street and travel to your next classroom at Auraria at the time you’d usually leave the shop. Include the walk from the stop or parking space. If the trip eats up your break, ask about taking general education classes on separate days or online.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Where to take a math question",
+        "The EXCEL! Zone offers free math tutoring and calculator rentals. Check the tutoring schedule for breaks in service and look for Brainfuse in D2L when the center closes. If you spend most of the week at the manufacturing center, use a day at Auraria to ask about joining a club at Tivoli Student Union, Suite 309.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Find a role that fits the part you enjoy",
+        "Reading a blueprint, running a machine and preparing a computer model call for different strengths. CCD’s program includes work with Mastercam software. Ask the manufacturing center which local internships or apprenticeships involve programming and which focus on operating equipment, then compare the entry requirements with your courses.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "What can I show after ten credits?",
+        "Can I see a project from Basic Machining beside a degree student’s final project? Which courses have evening lab sections, and when would I need to return to 31st Street for practice outside scheduled class?",
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CCD Advanced Manufacturing Center",
+        "https://www.ccd.edu/advanced-manufacturing-center"
+      ],
+      [
+        "Machine technologies certificates, curriculum and costs",
+        "https://www.ccd.edu/program/machine-technologies"
+      ],
+      [
+        "CCD first-time enrollment steps",
+        "https://www.ccd.edu/admissions-recruitment-and-outreach/enrollment-process-new-first-time-students"
+      ],
+      [
+        "College Opportunity Fund authorization at CCD",
+        "https://www.ccd.edu/office-registration-and-records/college-opportunity-fund-cof"
+      ],
+      [
+        "CCD cashier’s tuition and specialty rates",
+        "https://www.ccd.edu/cashiers-office/tuition-rates-credit-hour"
+      ],
+      [
+        "CCD campus addresses",
+        "https://catalog.ccd.edu/welcome-ccd/about-community-college-denver/campus-information/"
+      ],
+      [
+        "EXCEL! Zone tutoring and calculator rentals",
+        "https://www.ccd.edu/excel-zone"
+      ],
+      [
+        "Student organizations and Tivoli office",
+        "https://www.ccd.edu/resources/student-clubs-organizations"
+      ]
+    ]
+  },
+  "234845": {
+    "name": "Centralia College",
+    "route": "/colleges/washington/centralia-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Centralia College’s diesel associate degree and applied bachelor’s, estimate tool costs and check how a shop schedule fits student housing.",
+    "question": "Can I train as a diesel technician and come back to Centralia College for management courses?",
+    "answer": "Yes. Centralia offers an applied associate degree in Diesel Equipment Technology and a separate applied bachelor’s in Diesel Technology that adds management coursework. The bachelor’s takes six full-time quarters with no summer classes. Admission is competitive, so keep the upper-level requirements handy when choosing associate courses.",
+    "sections": {
+      "path": [
+        "Try the work on paper first",
+        "Centralia’s diesel students study welding, hydraulics, electrical systems and heavy equipment. Written shop records are part of the work. Picture finishing a shift with a problem still unresolved. Could you describe what you observed clearly enough for someone else to pick up the job? That combination of hands-on work and communication carries into the management option.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Where should someone with prior training start?",
+        "First-time college applicants can file a free admission form online or visit Enrollment Services on the second floor of TransAlta Commons. Already have an automotive degree? The bachelor’s program lists it alongside diesel credentials. Ask for a review of your technical credits and the communication classes you still need before choosing your starting quarter.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Price the toolbox separately",
+        "Centralia’s 2026–27 Washington resident budget estimates $5,454 in annual tuition and fees for the standard program and $8,382 at the bachelor’s level. Program tools and lab charges are extra. Ask instructors about student tool discounts before buying anything. File the applicable FAFSA or WASFA each year and check when your aid file must be complete for your intended quarter.",
+        [
+          3,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Would a lighter quarter affect your apartment?",
+        "The college operates furnished Silver Street Apartments next to campus. Residents need at least 10 credits each quarter except summer. If a work offer means dropping a class, check your remaining credits with housing before changing registration. Ask how the lease handles a summer away between the bachelor’s program’s two academic years.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Find a study partner between shop days",
+        "Start at Blazer Central in TransAlta Commons 221, across from Financial Aid. A mentor can help turn a week of labs and shifts into a study schedule. For a specific math assignment, bring your attempted work to the Tutoring Center in Walton Science Center 309.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Choose the spring experience deliberately",
+        "The associate plan lists two options for mobile heating and cooling systems. DET 240 combines the subject with shop work. DET 245 includes cooperative work experience. Ask the instructor when you need an employer lined up, how supervision works and which tasks you can document for a future job interview.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Walk through the tool list with an instructor",
+        "Which items have to be in my box on the first day? When do students order discounted tools, and where can a commuter store them? Ask to see a sample shop record so you can judge what the written work involves.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Centralia diesel course plan and tool list",
+        "https://www.centralia.edu/pathways/trades/diesel.aspx"
+      ],
+      [
+        "Diesel Technology BAS admissions and calendar",
+        "https://www.centralia.edu/pathways/bachelors/bas-dt.aspx"
+      ],
+      [
+        "Centralia new student enrollment",
+        "https://centralia.edu/admissions/new-student.aspx"
+      ],
+      [
+        "Centralia resident budgets",
+        "https://centralia.edu/funding/cost/annual-cost.aspx"
+      ],
+      [
+        "Financial aid forms and priority dates",
+        "https://centralia.edu/funding/apply.aspx"
+      ],
+      [
+        "Silver Street Apartments eligibility",
+        "https://centralia.edu/resources/housing.aspx"
+      ],
+      [
+        "Blazer Central mentoring",
+        "https://centralia.edu/resources/academic/blazer-central.aspx"
+      ],
+      [
+        "Centralia Tutoring Center",
+        "https://centralia.edu/resources/academic/tutoring.aspx"
+      ]
+    ]
+  },
+  "235149": {
+    "name": "Everett Community College",
+    "route": "/colleges/washington/everett-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Everett Community College’s machining certificate and associate degree, check AMTEC day schedules and plan tuition, transit and tutoring.",
+    "question": "Can I start precision machining at Everett Community College with a short credential?",
+    "answer": "Yes. Washington’s Career Bridge lists a nine-month, 40-credit precision machining certificate at Everett and a 93-credit associate program lasting 21 months. The certificate can stand on its own or contribute to a longer program. Ask which credits would carry over if you paused to work.",
+    "sections": {
+      "path": [
+        "Would a daytime shop schedule work?",
+        "Both options combine practical math and blueprint reading with time on shop equipment at the Advanced Manufacturing Training and Education Center, known as AMTEC. The state lists neither program as an evening or weekend option. Anyone working days should get the actual lab blocks before assuming a hybrid class will fit around a shift.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Take a drawing to entry advising",
+        "Washington GEAR UP’s Everett enrollment guide puts orientation and placement before entry advising. Keep the ctcLink ID from your acceptance message handy. If you took technical drawing in high school, bring a sample and your transcript. Ask where you should start in applied math and whether any previous credits cover part of the certificate.",
+        [
+          4,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare total program costs",
+        "In December 2026, Career Bridge listed $4,910.40 in certificate tuition, $262.50 in required fees and $225 for books and supplies. The longer associate program listed $11,416.68 in tuition alone. Confirm current charges with Everett and ask financial aid whether your exact credential qualifies for the Washington College Grant before comparing what you would owe.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Check the trip all the way to AMTEC",
+        "Everett Transit lists routes 4, 5, 7 and 29 for the college. Community Transit routes 201 and 202 also stop by campus at Broadway and Tower. Try the connection at your morning lab time and continue on foot to the confirmed shop entrance. A campus arrival time leaves the last walk out of the calculation.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Set up a blueprint study group",
+        "Ask classmates to bring the same practice drawing and compare where each person started reading it. If the difficulty is fractions or unit conversions, the state’s Everett resource guide lists drop-in, small-group and online tutoring. Check current availability with the Tutoring Center before making an extra trip.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "What would you show a shop supervisor?",
+        "The certificate targets entry-level machine operator work. Ask an instructor which class project you can document for an interview. Pair an approved drawing with a short explanation of the measurement you checked, how you communicated with your teammate and what you learned from a difference between the plan and the result.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask about the gap between credentials",
+        "At AMTEC, could I see the first project that goes beyond certificate work? If I took a job after nine months, which quarter could I rejoin the degree sequence? Ask the program contact at mfg@everettcc.edu for a sample return schedule.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Washington Career Bridge machining certificate",
+        "https://careerbridge.wa.gov/learn/program/3278"
+      ],
+      [
+        "Washington Career Bridge machining associate degree",
+        "https://careerbridge.wa.gov/learn/program/3277"
+      ],
+      [
+        "State training and aid directory for Everett",
+        "https://careerbridge.wa.gov/learn/educational-institutions/6"
+      ],
+      [
+        "Everett Transit college routes",
+        "https://everetttransit.org/m/faq"
+      ],
+      [
+        "Washington GEAR UP Everett transition checklist (PDF)",
+        "https://gearup.wa.gov/sites/default/files/resources/Everett%20Community%20College%20-%20%20Transition%20Task%20Chart.pdf#page=3"
+      ],
+      [
+        "Washington GEAR UP Everett student resources (PDF)",
+        "https://gearup.wa.gov/sites/default/files/resources/EvCC%20-%20%20Campus%20Resources%20Chart.pdf#page=1"
+      ]
+    ]
+  },
+  "235334": {
+    "name": "Grays Harbor College",
+    "route": "/colleges/washington/grays-harbor-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Grays Harbor College forestry students learn in the field, weigh technician and bachelor’s options and plan the trip to campus in Aberdeen.",
+    "question": "Will I get out into the woods while studying forestry at Grays Harbor College?",
+    "answer": "Yes. Forestry students do field labs at the college’s school forest or model watershed. If you plan to commute to Aberdeen, ask where each lab meets and how the class gets to the field site before you build a work schedule around the campus timetable.",
+    "sections": {
+      "path": [
+        "Pick a starting credential by working backward",
+        "Grays Harbor lists a forestry technician certificate and two associate options, the AAS and AAS-T. It also offers an applied bachelor’s in Forest Resource Management. If the bachelor’s interests you, ask that program to mark which classes in each associate plan would count. Compare the two maps before registering for the first course that differs.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Get earlier coursework onto the Aberdeen plan",
+        "Transfer students can apply without a fee and have each previous college send transcripts to Enrollment Services. Make an entry advising appointment through the Student Support Center in room 3211 of the tulalW Building. Bring a description of any field course you’ve taken and ask whether the lab component needs a separate review.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Include the drive beyond campus",
+        "For 2026–27, the college estimates $5,778 in tuition and fees for a full-time Washington resident in a certificate or associate program across three quarters. Its at-home budget also allows $2,580 for transportation. Price your actual trips, including any travel you must arrange for labs. Ask Financial Aid about the Washington College Grant and what residency documentation you need.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Which bus gets to the main campus?",
+        "Grays Harbor College lists route 10S for the Aberdeen campus. If you’re coming from Hoquiam or Montesano, look up the connection to that route and check the last trip home. Give the instructor your earliest arrival time when asking about a field day that starts before your usual lecture.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Stay connected on days away from Aberdeen",
+        "Orientation introduces clubs, student employment and support services. Ask a student leader which activities meet on your campus days. For help from home, request a Zoom appointment at tutor.center@ghc.edu. Include the course, assignment and times you can meet during center hours so a tutor can prepare.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Compare a technician’s field notes with a consultant’s report",
+        "The forestry program identifies technician, arborist and environmental consulting work as possible directions. Ask an instructor how the same watershed observation would be recorded for a field crew and explained to a client. Try both versions and see whether you enjoy collecting the information, interpreting it or communicating the findings.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring a wet-weather question",
+        "What layers and footwear do students provide for the first lab? Where does the group meet when conditions change? Ask to see an assignment from the model watershed and find out what happens if a student misses the field portion.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Grays Harbor forestry technician programs and field labs",
+        "https://www.ghc.edu/academics/degrees-and-certificates/professional/natural-resources-forestry"
+      ],
+      [
+        "Forest Resource Management bachelor’s program",
+        "https://www.ghc.edu/academics/degrees-and-certificates/bachelors/forestry"
+      ],
+      [
+        "Grays Harbor transfer steps",
+        "https://www.ghc.edu/admissions/transfer-students"
+      ],
+      [
+        "Washington resident attendance budgets",
+        "https://www.ghc.edu/financialaid/cost-attendance"
+      ],
+      [
+        "Grays Harbor grant eligibility",
+        "https://www.ghc.edu/financialaid/grants"
+      ],
+      [
+        "Transit routes to Aberdeen",
+        "https://www.ghc.edu/locations/bus-routes"
+      ],
+      [
+        "Grays Harbor orientation",
+        "https://www.ghc.edu/admissions/new-student-orientation"
+      ],
+      [
+        "Off-campus tutoring and Zoom requests",
+        "https://www.ghc.edu/instruction/learning-center/resources-campus-students"
+      ]
+    ]
   }
 }

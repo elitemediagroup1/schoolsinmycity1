@@ -18,3 +18,4 @@
 .guide-hero .official-logo-box .school-logo-text { font-size: 1rem; overflow-wrap: normal; white-space: nowrap; }
 .guide-hero .official-logo-box { flex-shrink: 0; }
 .campus-guide .guide-links a { display: inline-block; padding-block: .3rem; }
+.guide-hero h2.advisor-lede { color: #fff; font-size: clamp(1.1rem, 2.2vw, 1.4rem); line-height: 1.42; letter-spacing: normal; font-weight: 600; }

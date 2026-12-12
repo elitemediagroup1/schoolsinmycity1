@@ -1,3 +1,19 @@
+# Nationwide profile expansion · 2026-12-12
+
+After the [three-state card checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/81bda833f41a9c35530541d58230cc0a2899beea), 18 previously uncovered colleges in Arizona, Colorado, Oregon and Washington received individual guides. Each opened through its state directory at 375px and 1280px. The 135 official citations included 17 Maricopa college pages that blocked scripted requests but opened with their substantive content in web checks. Everett uses Washington state workforce and college preparation resources alongside the local transit agency. Phoenix College lists conflicting ASL lab registration codes. The guide directs students to confirm their section.
+
+The 76 full profiles passed a focused check of visible questions and answers, early explanatory copy, main-content citations, typed JSON-LD, internal references, titles, descriptions and exact duplicates. State directories linked to all 76. The mobile and desktop card tests also passed after the question heading change. Separate nationwide checks handle sitemap membership and reachability from the homepage. Only the first 20 profiles have been verified on the PR preview so far.
+
+| College status | Count |
+| --- | ---: |
+| Full profile | 76 |
+| Short guidance only | 1,295 |
+| Still needs initial guidance | 2,508 |
+| Held with status evidence | 68 |
+| Total IPEDS records | 3,947 |
+
+Remaining full profiles for active colleges total 3,803. Search performance, actual indexing and real provider video playback remain outside the local tests.
+
 # All three-state internal college card destinations · 2026-12-12
 
 The final 14 local card guides cover ten previously uncovered campuses and expand four short notes. Together with the earlier [17-guide batch](https://github.com/elitemediagroup1/schoolsinmycity1/commit/cdc671e109d1c77da6ab14158ed6883d309395bc) and [24-guide batch](https://github.com/elitemediagroup1/schoolsinmycity1/commit/8cf19f7f6bf9da1d90c51512c6950f9697232d5c), this adds 55 full guides, including 34 new records and 21 upgrades. The three original Long Island guides remain intact. A separate nationwide [tracker export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48964079148/artifacts/16613065934) already confirmed the earlier 20-guide checkpoint.
