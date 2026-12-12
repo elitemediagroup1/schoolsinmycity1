@@ -1,3 +1,30 @@
+# 250 verified college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Latest 24 guides and status corrections](https://github.com/elitemediagroup1/schoolsinmycity1/commit/c4e7fdde0294383e37ea35de274e5f94610ebbdb) · [Full registry](content/college-profiles-local.json) · [226-profile coverage export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48972624242/artifacts/16615693099)
+
+**This run added 150 full college profiles in 43 states.** Of those, 115 were first-time guides and 35 expanded existing short answers. The registry grew from 94 to 250, including six SUNY profiles added separately. We added five city guides and 14 K–12 answers in Maryland. No listing, short note, status notice or scheduled attempt counts as a full guide.
+
+| Coverage in the checked local build | Complete | Outstanding | Under separate status review |
+| --- | ---: | ---: | ---: |
+| Full college guides across 50 states | 250 | 3,623 | 74 |
+| Colleges with any guidance, including the 250 full guides | 1,508 | 2,365 | 74 |
+| State answers | 50 | 0 | 0 |
+| City guides | 1,730 | 33,506 | 0 |
+| K–12 answers | 1,615 | 121,762 | 19 |
+
+The 3,623 colleges needing a full guide include 1,258 with only a short answer. [Current exceptions and supporting evidence](content/college-status-review.json) include Presidio Graduate School’s merger into the University of Redlands and the end of the California Jazz Conservatory’s degree programs. Both notices render on their original URLs. Community music classes are distinct from the discontinued degrees. These two changes account for the increase from 72 to 74 college exceptions.
+
+## What was verified
+
+- GitHub’s 226-profile export matched every corresponding registry ID, route, review date and source set. The latest 24 profiles, two status changes and six local guides were checked against that export and the current branch. Check the next successful export for its source SHA before attributing it to the 250-profile build.
+- The latest group covers Florida, New Jersey, Ohio, Oregon, Pennsylvania and Virginia. Six generic pages were reviewed before recording their checksums. All 250 profiles passed focused HTML and search checks. Each CollegeOrUniversity record had a matching canonical URL and the official name in the visible page text. Twelve use shorter or differently punctuated headings, including the general Fairleigh Dickinson heading on the Metropolitan page. The campus is explicit in the guide. All 150 guides authored in this run passed directory journeys at 320, 375 and 1,280 pixels, including the canonical, visible topics, Blueprint and Rori. The prior 226 also passed at 360 and 1,440 pixels. The six approved School Commons players and their six post URLs returned HTTP 200. Playback remains unverified.
+- Across the 150 guides, 1,161 of 1,185 official source references returned HTTP 200 including one retry. Allen, Luna and Lynn accounted for 24 automated access challenges. Their content was read separately. Some Carroll County school sites and the Jazzschool also challenged automated requests. Retest these in an ordinary browser. Marymount (232706) remains in the research queue after blocked source requests.
+- [Branch preview](https://deploy-preview-3--schoolsinmycity.netlify.app/) may trail GitHub. Compare [FDU Metropolitan](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-jersey/fairleigh-dickinson-university/) and [FDU Florham](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-jersey/fairleigh-dickinson-university-florham-campus/) with the current commit before review. No merge or production release.
+
+## Handoff
+
+Use the latest successful coverage export with [college_batch.py](scripts/college_batch.py) and fresh HEAD. Reconciliation returned 3,545 unflagged candidates in six nonoverlapping groups and 78 identity flags needing individual review. Suggested next UNITIDs are 142054, 208512, 209296, 230807, 237817 and 445948. The registry exceeds 1 MiB, so compare the complete Git blob hash when assembling a change. Nationwide writing, the final site-wide audit, deployment checks and live search verification remain open.
+
 # Full college guides in all 50 states · December 12, 2026
 
 [Review draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Profile registry](content/college-profiles-local.json) · [Last successful baseline crawl](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48970782478/artifacts/16616271174)
