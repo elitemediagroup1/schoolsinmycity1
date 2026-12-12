@@ -54980,5 +54980,1205 @@
         ]
       ]
     }
+  },
+  "230959": {
+    "name": "Middlebury College",
+    "route": "/colleges/vermont/middlebury-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Middlebury February admissions and registration",
+        "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines/student-admissions-options"
+      ],
+      [
+        "Planning a Febmester",
+        "https://www.middlebury.edu/college/admissions/apply/feb/resources"
+      ],
+      [
+        "Middlebury tuition and fees for 2026–27",
+        "https://www.middlebury.edu/student-financial-services/tuition-fees-and-payment/tuition-and-fees"
+      ],
+      [
+        "Middlebury financial aid commitment",
+        "https://www.middlebury.edu/student-financial-services/affording-middlebury"
+      ],
+      [
+        "Housing for incoming students",
+        "https://www.middlebury.edu/residential-life/new-students"
+      ],
+      [
+        "Middlebury Career Center",
+        "https://www.middlebury.edu/careers-internships"
+      ],
+      [
+        "February Celebration and Commencement",
+        "https://www.middlebury.edu/college/feb-celebration/student-information"
+      ],
+      [
+        "Winter Term internship approval process",
+        "https://elc.middlebury.edu/experiences/winter-term-internships/"
+      ]
+    ],
+    "description": "How a February start at Middlebury College affects your first course schedule, housing, semester bill, internship plans and graduation in Vermont.",
+    "question": "Will I have to catch up with the September class if I start Middlebury in February?",
+    "answer": "No. Middlebury plans for February entrants to finish four years later in February. You can use the fall before you arrive to work or explore an interest without taking college classes. The better scheduling question is when you can start a particular sequence in your major.",
+    "sections": {
+      "path": [
+        "How do I plan a spring start in a subject with prerequisites?",
+        "Middlebury reserves room for February entrants across a range of spring classes. Pick a subject you might study for several years, such as a language, and ask where your placement would put you in spring. If the next course runs only in the fall, see what else you could begin in the meantime.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Does choosing February put me in another applicant pool?",
+        "Middlebury reviews applicants together and sends decisions on the same timetable. You can indicate September only, February only or either on the application. Admissions makes the final call. Before choosing either, sketch out what you could afford to do during the intervening fall. A paid job at home fits the college’s expectations for a Febmester.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What would my first semester cost before aid?",
+        "For 2026–27, Middlebury lists $36,462 in tuition, $10,460 for campus housing and meals and a $271 activity fee per semester. That adds up to $47,193 before aid and personal expenses. Middlebury commits to meeting demonstrated need. Ask for the spring portion of your award and the date to reapply for the following fall.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Will I live with other February entrants?",
+        "Residential Life places new February students in first-year communities when possible. Another option is a small group of new arrivals in general student housing. Once you know the building, ask who will welcome you there during break and how to reach them if winter travel delays your arrival in Middlebury.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "How do I meet people halfway through the year?",
+        "February entrants get an orientation week while continuing students are on break after Winter Term. Alongside placement testing and registration, the week includes its own activities fair. If you spent your fall volunteering, look for a group working on a similar issue and leave with the date of a first meeting.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Could a fall job lead to a later Winter Term internship?",
+        "Bring a sample of the work to a Career Center adviser and identify a new responsibility worth pursuing in January. For Winter Term credit, Middlebury requires a secured internship, an academic sponsor and résumé approval before the application goes in. Check the deadline for your own winter before negotiating dates with an employer.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should my family ask a graduating Feb on a visit?",
+        "Ask how they coordinated finishing coursework, moving out and starting work between winter and spring. Then ask which events their family attended. The Snowbowl ski down is part of February Celebration. Students finishing in winter are also invited back for formal Commencement in May, which could mean a second trip to Vermont.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "231059": {
+    "name": "Saint Michael's College",
+    "route": "/colleges/vermont/saint-michael-s-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Farm and food courses at Saint Michael’s",
+        "https://www.smcvt.edu/academics/institute-for-the-environment/farm-and-food/"
+      ],
+      [
+        "The Farm at Saint Michael’s College",
+        "https://www.smcvt.edu/academics/institute-for-the-environment/environmental-education/the-farm-at-saint-michaels-college/"
+      ],
+      [
+        "Environmental Studies major",
+        "https://www.smcvt.edu/majors-minors-and-curriculum/environmental-studies/"
+      ],
+      [
+        "Environmental Science major",
+        "https://www.smcvt.edu/majors-minors-and-curriculum/environmental-science/"
+      ],
+      [
+        "Transfer applications and credit assessments",
+        "https://www.smcvt.edu/admission-aid/apply/transfer-students/"
+      ],
+      [
+        "Saint Michael’s undergraduate charges and scholarship options",
+        "https://www.smcvt.edu/admission-aid/financial-aid/tuition-fees/"
+      ],
+      [
+        "Housing requirements and communities",
+        "https://www.smcvt.edu/student-life/housing-and-dining/living-at-saint-mikes/housing-communities/"
+      ],
+      [
+        "Peer tutoring services",
+        "https://www.smcvt.edu/academics/academic-support/peer-tutoring-services/"
+      ],
+      [
+        "Institute for the Environment internship funding",
+        "https://www.smcvt.edu/academics/institute-for-the-environment/student-opportunities/"
+      ],
+      [
+        "Adventure Sports Center equipment for trips",
+        "https://www.smcvt.edu/student-life/student-activities/adventure-sports-center/gearing-up/"
+      ]
+    ],
+    "description": "Explore farm courses at Saint Michael’s College in Colchester, compare two environmental majors and plan for residence costs and internship funding.",
+    "question": "Can I study how food gets from the farm to the dining hall at Saint Michael’s College?",
+    "answer": "Yes. Saint Michael’s lists a food systems course, two Farm & Food intensives and a Farm Leader Internship. In Colchester, the campus farm supplies some produce to Green Mountain Dining Hall during the growing season. You can ask about both ends of that supply chain on one visit.",
+    "sections": {
+      "path": [
+        "Which environmental major fits my interest in food?",
+        "Start with what you would like to learn from one crop. If you want to measure how soil conditions affect a harvest, explore the research methods in Environmental Science. If you want to understand who can afford the food and how policy shapes that answer, compare the social science options in Environmental Studies.",
+        [
+          2,
+          3
+        ]
+      ],
+      "admission": [
+        "How can I check whether transfer credits leave room for the farm courses?",
+        "Arrange a transfer credit assessment by phone or on campus with the transfer coordinator. Bring your course descriptions and ask where ES-225, Food Systems & Sustainable Agriculture, would fit. For fall 2027 the college lists July 1 for priority consideration. Seek the assessment early enough to compare course schedules before committing.",
+        [
+          0,
+          4
+        ]
+      ],
+      "cost": [
+        "What should I include after a tuition scholarship?",
+        "For 2026–27 the college lists undergraduate tuition of $49,950 before aid. Traditional residence hall housing and food add $19,550 and the comprehensive fee adds $2,950. Even a scholarship that covered every tuition dollar would leave $22,500 in those charges alone. Ask how any additional grants apply before budgeting for travel and books.",
+        [
+          5
+        ]
+      ],
+      "daily": [
+        "Can I rent in Colchester and commute?",
+        "Check with Student Life before signing a lease. Full-time undergraduates ages 17 through 25 generally must live on campus unless they live locally with family or receive an exception. Married students and students with children are exempt. If you qualify to commute, ask where a farm intensive meets and when the day begins.",
+        [
+          6,
+          0
+        ]
+      ],
+      "support": [
+        "Where could I get help with chemistry and still get outside?",
+        "Saint Michael’s offers free peer tutoring in selected courses, including chemistry and biology. Check which sessions fit around your labs before picking an Adventure Sports Center trip. Trip participants can borrow the necessary gear at no additional cost and talk through what to bring with the leaders before departure.",
+        [
+          7,
+          9
+        ]
+      ],
+      "career": [
+        "Is there funding for an environmental internship?",
+        "For 2026–27, the Institute for the Environment advertises limited support for unpaid or underpaid environmental experiences. You find the internship first. Take a position description and the proposed pay to the institute and ask what hours might qualify. If you are considering the Farm Leader Internship, check its eligibility specifically before relying on a stipend.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I look for on a winter tour?",
+        "Ask to see the farm’s hoop house and find out what students can do there during your intended semester. Then head to Green Mountain Dining Hall in Alliot Student Center and ask which crops made it onto the salad bar last season. Compare that harvest calendar with the dates of each intensive.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "100858": {
+    "name": "Auburn University",
+    "route": "/colleges/alabama/auburn-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Auburn Engineering co-op rules and work rotations",
+        "https://www.eng.auburn.edu/cdcr/co-op/co-op-additional.html"
+      ],
+      [
+        "Internship program",
+        "https://eng.auburn.edu/cdcr/undergraduate/internships"
+      ],
+      [
+        "Undergraduate admissions FAQ",
+        "https://auburn.edu/admissions/faq.php"
+      ],
+      [
+        "Engineering advising and transfer questions",
+        "https://eng.auburn.edu/current-students/faq"
+      ],
+      [
+        "Engineering Tutoring Center",
+        "https://www.eng.auburn.edu/current-students/tutoring/index.html"
+      ],
+      [
+        "Engineering student organizations",
+        "https://eng.auburn.edu/student-organizations/"
+      ],
+      [
+        "Engineering visits and maps",
+        "https://eng.auburn.edu/visit/"
+      ]
+    ],
+    "description": "Compare an Auburn engineering co-op with a single internship and plan for pre-engineering requirements, work-term registration, housing and scholarship questions.",
+    "question": "Will I still be enrolled at Auburn during an engineering co-op rotation?",
+    "answer": "Yes. Register for the zero-credit course that matches your rotation, COOP 4910, 4920 or 4930. Auburn requires two surveys and an evaluation for a satisfactory grade. Before accepting a start date, map your return to classes with an advisor and confirm how each scholarship will be held.",
+    "sections": {
+      "path": [
+        "Should I commit to three rotations with one employer?",
+        "Auburn’s co-op lets you return to the same company for three paid, full-time work terms. That can mean seeing a design through several rounds of testing. If you are still deciding between fieldwork and a design office, a single internship leaves you free to try another setting next summer.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Does admission mean I can start a rotation?",
+        "No. After applying through Auburn or the Common App, check the Auburn Applicant Portal for missing materials. Engineering students begin in pre-engineering. To join the co-op program you need at least a 2.5 cumulative GPA, and you must advance into your engineering major before starting work. Have transfer courses checked against that sequence.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "cost": [
+        "What will Auburn charge while I work?",
+        "As of December 2026, Auburn Engineering lists no tuition or student service fees for co-op work terms and a one-time $100 charge during the second rotation. Check with University Scholarships about deferral and contact the engineering college separately about its awards. Budget for moving expenses before counting on a paycheck.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "What if the company is outside Auburn?",
+        "A job offer alone will not settle your living costs. The co-op guide links to a request to end an on-campus housing contract. Dining has a separate away-from-campus request in AU Access for each work term. Check both decisions before signing a lease near work.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "How can I stay involved between rotations?",
+        "Ask the concrete canoe or Formula SAE team which pieces of a project you could complete before leaving campus and how to pass on your work. For a difficult prerequisite, book free individual peer tutoring through Advise and Assist. The center is in Brown-Kopel, room 1145.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "What should I have ready for interviews?",
+        "Have your academic advisor approve the alternating schedule and take your résumé to an engineering career coach. Upload the revision to Handshake and make it public before applying. Ask each employer to describe how an assignment changes between the first and third rotations and who will evaluate your work.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask on an engineering tour?",
+        "Register for the engineering visit separately from the general campus tour. Bring a mock schedule with one fall spent away from campus. Which lab would you miss? When does it run again? Try switching the first rotation to summer and see whether that changes your projected graduation term.",
+        [
+          6,
+          0
+        ]
+      ]
+    }
+  },
+  "100812": {
+    "name": "Athens State University",
+    "route": "/colleges/alabama/athens-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Transfer guide and credit applicability",
+        "https://www.athens.edu/admissions/transfer-guide/"
+      ],
+      [
+        "Management of Technology BS",
+        "https://www.athens.edu/programs/management-of-technology/"
+      ],
+      [
+        "Undergraduate transfer admissions",
+        "https://www.athens.edu/admissions/undergraduate/"
+      ],
+      [
+        "Athens State tuition and fees",
+        "https://www.athens.edu/cost-aid/tuition/"
+      ],
+      [
+        "Financial aid and transfer guide",
+        "https://www.athens.edu/cost-aid/financial-aid/"
+      ],
+      [
+        "Student services and tutoring",
+        "https://www.athens.edu/resources/student-services/"
+      ],
+      [
+        "College of Business clubs",
+        "https://www.athens.edu/organization-type/cob-clubs/"
+      ],
+      [
+        "Accessibility Services",
+        "https://www.athens.edu/resources/accessibility/"
+      ],
+      [
+        "Career Development Center",
+        "https://www.athens.edu/student-life/career-development/"
+      ]
+    ],
+    "description": "Plan a transfer into the online Management of Technology degree at Athens State. Check credit requirements, tuition, tutoring and accessibility before registering.",
+    "question": "Can I start my first college classes in Athens State’s online Management of Technology degree?",
+    "answer": "Athens State is a degree-completion university offering courses at the 300 level and above. Start with lower-level work elsewhere. Before choosing electives, ask Athens State which classes will satisfy requirements in the Management of Technology BS. A credit can transfer without moving you closer to graduation.",
+    "sections": {
+      "path": [
+        "What kind of technology work does this degree suit?",
+        "Imagine a warehouse deciding whether to replace its inventory system. Which problem would the change solve, what would it cost to implement and how would you know it worked? Those decisions draw on the operations, information systems and project management topics here. If writing the software appeals more, compare the programming requirements of another major.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "When can I transfer to Athens State?",
+        "Standard unconditional admission requires at least 36 transferable semester hours, including 15 applicable to general education, a cumulative transfer GPA of 2.0 or higher and eligibility to return to previous institutions. You can upload unofficial transcripts for review. Send official copies from every college for prerequisite checks and federal aid eligibility.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Does the distance rate include fees?",
+        "No. In 2026–27, undergraduate distance tuition is $270 per credit regardless of residency. Add $90 for technology and $1 each for student activity and bond surety per credit. That makes a three-credit class $1,086 before any additional charges or aid. Use FAFSA code 001008 and ask how your planned course load affects eligibility.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Will I need to drive to Athens after work?",
+        "The program lists fully online coursework. Check for scheduled meetings before accepting a shift change. For help with a quantitative assignment, Student Services lists a Statistics & Analytics Lab and tutoring options by Zoom and email. Ask which evening hours cover your particular class.",
+        [
+          1,
+          5
+        ]
+      ],
+      "support": [
+        "How do I arrange accommodations as an online student?",
+        "Contact Accessibility Services, based in room 122 of Sandridge Student Center, before a timed assessment is on the calendar. Ask what documentation to provide and how instructors receive approved arrangements. To meet peers outside class, ask the Global Logistics and Supply Chain Management group which industry events allow remote participation.",
+        [
+          7,
+          6
+        ]
+      ],
+      "career": [
+        "How can I show employers what I learned?",
+        "Take a familiar bottleneck at work and sketch how information passes between teams today. Propose one change and a way to measure it without sharing company records. Book interview practice with the Career Development Center and try explaining that proposal to someone outside your field.",
+        [
+          8,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I bring to a meeting in Sanders Hall?",
+        "Arrange a conversation with the College of Business program contact in room 319. Bring course descriptions and a list of credits accepted so far. Which count toward the business requirements? Which missing lower-level course could delay a project management class, and where could you finish it?",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "142294": {
+    "name": "The College of Idaho",
+    "route": "/colleges/idaho/the-college-of-idaho/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Four-day week and academic sectors",
+        "https://collegeofidaho.edu/academics/undergrad/"
+      ],
+      [
+        "First-year application options",
+        "https://collegeofidaho.edu/apply/first-year/"
+      ],
+      [
+        "Merit scholarships and residency grant",
+        "https://collegeofidaho.edu/admission-aid/undergrad/aid/scholarships/merit-need/"
+      ],
+      [
+        "Residence requirements and 2027–28 rates",
+        "https://collegeofidaho.edu/student-life/residence-life/cost/"
+      ],
+      [
+        "First-term advising and learning support",
+        "https://collegeofidaho.edu/academics/advising/"
+      ],
+      [
+        "Internship partners and supervision",
+        "https://collegeofidaho.edu/academics/undergrad/high-impact-practices/internships/"
+      ],
+      [
+        "Research and the Student Research Conference",
+        "https://collegeofidaho.edu/academics/undergrad/high-impact-practices/research/"
+      ]
+    ],
+    "description": "Plan a four-day class week in Caldwell with a Friday internship, compare residence hall costs and see how The College of Idaho builds a first schedule.",
+    "question": "Can I keep Fridays open for an internship at The College of Idaho?",
+    "answer": "Yes. The undergraduate schedule leaves Friday free of classes. You can use that day for an internship, but you’ll need a supervisor whose hours fit. Ask a potential host what work you could take on in one full day each week.",
+    "sections": {
+      "path": [
+        "Four classes and a question about health",
+        "Undergraduates typically take four courses worth four credits each. If you’re interested in health but torn between laboratory research and public policy, look across two of the college’s academic sectors. Ask which introductory science course keeps a lab sequence on track while you try a class about access to health care.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choosing a first-year application",
+        "Idaho residents applying to several schools in the state can use the free Apply Idaho application, which opens October 1. If you want to submit earlier, the college lists an August 1 opening for both Common App and its own application. Pick one route and check your application portal for progress.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Read the award letter alongside the room chart",
+        "For incoming freshmen, the college uses the weighted cumulative GPA on the official high school transcript for merit awards. Check whether the on-campus residency grant is already in your offer. For 2027–28, a double costs $4,549 per person for the academic year in Anderson Hall and $7,169 in Finney Hall. Add meals and the semester hall fee.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What a Caldwell address means for housing",
+        "Even if your family lives near campus, plan around the college’s six-semester residency requirement for incoming freshmen. Ask Residence Life how the policy applies before counting on living at home. If you expect to spend Fridays off campus, compare the board plans against the meals you’d actually eat in the dining hall.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who picks the first four courses?",
+        "The advising team builds your first semester from your pre-registration questionnaire, transcripts and other information. Explain both academic interests on that form. Once the schedule arrives, take it to Learning Support Services in Cruzen-Murray Library and find a time for peer coaching or tutoring during the four class days.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "How far away is the placement?",
+        "The internship program features students who worked at the Salmon River Clinic in Stanley. That’s a different travel commitment from spending Fridays with a supervisor in Caldwell. Ask when a placement takes place and where you’d stay. The college also encourages students to develop their own professional contacts for internships.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Ask to see a student’s first project",
+        "At a department visit, ask to see a poster or performance from the annual Student Research Conference. What did a student tackle in the first month, and when did a faculty mentor review the work? If you want to devote Fridays to a project, ask whether collaborators would be available then.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "142443": {
+    "name": "North Idaho College",
+    "route": "/colleges/idaho/north-idaho-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Outdoor Recreation Leadership AAS overview",
+        "https://catalog.nic.edu/programs/OLDR.AAS/overview-aoYks"
+      ],
+      [
+        "Outdoor leadership skills and certifications",
+        "https://catalog.nic.edu/programs/OLDR.AAS/outcomes-DAfjv"
+      ],
+      [
+        "Coeur d’Alene program admission checklist",
+        "https://nic.edu/programs/outdoor-recreation-leadership/"
+      ],
+      [
+        "Semester tuition and fees",
+        "https://www.nic.edu/tuition/"
+      ],
+      [
+        "Financial aid and FAFSA steps",
+        "https://www.nic.edu/financialaid/"
+      ],
+      [
+        "Residence Hall and Centennial Trail access",
+        "https://www.nic.edu/residencehall/"
+      ],
+      [
+        "Cardinal Learning Commons",
+        "https://www.nic.edu/clc/"
+      ],
+      [
+        "Career coaching and workshops",
+        "https://www.nic.edu/careerservices/"
+      ],
+      [
+        "Outdoor Pursuits rental locations",
+        "https://www.nic.edu/rentals/"
+      ]
+    ],
+    "description": "Check how to enter North Idaho College’s outdoor leadership degree, price a semester in Coeur d’Alene and find out which field expenses to ask about.",
+    "question": "Can I switch into Outdoor Recreation Leadership at North Idaho College with a change-of-major form?",
+    "answer": "No. Even current NIC students need a new application for this limited-enrollment program in Coeur d’Alene. Registration for the fall start begins in March. Contact a career and technical education advisor before then to check your placement and plan for available seats.",
+    "sections": {
+      "path": [
+        "Would you enjoy organizing the trip?",
+        "The Outdoor Recreation Leadership Associate of Applied Science puts much of the work in the field. Consider whether you’d enjoy preparing a risk management plan and guiding a group as much as practicing navigation yourself. The degree also includes written and oral communication, skills you’ll draw on when explaining a route to participants.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Dual credit counts in the application",
+        "NIC lists a minimum 2.0 GPA in current college courses, including dual credit. Check the Math-025 placement requirement and ask how official transcripts showing completed English or math courses could satisfy the checklist. After applying, monitor Cardinal Mail and return calls promptly. A missed response could cost you a place.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "A semester on either side of the state line",
+        "At 12 credits for spring 2027, NIC lists $1,824 under its resident rate and $3,084 in the Washington column. Confirm which rate applies before comparing a commute with a move. The table leaves out transportation and supplies. Follow NIC’s FAFSA instructions, then ask which grants could cover part of those extra costs.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you walk to the water from the hall?",
+        "Sunspot beach is a short walk from the Residence Hall, and the Centennial Trail connects residents to downtown Coeur d’Alene in under a mile. That’s handy for time between classes. For a field day, check where the group actually meets and how early you’d need to leave the hall or home.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "A place to regroup between outings",
+        "Bring a field calendar to an academic coaching session at the Cardinal Learning Commons in Lee-Kildow Hall. Block out time for writing and math before the busiest weeks. You can also use the whiteboard study areas to sketch a group trip plan and check out a graphing calculator for the semester.",
+        [
+          1,
+          6
+        ]
+      ],
+      "career": [
+        "Which credentials matter for a first job?",
+        "The catalog lists Wilderness First Responder and Leave No Trace Trainer among the program’s certification goals. Email Career Services to request one-on-one coaching and share a seasonal job posting that interests you. Which qualifications match the coursework, and what evidence of experience leading a group would strengthen your application?",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask about gear before buying any",
+        "A summer visit might take you past Outdoor Pursuits rentals at Ya-Keehn-Um Beach. Winter equipment comes from the Outdoor Center, while the bike shop and raft rentals are at McLain Hall. Ask to meet the outdoor leadership professor there. Which items come with a class, which can you rent for course trips and which must you own?",
+        [
+          2,
+          8
+        ]
+      ]
+    }
+  },
+  "138275": {
+    "name": "Warner University",
+    "route": "/colleges/florida/warner-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Agricultural Business BS",
+        "https://warner.edu/degrees/agricultural-business/"
+      ],
+      [
+        "Residence life and halls",
+        "https://warner.edu/student-life/housing/"
+      ],
+      [
+        "Tuition, housing and food charges",
+        "https://warner.edu/admissions-aid/tuition-and-fees/"
+      ],
+      [
+        "Admissions and aid",
+        "https://warner.edu/admissions-aid/"
+      ],
+      [
+        "Agriculture Department",
+        "https://warner.edu/academics/departments/agricultural-studies/"
+      ],
+      [
+        "Agricultural Studies BS",
+        "https://warner.edu/degrees/agricultural-studies/"
+      ],
+      [
+        "Office of Accommodations",
+        "https://warner.edu/offices/office-of-accommodations/"
+      ]
+    ],
+    "description": "Compare Warner University’s two agriculture degrees in Lake Wales, including fieldwork, housing, semester costs and questions for the Swindle Agricultural Complex.",
+    "question": "Which Warner University agriculture degree can I study online?",
+    "answer": "Warner lists Agricultural Business both online and on campus. Agricultural Studies, the option with a Plant Science concentration, is based on campus in Lake Wales. Ask how online students complete project work before deciding to study from home.",
+    "sections": {
+      "path": [
+        "Would you rather plan the crop or manage the operation?",
+        "Agricultural Studies ranges from soils and specialty crops to animal nutrition. Students interested in Plant Science choose related electives with an adviser. Agricultural Business gives more room to finance and managing employees while still covering production topics such as turfgrass. Compare the projects you would be asked to complete in each.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "Choose an application that fits the fieldwork",
+        "Warner has separate admissions guidance for first-time students and online applicants. Before choosing the online route, show a counselor the particular agricultural courses you want. Which can you take from home, where will you do practical work, and how would you switch formats if you later wanted the Plant Science concentration?",
+        [
+          0,
+          3,
+          5
+        ]
+      ],
+      "cost": [
+        "What belongs in a residential semester budget?",
+        "Warner’s 2026–27 undergraduate table lists $15,969 in tuition for 12 to 18 credits per semester. Stover Hall adds $4,523 and the first-year Gold meal plan adds $3,825 for that semester. Include fees and supplies in your estimate and use Warner’s net price calculator to explore what aid might change.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Picture a morning from Stover Hall",
+        "Stover has social spaces and a fitness center for incoming students. Ask a resident assistant where students meet for campus activities and how early breakfast starts. Walk from the hall to the Swindle Agricultural Complex at the time you would leave for class, especially if you plan to eat first.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Arrange access for individual classes",
+        "Warner’s Office of Accommodations is in the Pontious Learning Resource Center. Admitted or enrolled students seeking academic accommodations register and submit documentation. Eligible students finalize plans for individual courses each semester. Discuss the differences between a classroom lecture, a greenhouse assignment and time in the pasture when you meet with the director.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "How could a class project help in a job interview?",
+        "Warner includes farm management and agricultural sales among the possible directions for Agricultural Business graduates. Ask to see a past project that connects a production choice to its cost. For a sales interview, practice explaining the decision to a buyer. For management, explain how it changes a crew’s work.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Follow one assignment through the Swindle complex",
+        "The department has a greenhouse, cattle pasture and chicken coop. Ask a faculty member which facility a first-year student actually uses and what that student turns in afterward. Can two students interested in the same crop compare a plant science project with a business analysis? Ask to see both assignments.",
+        [
+          4,
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "366003": {
+    "name": "South Florida Bible College and Theological Seminary",
+    "route": "/colleges/florida/south-florida-bible-college-and-theological-seminary/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Prospective students and transfer process",
+        "https://sfbc.edu/prospective-students/"
+      ],
+      [
+        "Undergraduate and graduate degrees",
+        "https://sfbc.edu/academics/"
+      ],
+      [
+        "Financial aid",
+        "https://sfbc.edu/financial-aid/"
+      ],
+      [
+        "Disability resources",
+        "https://sfbc.edu/students-with-disabilities-swd/"
+      ],
+      [
+        "Steven R. Sylvester Memorial Library",
+        "https://sfbc.edu/library/"
+      ],
+      [
+        "Academic calendar",
+        "https://sfbc.edu/academics/academic-calendar/"
+      ],
+      [
+        "Campus community and chapel",
+        "https://sfbc.edu/"
+      ]
+    ],
+    "description": "Compare psychology and Christian counseling at South Florida Bible College in Deerfield Beach, from transcript review to planning an evening on campus.",
+    "question": "Can I transfer into psychology or Christian counseling at South Florida Bible College?",
+    "answer": "South Florida Bible College in Deerfield Beach offers both bachelor’s degrees. Apply for the program you want and send official transcripts from every college attended. The Registrar decides which courses count toward that degree.",
+    "sections": {
+      "path": [
+        "Where do the two subjects diverge?",
+        "Psychology appears at both the associate and bachelor’s levels. Christian Counseling appears on the bachelor’s list. If you are considering an associate degree first, lay the psychology plan alongside both bachelor’s plans. Ask an adviser to circle the first class that would leave you with extra requirements if you switched.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Get a degree map with your transfer decision",
+        "SFBC asks you to select a program when you apply. Once the Registrar evaluates your college records, request a list of remaining requirements by semester. A course that transfers as an elective can still leave you needing an introductory class before you start advanced work in the major.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Will the first installment arrive before class?",
+        "Yes, for spring 2027. The calendar puts the first payment plan installment on January 10 and classes on January 11. SFBC lists 032643 as its FAFSA code. Give Financial Aid your proposed credit load and ask what you would owe that Sunday if a scholarship decision were still pending.",
+        [
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "Make a library stop fit your commute",
+        "The Steven R. Sylvester Memorial Library lists a 10 p.m. closing time Monday through Thursday and a 12:30 p.m. close on Friday. For a Deerfield Beach commuter with a Friday afternoon free, moving a research appointment to the evening before could save a trip. Check holiday hours before leaving.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "What support can you arrange ahead of time?",
+        "SFBC’s disability policy covers requests for reasonable accommodations and identifies limits on individual assistance and specialized tutoring. Bring a sample of the reading or writing tasks you expect to discuss with staff. For help tracking down articles, ask a librarian to walk you through the academic databases.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "Work backward from the counseling role",
+        "SFBC lists Pastoral Counseling and Mental Health Counseling separately among its graduate programs. Take a description of the work you hope to do to both departments. Which undergraduate courses prepare you for each route? Ask what further supervised experience and credentials employers expect before choosing between the two bachelor’s degrees.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Could you spend a full day here?",
+        "Ask to pair a Deerfield Beach tour with a chapel visit and a conversation with a student in your intended major. Where does Christian formation enter a psychology assignment? Which campus gatherings fit between classes? Close the visit by locating a quiet place to study before driving home. Ask when the next student event takes place and how commuters hear about it.",
+        [
+          6,
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "187648": {
+    "name": "Eastern New Mexico University-Main Campus",
+    "route": "/colleges/new-mexico/eastern-new-mexico-university-main-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Anthropology BA and BS at Portales",
+        "https://www.enmu.edu/academics/degrees-programs/undergraduate-degree/bachelor/anthropology-bachelors"
+      ],
+      [
+        "Summer field school locations",
+        "https://www.enmu.edu/academics/colleges-departments/college-liberal-arts-sciences/department-anthropology-applied-archaeology/field-school"
+      ],
+      [
+        "First-year application checklist",
+        "https://www.enmu.edu/admission/how-to-apply/first-year"
+      ],
+      [
+        "Portales undergraduate costs for 2026–27",
+        "https://www.enmu.edu/admission/tuition-fees"
+      ],
+      [
+        "In-state freshman awards",
+        "https://www.enmu.edu/admission/scholarships/in-state-freshmen"
+      ],
+      [
+        "Residence halls and dining requirements",
+        "https://www.enmu.edu/greyhound-life/housing-dining/residence-halls"
+      ],
+      [
+        "Math Lab and Writing Center",
+        "https://www.enmu.edu/academics/academic-resources-services/student-success-center/tutoring-services/free-tutoring-enmu-students"
+      ],
+      [
+        "Career Services at Student Academic Services",
+        "https://www.enmu.edu/greyhound-life/career-services"
+      ]
+    ],
+    "description": "Plan an anthropology degree at Eastern New Mexico University in Portales with Blackwater Draw Museum access, summer field school timing and dorm costs.",
+    "question": "Can I study Blackwater Draw in Portales if I can’t spend a summer at field school?",
+    "answer": "Yes. Eastern New Mexico University has the Blackwater Draw Museum on campus and offers work with collections during the anthropology degree. The archaeological site is eight miles north of Portales. Field school runs in selected summers at varying locations.",
+    "sections": {
+      "path": [
+        "Which kind of archaeology interests me?",
+        "Both the BA and BS put you in a department where you can work with collections and use geographic information systems to map evidence. If you enjoy following one object from its discovery to a museum display, ask how to pair curation with field methods. If mapping interests you more, compare how many quantitative courses you can fit into each degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Where do I start with college credit from high school?",
+        "Use the free first-year application if you’re enrolling the academic year immediately after high school. Send your transcript and flag any Advanced Placement work for evaluation. Before joining a learning community that links several classes, find out whether a course you’ve already earned credit for is part of that group.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much more does a suite cost?",
+        "For 2026–27, ENMU estimates $8,476 a semester for a New Mexico resident taking 12 to 18 credits in a double, including meals and estimated books and supplies. A suite brings that estimate to $9,074. Apply for admission early enough for scholarship review and ask whether your award covers the $598 difference.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What changes between halls?",
+        "Curry residents share a community bathroom. In Guadalupe, two doubles share one bathroom, while Eddy offers both arrangements. If you plan to live with family in Portales, check the housing and meal plan exemption process before budgeting for a commute. Ask Hall Council about programs that welcome students new to town.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Who can help with a research paper full of numbers?",
+        "For a project comparing two collections, bring the calculation that’s giving you trouble to the walk-in Math Lab in Jack Williamson Liberal Arts, Room 207. Once you can explain your results, take the draft to the Writing Center and check whether a reader can follow the argument from your table.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "How do I test whether museum work suits me?",
+        "Compare a museum collections job description with one in cultural resource management. Take both to Career Services in Student Academic Services, Room 170. Ask for help writing two versions of a résumé entry about the same class project, one emphasizing documentation and the other highlighting how you used mapping software to interpret a site.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask in Arts and Anthropology?",
+        "At the department office in Room 113, ask when undergraduates can next join field school. Previous locations include Blackwater Draw and a rock shelter south of Hatch. Where would you stay for the proposed session, how would you get there and what work could you do in Portales if the dates conflict with a job?",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "187666": {
+    "name": "Eastern New Mexico University-Roswell Campus",
+    "route": "/colleges/new-mexico/eastern-new-mexico-university-roswell-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Aviation Maintenance Technology pathways",
+        "https://www.roswell.enmu.edu/programs/aviation-maintenance-technology/"
+      ],
+      [
+        "Roswell admissions and placement",
+        "https://www.roswell.enmu.edu/admissions/"
+      ],
+      [
+        "First advising appointment",
+        "https://www.roswell.enmu.edu/advising-services/"
+      ],
+      [
+        "Chaves County residency and tuition",
+        "https://www.roswell.enmu.edu/financial-aid/tuition-and-fees/"
+      ],
+      [
+        "Roswell scholarship applications",
+        "https://www.roswell.enmu.edu/financial-aid/scholarships/"
+      ],
+      [
+        "Campus map and visitor parking",
+        "https://www.roswell.enmu.edu/visitors/"
+      ],
+      [
+        "PASS tutoring and NetTutor",
+        "https://www.roswell.enmu.edu/student-engagement/pass/"
+      ],
+      [
+        "ACES Ambassador program",
+        "https://www.roswell.enmu.edu/student-engagement/aces/"
+      ]
+    ],
+    "description": "Compare ENMU–Roswell’s aviation maintenance certificate and associate degree, from FAA testing eligibility to scheduling labs and paying for tools.",
+    "question": "Can I finish an ENMU–Roswell aviation maintenance degree online if I already have my Airframe and Powerplant license?",
+    "answer": "Yes. Roswell offers online completion for licensed mechanics. Have the college evaluate your Airframe and Powerplant credential for technical credit and identify the general education courses you still need. Beginners should plan on hands-on training in Roswell.",
+    "sections": {
+      "path": [
+        "Which credential gets me to FAA testing?",
+        "Completing Roswell’s Part 147 training earns a certificate of eligibility for FAA testing. Earning the Associate of Applied Science also takes general education coursework. If your priority is getting to the exams, put the two plans side by side and circle any extra terms the degree would take around your work schedule.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I start the sequence as soon as I’m admitted?",
+        "Roswell has open enrollment, but aviation faculty set the start dates. Apply to the college, book the required first advising visit and confirm which technical classes open together. Faculty schedule a mandatory drug screening before the first week. Get those dates before arranging your last shift at another job.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Does living elsewhere in New Mexico change my bill?",
+        "Yes. Roswell reserves its in-district category for Chaves County residents. The published 2025–26 table is a starting point for understanding the categories. Request current rates for your actual credit load, then price tools and exam fees separately. Check each Roswell scholarship for eligibility if you plan to stop at the certificate.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "How many months should I budget for in Roswell?",
+        "The department estimates 21 to 24 months for the training sequence and lists campus housing. Ask which months you’ll need a room between terms. If you plan to drive, use the map for 52 University Boulevard and time the walk from parking to the first practical class of the day.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I find help between practical classes?",
+        "Book a PASS math or writing appointment ahead of time. Roswell offers tutoring on campus and through Teams, with NetTutor in Canvas if appointments fill. For a way to meet students outside aviation, look into the paid ACES Ambassador role and ask whether event shifts fit around the lab schedule.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "What can I show a prospective employer?",
+        "Roswell’s program covers blueprint reading and diagnosis across aircraft systems. Ask an instructor which completed class assignments you can share in an interview. Practice explaining how you interpreted a drawing and documented a finding. List the school certificate and each FAA test milestone separately so a hiring manager can see your progress.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask to see on a visit?",
+        "Request a temporary parking permit through Campus Security and arrange time with aviation faculty. Ask to compare a general aviation assignment with a commercial aircraft exercise. How much of each does a beginner perform under supervision? If you miss a required lab, when can you make it up without delaying the next course?",
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "183123": {
+    "name": "Lakes Region Community College",
+    "route": "/colleges/new-hampshire/lakes-region-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Culinary Arts degree and certificate plans",
+        "https://www.lrcc.edu/program/culinary-arts-program/"
+      ],
+      [
+        "Culinary Cooperative Education hours and prerequisites",
+        "https://www.lrcc.edu/course/culinary-cooperative-education/"
+      ],
+      [
+        "Degree applications and placement review",
+        "https://www.lrcc.edu/lrcc-admissions/apply-to-lrcc/"
+      ],
+      [
+        "Tuition deadline and payment options",
+        "https://www.lrcc.edu/paying-for-lrcc/tuition-fees/"
+      ],
+      [
+        "LRCC financial aid and FAFSA help",
+        "https://www.lrcc.edu/paying-for-lrcc/financial-aid-at-lrcc/"
+      ],
+      [
+        "Apple Ridge apartment eligibility",
+        "https://www.lrcc.edu/student-resources/student-housing-at-lrcc/"
+      ],
+      [
+        "Laconia tutoring request process",
+        "https://www.lrcc.edu/student-resources/tutoring-resources/"
+      ],
+      [
+        "Tuition by residency category",
+        "https://catalog.lrcc.edu/tuition"
+      ]
+    ],
+    "question": "Does the Lakes Region culinary certificate include the 300-hour restaurant co-op?",
+    "answer": "No. Lakes Region Community College lists Culinary Cooperative Education in its 63-credit culinary degree, outside the 28-credit certificate. The course carries three credits and requires instructor approval of the workplace. Ask for approval before treating a summer job in the Lakes Region as a qualifying placement.",
+    "description": "Compare culinary credentials in Laconia, including the 300-hour co-op, campus restaurant, Apple Ridge housing rules and how to budget for the placement.",
+    "sections": {
+      "path": [
+        "Which path covers the business side of a kitchen?",
+        "Both plans include bakery production, culinary fundamentals and classical cuisine. The degree also lists menu and facility design, cost control, dining room management and purchasing. If you hope to run a small restaurant someday, compare the experience you already have pricing dishes and ordering ingredients with what those extra courses cover.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Could an early transcript review help?",
+        "LRCC encourages applicants to send a high school transcript for possible math and English placement waivers even though the general application does not require it. The degree plan includes a math elective and College Composition. Ask an advisor to map those around kitchen labs and check the seven courses required before the co-op.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What should I budget for the placement?",
+        "Using the $238 New Hampshire resident tuition rate per credit displayed in December 2026, three credits would cost $714 before fees. Request a quote for your residency category and ask when the placement term’s aid will arrive. LRCC expects tuition fourteen days before the term begins. Granite Edvance offers free FAFSA help through the college.",
+        [
+          1,
+          3,
+          4,
+          7
+        ]
+      ],
+      "daily": [
+        "Can I stay at Apple Ridge while I work?",
+        "The student apartments are about a mile from campus. LRCC lists a minimum of twelve registered credits for housing and requires a $200 deposit. A three-credit co-op alone falls below that threshold. Confirm whether a separate summer arrangement exists before choosing a job based on the drive from Apple Ridge.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Where can I get help with menu math?",
+        "Submit the LRCC tutoring request form and identify Cost Control as the course you need help with. Bring a recipe, its ingredient prices and your attempt at calculating the cost per serving. Ask whether a tutor can work through the conversion with you before you price a larger batch.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "How long would I spend at a restaurant?",
+        "At thirty hours a week, the expected 300 hours would take ten weeks. Confirm which duties count and how your supervisor would document them. Ask whether you could rotate between production and ordering to test your interest in kitchen management before choosing a longer-term job.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask at The Community Table?",
+        "Find out when the student-operated restaurant will be in service during your visit. Who estimates how much food to buy? Which shifts are available to certificate students? Ask an instructor how the feedback students receive here compares with the evaluation at an outside workplace.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "183132": {
+    "name": "Manchester Community College",
+    "route": "/colleges/new-hampshire/manchester-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Mechatronics certificate courses and lab hours",
+        "https://catalog.mccnh.edu/automated-manufacturing-technology/certificate/mechatronics"
+      ],
+      [
+        "Manchester manufacturing degrees and certificates",
+        "https://catalog.mccnh.edu/degrees"
+      ],
+      [
+        "Transfer application and transcript evaluation",
+        "https://mccnh.edu/admissions/apply-now/transfer-student/"
+      ],
+      [
+        "Tuition, laboratory fees and tool estimates",
+        "https://catalog.mccnh.edu/tuition-fees"
+      ],
+      [
+        "Financial aid and college expenses",
+        "https://mccnh.edu/affordability/affordability-overview/"
+      ],
+      [
+        "Front Street directions and public transit",
+        "https://mccnh.edu/contact/get-directions/"
+      ],
+      [
+        "Learning Commons and virtual tutoring",
+        "https://nighthawks.mccnh.edu/academics/academic-advising/tutoring/"
+      ],
+      [
+        "CBAM240M capstone requirements",
+        "https://catalog.mccnh.edu/advanced-manufacturing-technology/cbam240m"
+      ]
+    ],
+    "question": "Does the second semester of Manchester Community College’s mechatronics certificate have less lab time?",
+    "answer": "No. At Manchester Community College in New Hampshire, the spring schedule drops from 14 credits to 13, but the catalog lists 14 lab hours in spring compared with 12 in fall. Basic Machining Practices alone accounts for five of the spring lab hours.",
+    "description": "Check Manchester’s 27-credit mechatronics certificate for lab hours, tool expenses, transit to Front Street and the difference between certificate and degree projects.",
+    "sections": {
+      "path": [
+        "Which mechatronics option am I looking at?",
+        "The 27-credit certificate starts with manufacturing processes, engineering print reading, electrical fundamentals and computer modeling. The college also lists a Mechatronics strand of the Advanced Manufacturing Technology associate degree. Pull up both plans and mark which courses are in each before you decide how long to spend at MCC.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Will a previous drafting course shorten the certificate?",
+        "Request official transcripts from your previous colleges for a transfer evaluation. Bring a description of your drafting course and ask whether it covers the material in Introduction to Engineering Design and Solid Modeling. If you get credit, check whether that changes the spring sequence or simply frees up hours in the fall.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How much could the lab hours add?",
+        "The catalog checked in December 2026 lists an academic instruction fee of $110 per lab hour. Applied to the published schedule, that would mean $1,320 in fall and $1,540 in spring. Confirm the assessment with Student Accounts. Ask about tool costs, individual course materials and how much aid could be available before you need to buy supplies.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I take the bus after a machining lab?",
+        "MCC lists Manchester Transit Authority Route 11 for the campus at 1099 Front Street. Check the current timetable against the end of your longest session. Allow time to leave the lab and reach the stop. If you are driving from the southbound side of I-293, review the college’s directions for the Amoskeag Bridge exit.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I work through a difficult print?",
+        "Use Navigate to check tutoring subjects and request an appointment at the Learning Commons or over Zoom. If you cannot find a suitable slot, send a request before the weekend, when the college says requests go unmonitored. Explain which part of the print is giving you trouble so staff can suggest the right help.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Will I leave with a working prototype?",
+        "That project belongs to the automated manufacturing capstone, CBAM240M. It does not appear on the eight-course certificate plan. Ask an instructor which certificate assignments you may photograph or describe to a prospective employer and what further coursework you would need if you want to complete that capstone.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask to see on Front Street?",
+        "Ask to compare an early design assignment with the work expected in spring CAD/CAM. Which equipment can students use outside scheduled classes? If a work shift conflicts with lab, when would you next be able to take the course?",
+        [
+          0,
+          5
+        ]
+      ]
+    }
   }
 }

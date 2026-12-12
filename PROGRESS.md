@@ -1,3 +1,25 @@
+# 576 full college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Previous 564 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/417e9a8865b08cc7206a2bacc5a65ae11029d5c6) · [Full registry by UNITID](content/college-profiles-local.json)
+
+**116 full guides across 24 states since 4636cbd.** Of the 116, 84 gained their first editorial coverage and 32 had a shorter answer upgraded. This includes 14 Florida, 10 New York and four New Jersey campuses. The final group of 12 added two Florida and two New Mexico guides and upgraded eight in Alabama, Idaho, New Hampshire and Vermont. Athens State’s broken accessibility URL was replaced and its directions clarified. New Vergennes pickup, transfer and absence answers bring local additions to five cities and 11 schools.
+
+| Type | Authored answers or full guides | Remaining | Status review |
+| --- | ---: | ---: | ---: |
+| State | 50 | 0 | 0 |
+| City | 1,747 | 33,489 | 0 |
+| K–12 | 1,645 | 121,732 | 19 |
+| College | 576 | 3,287 | 84 |
+
+The rebuilt queue includes 1,163 short answers without a full profile and 2,124 campuses without either. Retain the status holds separately. Continue with 188535, 189015, 497718 and 499370, with 142559 and 183141 in reserve. Verify eligibility again against the freshest inventory. The earlier Strayer and Washburn issues remain open.
+
+## Verification and open findings
+
+- All added guides passed directory navigation at 320, 375, 390 and 1,280 pixels. All 2,985 internal links passed destination and fragment checks. The 576 full pages contain their questions, authored material and citations. The focused scan of 3,947 college pages reported no flags.
+- Of 853 citations across the new guides, 838 returned HTTP 200 including redirects. Automated requests to eight Oklahoma State–Oklahoma City and seven Warner pages returned HTTP 403. The source text opened separately for review. The [Warner agriculture department](https://warner.edu/academics/departments/agricultural-studies/) is an example. Recheck access from the hosted preview. Older short answers still require individual editorial review.
+- [Nationwide audit at 514 guides](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48993358150/artifacts/16624927672) reached all 321,448 pages. Indexable and sitemap counts both measured 4,279. No automated findings were logged. The source detector missed 90 city category pages, 15 city service hubs, 50 state service hubs and 72 other pages. Review these 227 cases manually before treating them as missing attribution. The question-and-answer detector missed 241 pages, including 76 college records. Inspect status notices and alternate headings before changing content.
+- The newest 62 guides have local checks. This report does not certify the latest hosted build, live playback, performance, Search Console results or final editorial quality. Keep the PR in draft.
+
 # 564 full college guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [539 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/d4b35b19e57666555c618528e986e657f64cbcad) · [Coverage input](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48993358150/artifacts/16625171818)
