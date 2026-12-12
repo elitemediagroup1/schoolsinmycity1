@@ -139,6 +139,15 @@
       "https://www.mississippi.edu/sites/default/files/ihl/files/Board%20Policies%20%26%20Bylaws%20March%202026.pdf#page=12"
     ]
   },
+  "181747": {
+    "name": "University of Nebraska-Central Administration System Office",
+    "status": "system_administrative_office",
+    "reason": "The university’s system administration organizational chart shows the president’s office and administrative units separately from its instructional campuses. Students apply to the relevant campus or program.",
+    "source_urls": [
+      "https://www.nebraska.edu/_files/docs/media-kit/university-of-nebraska-leadership-organizational-chart.pdf#page=1",
+      "https://docs.nebraska.edu/unop/docs/Board%20of%20Regents/Policies/executive-memorandum/the-university-of-nebraska-administrative-structure.pdf#page=2"
+    ]
+  },
   "182519": {
     "name": "Nevada System of Higher Education-System Office",
     "status": "system_administrative_office",
@@ -196,6 +205,14 @@
       "https://webber.edu/wp-content/uploads/2024/05/2023-2024-Catalog-MASTER-New-Summer-Calendar-Dates-Updated-05-09-24.pdf#page=27"
     ]
   },
+  "200013": {
+    "name": "Rasmussen University-North Dakota",
+    "status": "merged",
+    "reason": "The university says Rasmussen University and Hondros College of Nursing combined with American Public University System on August 4, 2026, creating a single higher education institution. Rasmussen remains a named part of the combined system, and its North Dakota page still lists campus support in Fargo.",
+    "source_urls": [
+      "https://www.rasmussen.edu/locations/north-dakota/"
+    ]
+  },
   "206817": {
     "name": "Bacone College",
     "status": "closed",
@@ -211,6 +228,38 @@
     "reason": "The university’s Board of Trustees voted April 29, 2025 to end its on-campus and online degree programs and close at the end of the spring semester.",
     "source_urls": [
       "https://www.limestone.edu/news/limestone-university-board-votes-close-school-discontinuing-both-campus-online-degree-programs"
+    ]
+  },
+  "222497": {
+    "name": "Alamo Community College District Central Office",
+    "status": "system_administrative_office",
+    "reason": "The district budget identifies a central business office that funds and manages shared support for five college campuses, each of which has its own business office.",
+    "source_urls": [
+      "https://www.alamo.edu/siteassets/district/departments/financial-transparency/annual-operating-budget/fy2024-2025-budget-book---final.pdf#page=37"
+    ]
+  },
+  "228732": {
+    "name": "Texas A & M University-System Office",
+    "status": "system_administrative_office",
+    "reason": "System policy classifies the offices of the system and its board under system administration, listing member universities and agencies separately.",
+    "source_urls": [
+      "https://policies.tamus.edu/02-04.pdf#page=1"
+    ]
+  },
+  "229090": {
+    "name": "The University of Texas System Office",
+    "status": "system_administrative_office",
+    "reason": "The University of Texas legislative appropriations request describes the chancellor-led System Administration as the means through which the Board of Regents governs the university system.",
+    "source_urls": [
+      "https://www.utsystem.edu/sites/default/files/documents/ut-system-reports/2026/ut-system-legislative-appropriations-requests-ut-austin/university-of-texas-at-austin-dell-medical-school-lar-october-2026.pdf#page=11"
+    ]
+  },
+  "229407": {
+    "name": "University of Houston-System Administration",
+    "status": "system_administrative_office",
+    "reason": "The system describes the chancellor and governing board as overseeing three self-governing universities, which each have their own budgets and leadership.",
+    "source_urls": [
+      "https://uhsystem.edu/about/uhs-leadership/"
     ]
   },
   "231095": {
@@ -294,6 +343,22 @@
     "source_urls": [
       "https://www.azregents.edu/about/leadership/board-members",
       "https://dev23.azregents.edu/sites/default/files/public/rfp/rfp_2023002_march_2023.pdf#page=5"
+    ]
+  },
+  "439154": {
+    "name": "Texas Tech University System Administration",
+    "status": "system_administrative_office",
+    "reason": "The offices coordinate services across component institutions, including managing endowments, carrying out regents’ policies and overseeing buildings.",
+    "source_urls": [
+      "https://www.texastech.edu/offices/"
+    ]
+  },
+  "443711": {
+    "name": "University of North Texas System",
+    "status": "system_administrative_office",
+    "reason": "UNT’s system technology office identifies three academic campuses and lists System Administration separately as a recipient of shared services.",
+    "source_urls": [
+      "https://technology.untsystem.edu/aboutus/index.php"
     ]
   },
   "446978": {

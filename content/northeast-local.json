@@ -868,5 +868,263 @@
     "text": "The district runs a full-day kindergarten program at Kindergarten Academy on South Norway Street in Mechanicsburg. Start with the academy’s registration announcement, then confirm the entry requirements for the fall your child will start. The academy is the school to look up when planning the first drop-off.",
     "source_label": "Mechanicsburg Area School District Kindergarten Academy registration",
     "source_url": "https://kindergartenacademy.mbgsd.org/o/kas/article/2596439"
+  },
+  "connecticut/andover": {
+    "heading": "Where should Andover families look when a child finishes sixth grade?",
+    "text": "Andover Elementary on School Road serves pre-K through sixth grade. The town directs families to RHAM Middle School and RHAM High School, which serve Andover alongside Hebron and Marlborough. Look for RHAM transition notices as your child finishes the last year at Andover Elementary.",
+    "source_label": "Town of Andover school directory",
+    "source_url": "https://www.andoverconnecticut.org/about/pages/schools"
+  },
+  "connecticut/barkhamsted": {
+    "heading": "Do Barkhamsted middle school students stay at the Pleasant Valley elementary campus?",
+    "text": "The town’s elementary school is in Pleasant Valley. For middle and high school, Barkhamsted students attend Northwestern Regional 7 with students from three neighboring towns. Use the town’s schools page to find the regional district before planning an older sibling’s drop-off.",
+    "source_label": "Town of Barkhamsted schools",
+    "source_url": "https://www.barkhamsted.us/subpages/schools"
+  },
+  "connecticut/chester": {
+    "heading": "Where can Chester families check the pickup time on a shortened school day?",
+    "text": "Use the Chester Elementary column on the Region 4 school-hours page. It lists Chester separately from Deep River, Essex, John Winthrop and Valley Regional. Match the day’s notice to the right campus and schedule before planning pickups for siblings in different buildings.",
+    "source_label": "Region 4 public schools school hours",
+    "source_url": "https://reg4.k12.ct.us/school-hours"
+  },
+  "connecticut/eastford": {
+    "heading": "Where can Eastford eighth graders compare their high school choices?",
+    "text": "Start with Eastford Elementary’s High School Choices page. It links options including Woodstock Academy and encourages eighth graders to compare what each school offers. Bring a shortlist to the school counselor and ask which forms, deadlines and transportation arrangements apply to each one.",
+    "source_label": "Eastford Elementary School high school transition",
+    "source_url": "https://www.eastfordct.org/for-families/high-school-choices/"
+  },
+  "connecticut/hampton": {
+    "heading": "Which school should Hampton families look up after sixth grade?",
+    "text": "The town’s planning document identifies Parish Hill Middle/High School on Parish Hill Road in Chaplin as the regional school for Hampton, Chaplin and Scotland in grades seven through twelve. Use the Regional District 11 school information when checking orientation or bus arrangements for seventh grade.",
+    "source_label": "Town of Hampton school facilities overview",
+    "source_url": "https://www.hamptonct.org/wp-content/uploads/2026/11/Hampton-PoCD-2027-2037-Full-PUBLIC-HEARING-Draft-112026-1.pdf#page=60"
+  },
+  "connecticut/mansfield": {
+    "heading": "Does a Mansfield fifth grader move to middle school?",
+    "text": "Yes. The town’s community-life plan lists Mansfield Elementary for pre-K through fourth grade and Mansfield Middle for fifth through eighth. If you are comparing school calendars for siblings, use the middle school schedule starting in fifth grade.",
+    "source_label": "Town of Mansfield community life planning document",
+    "source_url": "https://www.mansfieldct.gov/DocumentCenter/View/28449/MansfieldPOCD_DRAFT_260423_web#page=110"
+  },
+  "connecticut/north-canaan": {
+    "heading": "Does North Canaan have its own regional high school route?",
+    "text": "North Canaan is one of the towns served by Housatonic Valley Regional High School. The school’s Region 1 directory lists it alongside neighboring towns. Begin high school planning with the regional school’s counseling and enrollment information while keeping elementary matters with the local school.",
+    "source_label": "Housatonic Valley Regional High School Region 1 directory",
+    "source_url": "https://www.hvrhs.org/region-1-district/"
+  },
+  "connecticut/salem": {
+    "heading": "Where can Salem families read the high school cooperative agreement with East Lyme?",
+    "text": "Open Salem School District’s Board of Education page and look for the East Lyme and Salem High School Cooperative Agreement. The district keeps the agreement with its board resources. If you are planning the move from Salem School, use that resource and confirm the enrollment steps with the district.",
+    "source_label": "Salem School District Board of Education cooperative agreement",
+    "source_url": "https://www.salemschools.org/board-of-education"
+  },
+  "connecticut/scotland": {
+    "heading": "Do Scotland students switch districts in seventh grade?",
+    "text": "Scotland Elementary serves pre-K through sixth grade. The town’s new resident guide says seventh through twelfth graders are served by Regional District 11 at Parish Hill Middle/High School. Use the regional school’s information for the seventh-grade school day and contact the town school for elementary questions.",
+    "source_label": "Town of Scotland new resident guide",
+    "source_url": "https://www.scotlandct.org/new-resident-guide"
+  },
+  "connecticut/voluntown": {
+    "heading": "Who helps a high school student moving to Voluntown register?",
+    "text": "Voluntown Elementary’s high school choice page directs residents in grades nine through twelve who aren’t enrolled at the elementary school to call Central Office. The same page helps families begin comparing options as early as seventh grade. Contact the office with the student’s grade and plans before assuming a placement.",
+    "source_label": "Voluntown Elementary School high school choices",
+    "source_url": "https://www.voluntownct.org/high_school_choices"
+  },
+  "connecticut/canterbury": {
+    "heading": "What should a Canterbury family gather before registering for an out-of-town high school?",
+    "text": "Follow Canterbury Public Schools’ high school registration procedure for tuition and registration. The district lists Canterbury residency evidence, a Connecticut driver’s license showing the address, and the student’s birth certificate. Start with its checklist before trying to register at the chosen school.",
+    "source_label": "Canterbury Public Schools high school registration process",
+    "source_url": "https://www.canterburypublicschools.org/district/high-school-options/"
+  },
+  "connecticut/chaplin": {
+    "heading": "Which office should a family call for a visit to Chaplin Elementary?",
+    "text": "Call Chaplin Elementary on Palmer Road at 860-455-9593. The school lists its address and office contact on its homepage. Use the elementary school’s contact information to arrange the visit and ask what a new family needs to bring.",
+    "source_label": "Chaplin Elementary School contact information",
+    "source_url": "https://chaplinschool.org/"
+  },
+  "connecticut/deep-river": {
+    "heading": "Which bus route list should a Deep River family check after a child moves to John Winthrop?",
+    "text": "Use the John Winthrop Middle School and Valley Regional High School route list on the Region 4 transportation page. Deep River Elementary has a separate list. The district posts revised routes as available during the first weeks of school, so check the posted date as well as the stop.",
+    "source_label": "Region 4 public schools bus route lists",
+    "source_url": "https://sites.google.com/reg4.k12.ct.us/busroutes/home"
+  },
+  "connecticut/griswold": {
+    "heading": "When should a Griswold High student talk to a counselor about a career pathway?",
+    "text": "Bring the question to your annual course planning meeting. Griswold High’s counseling page encourages students to choose a pathway and explains that counselors help align classes with student interests and graduation requirements. Ask which course would start the pathway and what needs to come before it.",
+    "source_label": "Griswold High School courses and pathways",
+    "source_url": "https://ghs.griswoldpublicschools.org/school-counseling/courses-and-pathways"
+  },
+  "connecticut/lebanon": {
+    "heading": "What goes into an incoming application to Lebanon Regional Agri-Science?",
+    "text": "The program’s checklist asks for an agriculture interest essay and teacher and personal recommendations. It tells applicants to submit the packet through their school counselor before the interview. The incoming-student page lists January 8, 2027, for 2027–28 applicants.",
+    "source_label": "Lebanon Regional Agricultural Science and Technology Education incoming students",
+    "source_url": "https://sites.google.com/lebanonct.org/lebanonagscience/incoming-students"
+  },
+  "connecticut/new-fairfield": {
+    "heading": "Why do old New Fairfield school documents use Consolidated and Meeting House Hill?",
+    "text": "New Fairfield Public Schools combined its two elementary schools under the name New Fairfield Elementary. The district describes a single pre-K through fifth-grade school. Use the current school name when searching for elementary notices, then check the event or office location before you visit.",
+    "source_label": "New Fairfield Public Schools elementary school update",
+    "source_url": "https://www.newfairfieldschools.org/article/1717144"
+  },
+  "connecticut/pomfret": {
+    "heading": "Which high school does Pomfret Community School point families toward?",
+    "text": "Pomfret Community School identifies Woodstock Academy as Pomfret’s designated high school. Use the academy link in the community school’s local resources when starting transition planning, and check with Pomfret staff about the steps and dates for your eighth grader.",
+    "source_label": "Pomfret Community School local resources",
+    "source_url": "https://www.pomfretcommunityschool.org/parents/local-links"
+  },
+  "connecticut/salisbury": {
+    "heading": "Where can a Salisbury parent arrange a Region 1 preschool screening?",
+    "text": "Contact your town’s elementary school. Region 1 encourages families of children ages three to five, particularly when they have developmental or special education concerns, to call their local school for a brief screening. The preschool page explains the purpose and how to start.",
+    "source_label": "Regional School District 1 preschool screening",
+    "source_url": "https://region1schools.org/departments/pupil-services/preschool/"
+  },
+  "connecticut/south-kent": {
+    "heading": "How long should I allow for a South Kent School admissions visit?",
+    "text": "South Kent School says to allow about two hours. The appointment includes a student-led tour and an admissions interview. Its visit page recommends arranging your visit early if you are coming during a busy fall or spring weekend.",
+    "source_label": "South Kent School admissions visit information",
+    "source_url": "https://southkentschool.org/visit-us/"
+  },
+  "connecticut/berlin": {
+    "heading": "What names should I look for when comparing Berlin’s public elementary schools?",
+    "text": "The state’s district report lists Emma Hart Willard, Griswold and Hubbard under Berlin School District. Use those names to distinguish Berlin’s schools from similarly named campuses in other towns, and ask Berlin’s registration office to verify which serves your street.",
+    "source_label": "Connecticut State Department of Education Berlin school listings",
+    "source_url": "https://portal.ct.gov/-/media/sde/legal/racial-imbalance-2025-26-by-district.pdf?rev=7fa82f588c594298bfe505bae1bc7ff6#page=6"
+  },
+  "connecticut/darien": {
+    "heading": "Where do I ask Darien Public Schools about preschool through the Early Learning Program?",
+    "text": "Start with the Early Learning Program at Ox Ridge Elementary. The district describes it as a play-based preschool program and lists a dedicated early childhood contact. Use the program phone or email on the district page to ask about the application process and available placements.",
+    "source_label": "Darien Public Schools Early Learning Program",
+    "source_url": "https://www.darienps.org/teaching-learning/early-learning-program"
+  },
+  "connecticut/east-lyme": {
+    "heading": "Where does East Lyme Middle School post information for incoming fifth graders?",
+    "text": "Open the middle school’s Our School page and select 4th to 5th Grade Transition. The school also links its own calendar there. Use those pages for orientation and middle school dates while your student is still finishing fourth grade at an elementary campus.",
+    "source_label": "East Lyme Middle School transition resources",
+    "source_url": "https://middleschool.eastlymeschools.org/our-school"
+  },
+  "new-hampshire/campton": {
+    "heading": "Where is the Campton Elementary family handbook?",
+    "text": "Open the school’s For Families section and choose Handbook. Student Services has its own link alongside the family resources, so use the handbook for schoolwide routines and the service pages when you need the right contact for your child.",
+    "source_label": "Campton Elementary School family resources",
+    "source_url": "https://ces.pemibaker.org/for-families"
+  },
+  "new-hampshire/cornish": {
+    "heading": "Does Cornish’s high school choice cover the full cost of Hanover High?",
+    "text": "The Cornish School District says families choosing Hanover High pay the amount above the district’s set tuition rate. Its high school choice page lists Hanover along with Claremont, Hartford, Lebanon and Windsor. Check the cost and transportation details for each option before deciding.",
+    "source_label": "Cornish School District high school choice",
+    "source_url": "https://www.cornishschool.org/apps/pages/index.jsp?type=d&uREC_ID=597058"
+  },
+  "new-hampshire/freedom": {
+    "heading": "Where can Freedom Elementary families find an older newsletter?",
+    "text": "Start with the Principal’s page. Freedom Elementary’s homepage directs families there for past newsletters and important notices. The home page also links the current family handbook and school meal menus, which are useful if you’re new to the school.",
+    "source_label": "Freedom Elementary School family information",
+    "source_url": "https://www.freedomelschool.com/"
+  },
+  "new-hampshire/kensington": {
+    "heading": "Where is the SAU 16 office for Kensington families?",
+    "text": "The town’s Schools page lists the SAU 16 office at 30 Linden Street in Exeter and links the district website. If you have a district-level question, use that location for the superintendent or business office. Check the separate Kensington Elementary listing for matters handled at the school.",
+    "source_label": "Town of Kensington school and SAU contacts",
+    "source_url": "https://www.kensingtonnh.gov/1211/Schools"
+  },
+  "new-hampshire/madison": {
+    "heading": "Where do I send a new student packet for Madison Elementary?",
+    "text": "SAU 13 asks families to submit the new student packet to the appropriate school. Its registration page has a Madison Elementary section for kindergarten through sixth grade and a separate preschool reference. Use the Madison contact if your child is entering an elementary grade.",
+    "source_label": "SAU 13 student registration",
+    "source_url": "https://www.sau13.org/home/student-registration"
+  },
+  "new-hampshire/middleton": {
+    "heading": "When do Middleton students move on to Governor Wentworth schools?",
+    "text": "Middleton’s latest town report lists the local district through sixth grade and says students in grades seven through twelve are tuitioned to the Governor Wentworth district. As sixth grade ends, ask Middleton staff to confirm the receiving campus and enrollment process.",
+    "source_label": "Town of Middleton report, education and child care",
+    "source_url": "https://middletonnh.gov/uploads/town_report_final2025.pdf#page=10"
+  },
+  "new-hampshire/nottingham": {
+    "heading": "Which high schools does Nottingham have tuition contracts with?",
+    "text": "Nottingham School lists Coe-Brown and Dover High School as its two contracted high school options. Nottingham School itself runs from pre-K through eighth grade. Ask the school about the current selection and registration process before turning in any high school paperwork.",
+    "source_label": "Nottingham School district overview",
+    "source_url": "https://www.nottingham.k12.nh.us/about/index"
+  },
+  "new-hampshire/seabrook": {
+    "heading": "Where is the official link to Winnacunnet High for a Seabrook family?",
+    "text": "SAU 21 lists Winnacunnet High alongside separate Seabrook Elementary and Seabrook Middle entries. Use the high school link when you’re planning ninth grade and the middle school site for current eighth-grade notices. The district page also gives the SAU office contact.",
+    "source_label": "SAU 21 school directory",
+    "source_url": "https://www.sau21.nh.gov/schools"
+  },
+  "new-hampshire/dunbarton": {
+    "heading": "Where can Dunbarton families compare local elementary and Bow campus grade ranges?",
+    "text": "Use the Bow and Dunbarton Schools directory. It lists Dunbarton Elementary separately and labels Bow Memorial as the middle school and Bow High as grades nine through twelve. When your child approaches a campus change, use the directory to contact the school district about the transition.",
+    "source_label": "Bow and Dunbarton School Districts school directory",
+    "source_url": "https://sau67nh.gov/en-US/schools"
+  },
+  "new-hampshire/east-kingston": {
+    "heading": "What time does an East Kingston Elementary early-release day end?",
+    "text": "The school lists noon for early release and 3:05 p.m. for regular dismissal. Use the school calendar to check which days are shortened, then make sure the afternoon pickup plan matches that schedule at the Andrews Lane campus.",
+    "source_label": "East Kingston Elementary school hours",
+    "source_url": "https://www.eks.sau16.org/en-US"
+  },
+  "new-hampshire/nelson": {
+    "heading": "When do Nelson Elementary students move to Keene Middle School?",
+    "text": "Nelson Elementary says it serves kindergarten through fifth grade and directs students to Keene Middle after fifth grade. The elementary school also serves Sullivan families. Ask the school about fifth-grade transition information before figuring out a new bus or pickup routine.",
+    "source_label": "Nelson Elementary School overview",
+    "source_url": "https://nel.sau29.org/about/departments/overview"
+  },
+  "new-hampshire/washington": {
+    "heading": "Where can I see the next campus options after Washington Elementary?",
+    "text": "Use SAU 34’s school directory. It lists Washington Elementary separately from Hillsboro-Deering Middle and High School and shows the grades each serves. Contact the SAU to confirm the next placement for your child before planning a trip to a different building.",
+    "source_label": "School Administrative Unit 34 school directory",
+    "source_url": "https://sau34.org/en-US/schools"
+  },
+  "new-hampshire/wentworth": {
+    "heading": "How do parents of Wentworth Elementary third through eighth graders check grades online?",
+    "text": "Use the ALMA parent portal. Wentworth Elementary’s grading page says families can find grades there for students in grades three through eight. The page also explains report card timing and notes dates can move when school is canceled.",
+    "source_label": "Wentworth Elementary School grading and homework",
+    "source_url": "https://wes.pemibaker.org/families-students/grading-homework"
+  },
+  "new-hampshire/chesterfield": {
+    "heading": "Where do most Chesterfield students go after eighth grade?",
+    "text": "Chesterfield School says most of its students continue to Keene High School for ninth through twelfth grade. Chesterfield’s own campus serves kindergarten through eighth. Ask the school which enrollment or transition information applies before comparing high school courses.",
+    "source_label": "Chesterfield School transition overview",
+    "source_url": "https://che.sau29.org/about"
+  },
+  "new-hampshire/chichester": {
+    "heading": "Is there a separate registration route for a Chichester Central transfer from another SAU 53 school?",
+    "text": "Yes. Chichester Central’s registration page gives transfers from Pembroke, Allenstown, Deerfield and Epsom their own link. It also separates returning students from other new enrollments. Choose the link for your child’s current school before you begin the form.",
+    "source_label": "Chichester Central School registration",
+    "source_url": "https://sites.google.com/sau53.org/ccs-enrollment/welcome"
+  },
+  "new-hampshire/epsom": {
+    "heading": "Which high school does Epsom Central list for students moving on after eighth grade?",
+    "text": "Epsom Central says its students attend Pembroke Academy for high school. When course selection or orientation comes up, look for Pembroke Academy information and confirm the paperwork with Epsom Central before the end of eighth grade.",
+    "source_label": "Epsom Central School district overview",
+    "source_url": "https://ecs.sau53.org/en-US/about-us-81f5337d"
+  },
+  "new-hampshire/greenland": {
+    "heading": "Where can Greenland eighth graders planning for Portsmouth High find course selection help?",
+    "text": "Use Portsmouth High’s eighth-grade transition materials. The counseling site has a separate Course Selection page to help families prepare for ninth grade. Compare it with notices from Greenland Central School and reach out to a counselor with questions about a specific class.",
+    "source_label": "Portsmouth High School counseling course selection",
+    "source_url": "https://sites.google.com/sau52.org/phs-school-counseling/8th-grade-transition/course-selection"
+  },
+  "new-hampshire/thornton": {
+    "heading": "Where can Thornton Central families find the after-school program information?",
+    "text": "Check the Thornton Central School homepage. It links the after-school program document along with the school calendar and handbook. Open the program document before planning a pickup arrangement so you can confirm the current schedule and registration steps.",
+    "source_label": "Thornton Central School family resources",
+    "source_url": "https://tcs.pemibaker.org/"
+  },
+  "vermont/marlboro": {
+    "heading": "Where does Marlboro School post the form for preschool or kindergarten entry?",
+    "text": "Open Marlboro School’s preschool page for its combined Pre-K and Kindergarten School Entry Form. The page also lists the preschool contact and the Route 9 campus address. Use that contact if you’re switching programs or need to confirm which parts of the form to complete.",
+    "source_label": "Marlboro School preschool and school entry forms",
+    "source_url": "https://www.marlboroschool.net/our-school/pre-school"
+  },
+  "vermont/rutland-town": {
+    "heading": "Can I see Rutland Town School’s proficiency grading presentation if I missed open house?",
+    "text": "Yes. The school’s Academics page links the presentation recording and slides. If the slides raise a question about one assignment or score, the school directs parents to the child’s teacher or the building principal for an explanation.",
+    "source_label": "Rutland Town School academics and grading resources",
+    "source_url": "https://rts.grcsu.org/academics/"
+  },
+  "vermont/vernon": {
+    "heading": "Does Vernon let families choose a secondary school starting in seventh grade?",
+    "text": "The town’s resident guide describes secondary school choice for grades seven through twelve, including options outside Vermont. Contact Vernon’s school office about the school you’re considering, since admission, tuition and travel arrangements can depend on the destination.",
+    "source_label": "Town of Vernon schools and secondary school choice",
+    "source_url": "https://vernonvt.org/come-live-in-vernon/"
   }
 }

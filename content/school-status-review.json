@@ -134,5 +134,57 @@
       "https://disston.pcsb.org/",
       "https://www.pcsb.org/about-us/planning-for-progress/planning-for-progress-january-2026"
     ]
+  },
+  "public-250279000304": {
+    "name": "Dever Elementary School",
+    "status": "closed",
+    "reason": "The Boston School Committee approved closure of Paul A. Dever Elementary in March 2025. The district confirms that the school closed in June 2026.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures/dever",
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279001617": {
+    "name": "Community Academy",
+    "status": "closed",
+    "reason": "Boston ended Community Academy as a diploma-granting school in June 2026. The successor LifeXDesign opened that fall as a temporary placement and re-entry program.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures/community-academy",
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279002016": {
+    "name": "Excel High School",
+    "status": "closed",
+    "reason": "Boston Public Schools confirms Excel High School closed in June 2026 after the School Committee approved its closure in March 2025.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures/excel",
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279002674": {
+    "name": "Lyon High School",
+    "status": "closed",
+    "reason": "The district confirms Mary Lyon Pilot High School closed in June 2026. This decision applies to the high school record, distinct from Mary Lyon’s elementary program.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures/mary-lyon",
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279002514": {
+    "name": "West Zone Early Learning Center",
+    "status": "closed",
+    "reason": "The district’s closure timeline records that West Zone Early Learning Center closed on June 30, 2025.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
+  },
+  "public-250279002013": {
+    "name": "Frederick Pilot Middle School",
+    "status": "closed",
+    "reason": "Boston records that Lilla G. Frederick Pilot Middle School closed on June 30, 2025. Its later timeline names a Frederick Elementary School formed through the Winthrop and Clap merger in June 2026.",
+    "source_urls": [
+      "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
+    ]
   }
 }
