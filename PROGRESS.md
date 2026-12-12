@@ -1,3 +1,13 @@
+# All three-state internal college card destinations · 2026-12-12
+
+The final 14 local card guides cover ten previously uncovered campuses and expand four short notes. Together with the earlier [17-guide batch](https://github.com/elitemediagroup1/schoolsinmycity1/commit/cdc671e109d1c77da6ab14158ed6883d309395bc) and [24-guide batch](https://github.com/elitemediagroup1/schoolsinmycity1/commit/8cf19f7f6bf9da1d90c51512c6950f9697232d5c), this adds 55 full guides, including 34 new records and 21 upgrades. The three original Long Island guides remain intact. A separate nationwide [tracker export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48964079148/artifacts/16613065934) already confirmed the earlier 20-guide checkpoint.
+
+Current local checks found 58 full guides, 1,295 short-only college records, 2,526 still awaiting initial sourced content and 68 held records. Of 409 citation checks for the 55 new guides, 393 returned HTTP 200 directly. Eight University at Buffalo and eight TCNJ pages opened through separate web checks despite blocking scripted requests. Verify program-specific timing before enrollment, particularly Monroe’s 2026–27 sonography intake.
+
+The college card test followed 58 distinct internal destinations at 320px and checked all 94 internal card placements. The external Northbridge campuses page responded with HTTP 200. At 320px a fixed Rori control intercepted an automated Stetson button click. The update adds scroll margins for focus and centers the link before following it. Custom opening paragraphs on Columbia, NYU, Pace and The New School are preserved. All 55 upgraded pages were also tested at 375px and 1280px. Retest with `python scripts/test_college_cards.py --site STAGE --widths 320 375 1280` from the repository root with Playwright installed.
+
+This is a review checkpoint. It does not establish a final nationwide audit or deployment. The active college research queue has 3,821 profiles pending. The 33,511 city and 121,776 K–12 balances remain unchanged since the last local batch.
+
 # Three-state college cards · 2026-12-12
 
 Following [the first 17 new guides](https://github.com/elitemediagroup1/schoolsinmycity1/commit/cdc671e109d1c77da6ab14158ed6883d309395bc), 24 additional college guides passed local rendering and card navigation checks. Twelve add previously uncovered institutions and twelve expand existing notes. The combined registry has 44 full guides, 1,299 short-only records and 2,536 active colleges awaiting initial guidance. Of the original 95 card placements, 94 lead to 58 distinct internal routes and one leads to the official Northbridge campus directory. All 44 full guides have incoming card links.

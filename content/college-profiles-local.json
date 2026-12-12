@@ -4098,5 +4098,1364 @@
       ]
     ],
     "template_sha256": "d5aedf1442f331b3cf96993dda4be32431949d8f891790fcad1bd3d81d369aa9"
+  },
+  "191241": {
+    "name": "Fordham University",
+    "route": "/colleges/new-york/fordham-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Fordham’s Rose Hill and Lincoln Center options for business, check costs for NYC commuters and see what Gabelli’s Consulting Cup involves.",
+    "question": "Which Fordham campus should I pick if I want to study accounting?",
+    "answer": "Choose Rose Hill in the Bronx for Gabelli’s accounting programs. Fordham places both its 120-credit and 150-credit accounting options there, along with accounting information systems and applied accounting and finance. You’ll choose a campus when you apply.",
+    "sections": {
+      "path": [
+        "Follow the numbers into junior year",
+        "Gabelli’s business core covers finance, marketing, technology and communication alongside accounting. Look ahead to the first fall when those interests begin to pull your schedule in different directions. The school points junior accounting majors toward Intermediate Financial Accounting I and finance students toward Corporate Financial Policy and Investments and Securities Analysis. Which assignments would you want to spend a semester doing?",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Compare the programs before choosing a campus",
+        "If your interest in business comes from entertainment or media, put Lincoln Center on your visit list. Gabelli highlights entertainment and media management there. Take the names of two courses you hope to try to admissions. Ask which degree each belongs to and how changing your mind would affect the campus you selected on your application.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What would a city resident pay?",
+        "Gabelli lists $68,886 in full-time tuition for 2026–27, plus fees. For 2027–28, Fordham’s NYC Tuition Pledge caps net tuition at $30,000 for qualifying incoming full-time first-year city residents. Check the citizenship and family income criteria, then complete the FAFSA, CSS Profile and requested documents for review. Budget separately for fees and living expenses. Ask what a tuition increase would mean after year one.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Walk from the train to Hughes Hall",
+        "From Grand Central, take Metro-North to Fordham and look for the Third Avenue gate near the station. Time the walk from the platform to Hughes Hall on a weekday. For a family driving to the same visit, Fordham directs cars to 2691 Southern Boulevard at the main entrance.",
+        [
+          5,
+          8
+        ]
+      ],
+      "support": [
+        "Find a place between classes",
+        "Rose Hill’s first-year commuters have Commuter Assistants who check in and organize events. Ask yours about meeting other students with a similar train schedule. The second-floor lounge in the McShane Center gives you a place to work before a group meeting, with the Commuting Students Association nearby in room 202.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Try the Consulting Cup problem",
+        "Sophomore teams spend a semester investigating a real company and presenting a recommendation to faculty and industry judges. Try a smaller version before you visit. Pick a retailer, identify a problem you see as a customer and decide which financial information you’d need before recommending a change.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Ask a team about the idea it dropped",
+        "At Hughes Hall, look for the cup on the third floor. Ask a participant which idea the team abandoned after looking at the numbers. How did the group schedule the work around commuting, and what did each person have to explain to the judges?",
+        [
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Gabelli campus and program choices",
+        "https://www.fordham.edu/gabelli-school-of-business/academic-programs-and-admissions/undergraduate-programs/which-campus/"
+      ],
+      [
+        "Gabelli business core",
+        "https://www.fordham.edu/gabelli-school-of-business/academic-programs-and-admissions/undergraduate-programs/core-curriculum/"
+      ],
+      [
+        "Gabelli course planning by major",
+        "https://www.fordham.edu/gabelli-school-of-business/student-and-career-resources/undergraduate-student-resources/academic-advising/sophomore-advising/sophomore-advising-choosing-your-major/"
+      ],
+      [
+        "Gabelli undergraduate tuition and fees",
+        "https://www.fordham.edu/student-financial-services/tuition-and-payments/undergraduate-tuition/gabelli-school-of-business/"
+      ],
+      [
+        "Fordham NYC Tuition Pledge eligibility and renewal",
+        "https://www.fordham.edu/student-financial-services/nyc-tuition-pledge/"
+      ],
+      [
+        "Train and driving directions to Rose Hill",
+        "https://www.fordham.edu/about/maps-and-directions/directions-to-rose-hill/"
+      ],
+      [
+        "Rose Hill Commuter Assistants",
+        "https://www.fordham.edu/student-life/commuter-student-services/rose-hill-commuter-student-services/commuter-assistants/"
+      ],
+      [
+        "Rose Hill spaces for commuters",
+        "https://www.fordham.edu/student-life/commuter-student-services/rose-hill-commuter-student-services/information-and-services/commuter-campus-hangouts/"
+      ],
+      [
+        "Gabelli Consulting Cup project",
+        "https://www.fordham.edu/gabelli-school-of-business/academic-programs-and-admissions/undergraduate-programs/specialty-programs/consulting-cup/"
+      ]
+    ],
+    "template_sha256": "762a7b429ecb884ac228fefdf0ab767e9b7e732f1f623b80b5f3e4f85acb1ef5"
+  },
+  "191649": {
+    "name": "Hofstra University",
+    "route": "/colleges/new-york/hofstra-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Hofstra’s sports media BS and journalism BA, see how WRHU training works and plan the Long Island commute for an evening broadcast.",
+    "question": "Can I start working in sports radio during my first year at Hofstra?",
+    "answer": "Yes. Qualified students can begin training and gaining on-air experience at WRHU as early as their first semester. Hofstra students help produce New York Islanders broadcasts. Ask the station which assignments a newcomer can try and how staff earn a place on a game crew.",
+    "sections": {
+      "path": [
+        "Cover the game or produce the show?",
+        "Hofstra’s sports media BS brings together radio, television, journalism, public relations and media studies. The journalism BA offers a sports concentration for students drawn to reporting across beats. Imagine a coach announces a lineup change minutes before airtime. Would you rather verify the story and ask the follow-up question, or rebuild the live segment around the news? Compare the courses that teach each skill.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Applying with credits from high school",
+        "Hofstra treats 2027 high school graduates as first-year applicants even if they earned college credits while in high school. You can choose nonbinding Early Action or rolling admission. The university makes SAT and ACT submission optional for full-time undergraduate admission and emphasizes the transcript. Ask how any prior media courses would fit each degree.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Compare the two tuition options",
+        "For fall 2026, Hofstra lists standard undergraduate tuition of $30,468 per term for 12 to 17 credits. Its optional four-year locked rate for new students that fall started at $32,726 per term. Ask for both projections for your entering class. Hofstra considers academic credentials for scholarships during admission. Check the award letter for renewal terms before counting the same discount for four years.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Work backward from the end of a broadcast",
+        "Hofstra’s shuttle serves both Hempstead and Mineola Long Island Rail Road stations. Compare the two connections for the trip home after a late show. Start with the time you expect to finish putting away equipment, then look up the shuttle departure and the train it would actually meet.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Where to go between class and rehearsal",
+        "Commuters can apply for a free locker on the second floor of the Mack Student Center during the first academic week. Reapply each semester. If you’re looking for collaborators, compare a WRHU production meeting with opportunities at the student newspaper, The Hofstra Chronicle. An interview could lend itself to both audio and print.",
+        [
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "Build a reel with more than highlights",
+        "WRHU students produce game features and intermission updates. Try turning one interview into a short audio update and a vertical video for a phone. Hofstra lists a vertical video lab and editing rooms for sports media majors. Keep a record of what you reported, edited and mixed so a producer understands your role.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see the handoff from studio to air",
+        "How does a new student learn the audio board? Who checks an update before it goes live? If I choose the journalism BA, which studios can I reserve and what training would I need before borrowing field equipment?",
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Hofstra sports media degrees and facilities",
+        "https://www.hofstra.edu/academics/sports-media/"
+      ],
+      [
+        "Hofstra journalism program",
+        "https://www.hofstra.edu/academics/journalism/"
+      ],
+      [
+        "First-year application options",
+        "https://www.hofstra.edu/admission/apply/"
+      ],
+      [
+        "Hofstra standardized testing policy",
+        "https://www.hofstra.edu/admission/standardized-testing-policy/"
+      ],
+      [
+        "Hofstra tuition and locked rates",
+        "https://www.hofstra.edu/campus-life/student-services-here-to-help/student-financial-services/bursar/tuition-fees/"
+      ],
+      [
+        "Hofstra scholarship review and renewal",
+        "https://www.hofstra.edu/campus-life/student-services-here-to-help/student-financial-services/financial-aid/scholarships/"
+      ],
+      [
+        "Rail and shuttle connections",
+        "https://www.hofstra.edu/visitors/public-transportation.html"
+      ],
+      [
+        "Hofstra commuter lockers and lounges",
+        "https://www.hofstra.edu/commuting-student-services/services.html"
+      ],
+      [
+        "WRHU training and student broadcasts",
+        "https://www.hofstra.edu/wrhu/join-the-team.html"
+      ]
+    ],
+    "template_sha256": "07700a062bd73990e73f4cfddf57077f00c2ebf0371617b01e9b33582c0cd956"
+  },
+  "190415": {
+    "name": "Cornell University",
+    "route": "/colleges/new-york/cornell-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Cornell’s Nolan and Dyson options, see how students run a restaurant in Ithaca and plan for housing, need-based aid and Statler Hotel shifts.",
+    "question": "Can Cornell students run a restaurant while studying business?",
+    "answer": "Yes. Students in the Nolan School’s restaurant management course operate Establishment at Statler in Ithaca during the semester. If deciding what goes on the menu and how to serve a full dining room appeals to you, look closely at hotel administration.",
+    "sections": {
+      "path": [
+        "Nolan or Dyson for a future business owner?",
+        "Cornell’s business application asks you to choose between two schools. Nolan uses hospitality as a starting point for work in areas such as finance, real estate and operations. Dyson’s applied economics and management major also reaches into food and agriculture. Picture a restaurant buying from local farms. Would you rather manage the dining room or study what shapes the prices farmers earn?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check high school courses before the résumé",
+        "Nolan’s first-year requirements include precalculus and a unit of chemistry. Check the full list before choosing senior electives. Both business schools require a résumé. If you’ve coordinated a fundraiser, use the space to explain a decision you made about supplies, volunteers or guests and what changed as a result.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which tuition column applies to Nolan?",
+        "Even if you live in New York, use the endowed college column in Cornell’s 2026–27 cost table for Nolan. The state contract rate for residents applies to different programs. Cornell awards grants on financial need. Run the net price calculator with your family’s information before comparing offers.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan a shift around a meal plan",
+        "Full-time students in their first two years in Ithaca generally have a residential requirement that includes a meal plan. Cornell permits approved affiliated housing in year two. Before committing to evening work at the Statler, check when you could eat and how you’d get back to your residence after closing.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Meet classmates by planning a conference",
+        "Students organize Hotel Ezra Cornell, a hospitality conference involving vendor negotiations, menus and volunteer training. Ask how newcomers can take on a small assignment. If production week overlaps with exams, bring that calendar to your college adviser while there’s still time to adjust your schedule.",
+        [
+          5,
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "When can a hotel shift lead to management training?",
+        "After a semester working in a Statler Hotel operations department, students can apply for the Hotel Leadership Development Program. Those selected work with a management mentor through paid assignments. Ask what responsibilities a student can take on in that first semester to prepare for the application.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "See Establishment from a guest’s seat",
+        "Check service dates before booking a table at Establishment. Ask a student how the team forecasts orders, what happens if a dish sells out early and which parts of a restaurant shift come up again in class.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Nolan School restaurant, conference and hotel opportunities",
+        "https://business.cornell.edu/admissions/undergraduate/bs-hotel-administration/experiential-learning/"
+      ],
+      [
+        "Cornell business school choices and first-year requirements",
+        "https://admissions.cornell.edu/first-year-sc-johnson-college-applicants"
+      ],
+      [
+        "Cornell cost of attendance by undergraduate college",
+        "https://finaid.cornell.edu/cost-to-attend"
+      ],
+      [
+        "Cornell grants and scholarships",
+        "https://finaid.cornell.edu/grants-and-scholarships"
+      ],
+      [
+        "Ithaca residential and dining policy",
+        "https://scl.cornell.edu/sub/sub/sub/sub/residential-life/housing/campus-housing/residential-policy"
+      ],
+      [
+        "Inside the 2026 Hotel Ezra Cornell conference",
+        "https://business.cornell.edu/news/2026/04/24/hotel-ezra-cornell-details/"
+      ],
+      [
+        "Cornell undergraduate advising network",
+        "https://www.undergrad.cornell.edu/students/advising"
+      ]
+    ],
+    "template_sha256": "20779abfecf1db6059f34a035ce868ac578c7f7fdff86eca2aa27832a58b5c65"
+  },
+  "193654": {
+    "name": "The New School",
+    "route": "/colleges/new-york/the-new-school/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan the Architectural Design BFA at Parsons in New York City. Check transfer placement, studio time, residence hall workspaces and internship credit.",
+    "question": "When do architecture studios start at The New School’s Parsons School of Design?",
+    "answer": "The Architectural Design BFA starts with a shared first year of design work. The first dedicated architecture studio appears in sophomore fall. If you’re transferring, the studio you can enter will depend on how your earlier work fits that sequence.",
+    "sections": {
+      "path": [
+        "What would I make in the first year?",
+        "Parsons pairs integrative studios with seminars and courses in drawing, materials and sustainable systems. Take a space you know, like the entrance to your apartment building. Could you explain how the materials, lighting and movement of people affect the way it works? That mix of drawing and analysis carries into a six-credit architecture studio in each sophomore semester.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Why 30 transfer credits might still mean a first-year studio",
+        "Parsons sets a general threshold for sophomore transfer placement of 24 total credits, including at least 15 applicable to the program. A semester of electives can raise the total without covering a studio requirement. Keep your portfolio, course descriptions and syllabi together so the department can see the work behind each grade.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Estimate the price of a studio semester",
+        "Make two lists. Start with tuition and fees for your entering class, then ask for a recent assignment brief and price the materials, printing and model supplies it calls for. The New School can adjust aid when actual enrollment changes. Ask how dropping a six-credit studio would affect your award before changing registration.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where will the model go after class?",
+        "The New School automatically assigns campus housing to full-time first-year undergraduates in New York. Its downtown residence halls have art studios and study rooms. Get a sample weekly timetable, mark the gaps you’d use for project work and ask which tools and materials you can use in the residence hall.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Practice explaining a design choice",
+        "Invite a classmate to look at your drawings before you explain them. What did they notice first? Bring your written project statement and that feedback to the University Learning Center. Current degree students can book online or in-person sessions through WCONLINE to work on revisions with a tutor.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What would internship credit take?",
+        "For Parsons programs that grant internship credit, the catalog normally calls for 60 hours of approved, supervised on-site work per credit. Check with an adviser about where the credit could fit in Architectural Design. Arrange the learning agreement and registration before counting work hours toward your degree.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Compare a first model with a capstone",
+        "Can I see a first-year Space/Materiality project alongside a senior capstone? Where would I store work between studio sessions, and which steps in making the final presentation take the most time outside class?",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Parsons Architectural Design BFA semester plan",
+        "https://catalog.newschool.edu/programs/BFA-ARD-FT/"
+      ],
+      [
+        "Parsons undergraduate transfer placement rules",
+        "https://catalog.newschool.edu/academic-progress-standing/undergraduate-degree-requirements/parsons"
+      ],
+      [
+        "The New School tuition and fee schedules",
+        "https://catalog.newschool.edu/admission-and-financial-aid/tuition-and-fees"
+      ],
+      [
+        "Financial aid renewal and enrollment changes",
+        "https://catalog.newschool.edu/admission-and-financial-aid/financial-aid-terms-conditions-and-important-information"
+      ],
+      [
+        "New York housing and residential studios",
+        "https://catalog.newschool.edu/student-life/housing-and-residential-education/"
+      ],
+      [
+        "University Learning Center appointments and feedback",
+        "https://catalog.newschool.edu/student-life/key-offices/ulc"
+      ],
+      [
+        "Parsons internship credit and agreements",
+        "https://catalog.newschool.edu/student-life/internships"
+      ]
+    ],
+    "template_sha256": "7db3217d9b73b86bf09e654ab04f1332e42fbd4987bed0bef46744df37ae3dde"
+  },
+  "194310": {
+    "name": "Pace University",
+    "route": "/colleges/new-york/pace-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Pace’s Acting for Film and Media BFA in New York City, from auditions and Sands tuition to the Park Row commute and a semester in Los Angeles.",
+    "question": "Which Pace campus offers the Acting for Film and Media BFA?",
+    "answer": "Pace lists this fall-entry BFA on its New York City campus. The program combines camera work with voice acting and producing original material. It also includes a senior semester in Los Angeles, a significant consideration if you plan to live at home in New York.",
+    "sections": {
+      "path": [
+        "Would you enjoy making the scene as well as acting in it?",
+        "Sands students practice script analysis, movement and speech alongside screen performance. Projects can include commercials and podcasts, and students learn to write, direct and produce their own work. Try recording one scene twice, first on camera and then as audio. Which parts of the performance still come through once the listener can’t see your face?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What comes after the Pace application?",
+        "Keep the application ID that Pace emails you. You’ll need it to submit prescreen materials through Acceptd for each program you want to pursue. Watch that account for a possible live callback. Schools within Pace have different requirements, and admission to the university alone doesn’t secure an acting place.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Use the Sands tuition line",
+        "Pace lists 2026–27 full-time undergraduate tuition of $62,040 for Sands and standard New York City fees of $2,738 before aid. Start with Pace’s net price calculator, then ask for a separate estimate of travel and housing during the Los Angeles semester. A commuter budget built around subway fares could miss that expense.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Time the walk down Park Row",
+        "Pace directs riders on the 4, 5 and 6 to Brooklyn Bridge–City Hall for the downtown campus. Use the City Hall exit and walk south along Park Row. Check where your actual classes and shoots will meet before deciding how much time to leave for the trip back after rehearsal.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Between a morning class and an evening shoot",
+        "The Dezer Commuter Den on the lower level of 41 Park Row has a kitchenette, study space and transit updates. Ask a student assistant about commuter events and locker rentals. A place to leave books can make a long day carrying wardrobe changes a little easier.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Build a reel while you’re in New York",
+        "Ask faculty how students get footage from collaborative films and what permission they need to share it. Pace describes industry meetings during the Los Angeles semester. Pick two short clips ahead of time and ask an instructor what each would tell a casting director about your range.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see the route from audition to screen",
+        "What changes between an audition recording and a first-year camera assignment? Which New York student screenings can I attend, and when should I start planning for the move west during senior year?",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Acting for Film and Media BFA curriculum and admissions",
+        "https://www.pace.edu/program/acting-film-and-media-bfa"
+      ],
+      [
+        "Sands College auditions and academic admission",
+        "https://www.pace.edu/admission-and-aid/undergraduate-admission/how-apply/program-specific-requirements/auditions-sands"
+      ],
+      [
+        "Pace 2026–27 undergraduate cost and net price calculator",
+        "https://www.pace.edu/admission-and-aid/undergraduate-admission/tuition-and-cost/cost-of-attendance"
+      ],
+      [
+        "Directions to Pace’s downtown campus",
+        "https://www.pace.edu/about-pace/directions-all-campuses"
+      ],
+      [
+        "New York City commuter programs and Dezer Den",
+        "https://www.pace.edu/student-engagement/nyc/student-involvement/commuter-programming"
+      ],
+      [
+        "Sands performances and screenings",
+        "https://www.pace.edu/sands/sands-productions"
+      ]
+    ],
+    "template_sha256": "eb03fcbf1667258467ff1cb6e1bc796dd976e28f710c59009c961f465d940c82"
+  },
+  "190150": {
+    "name": "Columbia University in the City of New York",
+    "route": "/colleges/new-york/columbia-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Fit biology into Columbia College’s Core Curriculum. Map chemistry and reading seminars, compare transfer options and plan a summer research application.",
+    "question": "When should I start chemistry if I want to study biology at Columbia College?",
+    "answer": "Plan for general chemistry in your first year unless an adviser recommends a different placement. Columbia’s biology department lays out a year of chemistry before the sophomore introductory biology sequence. That puts chemistry alongside some of the most reading-intensive courses in the Columbia College B.A.",
+    "sections": {
+      "path": [
+        "Try a week of science and close reading",
+        "First-year students take Literature Humanities in both semesters and complete University Writing and Frontiers of Science that year. Put a chemistry problem set and a lab report on the same calendar as a discussion of a novel. If you enjoy making an argument from evidence in both settings, that mix could be a reason to choose the College.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "What can a transfer student bring along?",
+        "Columbia College allows up to 64 points of advanced standing toward its 124-point B.A. Exemptions from shared Core classes are rare. Take your tentative credit evaluation to a biology adviser and ask where you would enter the science sequence. Count the terms left for both the required labs and the year of Contemporary Civilization.",
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Separate the annual estimate from the first bill",
+        "For 2026–27, Columbia College estimates $99,044 for nine months before travel, including an average $19,650 for room and board. Students required to attend orientation face an additional $625 charge. Subtract grants and scholarships from your own projected expenses and check when the first payment comes due. Price summer housing separately if you hope to stay for research.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Could you make an early seminar in Hamilton Hall?",
+        "The fall 2026 Literature Humanities schedule included sections starting at 8:10 a.m. in Hamilton Hall. If you expect to commute, try the door-to-classroom trip at that hour. Then test the ride home after a late seminar and see how much uninterrupted reading time you actually get on the way.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Find another student who has tried the combination",
+        "Biological Sciences invites prospective majors to contact peer mentors about classes and research. Ask how they met their first study partners. For help turning an observation into a written argument, the Writing Center in 310 Philosophy offers individual consultations at any stage of a project.",
+        [
+          1,
+          5
+        ]
+      ],
+      "career": [
+        "Apply for a summer in a lab",
+        "First-years, sophomores and juniors can apply for SURF, the department’s competitive paid summer research program. Start exploring labs in the fall because applications are due early in spring. Selected students write a report and present at the following year’s undergraduate research symposium.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Bring a two-year calendar to advising",
+        "Which chemistry section works with my Core schedule? If I take the second-year biology seminar, when could I join a lab? How would a SURF placement affect my lab requirement and the number of points I still need?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Columbia College B.A. requirements",
+        "https://bulletin.columbia.edu/columbia-college/requirements-degree-bachelor-arts/"
+      ],
+      [
+        "Biology courses, mentors and SURF",
+        "https://bulletin.columbia.edu/columbia-college/departments-instruction/biological-sciences/"
+      ],
+      [
+        "Literature Humanities course schedule",
+        "https://bulletin.columbia.edu/columbia-college/core-curriculum/literature-humanities/"
+      ],
+      [
+        "Columbia College transfer rules",
+        "https://bulletin.columbia.edu/columbia-college/regulations/"
+      ],
+      [
+        "College expenses and financial aid",
+        "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/"
+      ],
+      [
+        "University Writing and Writing Center",
+        "https://bulletin.columbia.edu/columbia-college/core-curriculum/university-writing/"
+      ]
+    ],
+    "template_sha256": "dd7c05293dad3d23929d12a688f36821ddb16b08fee19b4e03ab5aca23ff34fd"
+  },
+  "193900": {
+    "name": "New York University",
+    "route": "/colleges/new-york/new-york-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore NYU Gallatin’s individualized B.A., including cross-school classes, transfer credits, financial aid, Washington Square housing and internships.",
+    "question": "Can I combine classes from different NYU schools in one undergraduate degree?",
+    "answer": "Yes. At NYU’s Gallatin School of Individualized Study, you build a concentration with an adviser and can take courses in most NYU schools. Each school sets its own prerequisites and enrollment restrictions. Check the classes central to your idea before counting on a particular combination.",
+    "sections": {
+      "path": [
+        "Build a question that can carry four years",
+        "Suppose you want to know why some New York music venues survive a rent increase. Economics, music history and urban policy could all help you answer it. Gallatin requires first-year seminars in interdisciplinary study, writing and research. By senior year you’ll need to explain how your chosen works and ideas fit together in an oral examination called the colloquium.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Transferring from a business program?",
+        "Gallatin accepts a maximum of 64 transfer credits toward its 128-credit degree. A separate limit caps the business courses that count toward the B.A. at 31 credits, including business coursework taken elsewhere. Bring your transcript and ask which courses fall under that cap. You may have room for fewer business electives at NYU than you expect.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which side of the NYU Promise rules are you on?",
+        "For eligible first-time, first-year New York campus students with typical assets and family income below $100,000, NYU Promise covers tuition. Transfer students are excluded. For 2026–27, NYU’s Gallatin budget estimates $26,438 for food and housing across fall and spring for students living away from family. Compare your aid award against those living expenses too.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Start a practice commute at Washington Square West",
+        "Lipton Hall, a first-year residence, has shared suite bathrooms, a community kitchen and music practice rooms. If you’re comparing it with a trip from home, try both routes to a prospective class. Include a gap long enough to rehearse or work on a research paper before an evening event.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who helps when a course is full?",
+        "First-year advising groups meet every other week and include peer support. Ask what classmates are taking in nearby departments and build a backup list. Gallatin Student Services handles registration blocks and permission numbers. Student Life can help you develop a project with other students or organize an event around it.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Turn a concentration into a job conversation",
+        "Gallatin includes internships among its experiential learning options. For the music venue question, look for a booking office where you could learn how ticket sales influence programming. Ask an adviser what approval you need and whether you could create an anonymized analysis to share with an employer.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Make the Gallatin session count",
+        "Attend a Gallatin B.A. information session alongside the broader NYU tour. Can an adviser show you how a concentration changed after the first year? What happens when a course you planned around is reserved for students in another school?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Gallatin B.A. curriculum and cross-school study",
+        "https://bulletins.nyu.edu/undergraduate/individualized-study/programs/individualized-major-ba/"
+      ],
+      [
+        "Gallatin admissions and transfer policies",
+        "https://bulletins.nyu.edu/undergraduate/individualized-study/admissions/"
+      ],
+      [
+        "Gallatin estimated costs and NYU Promise",
+        "https://bulletins.nyu.edu/undergraduate/individualized-study/cost-attendance/"
+      ],
+      [
+        "Lipton Hall residence tour",
+        "https://meet.nyu.edu/locations/lipton-hall/"
+      ],
+      [
+        "Gallatin adviser roles",
+        "https://bulletins.nyu.edu/undergraduate/individualized-study/student-services/advising/"
+      ],
+      [
+        "Student Services and Student Life",
+        "https://bulletins.nyu.edu/undergraduate/individualized-study/student-services/"
+      ]
+    ],
+    "template_sha256": "0ebad84fbb81f876a776e4f684f1a062fdfec699622d9fc77c6f5160722c9ecd"
+  },
+  "196088": {
+    "name": "University at Buffalo",
+    "route": "/colleges/new-york/university-at-buffalo/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Learn when UB architecture applicants need a portfolio, how studio placement works and what to budget for a year on Buffalo’s South Campus.",
+    "question": "Do I need a portfolio to apply for architecture at the University at Buffalo?",
+    "answer": "New first-year applicants can apply for UB’s architecture bachelor’s degree without a portfolio. Transfers seeking advanced studio placement need to submit one. If you have little or no college studio experience and plan to begin with first-year design, UB also waives the portfolio requirement for that path.",
+    "sections": {
+      "path": [
+        "What comes after four years of studio?",
+        "UB describes its four-year architecture B.S. as pre-professional preparation for graduate study in architecture. When you compare it with another school’s degree, draw a timeline that includes any master’s study you’re considering. Ask how many years you’d spend in studio and what you could do with the bachelor’s degree if you wanted to work before going back to school.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Could you start in the second year?",
+        "Architecture admits students for fall. For a shot at advanced studio placement, UB asks for at least 24 images of college design work in a PDF of no more than 20 MB. Identify your contribution to group projects and put unofficial college transcripts at the end. Get a placement decision before assuming that two years at another college will shorten the program by two years.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What goes into the studio budget?",
+        "For 2026–27, UB lists $7,070 in annual undergraduate tuition for New York residents and estimates a total cost of $36,530 for those living on campus, before aid. That includes a $1,500 allowance for books, materials, supplies and equipment. Price your first model, printing and tools against that allowance. Ask financial aid how to document required expenses that exceed it.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Start your housing search at Goodyear Hall",
+        "First-year architecture students living on campus join the architecture community in Goodyear Hall on South Campus. UB lets students accepted into another living learning community request a release. Transfers have different arrangements. For a class on North Campus, check the Stampede schedule from Goodyear and look up the return trip after studio.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "How to find help between critiques",
+        "Goodyear brings classmates together outside the studio. Ask a resident how they divide their time between shared projects and quiet work. The architecture advising page links to tutoring and the Center for Excellence in Writing. Bring a project description and see whether a reader can follow the idea without looking at your model.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "Which drawings belong in an internship application?",
+        "Take an early sketch and a finished drawing of the same project to the School of Architecture and Planning’s career team. They offer portfolio guidance and mock interviews. Practice explaining the strongest criticism you heard in studio and what you changed as a result.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Try the walk with a model in mind",
+        "Walk from Goodyear to the studio and fabrication spaces. Where could you leave an unfinished model overnight? Which tools can first-year students use after training? Ask to see how much space a student gets during a typical week.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "UB’s architecture B.S. and graduate pathway",
+        "https://archplan.buffalo.edu/academics/undergraduate-degrees/bs-in-architecture.html"
+      ],
+      [
+        "Architecture admissions for new and transfer students",
+        "https://archplan.buffalo.edu/academics/undergraduate-degrees/bs-in-architecture/bsrach-admissions.html"
+      ],
+      [
+        "Transfer studio placement checklist",
+        "https://archplan.buffalo.edu/future-students/prospective-undergraduate/transfer-admission-information/bsarch-trans-req.html"
+      ],
+      [
+        "UB’s 2026–27 student budgets",
+        "https://www.buffalo.edu/financialaid/costs/costs.html"
+      ],
+      [
+        "Architecture housing at Goodyear Hall",
+        "https://archplan.buffalo.edu/current-students/ugrad-advisement.host.html/content/shared/ap/articles/info4students/undergraduate/arch-bs-llc.detail.html"
+      ],
+      [
+        "Fall Stampede bus stops",
+        "https://www.buffalo.edu/parking/getting-around-UB/bus/bus-schedules/fall-semester.html"
+      ],
+      [
+        "Architecture advising and tutoring",
+        "https://archplan.buffalo.edu/current-students/ugrad-advisement.html"
+      ],
+      [
+        "Career and portfolio support",
+        "https://archplan.buffalo.edu/careers/career-advisement.html"
+      ]
+    ],
+    "template_sha256": "578fcc1d6281706abbdb3bf7a149f624e41333fafd4c56f0d45e46f35a46f60c"
+  },
+  "196413": {
+    "name": "Syracuse University",
+    "route": "/colleges/new-york/syracuse-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find a way into Syracuse University sports reporting through campus media or Newhouse. Compare journalism and production, housing costs and transfer steps.",
+    "question": "Can I cover sports at Syracuse University if I’m studying outside Newhouse?",
+    "answer": "You can get involved in student media from any major. Start with The Daily Orange for writing, CitrusTV for television or WERW for online radio. Ask each outlet how newcomers get their first assignment and which teams need coverage this season.",
+    "sections": {
+      "path": [
+        "Do you want to report the story or produce the show?",
+        "Imagine the Orange have just lost a close game. Would you head to the press conference to ask what changed in the final minute, or start selecting footage for the postgame show? Newhouse journalism students choose a broadcast or magazine and news path after core courses and can add sports journalism. The Television, Radio and Film degree offers its own sports media and communications track for students drawn to production.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Transferring with classes from several colleges",
+        "Syracuse asks transfer applicants for a College Report from each college attended. Order transcripts for summer classes and college courses you took in high school, too. With fewer than 30 college credits completed since high school graduation, you’ll also need your final high school transcript. Ask Newhouse which reporting classes would still have to come before the sports track.",
+        [
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "What does a year on the Hill cost?",
+        "Syracuse puts 2026–27 tuition at $69,180. The on-campus cost estimate rises to $95,676 before aid, including an average $20,580 for housing and food. Use the net price calculator to estimate what your family would pay. When your offer arrives, separate grants and scholarships from loans before comparing that amount with a public university.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "A late assignment and the trip home",
+        "Incoming first-year students generally live in university housing for two years. If your immediate family lives in the Syracuse area, you can indicate on the housing application that you’ll commute. Try the trip home at the time you’d finish editing after an evening game. For residence hall living, include the required first-year meal plan.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Get feedback before you file",
+        "Bring an early class draft to the Writing Center for help tightening the opening or organizing interviews. Then ask a student editor what makes a good pitch. A story about how a team travels during exam week might give you a reason to interview someone outside the starting lineup.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Show an editor you can cover more than scores",
+        "NCC News publishes class reporting in audio, video and text on Central New York topics from politics to weather. Pair a sports clip with a piece on a local issue for an internship application. For each one, explain how you checked the facts and which interviews you conducted.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Questions for a newsroom visit",
+        "How does a new reporter move from a practice recap to a game assignment? Who checks a story when the final whistle comes close to deadline? Ask a student producer how much time a two-minute highlight segment takes from first cut to broadcast.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Campus media open to Syracuse students",
+        "https://www.syracuse.edu/campus-life/highlights/student-run-media/"
+      ],
+      [
+        "Newhouse journalism tracks and NCC News",
+        "https://www.syracuse.edu/academics/programs/journalism/"
+      ],
+      [
+        "Television, Radio and Film tracks",
+        "https://www.syracuse.edu/academics/programs/television-radio-film/"
+      ],
+      [
+        "Transfer application checklist",
+        "https://www.syracuse.edu/admissions-aid/apply/transfer/requirements/"
+      ],
+      [
+        "Syracuse undergraduate expenses for 2026–27",
+        "https://www.syracuse.edu/admissions-aid/cost-of-attendance/undergraduate-costs/"
+      ],
+      [
+        "First-year housing and meal plans",
+        "https://www.syracuse.edu/campus-life/housing/first-year/"
+      ],
+      [
+        "Writing Center appointments and tutoring",
+        "https://www.syracuse.edu/campus-life/student-services/writing-tutoring/"
+      ]
+    ],
+    "template_sha256": "6ca6a8cd36076e829e24db5c92f08f7f892185ba130ac989bf5df3365ffbae20"
+  },
+  "186584": {
+    "name": "Seton Hall University",
+    "route": "/colleges/new-jersey/seton-hall-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Seton Hall’s diplomacy degree in South Orange, including language requirements, internship planning, transfer credits and the train commute.",
+    "question": "Does Seton Hall’s diplomacy degree require an internship?",
+    "answer": "Yes. Seton Hall’s bachelor’s program in Diplomacy and International Relations requires at least one professional internship and advanced proficiency in a foreign language. If you’re starting a language from scratch, plan the course sequence early so you can keep time open for the internship.",
+    "sections": {
+      "path": [
+        "How would you study a global problem?",
+        "A student interested in climate negotiations could approach the same issue through public international law or sustainable development. Seton Hall offers coursework in South Orange, at the United Nations and in Washington, D.C. Compare where the classes you want meet and how often you can realistically leave campus for them.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Map transfer credit to the language sequence",
+        "The university accepts up to 90 transferable credits from eligible coursework with a C or better. Start with its Transfer Course Equivalency tool. When the registrar emails your official evaluation, check where the language courses landed and ask the diplomacy program what evidence it needs to establish advanced proficiency.",
+        [
+          3,
+          0
+        ]
+      ],
+      "cost": [
+        "Separate tuition from computing and university fees",
+        "For 2026–27, Seton Hall lists $26,920 per semester in undergraduate tuition for 12 to 18 credits. Full-time students should also budget $1,145 for the university fee and $335 for mobile computing each semester. Use code 002632 on the FAFSA and compare your aid offer with the total for both terms.",
+        [
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "Time the walk from South Orange station",
+        "Seton Hall estimates the walk along South Orange Avenue at about three-fifths of a mile. Try it with a bag on a weekday. For a New York internship, work backward from your first appointment through the train schedule and the walk from your residence or classroom.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Run a conference or start with a study session",
+        "Seton Hall’s Model United Nations students organize a campus conference for high school teams. Diplomacy majors and minors can also join the Undergraduate Diplomacy Student Association. If a required class is proving difficult, check the Ruth Sharkey Academic Resource Center’s peer tutoring schedule by subject.",
+        [
+          1,
+          7
+        ]
+      ],
+      "career": [
+        "Bring a question to the internship director",
+        "The diplomacy school offers individual internship advising and career workshops. Pick a task you want to try, such as drafting a policy brief. Ask which placements involve writing, who would review your work and how students fit those hours around language classes.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask about a week away from South Orange",
+        "Which classes can I take during a semester in Washington? How would I continue my language sequence there? Ask a student how they arranged travel during their busiest internship week.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Diplomacy curriculum and internship advising",
+        "https://www.shu.edu/academics/bs-diplomacy-international-relations.html"
+      ],
+      [
+        "Diplomacy student organizations",
+        "https://www.shu.edu/diplomacy/student-life.html"
+      ],
+      [
+        "Seton Hall tuition and mandatory fees",
+        "https://www.shu.edu/bursar/tuition-and-fees.html"
+      ],
+      [
+        "Transfer credit evaluation",
+        "https://www.shu.edu/undergraduate-admissions/transfer/credit-evaluation.html"
+      ],
+      [
+        "Train directions to the South Orange campus",
+        "https://www.shu.edu/visit/directions-by-train.html"
+      ],
+      [
+        "Seton Hall FAFSA guidance",
+        "https://www.shu.edu/financial-aid/applying.html"
+      ],
+      [
+        "Diplomacy career programs",
+        "https://www.shu.edu/diplomacy/fast-facts.html"
+      ],
+      [
+        "Academic Resource Center peer tutoring",
+        "https://www.shu.edu/academic-resource-center/tutoring.html"
+      ]
+    ],
+    "template_sha256": "3773ddd1f709c1cfbd1087b4e11a48e0a59d9957bf1f6de07e31444ec023ef16"
+  },
+  "193308": {
+    "name": "Monroe University",
+    "route": "/colleges/new-york/monroe-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find Monroe University’s Bronx campus, check the 2026–27 sonography enrollment notice and compare lab hours, transfer rules and semester costs.",
+    "question": "Can I still enroll in sonography at Monroe University for 2026–27?",
+    "answer": "No. Monroe University says enrollment in Diagnostic Medical Sonography is closed for the 2026–27 academic year. Other majors remain open. If scanning is the reason you want to study in the Bronx, ask admissions about a future sonography start before paying for courses in a different program.",
+    "sections": {
+      "path": [
+        "What will you study before clinical rotations?",
+        "Monroe lists five full-time semesters for the associate degree, with the first three on campus. The program offers tracks in abdominal sonography and cardiovascular technology. Students spend more than 400 hours practicing scans in campus labs before off-site clinical training. Ask how the weekly lab schedule changes when you choose a track.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "Check the dates on your science transcript",
+        "For a future application, look at when you completed each science course. The program considers transfer science classes taken within three years with grades of C or higher. Clinical classes from other institutions cannot transfer. Request official transcripts from every college you attended and ask for a course review before repeating a class.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "How many semesters are in your estimate?",
+        "Monroe’s general undergraduate schedule for 2026–27 lists $8,700 in tuition for 12 to 18 credits per semester and a separate $760 sonography program fee per semester. Future applicants should get updated rates and a term-by-term aid estimate. Ask a financial aid counselor which FAFSA covers each semester if you study through the summer.",
+        [
+          4,
+          5,
+          2
+        ]
+      ],
+      "daily": [
+        "Head to King Hall on Jerome Avenue",
+        "Monroe College became Monroe University in 2024. For a Bronx visit, take the 4 train to Fordham Road and walk one block to King Hall at 2501 Jerome Avenue. Double-check the building listed on your invitation because Monroe also hosts visitors in New Rochelle.",
+        [
+          0,
+          8
+        ]
+      ],
+      "support": [
+        "Build a campus routine between trains",
+        "The Bronx Allied Health Club gives students a chance to design health education projects for the community. For individual academic help, Monroe’s Learning Resource Centers offer both professional and peer tutoring. Find a regular appointment that falls between classes.",
+        [
+          7,
+          6
+        ]
+      ],
+      "career": [
+        "See how campus practice connects to a clinical site",
+        "The Bronx campus has a pregnancy simulator for sonography students. The program also schedules the Sonography Principles and Instrumentation exam before clinical rotations. Ask a faculty member how students get feedback on image quality before working off campus.",
+        [
+          1,
+          2
+        ]
+      ],
+      "visit": [
+        "Questions to bring to the Bronx",
+        "Can I see the weekly schedule for each track? Where did students travel for their most recent externships, and how much notice did they have before the first shift?",
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Monroe visitor directions by campus",
+        "https://www.monroeu.edu/info/plan-your-visit"
+      ],
+      [
+        "Bronx campus teaching facilities",
+        "https://www.monroeu.edu/student-life/bronx-ny-campus"
+      ],
+      [
+        "Sonography enrollment update and program rules",
+        "https://www.monroeu.edu/academics/undergraduate-programs/school-allied-health-professions/associate-diagnostic-medical"
+      ],
+      [
+        "Monroe transfer checklist",
+        "https://www.monroeu.edu/admissions-and-aid/how-apply/transfer-student"
+      ],
+      [
+        "Undergraduate tuition and program fees (PDF)",
+        "https://www.monroeu.edu/sites/default/files/documents/2026/02/11/Undergraduate_tuition_and_fees_2026_2027.pdf"
+      ],
+      [
+        "Financial aid and FAFSA information",
+        "https://www.monroeu.edu/admissions-and-aid/financial-aid"
+      ],
+      [
+        "Learning Resource Centers",
+        "https://www.monroeu.edu/academics/academic-calendar-and-resources"
+      ],
+      [
+        "Bronx student clubs",
+        "https://www.monroeu.edu/student-life/bronx-ny-campus/student-clubs-activities"
+      ],
+      [
+        "Monroe University name change",
+        "https://www.monroeu.edu/news/monroe-community-celebrates-elevation-monroe-university"
+      ]
+    ]
+  },
+  "137351": {
+    "name": "University of South Florida",
+    "route": "/colleges/florida/university-of-south-florida/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check USF Tampa cybersecurity transfer courses, compare commuting costs and explore library tutoring, student groups and career labs at Bellini College.",
+    "question": "Will my computer science transfer plan work for cybersecurity at USF Tampa?",
+    "answer": "Check your database and discrete math courses first. For transfers with at least 30 college credits, USF’s Bellini College lists different prerequisites for cybersecurity and computer science. Even a student who has finished the computer science calculus sequence could have gaps in a cybersecurity application.",
+    "sections": {
+      "path": [
+        "Which kind of problem holds your attention?",
+        "Think about a company deciding how to protect customer records. Would you enjoy studying how a database works and then explaining which risks deserve the most attention? The cybersecurity B.S. combines computing and statistics with ethics, policy and risk management. USF also lists electives in areas such as cloud computing and cyber forensics. Ask which ones run in Tampa during your remaining semesters.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match course numbers before your last registration",
+        "For mid-level and upper-level transfers, Bellini lists programming, a three-credit introductory database course, precalculus, introductory statistics, discrete math and physics. Its database examples include CGS 1540 and CGS 2541. The college specifies grades of C or better and limits attempts. Get an equivalency review for a differently numbered database course while you still have time to change your schedule.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Compare three versions of a Tampa budget",
+        "USF’s 2026–27 financial aid charts separate students living on campus, renting away from parents and living with parents. Pick the chart that matches your residency and address plans. Replace its transportation estimate with the trips you expect to make each week. If transfer credits leave you with a light final term, request a revised aid estimate for that course load.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Try the connection at University Area Transit Center",
+        "Coming from downtown Tampa? Check HART’s routes to the transit center west of campus and the Bull Runner Red Route stops beside it. USF students can ride both services free with a USF ID. Carry the physical card for the Bull Runner and check BullTracker for the return trip after an evening class.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find classmates and a place to work through math",
+        "Ask Bellini’s Women in CyberSecurity chapter about its next meeting in Tampa. For help with a difficult math course, head to the Tutoring Hub on the second floor of the Main Library. Peer Math Coaching also offers online appointments, useful on days you’re working off campus.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "What does a short industry program offer?",
+        "USF Career Services describes ReliaQuest Labs as a competitive four-session program in Tampa. Successful participants get an interview opportunity for an internship or job. Check when the next group meets and which courses would prepare you. Ask a career advisor how to explain a risk decision to an interviewer outside your field.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Take a transfer puzzle to Bellini",
+        "Can an advisor show where my database class lands on the degree plan? If I need to repeat it, which later courses move back? Where could I study between a morning class and a late lab without making a second trip across Tampa?",
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "USF cybersecurity B.S. curriculum",
+        "https://www.usf.edu/ai-cybersecurity-computing/academics/undergraduate/bscys.aspx"
+      ],
+      [
+        "Bellini College transfer prerequisites",
+        "https://www.usf.edu/ai-cybersecurity-computing/academics/undergraduate/prospective_students.aspx"
+      ],
+      [
+        "USF financial aid budgets",
+        "https://www.usf.edu/financial-aid/cost-of-attendance/index.aspx"
+      ],
+      [
+        "Tampa transit options for USF students",
+        "https://www.usf.edu/world/international-student-support/living-tampa/transportation.aspx"
+      ],
+      [
+        "Bellini student organizations",
+        "https://www.usf.edu/ai-cybersecurity-computing/academics/student-opportunities/student-organizations.aspx"
+      ],
+      [
+        "USF Tutoring Hub",
+        "https://www.usf.edu/undergrad/academic-success-center/tutoring/"
+      ],
+      [
+        "USF Career Services on ReliaQuest Labs",
+        "https://careers.usf.edu/experiences/reliaquest-labs/"
+      ]
+    ],
+    "template_sha256": "64c7537233d8dbba79d1fe42121f0c7eceb2f0fc5818fbfb1652df06db99fd15"
+  },
+  "262129": {
+    "name": "New College of Florida",
+    "route": "/colleges/florida/new-college-of-florida/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a marine biology transfer to New College of Florida in Sarasota. Compare A.A. credit, research at Pritzker, tuition and internship options.",
+    "question": "Can a Florida A.A. give me time for marine research at New College?",
+    "answer": "An A.A. from Florida’s public college or state university system satisfies New College’s general education coursework. That can free up room for research on Sarasota Bay. Bring your science syllabi to a marine biology advisor to see how soon you could start an independent project.",
+    "sections": {
+      "path": [
+        "From a patch of seagrass to a research question",
+        "At the Pritzker Marine Biology Research Center, students can study a tank that recreates the grass flats of Sarasota Bay. What would you need to measure to compare that tank with the bay outside? New College’s Introduction to Oceanography covers water chemistry, tides and circulation. If collecting those measurements interests you as much as watching the animals, ask to see a student’s research plan.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Translate a transcript into the New College calendar",
+        "For a qualifying Florida A.A., New College lists a maximum of 15 units, three semester contracts and one Independent Study Project. Ask the transfer team to show what you’ll still need. Every student completes at least four contracts and two independent projects at New College. Plot the science classes you need around those project periods before choosing a graduation date.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What goes on the bill in Sarasota?",
+        "For 2026–27, the transfer budget estimates annual tuition and fees at $6,724 for Florida residents and $32,471 for out-of-state students. Housing and meals carry separate charges. If several scholarships look promising, check the award letter carefully. New College generally selects the best qualifying scholarship, and some opportunities need a separate application.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Aim for the right side of U.S. 41",
+        "From University Parkway near the airport, follow the Bayfront directions to College Drive for the welcome center at Robertson Hall. The Pei directions lead to a different part of campus. On your visit, time the trip from your likely starting point to the Heiser Natural Sciences Complex and on to Pritzker.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Find a reader who hasn’t seen your data",
+        "Take a draft figure and its explanation to a Student Writing Assistant. New College’s Writing Resource Center accepts work at any stage and hosts thesis writing groups. For a break from writing about the bay, check the Waterfront Program’s paddling options or ask about joining the sailing club.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Can a marine internship count toward a project?",
+        "Potentially. New College lists Mote Marine Laboratory and Aquarium among past internship sites. Book a career coach through Handshake to explore current openings. After an offer, discuss an internship tutorial or Independent Study Project with your advisor. Academic credit requires a faculty sponsor.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Ask to follow an aquarium project",
+        "How does a student reserve a tank at Pritzker? Who looks after the organisms between terms? Could I see a past project that compared aquarium observations with field data from Sarasota Bay, and find out which courses prepared that student?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Marine biology and oceanography at New College",
+        "https://www.ncf.edu/programs/marine-biology/"
+      ],
+      [
+        "Pritzker Marine Biology Research Center",
+        "https://www.ncf.edu/academics/reasearch-new/pritzker-marine-biology-research-center/"
+      ],
+      [
+        "New College transfer credit table",
+        "https://www.ncf.edu/admissions/transfer-students/transfer-credit/college-transfer-coursework/"
+      ],
+      [
+        "Transfer student costs for 2026–27",
+        "https://www.ncf.edu/admissions/transfer-students/tuition-fees/"
+      ],
+      [
+        "Transfer scholarship rules",
+        "https://www.ncf.edu/admissions/transfer-students/scholarships/"
+      ],
+      [
+        "Campus map and driving directions",
+        "https://www.ncf.edu/campus-map/"
+      ],
+      [
+        "Writing Resource Center",
+        "https://www.ncf.edu/academics/writing-program/writing-resource-center/"
+      ],
+      [
+        "Waterfront Program and student clubs",
+        "https://www.ncf.edu/life-at-new/what-to-do/clubs-organizations/"
+      ],
+      [
+        "New College internship credit and coaching",
+        "https://www.ncf.edu/ceo/students/internships/"
+      ]
+    ],
+    "template_sha256": "091c2b4ceaf52a896899a30cab9a651cfba357d1b549275908d6d3d4355091ce"
+  },
+  "134495": {
+    "name": "Hillsborough Community College",
+    "route": "/colleges/florida/hillsborough-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for Hillsborough College’s full-time respiratory care program at Dale Mabry in Tampa, from prerequisite labs and aid to early clinical shifts.",
+    "question": "Can I keep a daytime job while studying respiratory care at Hillsborough College?",
+    "answer": "A fixed weekday shift would be difficult. Hillsborough College describes both its basic and transition programs as full time. Classes meet at Dale Mabry in Tampa, and the college assigns clinical sites across the area. Show your employer a sample clinical calendar before agreeing to work hours.",
+    "sections": {
+      "path": [
+        "What do the 76 credits include?",
+        "The respiratory care A.S. has six terms of program courses following the prerequisites. Look at the jump from general anatomy to cardiopulmonary anatomy in the first term. If you enjoy science but have yet to try a practical class, ask to see how lab work prepares students for a clinical evaluation.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring the lab numbers with you",
+        "Hillsborough lists Anatomy and Physiology I and II along with both lab courses as prerequisites. A transfer transcript might show one combined grade for a lecture and lab. Bring the course descriptions and ask admissions to identify how each requirement will appear on your record before you submit a health sciences application.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Price the equipment and exams separately",
+        "When checked in December 2026, the college’s cost sheet listed $7,934 in tuition, $1,404 for lab fees and $555 for exams. Books and miscellaneous expenses are additional. File the FAFSA and ask financial aid which expenses come due before the first disbursement. A smaller paycheck on clinical weeks belongs in that calculation too.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the drive at the start of a clinical day",
+        "The program lists usual class hours between 8:30 a.m. and 4:30 p.m., with most clinical experiences falling between 6:30 a.m. and 7 p.m. Once you know your site, test that trip separately. A ride that gets you to Dale Mabry by the first lecture could leave you stranded for an early rotation.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Keep one gap open at Dale Mabry",
+        "Check the Academic Success Center’s tutoring options while you’re taking prerequisites. Dale Mabry offers virtual appointments, which can save a second trip. Look at the fall and spring student organization list with a weekly timetable in hand to find a meeting you can keep attending.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Compare the pace of two workplaces",
+        "Hillsborough names sleep study departments and home care among the settings where graduates might work. Ask a faculty member what a new therapist needs to learn in each setting and which clinical experiences would help you decide between them.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Questions for the program office",
+        "How far from Dale Mabry did the last group travel for clinicals? When do students find out their assignments? Could I see a week that includes both a campus lab and an off-campus rotation so I can plan child care?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Hillsborough respiratory care degree plan",
+        "https://www.hcfl.edu/academics/subjects/health-and-medical/respiratory-care"
+      ],
+      [
+        "Respiratory care schedules and clinical assignments",
+        "https://www.hcfl.edu/academics/subjects/health-and-medical/respiratory-care/respiratory-care-faqs"
+      ],
+      [
+        "Health sciences cost estimates",
+        "https://www.hcfl.edu/academics/subjects/health-and-medical/health-sciences-program-costs"
+      ],
+      [
+        "Hillsborough aid application",
+        "https://www.hcfl.edu/paying-college/financial-aid-and-scholarships/applying-financial-aid/apply-online-financial-aid"
+      ],
+      [
+        "Academic Success Centers",
+        "https://www.hcfl.edu/student-services/academic-success-centers"
+      ],
+      [
+        "Dale Mabry clubs",
+        "https://www.hcfl.edu/about-us/locations-and-directions/dale-mabry-campus/dale-mabry-clubs-and-organizations"
+      ]
+    ],
+    "template_sha256": "8127fc33958e09bb37244a99fa672cc089abe1e2820569318b3ff1114f599381"
   }
 }

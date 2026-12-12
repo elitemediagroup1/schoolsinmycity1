@@ -96,9 +96,13 @@ def render_guide(output, row, profile, original):
         # Only replace a reviewed snapshot of the generic template. Stop for any new hand edits.
         if hashlib.sha256(original.read_bytes()).hexdigest() != profile['template_sha256']:
             raise ValueError(f'Legacy profile changed, review edits before rebuilding {uid}')
-        if 'This is the readable profile layer' not in output or 'This hub looks at' not in output:
+        if 'This is the readable profile layer' not in output:
             raise ValueError(f'Unexpected legacy content at {uid}')
         start = output.index('<p class="advisor-lede">')
+        lede = output[start:output.index('</p>', start)+4]
+        if 'This hub looks at' not in lede:
+            # Retain the original campus-specific introduction below the direct answer.
+            guide = guide.replace('<div id="advisor-read">', '<div id="advisor-read">' + lede.replace(' class="advisor-lede"', ''), 1)
         actions = output[output.index('<div class="school-actions">', start):output.index('<div class="fit-score-panel">')]
         end = output.index('<section class="cream" id="ask-rori">')
         pulse = re.search(r'<section id="pulse">.*?</section>', output[start:end], re.S)
