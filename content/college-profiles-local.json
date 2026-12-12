@@ -11687,5 +11687,2584 @@
         ]
       ]
     }
+  },
+  "106713": {
+    "name": "Central Baptist College",
+    "route": "/colleges/arkansas/central-baptist-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how five-week PACE courses at Central Baptist College fit around work, compare business degrees and check Conway trips, tutoring and refund deadlines.",
+    "question": "Can I finish a business degree while working evenings in Conway?",
+    "answer": "Possibly, but check each section before you register. Central Baptist College describes PACE classes that meet once a week from 6 to 10 p.m. for five weeks. Online and hybrid offerings use Canvas and Zoom. Ask which meetings require you to log in live during your shift.",
+    "sections": {
+      "path": [
+        "Which business degree fits your work?",
+        "PACE options include an AA in Business and bachelor’s degrees in Business Analytics and Business Information Systems. Bring a problem from work, like spotting a sales trend or improving how orders get entered. Ask to see an assignment from each bachelor’s program that would help you solve it.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Start with your previous credits",
+        "Request official high school and college transcripts and keep any mailed to you sealed. Ask for a review of the credits that count toward your preferred major. CBC also offers prior learning assessment for work experience. Find out what evidence to collect before paying for a course on familiar material. If you’ll attend on campus, CBC also asks for proof of two MMR vaccinations after acceptance.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Price one five-week block",
+        "At the $600 PACE rate per credit listed in December 2026, a three-credit class comes to $1,800 before fees and aid. Use CBC’s FAFSA code 001093. Ask when aid would reach your account if your first class starts later than the traditional semester.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Get your shifts settled early",
+        "Map the trip from work to Conway for each in-person session. The Business Office puts the registration deadline ten business days before the course starts. For a full PACE tuition refund you must complete withdrawal before that deadline. Refunds end once the second meeting starts.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Find help during the first week",
+        "PACE students can request free online tutoring in sessions of 30 to 60 minutes. Ask for a match as soon as you see an unfamiliar topic on the syllabus. In a five-week class, waiting for a first exam could leave little time to practice.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Take a job posting to Story Library",
+        "Career Services in room 101 helps with job searches and career goals. Bring a posting for a role you’d like at your current employer. Identify one skill you could demonstrate now and one to tackle in a class project.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Questions for a Conway visit",
+        "Could I see the next two course schedules together? Which student events fall before evening classes? If work takes me out of town, can I join the same section remotely?",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "PACE class formats and prior learning",
+        "https://www.cbc.edu/pacedepartment"
+      ],
+      [
+        "PACE degree options",
+        "https://www.cbc.edu/pacedegrees"
+      ],
+      [
+        "Adult and online admissions",
+        "https://www.cbc.edu/adultapp"
+      ],
+      [
+        "CBC tuition and financial aid",
+        "https://www.cbc.edu/cost"
+      ],
+      [
+        "Financial aid checklist",
+        "https://www.cbc.edu/financialaidprocess"
+      ],
+      [
+        "Business Office refund policy",
+        "https://www.cbc.edu/businessoffice"
+      ],
+      [
+        "PACE tutoring access",
+        "https://www.cbc.edu/tutoring"
+      ],
+      [
+        "Career Services in Story Library",
+        "https://www.cbc.edu/careerservices"
+      ]
+    ]
+  },
+  "106795": {
+    "name": "Cossatot Community College of the University of Arkansas",
+    "route": "/colleges/arkansas/cossatot-community-college-of-the-university-of-arkansas/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find the UA Cossatot campus for automotive and diesel training, compare housing in De Queen with a commute and plan for shop expenses and aid.",
+    "question": "Which UA Cossatot campus should I choose for automotive and diesel training?",
+    "answer": "Choose De Queen, at 183 College Drive. UA Cossatot lists Automotive Service Technology there. Welding appears at three sites, so a friend headed for a welding class in Nashville or Lockesburg may be on a very different commute even if you share a general education course.",
+    "sections": {
+      "path": [
+        "Can I study cars and diesel equipment together?",
+        "The technical program combines both. That breadth can help if you’re choosing between a passenger vehicle shop and a job around heavy equipment. For a longer route, ask how your shop credits would fit the Associate of Applied Science in General Technology and how many additional terms you’d need.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Read your letter before picking classes",
+        "After the application, look for three things in your letter from the college. Check the declared major, save the student ID and find your program advisor. Admission stays pending until the required documents arrive. Have your high school send its official transcript or supply your GED scores.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Budget around the shop schedule",
+        "UA Cossatot publishes separate estimates for six and 15 credits for 2026–27. Match your proposed load to the nearest example and ask for the difference in fees, tools and work clothes. The college encourages filing the FAFSA by April 1 for a better shot at first-come state aid. If you’re aiming for fall, mark May 1 as the Pell priority deadline and check that your admissions paperwork is complete by then.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Have a second housing plan",
+        "Student athletes get first access to Walker Apartments in De Queen. Remaining apartments go in request order. While you wait, see which general education courses you could take online or at a closer campus to cut extra drives without missing shop time.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Make the most of a day in De Queen",
+        "The Center for Student Success organizes educational workshops and health fairs. If food expenses are stretching your budget, email the center to coordinate a pantry pickup on a day you’ll already be on campus.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Practice explaining a repair",
+        "Career Services offers mock interviews and help finding internships. Bring a sample repair order and practice telling a service manager what you checked first, what you ruled out and how you’d explain an unexpected cost to a customer.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask for a walk through the shop",
+        "How early do students get to work on diesel systems? Which tools are shared? Could I see one assignment that a student interested in heavy equipment would complete before applying for work?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "UA Cossatot programs by campus",
+        "https://www.cccua.edu/programs-of-study/programs-by-campus.html"
+      ],
+      [
+        "Automotive and diesel training",
+        "https://www.cccua.edu/programs-of-study/professional-and-technical-programs/index.html"
+      ],
+      [
+        "How to apply and enroll",
+        "https://www.cccua.edu/apply-enroll/index.html"
+      ],
+      [
+        "Tuition and fee estimates",
+        "https://www.cccua.edu/pay-for-college/estimated-tuition-and-fees.html"
+      ],
+      [
+        "Financial aid deadlines",
+        "https://www.cccua.edu/pay-for-college/financial-aid.html"
+      ],
+      [
+        "Walker Apartments",
+        "https://www.cccua.edu/student-life/student-housing.html"
+      ],
+      [
+        "Center for Student Success",
+        "https://www.cccua.edu/student-life/center-for-student-success.html"
+      ],
+      [
+        "Career Services",
+        "https://www.cccua.edu/community-workforce/career-services.html"
+      ]
+    ]
+  },
+  "107327": {
+    "name": "Arkansas Northeastern College",
+    "route": "/colleges/arkansas/arkansas-northeastern-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Map a paid steel internship around classes at Arkansas Northeastern College in Blytheville, including deadlines, shift planning and certificate options.",
+    "question": "Can I earn money at a steel plant while attending Arkansas Northeastern College?",
+    "answer": "Yes, ANC offers paid internships through its Steel Industry Technology associate degree. For the fall 2027 start, the early decision deadline is December 31, 2026, and the regular deadline is May 14, 2027. Put the mandatory workshop on your calendar too. Each application round has its own dates.",
+    "sections": {
+      "path": [
+        "How far do you want to go in steel?",
+        "Blytheville students can compare a 15-credit proficiency certificate, a 30-credit technical certificate and the 60-credit associate degree. ANC lists the degree on its internship page. Before choosing the shortest credential, ask whether you could still apply for a placement and which courses would carry forward. For the degree, plan on at least a C in both English composition courses and math, with a minimum overall GPA of 2.0.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Separate the two applications",
+        "Send transcripts and immunization records to ANC Admissions. Ask the Advising Center about prerequisites for the applied science degree. College admission alone doesn’t secure a program seat. Use the separate internship checklist and leave January 27–28 or June 9–10, 2027, free for the corresponding workshop.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare the published estimates",
+        "As of December 2026, ANC estimates $7,095 for the full degree and $3,350 for the technical certificate for in-county students. Ask for a calculation using your home address. Renew the FAFSA each year and work out what you’ll owe before the first possible paycheck.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Sketch a week with two destinations",
+        "Use 2501 South Division Street for the main campus. The internship cohort generally attends class two days a week. Employers offer about 24 hours across two or three days, drawing from Tuesday, Thursday and Friday. Time the trip to the assigned workplace separately.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can parents get help?",
+        "Career Pathways can help eligible parents with gas reimbursements, childcare and course supplies. Bring your proposed work and class hours when you ask about coverage. A childcare arrangement that covers daytime classes might leave a gap on shift days.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Look beyond the plant name",
+        "Partners include Big River Steel and Nucor Yamato Steel. Ask whether a placement involves equipment upkeep, production or quality checks. That distinction matters when you describe your experience to another employer. Completing the internship carries no job guarantee.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Visit Allied Technologies",
+        "Book a campus tour and ask about the steel sample microscope in the Academy lab. Which degree courses use similar equipment? When do student activities meet during a placement week?",
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Paid internships and 2027 workshops",
+        "https://www.anc.edu/internships"
+      ],
+      [
+        "ANC programs and estimated costs",
+        "https://www.anc.edu/programs"
+      ],
+      [
+        "Admissions and Registrar",
+        "https://www.anc.edu/admissions"
+      ],
+      [
+        "ANC financial aid",
+        "https://www.anc.edu/financialaid"
+      ],
+      [
+        "Blytheville campus location",
+        "https://www.anc.edu/aboutanc"
+      ],
+      [
+        "Career Pathways for parents",
+        "https://www.anc.edu/pathways"
+      ],
+      [
+        "Student activities and tours",
+        "https://www.anc.edu/student-activities"
+      ],
+      [
+        "Center for Allied Technologies",
+        "https://www.anc.edu/campus-tour/alliedtech"
+      ]
+    ]
+  },
+  "107460": {
+    "name": "North Arkansas College",
+    "route": "/colleges/arkansas/north-arkansas-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Choose a robotics emphasis at North Arkansas College in Harrison, check technical course fees and compare a commute with living near the South Campus labs.",
+    "question": "Which North Arkansas College robotics track starts with circuits?",
+    "answer": "Choose the electronics emphasis if you want to read schematics and use test equipment in your first year. In the manufacturing emphasis, electronics, programming and robotics come in year two. Both routes lead to the 61-credit Automation and Systems Integration associate degree in Harrison.",
+    "sections": {
+      "path": [
+        "What would you like to troubleshoot?",
+        "An electronics student moves from individual circuits to programming and testing industrial controls, including programmable logic controllers. The manufacturing route focuses on operating and troubleshooting the larger system. Imagine a production line that keeps stopping. Would you rather trace a signal or figure out how several machines interact?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring more than a transcript",
+        "UA Northark asks applicants for ACT or ACCUPLACER scores, an official high school transcript or GED scores, records from every previous college and proof of two MMR vaccinations. If you’ve studied electronics elsewhere, ask which lab you can enter first and when it runs again.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Check each course prefix",
+        "In December 2026, Northark lists tuition at $124 per credit for Boone County residents. Five mandatory fees add $41 per credit. The technical program fee adds another $35 on qualifying credits, including many ET courses, with ET 1013 specifically exempt. Use school code 012261 for the FAFSA. If you live across the state line in Taney County, Missouri, start your comparison at $171 per credit before those fees.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "How close can you live to the lab?",
+        "This degree requires campus attendance. The Center for Robotics and Manufacturing Innovation and Pioneer Villas are both on South Campus. Villas apartments have kitchens, and rates include utilities and Wi-Fi. Compare a shared bedroom with a single before pricing a daily drive to Pioneer Drive.",
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "support": [
+        "Build a break into lab days",
+        "For help with the math behind a circuit problem, take your notes and attempted calculations to the Learning Resource Center desk. Ask when a math tutor is available. For a longer gap between classes, South Campus has a disc golf course.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Search by the work involved",
+        "Compare postings for automation technician and maintenance technician. Highlight references to programming, troubleshooting and equipment repair. Career Services can help you revise a résumé around the skills you’ve actually practiced and prepare to explain one repair in an interview.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Stop at the maker space",
+        "Can students return outside scheduled labs to finish a build? Which project would let me try both electronics and manufacturing before committing to an emphasis?",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Robotics AAS tracks",
+        "https://www.northark.edu/academic-programs/automation-and-systems-integration-robotics/aas/"
+      ],
+      [
+        "South Campus labs and activities",
+        "https://www.northark.edu/south-campus/"
+      ],
+      [
+        "Admissions checklist",
+        "https://www.northark.edu/admissions/"
+      ],
+      [
+        "Tuition and technical fees",
+        "https://www.northark.edu/tuition-and-fees/"
+      ],
+      [
+        "Financial aid at UA Northark",
+        "https://www.northark.edu/financial-aid/"
+      ],
+      [
+        "Pioneer Villas housing",
+        "https://www.northark.edu/housing/"
+      ],
+      [
+        "Learning Resource Center tutoring",
+        "https://www.northark.edu/tutoring/"
+      ],
+      [
+        "Career Services",
+        "https://www.northark.edu/career-services/"
+      ]
+    ]
+  },
+  "162557": {
+    "name": "Frederick Community College",
+    "route": "/colleges/maryland/frederick-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Frederick Community College’s Culinary Skills certificate and associate degree, from the 240-hour placement to service at 200 Monroe and spring 2027 costs.",
+    "question": "Does the shorter culinary certificate at Frederick Community College cut down on internship hours?",
+    "answer": "No. Both the 39-credit Culinary Skills certificate and the 60-credit Culinary Arts and Supervision A.A.S. include 240 hours of workplace training. The bigger difference shows up on the job. Do you want to get into a kitchen sooner, or learn how to price the menu and supervise the people cooking it?",
+    "sections": {
+      "path": [
+        "Follow a dish from prep to price",
+        "The certificate covers hot and cold food preparation, service and food safety. The degree asks you to go further. Imagine doubling the portions for a banquet. Once you’ve adjusted the recipe, how much extra labor will you need and what should you charge? FCC expects degree students to work through menu costs using two or more pricing methods.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Choose the first semester with both plans open",
+        "FCC has a free online application. After applying, check what transcripts and placement steps you need. If you’re curious about supervision but want to start with the certificate, bring both course sequences to advising. Circle the first courses they share and ask how FCC would handle your completed practicum if you switched programs.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Price the term you can actually attend",
+        "For spring 2027, FCC lists six credits at $1,017 for Frederick County residents and $2,013 for Maryland residents from outside the county. Some classes cost extra. Ask for the lab charges for your particular sections and find out which institutional scholarships can follow you if you move from the certificate into the degree.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Check the trip home after cleanup",
+        "Frederick County’s TransIT serves both the main campus and the Monroe Center. The time you see listed for the last bus at the main campus won’t tell you when you can leave Monroe. Check the stop by your kitchen classroom and allow time to clean your station before walking out.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find a reason to stay between classes",
+        "FCC opens student club events to all students. If your commute leaves a gap, check what’s happening that afternoon. Student Life can also connect you with a community partner. Ask whether anyone needs help planning food for an event so you can practice estimating portions for a crowd.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Fit the placement around paid shifts",
+        "At 15 hours a week, those 240 hours take 16 weeks. That’s one way to test your calendar before committing. Use the institute’s Handshake link to look for openings, then ask Career Services which employers offer the kind of experience you need, such as banquet production or a turn on the line during dinner service.",
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "visit": [
+        "What would I do during restaurant service?",
+        "FCC describes the public meal at 200 Monroe as a capstone for students finishing an associate degree. Which kitchen and dining room stations do degree students rotate through? Where do certificate students practice the same skills? Ask to see an example of the feedback a student gets after service.",
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Culinary Arts and Supervision A.A.S.",
+        "https://www.frederick.edu/programs/culinary-arts/culinary-arts-supervision-aas.html"
+      ],
+      [
+        "Culinary Skills certificate",
+        "https://www.frederick.edu/programs/culinary-arts/culinary-skills-cert.html"
+      ],
+      [
+        "Spring 2027 tuition and fees",
+        "https://www.frederick.edu/paying-for-college/tuition-fees/index.html"
+      ],
+      [
+        "Campus amenities and TransIT",
+        "https://www.frederick.edu/student-life/campus-amenities.html"
+      ],
+      [
+        "Institute career resources",
+        "https://www.frederick.edu/career-communities/hospitality-culinary-tourism-institute/index.html"
+      ],
+      [
+        "200 Monroe Restaurant",
+        "https://www.frederick.edu/career-communities/hospitality-culinary-tourism-institute/200-monroe-restaurant.html"
+      ]
+    ]
+  },
+  "162690": {
+    "name": "Hagerstown Community College",
+    "route": "/colleges/maryland/hagerstown-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Hagerstown Community College’s weekday and weekend Class A CDL training. Check where to report, which costs come first and how to plan for a driving job.",
+    "question": "Can I keep a Monday-to-Friday job while taking Hagerstown Community College’s trucking program?",
+    "answer": "HCC offers a 15-week weekend option. Set aside Saturday from 8 a.m. to 6 p.m. and Sunday from 7 a.m. to 5 p.m. That leaves your weekdays open for work during regular classes. Before you commit, ask when you’ll need time off for registration appointments and testing.",
+    "sections": {
+      "path": [
+        "Compare two ways to spend the same semester",
+        "If you can take a block of leave, the weekday session lasts seven and a half weeks. Both schedules lead toward Class A driving. The college’s 16-credit certificate combines classroom work such as trip planning with practice on the range and on the road. Think about which pace gives you enough time to practice, rest and get back behind the wheel.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Make the appointment before you pick a start date",
+        "HCC’s truck driving brochure directs students to schedule an appointment with the transportation specialist and select CER TRK on the college application. A Class A learner’s permit is required for the course. Ask for the current document checklist and the date by which the office needs your driving record.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Leave room for expenses before day one",
+        "HCC lists textbooks, the required physical and screening among costs to check in addition to tuition. Ask what you’ll pay directly to providers before classes start. If you’re planning for spring or summer 2027, the college points students to the 2026–27 FAFSA. Take the certificate plan to Financial Aid and ask which expenses your award could cover and when.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Which Hagerstown address should go in your phone?",
+        "The admissions appointment is on Robinwood Drive. For training, the college lists Bowman Training Center at 562 Northern Avenue and New Heights Industrial Park at 18450 Showalter Road. Confirm your assigned location before testing the Sunday morning commute. A practice drive to the main campus won’t answer that question.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Plan a weekday stop at the Student Center",
+        "Student Activities in Room 163 can help with an ID card or parking permit. The Student Pantry there lists weekday hours. If you’re a current student, bring your HCC ID with its semester sticker to pick up snacks for a long training day. Check the separate hours for groceries downstairs.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "Practice the conversation with a recruiter",
+        "Career Development offers interview preparation. Ask someone there to play the dispatcher for a minute. How would you explain that you can start early but need to be home most nights? Then compare the time away from home on the regional routes that recruiters describe in class.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Questions for the range instructor",
+        "When does my group move from backing practice to road time? Where would I report if a weekend session had to be rescheduled? Can I see how an instructor gives feedback after a student tries to back into a narrow loading space?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "HCC weekday and weekend schedules",
+        "https://www.hagerstowncc.edu/academics/divisions/cvt"
+      ],
+      [
+        "HCC truck driving brochure, July 2025 (PDF)",
+        "https://www.hagerstowncc.edu/sites/default/files/2025-07/26-cvt-brochures-072225.pdf"
+      ],
+      [
+        "Student Financial Aid",
+        "https://www.hagerstowncc.edu/financial-aid"
+      ],
+      [
+        "Student Activities",
+        "https://www.hagerstowncc.edu/student-activities"
+      ],
+      [
+        "Student Pantry hours and access",
+        "https://www.hagerstowncc.edu/student-pantry"
+      ],
+      [
+        "Career Development",
+        "https://www.hagerstowncc.edu/career-development-services"
+      ]
+    ]
+  },
+  "161688": {
+    "name": "Allegany College of Maryland",
+    "route": "/colleges/maryland/allegany-college-of-maryland/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Forest Technology degree in Cumberland with a look at summer field courses, Willowbrook Woods housing, Allegany County aid and transfer to WVU.",
+    "question": "Can I start a forestry bachelor’s degree at Allegany College of Maryland?",
+    "answer": "Yes. Allegany’s Forest Technology associate degree prepares students for technician work and has a transfer agreement with West Virginia University. If you’re weighing both paths, have a forestry adviser check your math and chemistry choices before first-term registration.",
+    "sections": {
+      "path": [
+        "When will you get into the field?",
+        "Start in Cumberland with botany and the first of two dendrology courses, where the focus turns to trees. Land surveying and forest measurements follow in the second semester. The summer after that first year carries seven credits, split between harvesting and manufacturing work and field practice in measurement and surveying. Keep those dates handy when interviewing for seasonal jobs.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring two versions of your course plan",
+        "ACM accepts official transcripts electronically or by mail and advises allowing two to three weeks for an acceptance email. After you apply, compare the published technician schedule with the current WVU agreement. Which courses would you change to finish in two more years at WVU, and what grades would you need?",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Separate the fall bill from summer expenses",
+        "At the fall 2026 in-county rate, the first 15 credits cost $2,100 in tuition before fees. Get a separate estimate for summer. Students with at least three years of Allegany County residency should check the Opportunity tuition subsidy, which requires a FAFSA, an ACM Foundation scholarship application and at least a 2.0 GPA.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where will you sleep between field days?",
+        "Willowbrook Woods has four-bedroom apartments on the Cumberland campus with two bathrooms and a shared kitchen. Ask Residence Life for the exact move-out date. If your field schedule runs past it, price a summer arrangement before comparing the apartment with a daily drive from home.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Find study partners before surveying starts",
+        "Ask your resident assistant about building activities where you can meet classmates. When you reach college algebra, take a missed problem to the Learning Commons and explain where you lost the thread. ACM offers credit students free tutoring in Cumberland and online.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Explain a measurement to a crew",
+        "Forest technicians can work independently and supervise small crews. Take a field exercise to a career advising appointment. Practice explaining how you checked a questionable measurement, what you recorded and how you would teach someone else to repeat it safely.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to follow one set of field notes",
+        "Could a faculty member show how a student’s summer measurements feed into more advanced work? Where does the class meet on survey days, who arranges travel, and which items will you have to supply yourself?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Forest Technology curriculum and WVU transfer",
+        "https://catalog.allegany.edu/current/programs/forest-technology.html"
+      ],
+      [
+        "ACM admissions and transcripts",
+        "https://www.allegany.edu/admissions/"
+      ],
+      [
+        "Fall 2026 in-county charges",
+        "https://allegany.edu/tuition-and-fees/in-county-tuition-fees.html"
+      ],
+      [
+        "Allegany County Opportunity scholarships",
+        "https://allegany.edu/scholarships/allegany-co-scholarships.html"
+      ],
+      [
+        "Willowbrook Woods apartments",
+        "https://allegany.edu/student-housing/index.html"
+      ],
+      [
+        "Tutoring at ACM",
+        "https://allegany.edu/tutoring/"
+      ],
+      [
+        "Academic resources and career advising",
+        "https://www.allegany.edu/academic-resources/"
+      ]
+    ]
+  },
+  "161767": {
+    "name": "Anne Arundel Community College",
+    "route": "/colleges/maryland/anne-arundel-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare baking and culinary paths at Anne Arundel Community College, including Glen Burnie lab travel, equipment costs, certificates and internships.",
+    "question": "Can I earn a baking credential while working toward a degree at Anne Arundel?",
+    "answer": "Yes. Anne Arundel Community College builds credit certificates into its Hotel, Culinary Arts and Tourism Institute degrees. Students can earn a first certificate after a year of study. Ask an HCAT adviser which sequence gets you to the baking and pastry certificate on your work schedule.",
+    "sections": {
+      "path": [
+        "What would you want to make twice?",
+        "If you would happily spend another class adjusting the texture of a loaf or learning to work with chocolate, look closely at Baking and Pastry Arts. Culinary Arts gives you a broader range of cooking techniques, with world cuisine alongside purchasing, operations and cost control. Both lead to applied associate degrees.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "How far will those lab credits travel?",
+        "AACC designs these degrees for employment. If a bachelor’s in hospitality is on your list, bring that university’s major requirements to a transfer appointment. Mark which courses satisfy general education, which kitchen labs count toward the major and where a higher grade is required for transfer.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Count the cost of the first lab",
+        "For 2026–27, Anne Arundel County residents pay $135 per credit in tuition, plus fees. Every HCAT lab requires a uniform and most also require a knife kit. Get the supply list for your section. For Foundation scholarship consideration as a credit student, complete admissions, the FAFSA and the online scholarship application.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the walk from the ice rink",
+        "For the institute at 7438 Governor Ritchie Highway in Glen Burnie, AACC points bus riders to Baltimore Annapolis Boulevard and Crain Highway, across from the ice rink. Walk that last stretch before classes begin. If your next course meets in Arnold, check the connection with time for cleanup.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Make the most of a gap between classes",
+        "Students taking math at AACC can work with peer tutors or use virtual drop-in help. Find a classmate to practice ratios with and take a sticking point to tutoring. How would you adjust a 24-piece recipe to fill an order for 90?",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Turn a bakery shift into a learning plan",
+        "AACC describes internships with an employer mentor and a faculty adviser. Before counting existing bakery hours toward school, ask whether your duties qualify for credit and how to document new skills. Propose a project such as tracking how batch size affects waste.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to see a production schedule",
+        "How much time does each student get at a station? When do advanced confectionery classes run? If your employer needs you for early weekend shifts, which lab sequence would the adviser suggest for your first certificate?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "HCAT location and lab supplies",
+        "https://www.aacc.edu/about/schools-of-study/continuing-education/hotel-culinary-arts-and-tourism/"
+      ],
+      [
+        "Culinary and pastry degrees and certificates",
+        "https://www.aacc.edu/programs-and-courses/credit-and-degree-seekers/hotel-and-culinary/"
+      ],
+      [
+        "Transfer planning at AACC",
+        "https://www.aacc.edu/resources/transfer-services/transfer-from-aacc/transfer-faq/"
+      ],
+      [
+        "Credit tuition and fees",
+        "https://www.aacc.edu/costs-and-paying/credit-costs-and-payment/credit-tuition-and-fees/"
+      ],
+      [
+        "Foundation scholarship steps",
+        "https://www.aacc.edu/costs-and-paying/credit-costs-and-payment/financial-aid-and-scholarships/aacc-institutional-scholarships/"
+      ],
+      [
+        "Bus stops for HCAT and Arnold",
+        "https://www.aacc.edu/about/locations/bus-service/"
+      ],
+      [
+        "Math and peer tutoring",
+        "https://www.aacc.edu/resources/academic-services/tutoring/"
+      ],
+      [
+        "Internships at AACC",
+        "https://www.aacc.edu/resources/career-and-community-services/internships/"
+      ]
+    ]
+  },
+  "162104": {
+    "name": "Cecil College",
+    "route": "/colleges/maryland/cecil-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Cecil College’s equine and veterinary training, plan a free bus ride between North East and Elkton, and check tuition and scholarship options.",
+    "question": "Which Cecil College certificate fits someone who wants to run a horse business?",
+    "answer": "Start with Equine Studies – Management. Cecil designed that certificate around running equine enterprises. If you’re drawn to the work of caring for individual horses, compare it with the general Equine Studies certificate before deciding how to spend your first semester.",
+    "sections": {
+      "path": [
+        "Would you prefer a barn or a clinic?",
+        "Think about the part of a vet visit you find most interesting. The equine curriculum helps an owner recognize when to call for help. Cecil’s separate Veterinary Assistant workforce training takes you into clinical work, including an externship with a variety of animals. Ask how much horse-specific experience each option offers.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring earlier college work to North East",
+        "Cecil has open enrollment. Transfer applicants can walk into the admissions office in Room A201 of the Community Cultural Center for their admissions meeting. Send official transcripts and complete any required assessments. Ask an adviser which of your previous science or business courses apply to each equine certificate.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare a credit course with workforce tuition",
+        "Cecil’s spring rates for the academic year beginning November 1, 2026, put a three-credit class at $420 in tuition for county residents and $774 for other Maryland residents, before fees. Request a separate quote for Veterinary Assistant training. One Foundation application can match you with several scholarships, so check which cover your chosen credential.",
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Take the shorter ride back to Elkton",
+        "Show your Cecil College ID to ride Cecil Transit free. On the Cross-County Connection from North East campus to Elkton, ask the driver for a transfer at the North East Walmart to skip the longer trip through Perryville. Have your ID ready for the second driver.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Use an hour between the bus and class",
+        "The Academic Success Center offers free tutoring, and campus computer centers have printing access. Try bringing a practice feed budget to a study session. To meet students outside your courses, ask the Office of Student Leadership about upcoming community service projects.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Explain your responsibilities around horses",
+        "Bring Career Services a job description from a local stable and a list of duties you’ve actually handled. Ask for a mock interview focused on the shift from following a care schedule to coordinating one. Which examples show that others could rely on your records?",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask where the practical work happens",
+        "Which sessions involve working directly with horses, and how do students get there? Could you see a typical assignment from the management certificate and compare it with a horse health exercise before registering?",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Cecil’s two equine certificates",
+        "https://www.cecil.edu/programs-courses/academics/degrees-certificates/equine-studies"
+      ],
+      [
+        "Veterinary Assistant training",
+        "https://www.cecil.edu/programs-courses/cewd/workforce-training/animal-care"
+      ],
+      [
+        "Transfer admissions in North East",
+        "https://www.cecil.edu/admissions/after-youve-applied/transfer-student"
+      ],
+      [
+        "Spring tuition and fees",
+        "https://www.cecil.edu/paying-for-college/tuition-fees-payment-options"
+      ],
+      [
+        "Cecil scholarship applications",
+        "https://www.cecil.edu/paying-for-college/scholarships"
+      ],
+      [
+        "Cecil Transit student rides",
+        "https://www.cecil.edu/campus-life/directions-parking-transportation/cecil-transit"
+      ],
+      [
+        "Academic and student support",
+        "https://www.cecil.edu/student-resources"
+      ],
+      [
+        "Career Services at Cecil",
+        "https://www.cecil.edu/student-resources/career-services"
+      ]
+    ]
+  },
+  "162122": {
+    "name": "College of Southern Maryland",
+    "route": "/colleges/maryland/college-of-southern-maryland/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Map the engineering transfer from CSM in La Plata to UMD in Southern Maryland, including advising, tuition, travel and the mechanical engineering schedule.",
+    "question": "Can I earn a UMD engineering degree while staying in Southern Maryland?",
+    "answer": "Yes. Start with the College of Southern Maryland’s engineering associate degree in La Plata. Its partnership with the University of Maryland offers mechanical and electrical engineering pathways through the University System of Maryland at Southern Maryland. Check your specific class locations before ruling out trips to College Park.",
+    "sections": {
+      "path": [
+        "Choose electives with a destination in mind",
+        "CSM’s engineering core leads in several directions. Aerospace, civil and chemical engineering students also have elective options, while the local UMD partnership focuses on mechanical and electrical engineering. Try listing two projects you would like to build and ask which electives keep your preferred transfer options open.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Make the first advising appointment early",
+        "Eligible CSM students can apply for ENTRY in their first semester. Plan to meet both a CSM pre-engineering coordinator and a Clark School transfer adviser when you join and again before transferring. Ask about the Maryland Transfer Advantage Program separately. Its university admission guarantee does not settle admission to a limited-enrollment major.",
+        [
+          2,
+          9
+        ]
+      ],
+      "cost": [
+        "What does a four-credit class cost?",
+        "From fall 2026 through summer 2027, Charles, Calvert and St. Mary’s residents pay $140 per credit. Four credits plus CSM’s 25% combined fee come to $700 before course-specific charges and books. Check Maryland Promise eligibility if grants leave a gap. Associate degree students need at least six credits per semester and an annual FAFSA.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Map each semester separately",
+        "For spring 2027 planning, leave the CSM Connector to Regional Hughesville off your commute. CSM says that specific bus service ends December 31, 2026. After transfer, check the cohort timetable. UMD’s fall 2026 mechanical engineering schedule mixed in-person classes, sessions streamed to the regional campus and online instruction.",
+        [
+          5,
+          8
+        ]
+      ],
+      "support": [
+        "Get help when the group gets stuck",
+        "Arrange a study session around CSM’s engineering and physics tutoring schedule. From a course in myLearning, use Free Hawk Tutoring to check availability. If a calculation still bothers you after hours, ThinkingStorm offers online math help, including drop-in support.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Prepare for a regional internship",
+        "The partnership describes a possible internship with the Naval Air Warfare Center Aircraft Division. Ask about application dates and eligibility. Take a résumé to Career Services for feedback on how well it explains your own contribution to a team design and what changed after testing.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Bring a sketch to the Velocity Center",
+        "Could a workshop help you test a prototype before joining the makerspace? Ask which tools require extra training after the introductory class, what materials cost and whether a teammate can participate in the same session.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Velocity Center Makerspace",
+        "https://www.csmd.edu/about/locations/velocity-center/makerspace/index.html"
+      ],
+      [
+        "Engineering in La Plata",
+        "https://www.csmd.edu/programs-courses/program-finder/engineering.html"
+      ],
+      [
+        "UMD transfer pathway at USMSM",
+        "https://www.csmd.edu/student-services/transfer-services/transfer-agreements/university-of-maryland-college-park-at-university-system-of-maryland-at-southern-maryland-transfer-agreement.html"
+      ],
+      [
+        "CSM credit charges",
+        "https://www.csmd.edu/costs-aid/tuition-and-fees/index.html"
+      ],
+      [
+        "Maryland Promise eligibility",
+        "https://www.csmd.edu/costs-aid/scholarships-financial-aid/scholarships/promise.html"
+      ],
+      [
+        "December 2026 Connector service change",
+        "https://www.csmd.edu/news/2026/12/csm-connector-vango-service-to-end-dec-31.html"
+      ],
+      [
+        "Free Hawk Tutoring",
+        "https://www.csmd.edu/student-services/learning-support/tutoring/index.html"
+      ],
+      [
+        "Career advising and résumé review",
+        "https://www.csmd.edu/student-services/advising/career-services/"
+      ],
+      [
+        "UMD mechanical engineering cohort schedules",
+        "https://meugrad.umd.edu/mechanical-engineering-at-southern-maryland/"
+      ],
+      [
+        "Clark School ENTRY advising",
+        "https://eng.umd.edu/transfer/external/entry-program"
+      ]
+    ]
+  },
+  "180054": {
+    "name": "Blackfeet Community College",
+    "route": "/colleges/montana/blackfeet-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare spring 2027 Piikani Language I sections at Blackfeet Community College, from online fees to the in-person lab and library in Browning.",
+    "question": "Can I take Piikani Language I online at Blackfeet Community College?",
+    "answer": "Yes. The spring 2027 schedule lists a live online section of Piikani Language I and a classroom section in Browning. Both meet Mondays and Wednesdays from 10 to 11:20 a.m. The online option saves the trip for those meetings, but you still need that time free each week.",
+    "sections": {
+      "path": [
+        "Where the first language course leads",
+        "The Piikani Studies and Language associate degree brings language study together with oral tradition, history and relationships to land. Students interested in a bachelor’s degree in linguistics or education can start here. Bring your destination program’s language requirements to the division and ask which combination of courses would meet them.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check the section number as you register",
+        "Blackfeet Community College accepts applications on a rolling basis and recommends applying before registration begins. The spring schedule lists January 11–15 for registration. For the live online class, look for NASX 141 section 11. Section 01 meets in person. Recheck availability and the Canvas instructions as classes approach.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How much would the online choice add?",
+        "The spring 2027 schedule shows a $105 fee beside the online section and no course fee in that column for the classroom section. The 2026–28 catalog lists $560 in basic tuition and fees for three credits. Ask Financial Aid at Beaver Painted Lodge how your full schedule affects grant eligibility and check the separate one-time application charge.",
+        [
+          2,
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Will you still need a ride?",
+        "Both listed one-credit Piikani Language Lab sections meet in person. The Wednesday section starts at 1:30 p.m., leaving more than two hours after the morning class. Ask whether the lab belongs in your plan. If so, compare that gap with a separate Thursday afternoon trip. Both lab sections carry a $100 fee, so include it when comparing the two schedules.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Study between meetings",
+        "Medicine Spring Library has study pods, research help and Blackfeet community archives. Ask a librarian how to approach a local history question, what materials are available to students and what permissions you would need to share anything from the collection.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Explore work in education",
+        "Student Success organizes career fairs and cultural workshops. Ask when you might meet an educator who uses Piikani in the classroom and what further preparation that position calls for.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Take a question to the division",
+        "If I already speak some Piikani at home, how would we decide between Language I and Language II? Could I see an example of the speaking and writing expected in each?",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Piikani Studies division",
+        "https://bfcc.edu/PiikaniStudies"
+      ],
+      [
+        "Admissions and transfer guidance",
+        "https://bfcc.edu/apply"
+      ],
+      [
+        "Spring 2027 course schedule (PDF)",
+        "https://bfcc.edu/files/galleries/Spring_2027_Schedule.pdf"
+      ],
+      [
+        "2026–28 catalog and tuition table (PDF)",
+        "https://bfcc.edu/files/galleries/2026-2028_Catalog_Final.pdf"
+      ],
+      [
+        "Blackfeet Community College Financial Aid",
+        "https://bfcc.edu/FinancialAid"
+      ],
+      [
+        "Medicine Spring Library and archives",
+        "https://bfcc.edu/medicinespringlibrary"
+      ],
+      [
+        "Student Success workshops and career fairs",
+        "https://bfcc.edu/Student-Services"
+      ]
+    ]
+  },
+  "180151": {
+    "name": "Dawson Community College",
+    "route": "/colleges/montana/dawson-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan agriculture study at Dawson in Glendive, from the Ag Business transfer agreement with Bozeman to internship hours, housing and meal costs.",
+    "question": "Can I start an agricultural business degree in Glendive and finish in Bozeman?",
+    "answer": "Yes. Dawson Community College lists an Ag Business transfer agreement with Montana State University in Bozeman. Ask for the course list that applies to your starting year. If your interests lean toward raising cattle, compare that list with the animal science courses you want to take before choosing electives.",
+    "sections": {
+      "path": [
+        "Would you rather price the feed or design the ration?",
+        "Dawson’s Ag Marketing course covers commodity trading and futures markets. The agriculture program also lists projects in feeding plans and herd genetics. Try sketching a decision a producer faces when feed prices climb. Which part would you most like to investigate, the cost of buying ahead or the effect of changing the feed?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Map the move to Bozeman",
+        "Take the transfer guide and your proposed Glendive schedule to advising. Mark the classes that satisfy specific requirements at MSU. Dawson lists separate agreements with several Montana State campuses, so look for Bozeman on the paperwork. Check how an internship would count before you reserve space for it.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Price a semester from eastern Montana or across the border",
+        "For 2026–27, Dawson budgets $1,504.95 in tuition for 15 in-district credits and $2,613 for the in-state or Growing Eastern Montana rate. North Dakota residents are among those listed for the latter. Fees come separately. Ask Financial Aid to confirm your category and price the difference after grants.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What does an apartment mean here?",
+        "The campus apartments have two bedrooms and one bathroom. Dawson can place two or three people in each bedroom depending on demand. A meal plan is required. If you expect to work weekends, look at the weekday meal estimates and budget separately for days away from campus. Ask to see a bedroom set up for three when you tour the apartments.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Find people to study with",
+        "Ask Collegiate Young Farmers & Ranchers about its next gathering. For help with an economics assignment, request a free individual tutoring session and specify the topic. Bring the syllabus and the first calculation where your answer went astray.",
+        [
+          1,
+          6
+        ]
+      ],
+      "career": [
+        "Fit a placement around work",
+        "Dawson generally counts 45 hours including the final seminar for one credit of AGSC 298, its sophomore internship. A three-credit plan could take about 135 hours. Check employer approval with the instructor before agreeing to shifts.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask about a trip off campus",
+        "Dawson lists Glendive Livestock Exchange among its educational trips. When could I go, what would I track at the sale and how would I get there without a car?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Ag Business and other transfer agreements",
+        "https://www.dawson.edu/current-students/academic-resources/collegiate-partnerships.html"
+      ],
+      [
+        "Agriculture projects, classes and AGSC 298",
+        "https://www.dawson.edu/future-students/agriculture-department.html"
+      ],
+      [
+        "Dawson admissions and transfer planning",
+        "https://www.dawson.edu/future-students/apply/admission-requirements.html"
+      ],
+      [
+        "2026–27 student budget and meal plans (PDF)",
+        "https://www.dawson.edu/file_download/7ad936b0-48b1-447e-9a9c-2e0e9b8eae10"
+      ],
+      [
+        "Dawson Financial Aid",
+        "https://www.dawson.edu/cost-affordability/financial-aid.html"
+      ],
+      [
+        "Residence Life apartment arrangements",
+        "https://www.dawson.edu/future-students/residence-life.html"
+      ],
+      [
+        "Dawson individual tutoring",
+        "https://www.dawson.edu/current-students/academic-resources/tutoring.html"
+      ]
+    ]
+  },
+  "180212": {
+    "name": "Fort Peck Community College",
+    "route": "/colleges/montana/fort-peck-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Fort Peck’s one-year automotive certificate fits the applied degree, then plan for lab costs, course rotations and housing in Poplar.",
+    "question": "Can I earn an automotive certificate at Fort Peck before finishing the associate degree?",
+    "answer": "Yes. Fort Peck Community College encourages students to finish the one-year Automotive Technician certificate before starting the second year of Automotive Technology. Both plans list Chassis I and II, Electrical I and II, introductory automotive service and welding. Ask an advisor to match your other courses to both credentials.",
+    "sections": {
+      "path": [
+        "What would a second year add?",
+        "The 2025–27 certificate covers brakes, tires, suspension and basic electrical work, with projects in the automotive lab. Look at the applied degree if you want more practice diagnosing an engine problem. It adds a sequence in engine performance, a third electrical course and work on computerized wheel alignments. If a bachelor’s degree is your longer-term goal, check each course with the receiving college. Fort Peck treats the certificate as occupational training.",
+        [
+          0,
+          1,
+          6
+        ]
+      ],
+      "admission": [
+        "Returning after high school dual credit",
+        "Fort Peck directs former dual-credit students who have graduated from high school to the new student application. Gather official transcripts and check the dates on your placement scores. The college accepts ACT, SAT or Accuplacer results from the past three years and offers Accuplacer testing year-round.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Find out what you need on the first day",
+        "Fort Peck lists tuition at $70 per credit and warns that vocational students may need tools, clothing or gear. Ask the automotive instructor which items you must buy yourself. Payment is due at registration, and the financial aid officer must verify arrangements if you’re waiting for aid. Submit verification documents early.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you move into the dorm in Poplar?",
+        "The furnished dorm serves single students and has a shared kitchen, eight double rooms and one accessible single unit for students, plus a resident assistant room. Confirm space before giving up a commute. Check the semester schedule for each lab’s location and meeting days.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Plan a week with time for help",
+        "Take your first technical math assignment to Student Support Services at War Eagle Vision. Ask about tutoring and peer mentoring and how to arrange a session on a day you’re already coming in for the shop.",
+        [
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "Show a shop how you think",
+        "The applied program lists fleet shops and independent garages among potential workplaces. For a career coaching appointment, bring an example from lab and practice explaining how you used service information to narrow down a fault.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Check the rotation with your advisor",
+        "Some advanced courses can run just once in two years. When is Electrical III next offered? If I stop after the certificate for a job, which term should I aim to return?",
+        [
+          1,
+          6,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "2025–27 Automotive Technician certificate",
+        "https://fpcc.smartcatalogiq.com/en/2025-2027/2025-2027-fpcc-catalog/certificate-of-applied-science/automotive-technician"
+      ],
+      [
+        "2025–27 Automotive Technology applied degree",
+        "https://fpcc.smartcatalogiq.com/2025-2027/2025-2027-fpcc-catalog/associate-of-applied-science/automotive-technology"
+      ],
+      [
+        "Fort Peck new student registration",
+        "https://www.fpcc.edu/students/admission-registration"
+      ],
+      [
+        "Tuition, textbooks and equipment",
+        "https://www.fpcc.edu/students/tuition-fees"
+      ],
+      [
+        "Financial aid documentation",
+        "https://www.fpcc.edu/students/financial-aid"
+      ],
+      [
+        "Fort Peck dormitory and application",
+        "https://www.fpcc.edu/students/housing"
+      ],
+      [
+        "Course rotation and semester schedules",
+        "https://www.fpcc.edu/academics/academics-resources"
+      ],
+      [
+        "War Eagle Vision Student Support Services",
+        "https://www.fpcc.edu/students/student-support-services"
+      ],
+      [
+        "Fort Peck academic advising",
+        "https://www.fpcc.edu/students/advising"
+      ]
+    ]
+  },
+  "180373": {
+    "name": "Miles Community College",
+    "route": "/colleges/montana/miles-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare equine training and transfer paths at Miles Community College, including access to stalls, program fees and the trip to Champion Arena.",
+    "question": "Can I keep a horse at Miles Community College while studying equine management?",
+    "answer": "Miles reserves its stable space for students admitted to the Equine Studies Associate of Applied Science program, with a maximum of two stalls. The Equine Management transfer pathway carries a different degree. If bringing a horse to Miles City is essential, get your placement and stall arrangement confirmed before hauling.",
+    "sections": {
+      "path": [
+        "Which degree gets you working with horses?",
+        "The applied degree builds toward training working horses and starting a colt. In Horses at the Ground Level, students practice reading body language and preparing a horse for the farrier or vet. The Associate of Science in Equine Management prepares students to transfer into equine science, with attention to nutrition, selection and business skills.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check two admissions decisions",
+        "Transfer students applying to Miles use the new college student application. Ask the equine department how to secure a place in the applied program itself. Miles limits its applied degree’s EQUH classes to admitted program students. For the science pathway, check the destination university’s requirements while picking first-year courses.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Set aside money for equine fees",
+        "The 2026–27 schedule lists $3,165 in tuition and fees for Custer County residents taking 15 to 21 credits. Separate entries show a $1,000 equine program fee and a $100 horsemanship fee per semester. Get a breakdown for your classes and ask Financial Aid which scholarships could help with those charges. Price hay, bedding and routine veterinary care separately so you can see what keeping the horse will add each month.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Make the trip to West Campus",
+        "Pioneer Village offers free parking for residents. Take the route from the residence halls to the Agriculture Advancement Center on West Campus before settling on a schedule. The center houses Champion Arena and three classrooms. Leave time for animal care as well as travel when planning your first morning class.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Work through the math in Room 208",
+        "The Learning Center offers free individual tutoring on Dickinson Street. Take along a practice problem on comparing feed costs. Ask when you could meet regularly between riding sessions and your other courses.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Make an internship choice",
+        "The applied program encourages internships. If you’re deciding between assistant training and managing a facility, ask whether a placement could include both colt work and the daily business of running a stable.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Walk through a winter weekend",
+        "Where would I keep feed and tack? Who covers care during a break, and what arrangements would I need if my horse had to arrive before Pioneer Village opened?",
+        [
+          0,
+          5,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Equine Studies applied degree and stable policy",
+        "https://www.milescc.edu/DegreesPrograms/ProgramSheet.aspx?sqry=qryAASEquineStudies&DegNumber=21"
+      ],
+      [
+        "Equine Management transfer pathway",
+        "https://www.milescc.edu/DegreesPrograms/ProgramSheet.aspx?sqry=qryASEquineMgmtPathway&DegNumber=46"
+      ],
+      [
+        "Miles application categories",
+        "https://www.milescc.edu/Admissions/applynow.aspx"
+      ],
+      [
+        "2026–27 tuition and course fees (PDF)",
+        "https://content.milescc.edu/DownloadFIles/FeeSchedules/CurrentFeeSchedule.pdf"
+      ],
+      [
+        "Miles financial aid and scholarships",
+        "https://www.milescc.edu/finaid/"
+      ],
+      [
+        "Pioneer Village residence halls",
+        "https://www.milescc.edu/CampusServices/ResidenceHall/ResidenceHall.aspx"
+      ],
+      [
+        "Agriculture Advancement Center and Champion Arena",
+        "https://www.milescc.edu/CampusServices/BusinessServices/Facilities/AgCenter/"
+      ],
+      [
+        "Miles Learning Center",
+        "https://www.milescc.edu/LearningCenter/LearningCenter.aspx"
+      ]
+    ]
+  },
+  "187639": {
+    "name": "Clovis Community College",
+    "route": "/colleges/new-mexico/clovis-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Choose a Clovis Community College online computer course that fits shift work in New Mexico, then compare transfer credit, fees and internships.",
+    "question": "Can I study computer information systems at Clovis Community College around a changing work schedule?",
+    "answer": "Yes, provided you can get the right sections. Clovis Community College in New Mexico lists Computer Information Systems among its online options. Look for Fully Online classes if your hours change week to week. Live Online sections require you to log in at scheduled times.",
+    "sections": {
+      "path": [
+        "What counts as a flexible class?",
+        "Fully Online courses let you choose when to work within your instructor’s deadlines. A hybrid section puts part of the class on campus. If a computer course requires particular software, check whether your own machine can run it before building a schedule around studying from home.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Look past the general education core",
+        "Clovis participates in New Mexico’s statewide agreement covering completed core courses at public institutions. Bring the four-year school’s degree plan to a transfer appointment. Ask the receiving department which computing courses satisfy its major and whether you need a specific math class before you can start the next sequence.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What does one course cost from outside the district?",
+        "In fall 2026, three credits cost $177 in tuition for an out-of-district New Mexico resident, plus $45 in technology and facility fees. In-district tuition is $144 for those credits. Check for additional course charges and submit official high school and college transcripts to Admissions for scholarship consideration.",
+        [
+          8,
+          6
+        ]
+      ],
+      "daily": [
+        "Make one trip to Schepps Boulevard count",
+        "If you do visit the Clovis campus at 417 Schepps Boulevard, check the student ID requirements before leaving home. Bring photo identification and the Business Office document showing payment or arrangements. Schedule a tour the same day to find a computer workspace and tutoring.",
+        [
+          7,
+          3
+        ]
+      ],
+      "support": [
+        "Bring a problem you can reproduce",
+        "The Tutoring Center in Room 415 A offers free help in Computer Information Systems and math. Check when a tutor in your subject is available for drop-ins. Save your error message and the last step that worked so you can show exactly where you got stuck.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Would you prefer wages or course credit?",
+        "Intern CCC describes two semester-long routes. A paid placement pairs you with a campus department. An unpaid local placement offers course credit. Apply the semester before you want to begin and ask how many hours each option would require away from your current job.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Try reading a real timetable with a recruiter",
+        "On a tour, pull up the next required computing class together. Which sections have fixed meetings? Could you see a sample week of deadlines? If you’re comparing colleges from a distance, Clovis also makes its orientation recording and slides available online.",
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Online programs",
+        "https://www.clovis.edu/programs/online-programs.aspx"
+      ],
+      [
+        "Class meeting formats",
+        "https://www.clovis.edu/advising/modalities.aspx"
+      ],
+      [
+        "Transfer agreements",
+        "https://www.clovis.edu/advising/transfer.aspx"
+      ],
+      [
+        "Tours and orientation",
+        "https://www.clovis.edu/admissions/tours.aspx"
+      ],
+      [
+        "Intern CCC",
+        "https://www.clovis.edu/careerservices/index.aspx"
+      ],
+      [
+        "Tutoring Center",
+        "https://www.clovis.edu/tutoring/tutoringcenter.aspx"
+      ],
+      [
+        "Scholarship requirements",
+        "https://www.clovis.edu/financialaid/scholarships.aspx"
+      ],
+      [
+        "Campus life and student IDs",
+        "https://www.clovis.edu/campuslife/index.aspx"
+      ],
+      [
+        "Fall 2026 tuition",
+        "https://www.clovis.edu/payment/tuition-fall.aspx"
+      ]
+    ]
+  },
+  "188003": {
+    "name": "Southeast New Mexico College",
+    "route": "/colleges/new-mexico/southeast-new-mexico-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Building Trades Technology and drafting at Southeast New Mexico College in Carlsbad, from workshops and local tuition to apprenticeships.",
+    "question": "Can I learn construction skills in Carlsbad before committing to a two-year degree?",
+    "answer": "Yes. Southeast New Mexico College offers certificates in Building Trades Technology as well as a two-year degree. The program covers blueprint reading, surveying and hands-on work with wood, concrete and masonry. Ask which certificate classes would apply toward the degree if you continue.",
+    "sections": {
+      "path": [
+        "Would you rather build from a drawing or make one?",
+        "Picture a plan for a new room. If you’d like to lay out the work and turn dimensions into a finished wall, start with Building Trades Technology. If you’re drawn to producing and revising the plans, compare the computer labs and general drafting certificates in Drafting and Graphics Technology.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get a placement decision before registration",
+        "Transfer applicants should arrange for their schools to send official high school or GED records and transcripts of previous college work. SENMC lists vocational study among the possible reasons for waiving placement tests. Ask your adviser which assessments you still need before selecting a first math course.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Check your Carlsbad rate",
+        "The table checked in December 2026 lists $648 in tuition and required fees for Carlsbad residents taking 12 to 18 credits. The general New Mexico resident total is $804. Out-of-state students living in Eddy County or employed in its energy or extraction industries should ask about the separate scholarship and proof required.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "Count the trips to University Drive",
+        "Before driving to 1500 University Drive, book a virtual advising appointment. Ask the adviser to mark every workshop on a weekly calendar alongside your work shifts. If a section includes off-campus activity, get the meeting address and start time before assuming you can make the trip.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can you practice the math?",
+        "Take a measurement or area problem to the Learning Assistance Center for free tutoring. Brainfuse is available around the clock if you get stuck after a shift. For a chance to test craft skills in competition, ask Building Trades faculty about joining the college’s SkillsUSA chapter.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Separate an apprenticeship from a class schedule",
+        "The department describes training that combines instruction and work in trades including carpentry. The career office also describes placements typically taking 10 to 20 hours weekly. Verify the employer, actual hours, compensation and trade requirements for a specific opening before changing your availability at work.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Follow one blueprint through the shop",
+        "Ask to see a student drawing and the corresponding finished work. Who checks the measurements, and how do students correct an error? Find out which tools the shop supplies, what you bring on day one and whether there’s supervised practice outside class.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Trades and drafting curriculum",
+        "https://senmc.edu/academic-departments/vocational-energy-and-manufacturing.html"
+      ],
+      [
+        "Tuition and required fees",
+        "https://senmc.edu/business-office/tuition-fees.html"
+      ],
+      [
+        "Transfer admissions",
+        "https://catalog.senmc.edu/studentregulations/transfer-students"
+      ],
+      [
+        "Career and apprenticeship services",
+        "https://senmc.edu/hsi-grant-services/transfer-career-internship/index.html"
+      ],
+      [
+        "Advising appointments",
+        "https://senmc.edu/advising/index.html"
+      ],
+      [
+        "Student support and tutoring",
+        "https://senmc.edu/student-services/student-support-services/index.html"
+      ]
+    ]
+  },
+  "188058": {
+    "name": "Northern New Mexico College",
+    "route": "/colleges/new-mexico/northern-new-mexico-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Northern New Mexico College’s SolidWorks certificate in Española, from dual credit and tuition to engineering options and portfolio advice.",
+    "question": "Can I learn 3D modeling at Northern New Mexico College without starting a bachelor’s degree?",
+    "answer": "Yes. Northern New Mexico College teaches SolidWorks through its Engineering Drawing and Computer-Aided Design certificate. You can practice building a three-dimensional model and producing technical drawings from it. Northern specifically welcomes interest from first-year students and high school students considering dual credit.",
+    "sections": {
+      "path": [
+        "Designing a part or understanding the whole system",
+        "The CAD certificate focuses on communicating a design before manufacturing begins. If you want to understand how a moving part interacts with a motor and its electronics, look at Northern’s Electromechanical Engineering Technology bachelor’s degree too. Have an adviser identify any shared requirements before planning to pursue both.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Pick the application that matches your school history",
+        "Northern directs high school students to dual credit and first-time college certificate seekers to its new student route. If you’ve attended another college, check the transfer instructions. Bring previous drawing or math coursework to Advisement and ask which class you can take first and when it runs again.",
+        [
+          3,
+          4
+        ]
+      ],
+      "cost": [
+        "What if you take just one design class?",
+        "For fall 2026 through summer 2027, Northern lists $211 per credit for New Mexico residents taking one to eleven traditional face-to-face credits. A three-credit example comes to $633 in tuition. Ask whether the Opportunity Scholarship covers your certificate and enrollment level, then check for software or equipment costs.",
+        [
+          2,
+          8
+        ]
+      ],
+      "daily": [
+        "Locate the workstation before planning the commute",
+        "Northern publishes separate maps for Española and El Rito. Confirm which campus and room your section uses, then ask when you can use a computer with SolidWorks outside class. An evening of revisions could mean a second trip if you depend on campus software.",
+        [
+          6,
+          0
+        ]
+      ],
+      "support": [
+        "Find a second pair of eyes",
+        "The CAD page links students to the STEM Mentor Collective. Ask how to connect with someone who can discuss first-term engineering classes and how to prepare for design critiques. If you’d also like to meet people outside your program, Student Life lists chess and music clubs.",
+        [
+          0,
+          7
+        ]
+      ],
+      "career": [
+        "Show an employer how a design changed",
+        "Save a first model, a revised version and a dimensioned drawing. Northern’s Career Center helps with résumés and internship searches. Bring those three examples and a manufacturing or fabrication posting so you can practice explaining which change would make the part easier to produce.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see a model become a drawing",
+        "During an Española visit, ask the engineering department to show you how a change in one dimension affects a SolidWorks drawing. What does an instructor look for when grading the final file? Can you keep examples for an internship portfolio after your student software access ends?",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Engineering Drawing and CAD",
+        "https://nnmc.edu/academics/engineering-and-technology/computer-aided-design.html"
+      ],
+      [
+        "Engineering and Technology degrees",
+        "https://nnmc.edu/academics/engineering-and-technology/index.html"
+      ],
+      [
+        "2026–27 tuition",
+        "https://nnmc.edu/paying-for-college/tuition-fees-table.html"
+      ],
+      [
+        "Admissions pathways",
+        "https://nnmc.edu/admissions/index.html"
+      ],
+      [
+        "Academic Advisement",
+        "https://nnmc.edu/current-students-mynnmc/advisement/index.html"
+      ],
+      [
+        "Northern Career Center",
+        "https://nnmc.edu/current-students-mynnmc/nnmc-career-center/index.html"
+      ],
+      [
+        "Española and El Rito maps",
+        "https://nnmc.edu/about/campus-maps.html"
+      ],
+      [
+        "Student clubs",
+        "https://nnmc.edu/student-life/Student-Clubs-and-Organizations.html"
+      ],
+      [
+        "Scholarships",
+        "https://nnmc.edu/paying-for-college/scholarships/index.html"
+      ]
+    ]
+  },
+  "363633": {
+    "name": "Luna Community College",
+    "route": "/colleges/new-mexico/luna-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan the nursing sequence at Luna Community College in Las Vegas, New Mexico, from anatomy transfer credits to clinical travel and study support.",
+    "question": "Can I move nursing courses around to fit my shifts at Luna Community College?",
+    "answer": "Luna Community College requires nursing students to take courses in sequence. To advance, you must complete the level’s courses and clinicals successfully and earn at least 77% in each course. The best time to work out a flexible schedule is while planning prerequisites.",
+    "sections": {
+      "path": [
+        "Start with the science labs",
+        "Luna lists two anatomy and physiology courses with companion labs among the nursing prerequisites. Then the program moves through levels that include nursing concepts, practice and pharmacology. If you’re taking science classes around a job, map the lab meetings separately so a free lecture slot doesn’t hide a work conflict.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Get an answer on both halves of a transfer course",
+        "Apply for regular college admission and have your schools send official transcripts directly to Luna. If a previous college combined anatomy lecture and lab into one course, ask how Luna will record both requirements. Check with Nursing separately for the next application window and program selection criteria.",
+        [
+          4,
+          1
+        ]
+      ],
+      "cost": [
+        "When a seventh credit changes the bill",
+        "Under Luna’s rates checked in December 2026, the reduced out-of-district and out-of-state rates apply through six credits. Above that threshold the full rate applies to every credit under the standard policy. Ask financial aid to compare both schedules and include registration, lab and course fees in each estimate.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Which trips start in Las Vegas?",
+        "Luna’s main campus overlooks Las Vegas, New Mexico. The college also lists Santa Rosa, Springer and Mora locations. If you live near one of those sites, confirm where each science lab actually meets. Get clinical locations and arrival times separately before arranging transportation or child care.",
+        [
+          6,
+          1
+        ]
+      ],
+      "support": [
+        "Find a place to study between labs",
+        "On the main campus, head upstairs in the Student Service Building for the Academic Center for Excellence. Luna offers free tutoring there. Ask when someone can help with anatomy, and use the study space to quiz a classmate on diagrams while the lab is fresh.",
+        [
+          7,
+          1
+        ]
+      ],
+      "career": [
+        "Prepare for a rural nursing interview",
+        "Luna emphasizes community care in rural New Mexico. Graduates of its nursing associate degree can sit for the NCLEX-RN. Before interviewing, book practice with the Student Success Center. Prepare an example of how you’d explain information clearly to a family while working with other members of a care team.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Bring a calendar with your busiest week marked",
+        "Ask the nursing department to walk you through a week that includes both pharmacology and clinical work. How far ahead do students get assignments? If you need to repeat one course, when could you return to the sequence?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Nursing department",
+        "https://luna.edu/academics/degree_certificate_programs_by_school_division/nursing/index.php"
+      ],
+      [
+        "Nursing AAS sequence",
+        "https://luna.edu/academics/degree_certificate_programs_by_school_division/nursing/nursing_aas.php"
+      ],
+      [
+        "Tuition and residency",
+        "https://luna.edu/admissions_aid/tuition_fees/tuition_rates_and_residency_requirements.php"
+      ],
+      [
+        "Registration and lab fees",
+        "https://luna.edu/admissions_aid/tuition_fees/fees.php"
+      ],
+      [
+        "Regular and transfer admission",
+        "https://luna.edu/admissions_aid/"
+      ],
+      [
+        "Career placement",
+        "https://luna.edu/student_life/student_services/career_placement.php"
+      ],
+      [
+        "Luna campus locations",
+        "https://luna.edu/about/maps_locations.php"
+      ],
+      [
+        "Academic Center for Excellence",
+        "https://luna.edu/student_life/academic_support_services_library_tutoring_testing_center/ace.php"
+      ]
+    ]
+  },
+  "217721": {
+    "name": "Benedict College",
+    "route": "/colleges/south-carolina/benedict-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Pair a Benedict College major with pre-law. Explore case briefing, research, writing help and the cost of living on campus in Columbia, South Carolina.",
+    "question": "Can I keep my major and study pre-law at Benedict College?",
+    "answer": "Yes. Benedict’s pre-law minor is open to all majors. Students learn to brief cases and write about the law with a group of peers. If you’re still deciding whether to pursue law school, look at the Pre-Law Club and student podcast first.",
+    "sections": {
+      "path": [
+        "Would you enjoy briefing cases?",
+        "Take one court opinion on a subject you care about. Summarize the question, the ruling and the reasoning in three separate sentences. If you enjoyed digging through the details, ask the center how undergraduates get involved in the research and publication work it describes with faculty.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Plan the minor alongside your application",
+        "Benedict’s admissions checklist covers transcripts and test scores. If you already have college coursework, send your college records and bring a list of completed classes to advising. Ask which credits meet your major requirements and when the next pre-law cohort starts before using up your electives.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What would living on campus add?",
+        "Benedict’s 2026–27 fall and spring chart lists $19,065 in tuition and fees for traditional students living off campus. Standard food and housing bring the on-campus total to $26,517. Compare the difference with your own rent, meals and transportation. Ask Financial Aid which scholarships you can still apply for.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Confirm move-in before booking a trip",
+        "The Residential Life page still shows a January 2022 schedule. Contact the office for your actual move-in window. If you’ll commute, try the walk from your last class to Swinton Campus Center. Its food court and lounge could make it easier to stay for an evening meeting.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I get feedback on an argument?",
+        "The Writing Lab in the Benjamin F. Payton Learning Resources Center supports students online and in person across subjects. Bring a first draft of a case brief and ask a reader to flag where your own interpretation starts to blur into the court’s explanation.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Listen to people doing the work",
+        "Students host Order in the Den, a podcast featuring conversations with justice professionals. Choose a job you hear about and bring two questions to Career Development Services. Ask a coach about field study options and which writing sample might help you pursue that work.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Start at the Chapel parking lot",
+        "Reserve a walking tour ahead of time. Benedict recommends arriving ten minutes early and allows about 45 minutes for the walk. Arrange extra time with the Pre-Law Center to ask how frequently students meet mentors and what the club offers for LSAT preparation.",
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Benedict College Pre-Law Center",
+        "https://benedict.edu/benedict-college-pre-law-center/"
+      ],
+      [
+        "Undergraduate application and transcripts",
+        "https://benedict.edu/office-of-admissions-and-recruitment/"
+      ],
+      [
+        "2026–27 traditional student fee chart",
+        "https://benedict.edu/office-of-admissions-and-recruitment/office-of-student-accounts/student-accounts-tuition-fees-other-payments/tuition-and-fees/"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://benedict.edu/office-of-admissions-and-recruitment/office-of-financial-aid-and-scholarships/"
+      ],
+      [
+        "Residential Life contacts and housing application",
+        "https://benedict.edu/campus-life/department-of-residential-life/"
+      ],
+      [
+        "Swinton Campus Center",
+        "https://benedict.edu/campus-life/swinton-campus-center/"
+      ],
+      [
+        "Writing Lab at the Student Success Center",
+        "https://benedict.edu/campus-life/academic-support-student-accommodations/writing-lab/"
+      ],
+      [
+        "Career Development Services",
+        "https://cds.benedict.edu/"
+      ],
+      [
+        "Campus tour reservations and meeting point",
+        "https://benedict.edu/office-of-admissions-and-recruitment/campus-tours/"
+      ]
+    ]
+  },
+  "217837": {
+    "name": "Northeastern Technical College",
+    "route": "/colleges/south-carolina/northeastern-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Northeastern Technical College’s 2027 nursing routes in Cheraw, including application dates, science credits, testing costs and trips to campus.",
+    "question": "Should I wait until May to apply for nursing at Northeastern Technical College if I’m already an LPN?",
+    "answer": "Start in March if you want the 2027 LPN transition course. NETC wants your application, official transcripts and license by 1 p.m. on March 18. The separate fall associate degree nursing application window runs May 17 through June 3.",
+    "sections": {
+      "path": [
+        "What does advanced placement save?",
+        "A B or better in NETC’s NUR 201 can exempt you from four nursing courses. You still need to qualify for advanced placement. Look at the fall pairing of mental health nursing with complex health problems and ask which skills faculty expect you to bring from practical nursing.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check the dates beside your biology grades",
+        "Pull out your transcript and circle both anatomy and physiology courses and microbiology. NETC sets a five-year window measured from the class start. Bring details about how you completed the labs. Transfer applicants to the transition course also need a B or 80% in their practical nursing coursework.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "How much should I budget for testing?",
+        "The 2027 transition brochure lists $70 per attempt for the NACE challenge exam, subject to change. Wait for the eligibility notice before paying. Use the college’s financial aid link and compare your offer with the 2026–27 budget for your county. That budget includes travel and personal expenses.",
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Plan a trip for the exam",
+        "NETC lists on-campus NACE sessions at 9 a.m. and 3 p.m. on April 15 and 22. Confirm the testing building before swapping shifts. The regular associate degree route uses the TEAS instead and requires an in-person score, even if you test at another college.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Two useful stops between classes",
+        "Room 808 is the place to ask about free tutoring if college algebra is slowing you down. For a way to meet students beyond your nursing group, stop at the student life coordinator’s office in Room 816 and ask about student government.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Prepare for the next nursing role",
+        "Take a description of your current LPN duties to the Career Resource Center in Room 808. Ask how to document your experience and which questions to bring to a prospective employer about shift changes during clinical rotations. Keep patient details out of your examples.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Which summer should I keep open?",
+        "Bring the transition brochure to Admissions in Cheraw. Its 2027 instructions still mention summer 2026 for NUR 201. Ask for the confirmed course dates and the first clinical reporting location before arranging child care. If you’re pursuing regular entry, save the attendance ticket from the mandatory webinar.",
+        [
+          0,
+          2,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "NETC 2027 LPN transition guide",
+        "https://netc.edu/wp-content/uploads/2026/12/LPN-to-ADN-Transition-Brochure-2027.pdf"
+      ],
+      [
+        "Initial requirements for NUR 201",
+        "https://netc.edu/wp-content/uploads/2026/12/Initial-Admission-Requirements-for-Transition-Course-2027.pdf"
+      ],
+      [
+        "Fall 2027 nursing deadlines",
+        "https://netc.edu/wp-content/uploads/2026/12/ADN-2027-Important-Dates-and-Deadlines.pdf"
+      ],
+      [
+        "Fall 2027 associate degree nursing brochure",
+        "https://netc.edu/wp-content/uploads/2026/12/ADN-2027-Brochure.pdf"
+      ],
+      [
+        "2026–27 cost of attendance by county",
+        "https://netc.edu/wp-content/uploads/2026/11/netc-2026-27-cost-of-attendence.pdf"
+      ],
+      [
+        "NETC applications, aid and campus contacts",
+        "https://netc.edu/"
+      ],
+      [
+        "2026–27 academic catalog",
+        "https://netc.edu/wp-content/uploads/2026/10/NETC-2026-27-Catalog.pdf"
+      ]
+    ]
+  },
+  "217934": {
+    "name": "Columbia College",
+    "route": "/colleges/south-carolina/columbia-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Teaching Fellows at Columbia College in South Carolina. Compare the service commitment, aid limits, commute rules and policy internship.",
+    "question": "If I accept four years of Teaching Fellows funding at Columbia College, where do I have to teach?",
+    "answer": "Plan on four years in a South Carolina public school. The fellowship calls for one year of teaching there for each year of participation. Consider how that fits with where you’d like to live after graduation before counting the award in your budget.",
+    "sections": {
+      "path": [
+        "How much room is there to change majors?",
+        "Columbia and Newberry College collaborate on this route to initial teacher certification. Fellows must stay full time in fall and spring, maintain at least a 2.80 cumulative GPA and enter teacher education by junior year. If you’re torn between two teaching fields, ask which early courses count toward both.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Two applications with different calendars",
+        "Columbia offers free, rolling undergraduate admission and makes SAT or ACT scores optional. South Carolina’s fellowship has its own process during your final high school year. The college lists October 1 through December 1 for applications and December 7 for supporting materials. Verify your cycle before requesting references.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How much actually goes toward the bill?",
+        "As of December 2026, Columbia lists annual full-time undergraduate tuition of $24,734 before fees. Of the fellowship’s $6,000 annual maximum, up to $5,700 goes toward tuition, board and direct education expenses. The other $300 supports enrichment. Ask for an estimate showing how any additional scholarships change your balance.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Commuting from Lexington or Richland County",
+        "If you live with a parent or guardian in either county, submit the exemption form for the first two years’ housing requirement. Check where the commuter lounge is and how long you’ll have between a morning at a local school and your first campus class.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Practice explaining your research",
+        "Fellows present an inquiry project during American Education Week. Rehearse with a free speech tutor at the Pearce Communication Center. Try explaining your findings once to a teacher and once to a parent. The Palmetto State Teachers Association is another place to meet future educators.",
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Explore the policy side of teaching",
+        "The fellowship includes a public policy internship with an agency supporting public education. Use Navigate to book a mock interview with Career Services. Prepare an example of a classroom problem you’d like to understand from the perspective of people writing school policy.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask on a private tour?",
+        "Ask to sit in on an education class and meet the campus director. Bring a weekly calendar. Which enrichment events involve travel to Newberry, how do Fellows reach field placements and when do they typically complete the internship?",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Columbia College and Newberry College Teaching Fellows partnership",
+        "https://www.columbiasc.edu/academics/undergraduate-degrees/teaching-fellows"
+      ],
+      [
+        "Undergraduate admission options",
+        "https://www.columbiasc.edu/admissions/how-apply/undergraduate-admissions"
+      ],
+      [
+        "On-campus tuition and fees",
+        "https://www.columbiasc.edu/tuition-aid/tuition-cost"
+      ],
+      [
+        "Housing requirements and exemptions",
+        "https://www.columbiasc.edu/student-life/housing"
+      ],
+      [
+        "Student organizations",
+        "https://www.columbiasc.edu/student-life/student-organizations"
+      ],
+      [
+        "Pearce Communication Center",
+        "https://www.columbiasc.edu/academics/learning-commons-edens-library/pearce-communication-center"
+      ],
+      [
+        "Career Services appointments",
+        "https://www.columbiasc.edu/academics/academic-career-support/career-services"
+      ],
+      [
+        "Columbia College visit options",
+        "https://www.columbiasc.edu/visit"
+      ]
+    ]
+  },
+  "217989": {
+    "name": "Denmark Technical College",
+    "route": "/colleges/south-carolina/denmark-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Denmark Technical College’s electromechanical degree, from circuits and machine design to transfer credits, housing costs and technician careers.",
+    "question": "Can I study machine design and electronics in one degree at Denmark Technical College?",
+    "answer": "Yes. The 70-credit Electromechanical Engineering Technology associate degree includes Machine Design, two electrical circuits courses and Digital Circuits. It suits someone as interested in how equipment moves as in what tells the motor to start.",
+    "sections": {
+      "path": [
+        "Where does the math come in?",
+        "The plan devotes 13 credits to math and science, including trigonometry, elementary calculus and physics. Try explaining how changing the length of a lever affects the force needed to move a load. If you enjoy turning that sketch into numbers, look ahead to Statics and Strength Materials.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will an earlier drafting class count?",
+        "Request official transcripts from each college you attended. Bring a sample drawing and your course outline to ask whether the earlier class satisfies EGT 151, Introduction to CAD. If you have fewer than 15 college hours, Enrollment Services may also request a high school transcript for certain programs.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare a room with a daily drive",
+        "As of December 2026, Denmark lists a double in Edisto Hall at $2,350 per semester and board at $2,700. Ask for an updated bill including fees before weighing that against fuel and maintenance. The college gives financial aid processing priority to students who submit all FAFSA information by April 15.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What happens during breaks?",
+        "Residents take the three-meal plan, while commuters can opt in. Both the dining hall and student housing close during breaks. If you expect to work nearby over a holiday, price a place to stay and meals for those days before you pay the nonrefundable housing application fee.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Find a mentor for the first year",
+        "Bring a work schedule to the Center for Student Excellence and ask for a Panther Pathways plan that leaves time to practice circuit problems. For help managing the first semester’s expenses alongside coursework, ask how to join 360 Achieve. Its mentoring includes financial literacy.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Design or maintenance?",
+        "Compare two pieces of work as you progress. Save a drawing with notes explaining why you chose a dimension. Then write up a troubleshooting exercise explaining how you narrowed down the problem. Denmark identifies both design and maintenance technician roles as goals for graduates.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to see a control system",
+        "On your visit, ask an instructor what a student in EET 233 can demonstrate and when students get to practice outside class. Then stop at Residence Life in Enrollment Building 29, Room 111, to check the walk from a prospective room to your earliest class.",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Denmark Tech electromechanical degree requirements",
+        "https://catalog.denmarktech.edu/degrees/applied-science-in-electromechanical-engineering-technology/"
+      ],
+      [
+        "Program objectives and career fields",
+        "https://www.denmarktech.edu/irt/electromechanical-engineering-technology/"
+      ],
+      [
+        "Transfer and transient admissions",
+        "https://www.denmarktech.edu/admission-aid/transfer-transient-students/"
+      ],
+      [
+        "Tuition, fees and room charges",
+        "https://www.denmarktech.edu/admission-aid/tuition-and-fees/"
+      ],
+      [
+        "Financial aid processing priority",
+        "https://www.denmarktech.edu/admission-aid/financial-aid/"
+      ],
+      [
+        "Residence Life forms and break policies",
+        "https://www.denmarktech.edu/student-activities/residence-life/"
+      ],
+      [
+        "Student involvement and mentoring",
+        "https://www.denmarktech.edu/student-activities/"
+      ],
+      [
+        "Center for Student Excellence and Panther Pathways",
+        "https://www.denmarktech.edu/department-of-career-and-student-success/"
+      ]
+    ]
+  },
+  "220057": {
+    "name": "Dyersburg State Community College",
+    "route": "/colleges/tennessee/dyersburg-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare paramedic training in Covington with other Dyersburg State EMS options, including transfer paperwork, commuting, tutoring and fieldwork questions.",
+    "question": "Where would I attend Dyersburg State’s paramedic program?",
+    "answer": "Plan your trip to Covington. Dyersburg State directs paramedic applicants to the Jimmy Naifeh Center in Tipton County. Its Advanced EMT application gives you a wider choice of locations, with separate links for Dyersburg, Covington and Henry County.",
+    "sections": {
+      "path": [
+        "Which EMS credential fits your starting point?",
+        "The EMS department separates EMT, Advanced EMT and paramedic training. Within paramedic studies alone, the college publishes both certificate and concentration plans for 2026–27. Take your current credentials to advising and ask which plan leads to the qualification your employer wants and how many additional courses the other route would require.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Keep the two applications straight",
+        "If you already studied at another college, follow the transfer checklist and locate the separate Covington paramedic application. Request official records from each college you attended, along with your high school or equivalency documentation. A faxed college transcript won’t qualify. Confirm what the EMS department needs before it reviews your application.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What if childcare costs change during training?",
+        "Use 006835 to direct your FAFSA to Dyersburg State. For 2026–27 the college lists childcare and supplies among the reasons to request a cost of attendance review after receiving an aid offer. Keep receipts and ask what documentation the office accepts. A revised budget alone won’t pay the difference.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Drive to the right building",
+        "Set your destination to 3149 Highway 51 South in Covington. The Lake Road address in Dyersburg belongs to the main campus, where you might send transcripts. Before committing to extra shifts at work, check whether the start times and reporting locations change on field days.",
+        [
+          5,
+          2
+        ]
+      ],
+      "support": [
+        "Study closer to home",
+        "You can use any Academic Success Center even if your program meets elsewhere. A student driving from Paris could try the Henry County lab between trips to Covington. For written work, submit a draft through the eLearn Dropbox. Look in eLearn for Student Government Association updates, too.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Read the exam results carefully",
+        "The department’s outcomes table reports cumulative written exam success through a third attempt. If you’re estimating the time between graduation and starting a job, ask for first-attempt figures and how faculty help students who need another try. Compare those numbers separately with the placement column.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask for a sample field schedule",
+        "On a visit to the Jimmy Naifeh Center, ask how students move from classroom practice to ambulance assignments. Where do they report, who supervises them and how far from Covington might a shift end? Put that trip on your calendar alongside the drive to class.",
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Dyersburg State EMS training locations",
+        "https://www.dscc.edu/emergency-medical-services/"
+      ],
+      [
+        "Paramedic credentials and exam outcomes",
+        "https://www.dscc.edu/paramedic/"
+      ],
+      [
+        "Transfer application and official records",
+        "https://www.dscc.edu/transfer-students/"
+      ],
+      [
+        "Dyersburg State financial aid application",
+        "https://www.dscc.edu/financial-aid/apply-for-financial-aid/"
+      ],
+      [
+        "2026–27 attendance costs and adjustments",
+        "https://www.dscc.edu/understanding-costs-payments/"
+      ],
+      [
+        "Campus maps and center addresses",
+        "https://www.dscc.edu/about/locations/"
+      ],
+      [
+        "Academic Success Centers and online tutoring",
+        "https://www.dscc.edu/academic-success-center/"
+      ],
+      [
+        "Student life and eLearn activities",
+        "https://www.dscc.edu/student-life/"
+      ]
+    ]
+  },
+  "220206": {
+    "name": "Welch College",
+    "route": "/colleges/tennessee/welch-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore the English BA at Welch College in Gallatin, from theology and foreign language requirements to transfer reviews, chapel and residence costs.",
+    "question": "Can English majors at Welch College study politics and law too?",
+    "answer": "Yes. Welch offers a Political and Legal Foundations emphasis within its English BA. You use electives to pursue that interest and keep the traditional BA requirements, including theological studies. That choice matters if you were counting on those electives for another subject.",
+    "sections": {
+      "path": [
+        "What fills the rest of the degree?",
+        "The 124-hour English plan pairs Shakespeare and literary criticism with advanced grammar and the history of the English language. It also lists a 21-hour theological studies major. Check where your foreign language study begins. The plan puts first-year work under English and second-year work in the arts and sciences core.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Find out where earlier coursework lands",
+        "Welch lets transfer applicants upload an unofficial transcript for an initial evaluation. Even a screenshot can start the conversation. Ask the counselor to mark both semesters of Masterpieces of World Literature on your plan. Welch lists them under the core and English, so counting each appearance separately could distort your estimate.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare a room in Gallatin with commuting",
+        "For 2026–27, Welch quotes full-time freshmen taking 12–18 hours $15,950 per semester with housing and meals, versus $11,352 for commuter tuition. Compare the $4,598 difference with your actual food, rent and travel budget. Review your financial aid offer in Populi and take payment questions to the Business Office.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Build the week around chapel",
+        "Mark 10:05 a.m. on weekdays for chapel and special meetings. Students living in the dorms also have small groups on Tuesday and Thursday evenings. If you plan to work closing shifts in Gallatin, find out when those meetings end before handing an employer your availability.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find company for a tough course",
+        "Ask Student Services or the Provost’s office for a peer tutoring interview and request form. Bring a marked composition so you can point to a specific problem. For a social connection outside class, commuters can meet the Commuter Council during the fall Rush Night activities.",
+        [
+          5,
+          4
+        ]
+      ],
+      "career": [
+        "Turn a reading assignment into an editing sample",
+        "Welch lists reporting and editing among possible directions for English graduates. Try turning a long paper into a short article for a general reader, then ask a professor to critique both versions. Watch Student Services’ Job Bank emails for local work where clear writing matters.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Choose the longer campus visit",
+        "The three- to four-hour personal visit includes chapel and a class. Request an English class and bring a draft schedule. Could you complete the legal emphasis and your language sequence within your remaining semesters? Ask which electives you would have to give up.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Welch English BA and Political and Legal Foundations emphasis",
+        "https://welch.edu/academics/bachelors-degree-programs/department-of-arts-and-sciences/english/"
+      ],
+      [
+        "Unofficial transfer credit review",
+        "https://welch.edu/admissions/college-transfer-students/"
+      ],
+      [
+        "Welch tuition, food plans and financial aid",
+        "https://welch.edu/admissions/tuition-financial-aid/"
+      ],
+      [
+        "Offices for admitted students",
+        "https://welch.edu/admissions/admitted-students/"
+      ],
+      [
+        "Chapel, clubs and residential groups",
+        "https://welch.edu/campus-life/"
+      ],
+      [
+        "Tutoring and the Welch Job Bank",
+        "https://welch.edu/campus-life/student-services/"
+      ],
+      [
+        "Welch campus visit formats",
+        "https://welch.edu/admissions/virtual-campus-tour/"
+      ]
+    ]
+  },
+  "220598": {
+    "name": "Lane College",
+    "route": "/colleges/tennessee/lane-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a broadcasting or general mass communication degree at Lane College in Jackson, with a look at WLCD, transfer credits, commuter fees and internships.",
+    "question": "Do I have to choose broadcasting to try radio at Lane College?",
+    "answer": "You can take Introduction to Broadcasting within the general mass communication emphasis. Broadcasting majors take it as a core requirement. To find out how you could get on air in Jackson, ask separately about student roles at WLCD 98.7 FM in Shy Hall.",
+    "sections": {
+      "path": [
+        "How much room is there to experiment?",
+        "Both emphases require 45 major hours. The general option gives you four choices from the general course list, while broadcasting gives you three. Want to edit video? Television Editing appears among the broadcasting electives and requires Introduction to Broadcasting. Mark that sequence before filling the rest of your schedule.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Check the courses that unlock media writing",
+        "Lane accepts up to 68 semester hours of parallel transfer coursework with grades of C or better. Send official transcripts from every college attended. Ask how your composition and speech courses count, since mass communication requires at least a C in those subjects and lists speech as a prerequisite for media writing.",
+        [
+          3,
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "What would living at home actually save?",
+        "Lane’s 2025–26 schedule listed a $1,570 semester commuter fee, equal to that year’s residential meal plan charge. Request the new rates and ask what the commuter fee covers before subtracting meals from your budget. Compare the balance after grants with what you would need to borrow or earn through work-study.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Choose a base for production days",
+        "If you live off campus, try the drive into Jackson and back at the hours you expect to record and edit. If you prefer to stay on campus, use the housing application and ask which halls have quiet places to review audio between classes. Residence Life also organizes study sessions.",
+        [
+          6,
+          0
+        ]
+      ],
+      "support": [
+        "Where do room and dining requests go?",
+        "Lane directs housing and dining accommodation requests to Disability Support Services. Start there if you need a room arrangement or meal plan adjustment related to a disability. Ask what supporting documentation the office needs and how it coordinates a decision with Residence Life and Dining Services.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Plan backward from the second internship",
+        "Lane posts internships on Handshake. The broadcasting plan lists two internship electives requiring approval, with COM 310 preceding COM 410. Bring a posting to your adviser before accepting the position. Would the proposed duties qualify, and could you keep a recording for your portfolio?",
+        [
+          7,
+          2
+        ]
+      ],
+      "visit": [
+        "Pitch a Jackson story in Shy Hall",
+        "When booking a family tour, request time at WLCD and the department’s podcast studio. Bring a one-minute idea for a community segment. Who would review the script, where could you record an interview and how would a student learn to edit the final cut?",
+        [
+          8,
+          9,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Lane College mass communication department",
+        "https://www.lanecollege.edu/academics/departments/liberal-studies-and-education/mass-communication"
+      ],
+      [
+        "General mass communication curriculum",
+        "https://www.lanecollege.edu/academics/course-catalog/mass-communication/mass-comm-general-requirements"
+      ],
+      [
+        "Broadcasting curriculum and prerequisites",
+        "https://www.lanecollege.edu/academics/course-catalog/mass-communication/mass-comm-broadcasting-requirementsd"
+      ],
+      [
+        "Lane transfer credit requirements",
+        "https://www.lanecollege.edu/admissions/transfers-and-readmission"
+      ],
+      [
+        "Lane College cost schedule",
+        "https://www.lanecollege.edu/financial-aid-tuition/college-costs"
+      ],
+      [
+        "Lane grants, loans and work-study",
+        "https://www.lanecollege.edu/financial-aid-tuition/federal-and-state-aid"
+      ],
+      [
+        "Residence Life and accommodation procedures",
+        "https://www.lanecollege.edu/lane-life-2/housing"
+      ],
+      [
+        "Lane Handshake job and internship board",
+        "https://www.lanecollege.edu/lane-life-2/handshake"
+      ],
+      [
+        "Student and family tours",
+        "https://www.lanecollege.edu/admissions/tour-the-campus"
+      ],
+      [
+        "WLCD-FM in Shy Hall",
+        "https://www.lanecollege.edu/lane-life-2/lane-radio"
+      ]
+    ]
+  },
+  "220604": {
+    "name": "Le Moyne-Owen College",
+    "route": "/colleges/tennessee/le-moyne-owen-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare computing degrees at LeMoyne-Owen College in Memphis, calculate a fall tuition example and plan visits to Saxon Dorm and the technology center.",
+    "question": "Which LeMoyne-Owen degree should I look at if I want to build a data dashboard?",
+    "answer": "Start with two options. Computer Science offers a Data Visualization and Analytics concentration for students drawn to interpreting the numbers. Information Technology offers Web and Database Development if you’d prefer to build the site, organize the records and keep the dashboard running.",
+    "sections": {
+      "path": [
+        "Try the same project from two angles",
+        "Imagine a chart showing attendance at Memphis community events. Would you rather investigate why the pattern changes each month or design a database that handles repeat visitors? Ask to compare assignments in the two majors. If the statistics interest you most, include the mathematics BS in the conversation.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match your application to the course schedule",
+        "Start with the FutureMagician portal. Admissions also points working adults and online learners to separate options. Before choosing one, give an enrollment specialist the exact concentration name and your available hours. Find out which courses require a trip to Memphis and when transfer work can be evaluated.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How much does one more class add?",
+        "At the fall 2026 rates of $472 in tuition and $25.50 for books per credit, adding a three-credit class adds $1,492.50 in those two charges alone. Check the activity and health fees separately. Applicants for college scholarships need a separate scholarship application alongside the FAFSA.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Make a backup plan for Saxon Dorm",
+        "Housing in Soulsville is first come, first served. Choose the new or returning student application that fits you. Fall 2026 double occupancy and a meal plan together came to $3,120 for a semester. Compare that figure with rent, groceries and transportation if a room doesn’t open up.",
+        [
+          4,
+          2
+        ]
+      ],
+      "support": [
+        "Find someone to test your first project",
+        "Look for the Mathematics and Computer Science Club and ask whether members share work in progress. A classmate could try using your chart without any instructions. For a different kind of help, the Counseling Center works with students on academic and personal concerns and can make referrals.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Practice explaining one choice to an employer",
+        "Take a dashboard screenshot and a draft résumé to Career Services. Try explaining what you changed after someone misread the chart. Ask for interview practice and help finding internships where you could develop the part you enjoyed, whether that was data analysis or web development.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Include the Saxon Avenue stop",
+        "When arranging a campus tour, ask about the Technology Innovation and Research Center at 835 Saxon Avenue. Its opening featured student demonstrations and a virtual reality space. Which facilities can undergraduates use for independent projects, and what training or reservations would you need first?",
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "LeMoyne-Owen computing and mathematics programs",
+        "https://loc.edu/academics/school-of-science-and-technology/"
+      ],
+      [
+        "FutureMagician applications and campus visits",
+        "https://loc.edu/admissions/"
+      ],
+      [
+        "Fall 2026 tuition, housing and fees",
+        "https://loc.edu/admissions/financial-aid-2/cost/"
+      ],
+      [
+        "Financial aid and scholarship steps",
+        "https://loc.edu/admissions/financial-aid-2/"
+      ],
+      [
+        "Saxon Dorm and student organizations",
+        "https://loc.edu/student-life/"
+      ],
+      [
+        "Counseling Center support",
+        "https://loc.edu/student-life/counseling/"
+      ],
+      [
+        "Career Services and internships",
+        "https://loc.edu/student-life/career-services/"
+      ],
+      [
+        "Memphis Technology Innovation and Research Center opening",
+        "https://loc.edu/lemoyne-owen-college-opens-technology-innovation-and-research-center-to-campus-and-community/"
+      ]
+    ]
   }
 }
