@@ -8,6 +8,9 @@ copy it into content/college-profiles-local.json, rebuild and verify navigation.
 This helper never generates prose or marks a published page verified.
 """
 import argparse
+import csv
+import io
+import zipfile
 from collections import Counter
 import hashlib
 import json
@@ -20,10 +23,41 @@ def read(path):
     return json.loads(path.read_text(encoding='utf8'), object_pairs_hook=unique_keys)
 
 
+def compare_directory(archive, inventory):
+    """Flag HD2025 identity changes as research leads, never as editorial or closures."""
+    with zipfile.ZipFile(archive) as data:
+        (member,) = [n for n in data.namelist() if Path(n).name.lower() == 'hd2025.csv']
+        rows = csv.DictReader(io.StringIO(data.read(member).decode('utf-8-sig')))
+        latest = {}
+        for row in rows:
+            if row['UNITID'] in latest:
+                raise ValueError('Duplicate UNITID in HD2025')
+            latest[row['UNITID']] = row
+    flags = {}
+    for campus in inventory:
+        uid = campus['unitid']
+        row = latest.get(uid)
+        issues = []
+        if not row:
+            issues.append('missing_in_hd2025')
+        else:
+            if row['STABBR'] != campus['stateCode']:
+                issues.append('state_changed')
+            if row['INSTNM'].strip() != campus['name']:
+                issues.append('name_changed')
+            if any(row[k] != '1' for k in ('CYACTIVE','OPENPUBL','DEGGRANT')):
+                issues.append('confirm_operating_status_and_scope')
+        if issues:
+            flags[uid] = dict(issues=issues, name=(row or {}).get('INSTNM'),
+                              state=(row or {}).get('STABBR'), closure_field=(row or {}).get('CLOSEDAT'))
+    return flags
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--site', type=Path, required=True)
     parser.add_argument('--coverage', type=Path, required=True)
+    parser.add_argument('--hd2025', type=Path, help='Optional NCES HD2025.zip for identity and status flags')
     parser.add_argument('--workers', type=int, default=1)
     parser.add_argument('--combine', type=Path, nargs='+')
     parser.add_argument('--out', type=Path)
@@ -34,6 +68,7 @@ def main():
     notes = read(Path('content/college-local.json'))
     holds = read(Path('content/college-status-review.json'))
     inventory = read(args.site / 'content/college_inventory_nationwide.json')
+    flags = compare_directory(args.hd2025, inventory) if args.hd2025 else {}
     available = {}
     for filename in ('remaining-colleges.jsonl', 'individualized-editorial.jsonl'):
         with (args.coverage / filename).open(encoding='utf8') as stream:
@@ -60,6 +95,7 @@ def main():
             row, route = work[uid]
             print(json.dumps(dict(worker=number % args.workers + 1, unitid=uid, name=row['name'],
                                   route=route, cards=cards[route], existing_note=notes.get(uid),
+                                  hd2025_review=flags.get(uid),
                                   leads=available[uid].get('reported_topic_links', {})), ensure_ascii=False))
         return
     added = set()

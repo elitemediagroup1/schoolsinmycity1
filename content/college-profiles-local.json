@@ -7215,5 +7215,1818 @@
         "https://www.ghc.edu/instruction/learning-center/resources-campus-students"
       ]
     ]
+  },
+  "146278": {
+    "name": "John Wood Community College",
+    "route": "/colleges/illinois/john-wood-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare John Wood’s Beef Specialist certificate with an agriculture degree, including travel from Quincy to Baylis, scholarships and paid internships.",
+    "question": "Where do John Wood Community College students study beef production?",
+    "answer": "Plan on traveling to Baylis in Pike County. John Wood lists Beef Specialist courses at its Agricultural Education Center and practical work with a cow and calf herd at the nearby Beef Research Unit. Classes meet two or three days a week from late August through mid-March.",
+    "sections": {
+      "path": [
+        "One herd or a broader look at agriculture?",
+        "The Beef Specialist certificate gives you a way to focus on cattle while learning how a farm operates. Its suggested sequence includes a livestock evaluation course with five hours of lab time and a business course where you work on a farm budget. Compare that schedule with the Animal Science or Ag Business Management associate degree if you want to explore more than one part of the industry.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What to send before advising",
+        "Send a high school transcript and request a transcript from every college where you’ve taken a course. John Wood can consider high school records from the past five years, ACT or SAT scores and previous college math and English when deciding whether you need placement testing. Ask your advisor to mark which classes in your plan meet at Baylis.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How much does district residency matter?",
+        "For 2026–27, John Wood lists $190 per credit in district and $325 out of district for campus courses. That’s a $405 difference for a three-credit class. Students taking agriculture courses at the Ag Center can also apply for the fall Ag Scholarship. The college lists a March 1 deadline, a committee interview and an expectation that recipients participate in Ag Club activities.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Separate the Quincy commute from the Baylis trip",
+        "For classes in Quincy, John Wood sells monthly Quincy Transit Lines passes through the business office. Check the route to each location before buying one. For your Baylis days, ask where the class meets first and whether you’ll need transportation between the education center and the research unit.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "A place to meet other agriculture students",
+        "Ag Club members grill at the Blazer BBQ and take part in agriculture contests. Ask which activities fit around the certificate schedule. If you need help with the numbers in a farm budget, John Wood also offers a walk-in Math Lab and online tutoring through Brainfuse.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Try a day on the job before an internship",
+        "The certificate program lists paid internships. Ask how employers choose applicants and when work begins. If you’re unsure about the hours or responsibilities, Career Services works with local employers on job shadowing. Try comparing a day managing records with one spent out with the herd.",
+        [
+          0,
+          8
+        ]
+      ],
+      "visit": [
+        "What would a lab day look like?",
+        "Book the Agricultural Education Center visit and ask to see a sample week. How much time do you spend at each location? What does an instructor look for when students explain their livestock evaluations?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Beef Specialist schedule and Baylis coursework",
+        "https://www.jwcc.edu/programs/agriculture/beef-specialist/"
+      ],
+      [
+        "John Wood agriculture degrees and certificates",
+        "https://www.jwcc.edu/programs/agriculture/"
+      ],
+      [
+        "Enrollment and placement steps",
+        "https://www.jwcc.edu/admissions/become-a-student/"
+      ],
+      [
+        "John Wood rates for 2026–27",
+        "https://www.jwcc.edu/about/data-and-fast-facts/"
+      ],
+      [
+        "Ag Center scholarship requirements",
+        "https://www.jwcc.edu/admissions/scholarships-tuition/ag-scholarship/"
+      ],
+      [
+        "Quincy bus passes",
+        "https://www.jwcc.edu/student-resources/business-office/bus-passes/"
+      ],
+      [
+        "Agriculture Club activities",
+        "https://www.jwcc.edu/student-life/clubs-and-organizations/"
+      ],
+      [
+        "John Wood tutoring",
+        "https://www.jwcc.edu/tutoring"
+      ],
+      [
+        "Internships and job shadowing",
+        "https://www.jwcc.edu/career-services/internships-job-shadowing/"
+      ]
+    ]
+  },
+  "146685": {
+    "name": "Lincoln Land Community College",
+    "route": "/colleges/illinois/lincoln-land-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See where Lincoln Land aviation students train in Springfield, compare certificates with a degree and plan for tuition, tools, testing and travel.",
+    "question": "How long does aviation maintenance training take at Lincoln Land Community College?",
+    "answer": "Lincoln Land lists about ten months for either its airframe or powerplant certificate and as little as 18 months for both. The associate degree usually adds a semester. For the Spring 2027 group, confirm the finish date with the program director because the published term list and end date disagree.",
+    "sections": {
+      "path": [
+        "Which credential fits the job you want?",
+        "Start with the difference between working on aircraft and running an aviation business. The Airframe and Powerplant Aviation Mechanics degree combines shop and classroom training with 15 credits of general education. The separate Aviation Management degree covers business operations and industry rules. Ask employers you’re considering which credential they look for in a first hire.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Talk with the director before registering",
+        "Students need to consult the program director or enrollment specialist before signing up. The Spring 2027 schedule lists Monday through Thursday classes from 7:30 a.m. to 3:30 p.m. and includes summer training. Ask for a term-by-term calendar in writing. The published schedule ends its term list in June 2028 but gives June 2029 as the end date.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What will you pay beyond tuition?",
+        "For 2026–27, in-district aviation maintenance courses with the AVI prefix cost $293 per credit, twice the standard district rate. The program separately lists books, tools, uniform shirts and federal testing. Ask about alternatives to the sample tool package before buying. One LLCC Foundation application covers the scholarships you qualify for, with a February 15, 2027 deadline for 2027–28.",
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the morning trip to the airport",
+        "Use 815 South Airport Drive in Springfield for the aviation center tour. Check how early you would need to leave home to make a morning class there. If you’ll also take classes on the main campus, look for the bus stops by the Workforce Careers Center and the Menard and Sangamon halls circle drive.",
+        [
+          0,
+          2
+        ]
+      ],
+      "support": [
+        "Make time for the main campus",
+        "The Learning Center offers drop-in math help on weekdays. If the airport schedule makes that tricky, ask about peer tutoring for the course you’re taking. Stop on the lower level of Menard Hall to find out about student groups that meet when you’re available.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "Work back from an opening",
+        "Use LLCC’s Handshake connection to find employers and compare job postings. Separate the education requirements from any certification requirements. The mechanics program prepares you for FAA exams, so ask which testing appointments you should plan around before agreeing to a start date.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Questions for the hangar tour",
+        "Ask to see how instructors divide a typical week between classroom and shop time. Which supplies do you need on day one? If you start with a single certificate, when could you join the next group for the second one?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "LLCC aviation schedules, credentials and costs",
+        "https://www.llcc.edu/explore/workforce-institute/aviation"
+      ],
+      [
+        "Standard and additional tuition rates",
+        "https://www.llcc.edu/tuition-and-fees"
+      ],
+      [
+        "Springfield campus bus stops",
+        "https://www.llcc.edu/parking-and-transportation"
+      ],
+      [
+        "LLCC Foundation scholarships",
+        "https://www.llcc.edu/financial-aid/types-aid/scholarship-info"
+      ],
+      [
+        "Student organizations and Menard Hall",
+        "https://www.llcc.edu/student-clubs-organizations"
+      ],
+      [
+        "LLCC Career Center on Handshake",
+        "https://www.llcc.edu/career-center/handshake"
+      ],
+      [
+        "Peer tutoring and the Learning Center",
+        "https://library.llcc.edu/tutoring-home"
+      ]
+    ]
+  },
+  "147378": {
+    "name": "Moraine Valley Community College",
+    "route": "/colleges/illinois/moraine-valley-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Moraine Valley’s classroom aide degree in Palos Hills, including school observations, transfer planning, financial aid and the Pace commute.",
+    "question": "Can I get classroom experience while studying to be a teacher’s aide at Moraine Valley?",
+    "answer": "Yes. Moraine Valley’s two-year Paraprofessional Educator degree includes field observation and offers an internship option. The college works with sites in the southwest suburbs, and your available hours have to fit the site’s schedule.",
+    "sections": {
+      "path": [
+        "Are you planning to assist a teacher or lead a classroom?",
+        "The applied associate degree prepares students to support teachers in elementary and secondary schools, including in special education settings. If you’re aiming to become a classroom teacher yourself, bring a university transfer guide to advising first. For example, the college’s Elmhurst University guide includes teacher certification information and links to associate degree planning sheets. Find out which route covers the courses your intended university wants.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "Will previous coursework shorten the degree?",
+        "Use the Transfer Evaluation System to preview how a course from another college might count at Moraine Valley. Send an official transcript for a decision. When the evaluation email arrives, run a degree audit in MVConnect. Look for courses that still require observation or time at a school, even if many of your electives transferred.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What does an extra course cost in Palos Hills?",
+        "For fall 2026, the college’s in-district table lists $143 in tuition and $25 in combined fees per credit. That adds up to $504 for a three-credit class before books or course-specific expenses. Bring your proposed schedule to Financial Aid in Building S, Room S107, and ask how changing your course load would affect your award.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Map two trips before choosing a field site",
+        "Pace buses stop outside the east entrances of Buildings S and U on the Palos Hills campus. Students can purchase a semester Campus Connection Pass at the cashier’s office in Building S. Check the route to your observation site separately, especially if you need to arrive before the school day starts.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Practice explaining what you observed",
+        "The Tutoring Center offers free help for enrolled students. Ask about support for your writing course before your first field report is due. To meet classmates outside the program, check MVConnect for the American Sign Language Club or the campus speech team.",
+        [
+          5,
+          8
+        ]
+      ],
+      "career": [
+        "Turn an observation into an interview example",
+        "Use the Job Resource Center’s interview workshops to practice describing a classroom routine without identifying a child. What did the teacher ask the aide to do, and how did the aide know when to step back? Try explaining how you would handle the same situation.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "How are school placements arranged?",
+        "Ask who contacts the school, how many daytime hours you should reserve and whether you can observe both elementary and secondary classes before choosing an internship. If your work schedule changes, who helps you arrange a new time with the site?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Paraprofessional Educator field experiences",
+        "https://www.morainevalley.edu/program/paraprofessional-educator/"
+      ],
+      [
+        "Moraine Valley transfer evaluations",
+        "https://www.morainevalley.edu/academics/transfer-programs/transfer-evaluation/"
+      ],
+      [
+        "Tuition and fee tables by semester",
+        "https://www.morainevalley.edu/tuition-and-fees/"
+      ],
+      [
+        "Financial Aid in Building S",
+        "https://www.morainevalley.edu/tuition-and-fees/financial-aid/"
+      ],
+      [
+        "Palos Hills campus and Pace service",
+        "https://www.morainevalley.edu/about/location-and-maps/"
+      ],
+      [
+        "Free academic support",
+        "https://www.morainevalley.edu/student-resources/academic-help/"
+      ],
+      [
+        "Job Resource Center workshops",
+        "https://www.morainevalley.edu/student-resources/job-resource-center/"
+      ],
+      [
+        "Elmhurst University transfer planning",
+        "https://www.morainevalley.edu/academics/transfer-programs/transfer-guides/elmhurst-university/"
+      ],
+      [
+        "Student groups in MVConnect",
+        "https://www.morainevalley.edu/student-life/clubs-and-organizations/"
+      ]
+    ]
+  },
+  "198987": {
+    "name": "Mitchell Community College",
+    "route": "/colleges/north-carolina/mitchell-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan Mitchell Community College’s music transfer degree around required ensembles, voice coursework, Statesville travel and a possible teaching career.",
+    "question": "Can I keep performing while I earn a transfer degree at Mitchell Community College?",
+    "answer": "Yes. Mitchell’s Associate in Fine Arts in Music includes eight credits of applied music and four credits of ensembles. The 2026–27 catalog lists chorus, band, jazz ensemble and orchestra among the options. Check which groups will take your instrument or voice part in the term you start.",
+    "sections": {
+      "path": [
+        "Look beyond the rehearsal schedule",
+        "The 60–61 credit degree includes four levels each of music theory and aural skills. Voice majors also have a foreign language requirement. Ask the music department at the university where you hope to finish which language it recommends, then see how that class fits alongside applied lessons and your first science lab.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring more than a list of course titles",
+        "If you’ve taken music theory elsewhere, request official transcripts and keep a syllabus showing what you covered in ear training. Mitchell reviews whether the competencies and credits match and requires at least a quarter of the credential’s credits to be earned at Mitchell. Ask an admissions specialist whether you need an assessment before choosing the next course.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for the semester with the most credits",
+        "Mitchell’s 2026–27 catalog lists in-state tuition at $76 per credit, capped at $1,216 per semester, plus fees. Get a separate estimate for sheet music, instrument upkeep and any lesson expenses. The college asks scholarship applicants to complete both the FAFSA and Mitchell’s scholarship application. Check the enrollment minimum if you plan a lighter recital term.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plot the trip with your instrument",
+        "Huskins Library is at 500 West Broad Street in Statesville. The Mooresville library is on North Academy Street. Check the campus and room for each course before booking work shifts. If your day crosses both locations, allow time to pack up after rehearsal and find out where you can store an instrument.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Use the hour before ensemble",
+        "On the Statesville campus, the Tutoring Center is downstairs in Huskins Library. Look up writing coach hours before an English paper is due. For a more musical study break, ask an ensemble partner to practice sight-singing with you between classes.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Would you enjoy teaching a beginner?",
+        "Mitchell recommends MUS 260 for students considering music education. The course looks at how teachers create a setting where students can learn. Take Music Theory I first, then ask how you could use the teaching methods to help a new player tackle a difficult rhythm.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to trace one part through the semester",
+        "When do ensemble placements happen? How often would you meet for applied lessons? Which pieces could you develop for a university audition, and who can review the repertoire requirements with you before registration?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Mitchell music A.F.A. curriculum",
+        "https://mitchellcc.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/associate-in-fine-arts-in-music-a10700"
+      ],
+      [
+        "Transfer student credit policy",
+        "https://mitchellcc.smartcatalogiq.com/en/2026-2027/college-catalog/admissions/transfer-students"
+      ],
+      [
+        "Mitchell tuition and fees",
+        "https://mitchellcc.smartcatalogiq.com/en/2026-2027/college-catalog/tuition-and-fees"
+      ],
+      [
+        "Financial aid and scholarship requirements",
+        "https://mitchellcc.smartcatalogiq.com/en/2026-2027/college-catalog/financial-aid"
+      ],
+      [
+        "Library locations on both campuses",
+        "https://mitchellcc.libguides.com/tutoring-center/contact-library"
+      ],
+      [
+        "Mitchell Tutoring Center",
+        "https://mitchellcc.libguides.com/tutoring-center/general-info"
+      ],
+      [
+        "MUS 260 Introduction to Music Education",
+        "https://mitchellcc.smartcatalogiq.com/en/2026-2027/college-catalog/courses/mus-music/200/mus-260"
+      ]
+    ]
+  },
+  "199449": {
+    "name": "Richmond Community College",
+    "route": "/colleges/north-carolina/richmond-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Richmond Community College’s three-semester HVAC diploma with its associate degree. Check lab hours, the RichmondCC Guarantee and Hamlet visits.",
+    "question": "Can I start with an HVAC diploma at Richmond Community College and continue to a degree?",
+    "answer": "Yes. RichmondCC describes its 37-credit diploma as a step toward the 67-credit Air Conditioning, Heating and Refrigeration Technology degree. The published plans share the same first fall semester. You can start there and discuss the longer route with an adviser before committing to a second year.",
+    "sections": {
+      "path": [
+        "What does the extra study buy you?",
+        "The diploma takes three semesters and includes heating, cooling and customer relations. The degree’s second fall adds residential system design, building code and public speaking. If you’d like to explain a proposed design to a homeowner or contractor, ask to see the kind of presentation students prepare at that stage.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Get prior classes reviewed before repeating a lab",
+        "RichmondCC looks for a C or higher and comparable subject matter, content and course length when evaluating transfer work. Have your former institution send the official record directly. If you’ve already studied refrigeration, ask how your lab hours compare with AHR-110 and what supporting documents the department needs.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What would the RichmondCC Guarantee cover?",
+        "For qualifying students, the Guarantee covers tuition and traditional fees. Budget separately for books and supplies. Richmond and Scotland County high school students should review residency, dual enrollment, grades and start-term rules with an adviser before graduation. The checklist includes the FAFSA, RichmondCC’s General Scholarship application and a Guarantee Career Plan.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Count the time in the lab",
+        "AHR-110 alone lists two class hours and six lab hours in the first fall plan. Check the actual meeting blocks and location before taking a daytime job. For a Hamlet campus visit, use 1042 West Hamlet Avenue and ask where that term’s refrigeration class meets.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Practice alongside other students",
+        "The HVAC Club gives members a chance to practice through community service. Ask what a first-semester member can contribute. If calculations are slowing you down, bring a sample problem to the Math Lab or use the college’s online tutoring option between shifts.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Prepare to explain a job to a customer",
+        "RichmondCC pairs technical work with a customer relations course. Take a sample service estimate to the Career & Transfer Center and request a mock interview. Practice explaining the estimate in everyday language, then ask which local employers interview students before the diploma is complete.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Request a class visit when you book",
+        "RichmondCC lists sitting in on a class and talking with instructors among its tour options. Can you observe a lab? Which courses must you pass with a C to keep moving, and how soon could you repeat one if needed?",
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Three-semester HVAC diploma",
+        "https://richmondcc.edu/Programs/Air-Conditioning-Heating-and-Refrigeration-Technology/AHRT-Diploma-(D35100)"
+      ],
+      [
+        "HVAC degree course plan",
+        "https://richmondcc.edu/Programs/Air-Conditioning-Heating-and-Refrigeration-Technology/Airconditioning-Heating-and-Refrigeration-Technology-Degree-(A35100)"
+      ],
+      [
+        "RichmondCC prior learning and transfer credit",
+        "https://richmondcc.edu/Admissions/Apply/Credit-for-Prior-Learning"
+      ],
+      [
+        "RichmondCC Guarantee eligibility",
+        "https://richmondcc.edu/Admissions/Tuition-and-Fees/Richmond-CC-Guarantee"
+      ],
+      [
+        "Tuition and additional expenses",
+        "https://richmondcc.edu/Admissions/Tuition-and-Fees"
+      ],
+      [
+        "Hamlet campus map and address",
+        "https://richmondcc.edu/Campus-and-Community/Campus-Locations/Hamlet-Campus"
+      ],
+      [
+        "HVAC Club and tutoring services",
+        "https://richmondcc.edu/Student-Resources/Student-Services-and-Supports/Student-Supports"
+      ],
+      [
+        "Career & Transfer Center",
+        "https://richmondcc.edu/Student-Resources/Student-Services-and-Supports/Career-and-Transfer-Center"
+      ],
+      [
+        "Tour options at RichmondCC",
+        "https://richmondcc.edu/Campus-and-Community/Visit-RichmondCC"
+      ]
+    ]
+  },
+  "199467": {
+    "name": "Roanoke-Chowan Community College",
+    "route": "/colleges/north-carolina/roanoke-chowan-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Roanoke-Chowan’s two-week Child Care Academy with Early Childhood Education. Plan for attendance, grant coverage and career support in Ahoskie.",
+    "question": "Can I start preparing for a child care job in two weeks at Roanoke-Chowan?",
+    "answer": "Yes. Roanoke-Chowan Community College describes its Child Care Academy as two weeks of on-campus training for newcomers to licensed child care. It’s aimed at prospective teacher assistants. Confirm upcoming dates and available seats before arranging time away from work.",
+    "sections": {
+      "path": [
+        "Choose between a short start and broader study",
+        "The academy introduces child development and the design of outdoor play spaces. If you want more time to observe how children learn at different ages, compare Early Childhood Education. That program combines classroom study with supervised experience and covers the years from birth through age eight.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check the academy application separately",
+        "Applicants must be at least 18 and have a high school diploma or equivalent. The academy is intended for people who aren’t already employed in a licensed child care facility. Use the academy’s application form for the short program. For a longer college credential, follow the admissions instructions for your student category.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Which expense is still yours?",
+        "The college says grant funding covers the required training, materials and specialized certifications for accepted academy participants. Participants pay for their background check. Ask for the current charge and payment date. For a later move into curriculum courses, request a separate estimate of tuition and fees and ask financial aid about the FAFSA.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the full two weeks around the commute",
+        "The academy requires attendance for each complete day of the two-week program. Get the daily timetable and classroom location from the coordinator. Try the trip to Community College Road in Ahoskie at the actual arrival hour, including any morning school drop-off, and arrange backup transportation before day one.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Find support if you continue at the college",
+        "Ask whether your enrollment qualifies for TRiO Student Support Services. Participants can get tutoring, help planning classes and assistance with financial aid forms. For a way to meet other students, look into the college’s Future Business Leaders of America chapter if running a child care business interests you.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Compare two local job descriptions",
+        "The Hertford County NCWorks Center is in the Jernigan Building on campus. Bring one assistant posting and one lead teacher posting. Ask the career coach to help you identify the credentials each employer requests, then ask the college where EDU 119 or EDU 3119 fits in your training plan.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask about the next classroom you’ll enter",
+        "What does a typical academy day look like? If I continue into Early Childhood Education, when would supervised experience begin? Can I visit a potential placement before I choose a schedule, and how far from Ahoskie might I travel?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Child Care Academy application and costs",
+        "https://www.roanokechowan.edu/child-care-academy"
+      ],
+      [
+        "Early Childhood Education program",
+        "https://www.roanokechowan.edu/early-childhood-education"
+      ],
+      [
+        "Roanoke-Chowan admissions",
+        "https://www.roanokechowan.edu/r-ccc-admissions"
+      ],
+      [
+        "Curriculum tuition and fees",
+        "https://www.roanokechowan.edu/tuition-and-fees"
+      ],
+      [
+        "Financial aid at Roanoke-Chowan",
+        "https://www.roanokechowan.edu/financial-aid"
+      ],
+      [
+        "Hertford County NCWorks Center",
+        "https://www.roanokechowan.edu/career-services"
+      ],
+      [
+        "TRiO Student Support Services",
+        "https://www.roanokechowan.edu/student-support-services-sss/"
+      ],
+      [
+        "College clubs and organizations",
+        "https://www.roanokechowan.edu/clubs-and-organizations"
+      ]
+    ]
+  },
+  "222567": {
+    "name": "Alvin Community College",
+    "route": "/colleges/texas/alvin-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore KACC radio and television at Alvin College, compare broadcast and technical programs, and see how district residency affects tuition.",
+    "question": "Can students at Alvin Community College work on a real radio station?",
+    "answer": "Yes. The school now goes by Alvin College, and communications students gain experience at KACC-FM. They can also produce programming for the local cable channel. The choice between two academic paths comes down to what you’d like to do when the microphones go live.",
+    "sections": {
+      "path": [
+        "Would you rather produce a segment or connect the studio?",
+        "Alvin’s Communications program offers audio and video broadcasting coursework with university transfer in mind. Digital Communication Technology combines broadcast production with electronics and networking. It offers an applied associate degree and certificates. If the signal interests you as much as the story, ask to compare an audio production assignment with a networking lab.",
+        [
+          0,
+          1,
+          8
+        ]
+      ],
+      "admission": [
+        "Leave time for orientation before registration",
+        "Alvin requires first-time college students to finish orientation before registering. Check whether qualifying test scores exempt you from the Texas Success Initiative assessment. If you need TSIA2 testing, complete the pre-assessment activity first. Ask when you can enroll in the production section you want.",
+        [
+          7
+        ]
+      ],
+      "cost": [
+        "Check which tax district covers your home",
+        "Alvin’s 2026–27 table lists 12 credits at $953 for in-district residents and $1,565 for out-of-district residents. The difference is $612 for that semester. Look up your address with the Brazoria County Appraisal District to check whether the property pays Alvin College taxes. File the FAFSA early enough for processing before payment is due.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Two stops before driving to class",
+        "Get your student ID in the Student Center in Building E with a current tuition receipt and photo ID. Apply online for a parking permit with your vehicle details. You’ll need the student card to collect the permit from Campus Police in H132.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Plan a productive gap between recordings",
+        "The Learning Lab on the second floor of Building A offers free tutoring, computers and printing. Bring your student ID. If you have a long break, listen to the KACC stream and note how a presenter introduces the next segment.",
+        [
+          6,
+          5,
+          2
+        ]
+      ],
+      "career": [
+        "Choose a skill for a sports broadcast",
+        "Alvin lists internship opportunities with sports broadcasters and production companies. Ask which roles involve preparing a rundown and which involve testing audio and video connections. A specific assignment makes it easier to explain your contribution in an interview.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to follow a story through the studio",
+        "When do beginners first work on a KACC segment? Who reviews a recording before it airs, and can a student keep an approved clip for a transfer portfolio?",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Communications and KACC programming",
+        "https://www.alvincollege.edu/communications/index.html"
+      ],
+      [
+        "Digital Communication Technology credentials",
+        "https://www.alvincollege.edu/digital-communications/index.html"
+      ],
+      [
+        "KACC live radio",
+        "https://www.alvincollege.edu/communications/streams.html"
+      ],
+      [
+        "Alvin tuition and district lookup",
+        "https://www.alvincollege.edu/admissions/tuition/index.html"
+      ],
+      [
+        "Financial aid processing",
+        "https://www.alvincollege.edu/financial-aid/"
+      ],
+      [
+        "Student ID and parking permits",
+        "https://www.alvincollege.edu/student-information/ids-parking-permits.html"
+      ],
+      [
+        "Learning Lab locations and services",
+        "https://www.alvincollege.edu/student-information/tutoring-learninglab.html"
+      ],
+      [
+        "First-time student enrollment steps",
+        "https://www.alvincollege.edu/admissions/getting-started-first-time-students.html"
+      ],
+      [
+        "College announcement of the name change",
+        "https://www.alvincollege.edu/news/press-releases/AC-Name-Change-Reveal.html"
+      ]
+    ]
+  },
+  "225308": {
+    "name": "Trinity Valley Community College",
+    "route": "/colleges/texas/trinity-valley-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Trinity Valley’s ranch management degree works in Athens, from working ranch labs and co-op options to residence hall and meal costs.",
+    "question": "Can I complete Trinity Valley’s ranch management degree online?",
+    "answer": "Plan on attending agriculture classes in Athens. Trinity Valley Community College offers some core coursework online, but the agriculture classes meet in person and students use a working ranch for labs. Anyone keeping a job on another ranch should check the lab days before picking up shifts.",
+    "sections": {
+      "path": [
+        "From a feed bill to a pasture plan",
+        "The 60-credit applied associate degree pairs animal science and feeding with marketing in the first semester. In the second, students take livestock evaluation alongside forage and pasture management. If you’re deciding between the degree and the Beef Cattle Manager certificate, compare how much time each devotes to running the business as well as caring for animals.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Take a 14-credit plan to advising",
+        "First-time college students must see an adviser before registering online. The ranch management map shows 14 hours in the first term, including Learning Frameworks. Bring your work calendar and identify which sections require travel beyond the classroom before you register in MyCardinalConnect.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Compare the meal plans by what you’ll use",
+        "For fall 2026 and spring 2027, a South or West Hall room with the 19-meal plan costs $3,232 per semester. The 12-meal option costs $3,337 and includes more Cardinal Cash. Unused Cardinal Cash expires each semester. Budget tuition and general fees separately using your tax district, and put code 003572 on your FAFSA.",
+        [
+          5,
+          8,
+          3
+        ]
+      ],
+      "daily": [
+        "Living in Athens during a lab-heavy term",
+        "Athens is the only TVCC location with campus housing. Residents must attend full time and purchase a meal plan. The residence halls are within walking distance of the cafeteria and classrooms. Ask where the group meets on ranch days before deciding whether you’ll need a vehicle.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Find help on a schedule that changes",
+        "The Cardinal Success Center offers personal coaching and virtual tutoring. If a semester gets busy around livestock events, plan study time with a coach. The Athens chapter of Student Government gives you a place to raise concerns about campus services.",
+        [
+          7,
+          6
+        ]
+      ],
+      "career": [
+        "Look ahead to the fourth semester",
+        "The catalog shows a cooperative education option in agriculture business and management alongside beef cattle production. Ask which employers accept students and whether a supervisor can involve you in inventory, purchasing or livestock records.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask for a tour built around a ranch decision",
+        "How do students evaluate a pasture and use their findings to change a feeding plan? Which parts of that decision would you practice yourself in the working ranch labs?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "TVCC working ranch and agriculture credentials",
+        "https://www.tvcc.edu/academics/pathways/programs/business-technology/agriculture.html"
+      ],
+      [
+        "Ranch Management AAS course sequence",
+        "https://catalog.tvcc.edu/programs/AGRI.RM.AAS/requirements-EbHxU"
+      ],
+      [
+        "Registration and advising rules",
+        "https://catalog.tvcc.edu/policies/enrollmentpolicy/registration"
+      ],
+      [
+        "Trinity Valley aid application",
+        "https://www.tvcc.edu/enrollment-aid/financial-aid/apply.html"
+      ],
+      [
+        "Athens residence halls and eligibility",
+        "https://www.tvcc.edu/enrollment-aid/housing-dining/index.html"
+      ],
+      [
+        "Housing and meal plan rates",
+        "https://www.tvcc.edu/enrollment-aid/housing-dining/housing-meal-costs.html"
+      ],
+      [
+        "Student government chapters",
+        "https://www.tvcc.edu/campus-life/clubs-and-organizations/index.html"
+      ],
+      [
+        "Cardinal Success Center services",
+        "https://www.tvcc.edu/campus-life/student-resources/index.html"
+      ],
+      [
+        "Tuition district and fee schedule",
+        "https://catalog.tvcc.edu/studentresources/payingforcollege/tuitionandcosts"
+      ]
+    ]
+  },
+  "227225": {
+    "name": "Northeast Texas Community College",
+    "route": "/colleges/texas/northeast-texas-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Find Northeast Texas Community College’s culinary school in Pittsburg, compare the certificate and degree, and plan travel from Mount Pleasant.",
+    "question": "Where do Northeast Texas Community College culinary students take classes?",
+    "answer": "The Culinary Arts School is at 114 Jefferson Street in downtown Pittsburg, Texas. Both the certificate and the applied associate degree list Pittsburg as their learning location. A family touring the main campus in Mount Pleasant should plan a second stop to see the kitchens.",
+    "sections": {
+      "path": [
+        "How much of the program can you do from home?",
+        "NTCC lists a two-semester culinary certificate with no online component. The two-year associate degree offers some online coursework. The department also lists two certificate levels. Confirm which credential the two-semester schedule leads to and which credits would carry into the degree if you decide to stay.",
+        [
+          1,
+          2,
+          7
+        ]
+      ],
+      "admission": [
+        "Remember the transcript from dual credit",
+        "Start with an application to NTCC as a new or returning student. The college requests official transcripts from every college you attended, including dual credit. Students with fewer than 12 college hours after high school graduation also need a high school transcript showing the graduation date. Dual credit hours don’t count toward that threshold.",
+        [
+          7,
+          5
+        ]
+      ],
+      "cost": [
+        "Price a week of classes in two places",
+        "Enter the credits on your planned schedule into NTCC’s tuition and general fees calculator. Then ask the culinary department for a separate list of kitchen supplies you’ll need before the first class. Include driving costs for days when you need both locations. NTCC’s FAFSA code is 016396.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Start with the kitchen address",
+        "Map the route to Jefferson Street at the hour you expect to arrive for prep. If an adviser suggests a general education section in Mount Pleasant on the same day, leave room for cleanup and travel. Check whether an online section could save the extra trip.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Bring the math from a menu to a tutor",
+        "NTCC offers free tutoring online and in person, including math and writing. Ask a tutor to review your approach to scaling a recipe for a larger group. An online appointment could fit between work and class in Pittsburg.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What does a public lunch teach?",
+        "In October 2026, the school advertised a public buffet featuring pumpkin soup, cider chicken and apple cobbler. That menu presents a real timing problem for a catering team. Ask how students coordinate prep and service and who takes responsibility for the dining room.",
+        [
+          8,
+          7
+        ]
+      ],
+      "visit": [
+        "Walk through a service day",
+        "Which station do beginners take first? How early does the team arrive for a noon buffet? Ask who reviews the cost of a menu after the last guest leaves.",
+        [
+          8,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Pittsburg Culinary Arts School address",
+        "https://www.ntcc.edu/locations/culinary-arts-school"
+      ],
+      [
+        "Culinary Arts associate degree",
+        "https://www.ntcc.edu/academics/programs-study/culinary-arts-aas"
+      ],
+      [
+        "Culinary Arts certificate schedule",
+        "https://www.ntcc.edu/academics/programs-study/culinary-arts-certificate"
+      ],
+      [
+        "NTCC tuition and fee calculator",
+        "https://www.ntcc.edu/cost"
+      ],
+      [
+        "NTCC financial aid steps",
+        "https://www.ntcc.edu/students/financial-aid/apply-financial-aid"
+      ],
+      [
+        "Official transcript rules for dual credit",
+        "https://www.ntcc.edu/student-services/admissions-office/submission-official-transcripts"
+      ],
+      [
+        "NTCC tutoring options",
+        "https://www.ntcc.edu/tutors"
+      ],
+      [
+        "Culinary credentials and career options",
+        "https://www.ntcc.edu/academics/programs-study/workforce/culinary-arts"
+      ],
+      [
+        "October 2026 student buffet announcement",
+        "https://www.ntcc.edu/news/2026/culinary-arts-serve-taste-fall-oct-29"
+      ]
+    ]
+  },
+  "169275": {
+    "name": "Mott Community College",
+    "route": "/colleges/michigan/mott-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Mott Community College’s media arts and music technology degrees, tour the Flint studio and plan for parking, placement and tuition aid.",
+    "question": "Which Mott Community College program fits someone who wants to record sound?",
+    "answer": "For recording music, scoring a scene or mixing a live performance, start with Music Technology. If you want to record dialogue and edit it alongside footage, tour Media Arts and Entertainment Technology in the Mott Memorial Building in Flint.",
+    "sections": {
+      "path": [
+        "Try the same concert two ways",
+        "Imagine a band asks you to record its next show. Music Technology includes live sound, production and ensemble work. The media arts program gives students access to cameras, lighting equipment, an audio mixing room and editing stations. Would you rather spend the evening getting the vocals right or deciding how to bring the audience into the story on screen?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Use the planning session to compare first terms",
+        "Mott’s new student application is free. After you receive your login, look under Enrollment in MCC4Me to arrange placement testing. At the planning session, bring the two degree pathways and ask which first-term classes would still count if you switched from audio production to video editing.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Check the clock on Michigan aid",
+        "Mott lists full-time enrollment and a start within 15 months of high school graduation among the Community College Guarantee requirements. File the FAFSA and have financial aid check your eligibility for in-district tuition and fee coverage. Then ask the department which recording accessories you can borrow before buying your own kit.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Find the studio entrance before a shoot",
+        "The media arts facility is on the terrace level of Mott Memorial. Mott’s parking map places Lot E west of the building off Horrigan Drive near Court Street. The nearby F lot is for faculty and staff. If you’ll carry lights or a tripod, walk the route once without equipment.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Find a subject for your first short piece",
+        "Mott lists student groups built around shared interests and groups connected to specific programs. Ask a club if it would welcome a short profile. Before recording interviews, try a question list with a Writing Center tutor in room CM2031 of the Curtice-Mott Complex.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Work backward from a Flint job listing",
+        "Use Mott’s JobsConnector to compare regional opportunities and College Central Network to post a résumé. Look for one skill you could show in a short sample, such as making dialogue clear over a crowded room. Save both the original and edited versions so you can explain your decisions.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to follow a recording through the building",
+        "Where can a new student reserve the isolation booth? Could I see how students take a recording from the mixing room into an edit, and when can I book equipment for a weekend project?",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Music Technology AAS at Mott",
+        "https://www.mcc.edu/degree-pathway/MUSC.shtml"
+      ],
+      [
+        "Media arts program, studios and equipment",
+        "https://www.mcc.edu/degree-pathway/MAET.shtml"
+      ],
+      [
+        "Mott application and placement steps",
+        "https://www.mcc.edu/admissions/new-student.shtml"
+      ],
+      [
+        "Community College Guarantee at Mott",
+        "https://www.mcc.edu/financial-aid/community-college-guarantee.shtml"
+      ],
+      [
+        "Flint main campus parking map",
+        "https://www.mcc.edu/maps/parking_maincampus.shtml"
+      ],
+      [
+        "Mott student groups",
+        "https://www.mcc.edu/student-life/student-clubs-organizations.shtml"
+      ],
+      [
+        "Writing Center appointments and location",
+        "https://www.mcc.edu/humanities/writing-center.shtml"
+      ],
+      [
+        "Mott employment and résumé resources",
+        "https://www.mcc.edu/employment/index.shtml"
+      ]
+    ]
+  },
+  "170055": {
+    "name": "Grand Rapids Community College",
+    "route": "/colleges/michigan/grand-rapids-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for Grand Rapids Community College’s dental hygiene waitlist, science prerequisites, clinic expenses and the downtown ride to Cook Academic Hall.",
+    "question": "How long does it take to earn a dental hygiene degree at Grand Rapids Community College?",
+    "answer": "GRCC says the degree takes at least three years, including a pre-dental hygiene year. Its fall 2026 update estimated a two-and-a-half-year wait for a place in dental hygiene. Ask when your own wait would begin and which classes you could finish during it before projecting a graduation date.",
+    "sections": {
+      "path": [
+        "Plan around the first clinical fall",
+        "The professional sequence starts in fall, and passing the four pre-dental science courses doesn’t secure a seat the following year. GRCC encourages students to finish general education requirements while waiting. Ask an adviser to draw up two schedules, one for an early opening and another for a longer wait.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When does a withdrawal count?",
+        "Apply to GRCC as a degree student in the Health and Exercise Sciences Pathway, then complete the separate Health Admissions application. Under the 2026–27 requirements, you need at least a C within two attempts in each of BI 121, BI 122, BI 127 and CHM 210. A withdrawal counts as an attempt. Review any previous science coursework with Health Admissions.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Set aside money for the first instrument kit",
+        "GRCC’s 2025–26 cost sheet included instrument kits in dental course fees and separately listed items such as scrubs, clinic shoes and safety glasses. Request a new estimate for your actual start year. For 2027–28, the GRCC Foundation scholarship application lists March 15, 2027 as its priority deadline.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Time the ride to Cook Academic Hall",
+        "The downtown clinic is in room 308 at 143 Bostwick NE. GRCC offers students a Wave card for The Rapid during the semester. Request a fresh card each term through MyGRCC and check the route at the time you’d need to arrive for setup.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Get help before dropping a science class",
+        "The Biology Tutoring and Learning Center in Calkins Science Center supports all biology classes. Check Canvas for sessions that fit your lab schedule. To meet other students while waiting for a place, look through Raider Connect’s groups and events calendar.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "See what a supervised clinic day involves",
+        "GRCC says a cleaning appointment can run three to three and a half hours because instructors check students’ work throughout the visit. Ask how students learn to explain the next step to a patient, document a visit and plan a return appointment when needed.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "Bring your actual course history",
+        "Which of my courses count toward the four science requirements? What date would determine my place on the list, how would I hear about a vacancy, and what expenses come due before my first clinic session?",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Dental hygiene degree sequence and application",
+        "https://www.grcc.edu/programs/dental-hygiene-aaas"
+      ],
+      [
+        "2026–27 health program requirements and wait estimates",
+        "https://www.grcc.edu/schools-departments/health-programs/admission-requirements-program"
+      ],
+      [
+        "GRCC’s 2025–26 dental hygiene cost breakdown",
+        "https://www.grcc.edu/schools-departments/dental-programs/dental-hygiene/dental-hygiene-cost"
+      ],
+      [
+        "Foundation scholarship dates and application",
+        "https://www.grcc.edu/pay-college/financial-aid-scholarships/apply-aid/scholarships"
+      ],
+      [
+        "Downtown dental clinic location and supervision",
+        "https://www.grcc.edu/schools-departments/dental-programs/dental-clinic/questions"
+      ],
+      [
+        "Student Wave cards and The Rapid",
+        "https://www.grcc.edu/students-resources/student-life-leadership/services-programs/parking-transportation/bus-services"
+      ],
+      [
+        "GRCC science tutoring services",
+        "https://www.grcc.edu/students-resources/academic-support-tutoring-services"
+      ],
+      [
+        "Raider Connect activities and groups",
+        "https://www.grcc.edu/students-resources/student-life-leadership/student-organizations"
+      ]
+    ]
+  },
+  "170541": {
+    "name": "Kalamazoo Valley Community College",
+    "route": "/colleges/michigan/kalamazoo-valley-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Kalamazoo Valley’s culinary degree from the urban farm to restaurant 418. Check downtown travel, course placement and contact-hour tuition.",
+    "question": "Do culinary students at Kalamazoo Valley Community College spend time growing food?",
+    "answer": "Yes. The Culinary Arts and Sustainable Food Systems associate degree includes work on a farm, in a food production and distribution facility and in a working kitchen. On the Bronson Healthy Living Campus, you can see how local ingredients reach a downtown restaurant.",
+    "sections": {
+      "path": [
+        "Follow a crop beyond the kitchen",
+        "Kalamazoo Valley offers certificates in baking and pastries and in culinary arts and sustainable food systems, along with the applied associate degree. The degree connects food production with nutrition and community health. Think about what draws you to a loaf of bread. Would you like to master the baking process, or also explore how a local supplier could reach a school kitchen?",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Where should I go for placement?",
+        "First-time students apply online at no charge. Before registering, check whether your ACT or SAT scores establish the placement you need. Kalamazoo Valley also lists walk-in testing at Texas Township and at Anna Whitten Hall on the Arcadia Commons Campus. Plan that trip separately from your kitchen tour.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Price the hours on your kitchen schedule",
+        "Kalamazoo Valley bills by contact hour. For winter 2027 it lists $134 per contact hour in district and $231 for Michigan students outside the district, plus a $176 semester student fee. Ask for the contact hours in each lab and check whether Michigan’s Community College Guarantee would cover your in-district charges.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Use East Walnut for the restaurant",
+        "Restaurant 418 and Havirmill Café are in the Marilyn J. Schlack Culinary and Allied Health Building at 418 E. Walnut in downtown Kalamazoo. Visitor spaces there are limited. If your visit includes the Food Innovation Center, allow time to walk between buildings and check nearby paid parking options.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Meet students who already work the service schedule",
+        "The Culinary and Sustainable Food Club gives you a place to ask how students balance kitchen hours and outside jobs. If scaling a recipe or working out a cost per portion is slowing you down, check the Math Center’s virtual tutoring schedule before making another trip across town.",
+        [
+          8,
+          9
+        ]
+      ],
+      "career": [
+        "Compare restaurant service with feeding an institution",
+        "Students run 418 with ingredients from local farms and the college’s urban farm. The Food Innovation Center also brings together produce for hospitals, schools and other institutions. Ask what changes in ordering, quality checks and delivery when a customer needs enough food for hundreds of lunches on the same day.",
+        [
+          2,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to see both ends of a delivery",
+        "When is 418 serving guests during my visit? Can I tour the greenhouse or processing space too? Which class would let me follow one ingredient from receiving through preparation and service?",
+        [
+          2,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Culinary Arts and Sustainable Food Systems AAS",
+        "https://www.kvcc.edu/programs/sustainable_food_systems/caf.php"
+      ],
+      [
+        "Kalamazoo Valley culinary certificate options",
+        "https://kvcc.edu/programs/sustainable_food_systems/"
+      ],
+      [
+        "Bronson Healthy Living Campus and Food Innovation Center",
+        "https://www.kvcc.edu/locations/BronsonHealthyLivingCampus/"
+      ],
+      [
+        "New student application and assessment",
+        "https://www.kvcc.edu/enrollment/get-started/new-student/"
+      ],
+      [
+        "Tuition and student fees by semester",
+        "https://kvcc.edu/tuition/"
+      ],
+      [
+        "Michigan Community College Guarantee at Kalamazoo Valley",
+        "https://www.kvcc.edu/myfuture/"
+      ],
+      [
+        "Restaurant 418 and Havirmill Café",
+        "https://www.kvcc.edu/dining/"
+      ],
+      [
+        "Bronson campus visitor parking",
+        "https://www.kvcc.edu/locations/parking/VisitorParking/"
+      ],
+      [
+        "Kalamazoo Valley student organizations",
+        "https://kvcc.edu/campuslife/orgs/"
+      ],
+      [
+        "Math Center and tutoring schedules",
+        "https://www.kvcc.edu/services/tutoring/"
+      ]
+    ]
+  },
+  "231697": {
+    "name": "Central Virginia Community College",
+    "route": "/colleges/virginia/central-virginia-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan an engineering transfer from Central Virginia Community College in Lynchburg, including the first advising visit, tuition, math help and internships.",
+    "question": "Can I start an engineering degree in Lynchburg before choosing a university?",
+    "answer": "Yes. Central Virginia Community College offers a two-year engineering AS designed for transfer. Take two possible university degree plans to your first CVCC advising meeting. A course that transfers as a general elective may still leave you needing a prerequisite for your intended engineering department.",
+    "sections": {
+      "path": [
+        "Work backward from junior year",
+        "Choose a course you hope to take in your first semester after transfer. Trace its prerequisites back through the math and lab sciences on each university’s plan. Ask CVCC’s advising team at advisingservices@centralvirginia.edu to identify which classes satisfy both sets of requirements. If the lists diverge early, that’s a good reason to narrow your university choices sooner.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Give your College Navigator a head start",
+        "Complete CVCC’s free application and activate myCVCC with the credentials issued at the end. Request official transcripts and submit any existing credentials for a prior learning review. The college says Navigate Student becomes available about 24 hours after account activation. Book an appointment and have your transcripts nearby so you can discuss where to begin in math.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What would 15 credits cost?",
+        "CVCC lists $175 in tuition and a $9.50 activity fee per credit for Virginia residents from fall 2026 through summer 2027. At those rates, 15 credits come to $2,767.50 before books and any course-specific charges. Use federal school code 004988 on the FAFSA and ask which other assistance programs require a separate form.",
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the walk from the bottom of the hill",
+        "For a Lynchburg visit, Lot 1 sits downhill from the Appomattox Administration Building. Lot 2 is west of the entrance on CVCC Campus Drive. The college allows students in both without a decal. Test the walk from each to your first classroom before deciding how much time to leave between work and an afternoon lab.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Meet other engineers before committing to the major",
+        "CVCC’s American Society of Mechanical Engineers club welcomes students who haven’t taken engineering classes yet. Ask members about their most demanding first-year courses. For help with chemistry, the Student Success Center offers appointments on campus and by Zoom. For math, the college directs students to the Math Achievement Learning Lab.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Consider an internship before transferring",
+        "CVCC’s CareerLink combines professional skills training with internship interviews. Ask a Career Services Navigator which local employers have hosted students interested in engineering and how their hours fit a lab schedule. Bring a project description to the meeting and practice describing your own contribution in a minute.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask for a backup course plan",
+        "If placement changes my first math class, which lab would I have to move? Can I still finish the AS in two years? Ask to see how that revised schedule lines up with a fall start at each university on your list.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CVCC engineering transfer degree",
+        "https://centralvirginia.edu/programs-classes/science-technology-engineering-math/engineering-transfer"
+      ],
+      [
+        "CVCC enrollment and advising checklist",
+        "https://centralvirginia.edu/new-student-checklist"
+      ],
+      [
+        "Lynchburg tuition and activity fees",
+        "https://centralvirginia.edu/cost-attendance"
+      ],
+      [
+        "CVCC financial aid options",
+        "https://centralvirginia.edu/financial-aid"
+      ],
+      [
+        "Lynchburg campus parking areas",
+        "https://centralvirginia.edu/parking-areas"
+      ],
+      [
+        "CVCC student organizations",
+        "https://centralvirginia.edu/clubs-organizations"
+      ],
+      [
+        "Student Success Center tutoring",
+        "https://centralvirginia.edu/student-success-center"
+      ],
+      [
+        "CVCC career advising and CareerLink",
+        "https://centralvirginia.edu/career-services"
+      ]
+    ]
+  },
+  "232195": {
+    "name": "Germanna Community College",
+    "route": "/colleges/virginia/germanna-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check Germanna’s dental hygiene application steps, plan for clinic travel and equipment costs, and find study support around Locust Grove.",
+    "question": "Does getting into Germanna mean I have a place in dental hygiene?",
+    "answer": "No. Germanna Community College admits students to its dental hygiene associate program through a separate competitive review. Before committing to a start date, check your transcript evaluation, entrance exam results and supporting documents with Admissions and Records.",
+    "sections": {
+      "path": [
+        "Compare the two parts of a clinical course",
+        "Germanna’s dental hygiene AAS includes work in campus and community clinics. Students must pass both the classroom and hands-on components of a course. If you’re considering dental assisting too, ask an advisor to put the schedules side by side. Compare the time spent in each setting and the patient responsibilities you would be preparing for.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Read the score report one section at a time",
+        "Germanna lists a minimum 2.5 GPA and a TEAS score of at least 50% in each of four content areas. Check every section even if your overall result looks strong. Ask the department to confirm your math eligibility and the current application window. Its selection criteria also consider essays, dental assisting experience and documented community involvement.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Set aside money for clinical travel",
+        "Germanna’s general in-state estimate for fall 2026 and spring 2027 includes $5,607 in tuition and fees and a $3,000 transportation allowance. Ask the department to price uniforms, testing and clinical travel separately against that estimate. Students seeking college scholarships should complete the FAFSA and the scholarship application each year.",
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Map the clinic separately from Locust Grove",
+        "The dental program lists room 303 at the Locust Grove campus, 2130 Germanna Highway. Confirm the meeting point before heading out. Get the addresses for clinical days as soon as they’re available. Students can ride FRED buses free with a student ID, but check whether a route reaches your particular placement before relying on it.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Find classmates to study with between placements",
+        "Germanna’s Academic Center for Excellence offers facilitated study groups and tutoring on campus and online for credit students. Find a group for a course you share with other applicants. For a math question that can’t wait until the next group meeting, try the drop-in Math Center online.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Look beyond the last clinical day",
+        "The program prepares students for national board and regional clinical examinations. Ask faculty to walk you through the time between completing the final clinic and applying for work. Include exam scheduling, costs and the documents a graduate would need to collect from the college.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What happens if two schedules collide?",
+        "How far in advance do students know their clinic assignments? Which days would I need to keep free from paid work? Ask to see a sample week with class, lab, travel and supervised clinic time all marked on one calendar.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Germanna dental programs and selection criteria",
+        "https://germanna.edu/programs/dental"
+      ],
+      [
+        "Germanna 2026–27 attendance budget",
+        "https://germanna.edu/student-experience/paying-school/financial-aid/cost-attendance"
+      ],
+      [
+        "Germanna scholarship applications",
+        "https://germanna.edu/student-experience/paying-school/scholarships"
+      ],
+      [
+        "Germanna locations and campus maps",
+        "https://germanna.edu/about-germanna/contact-hours-locations"
+      ],
+      [
+        "Student transportation resources",
+        "https://germanna.edu/student-experience/personal-support/transportation-resources"
+      ],
+      [
+        "Academic Center for Excellence study groups",
+        "https://germanna.edu/academic-center-excellence"
+      ]
+    ]
+  },
+  "232867": {
+    "name": "New River Community College",
+    "route": "/colleges/virginia/new-river-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore New River Community College’s automation degree and certificates, check tuition and tutoring, and plan trips to Dublin or Christiansburg.",
+    "question": "Can I try industrial automation at New River before committing to an associate degree?",
+    "answer": "Yes. New River Community College lists two advanced manufacturing career studies certificates in instrumentation and control automation alongside its applied associate degree. Ask the department to mark the courses shared with the degree before you choose a shorter credential.",
+    "sections": {
+      "path": [
+        "What will you measure in the lab?",
+        "New River starts with quantities such as temperature, pressure and flow, then introduces control systems and robotics. A useful way to test your interest is to ask how a technician knows whether a reading makes sense. If tracking down an unexpected measurement sounds appealing, compare the instrumentation plan with the college’s mechatronics certificates and ask how the lab work differs.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring earlier coursework to the first appointment",
+        "After applying, gather your high school transcript, relevant scores and any college records. New River uses several measures to determine English and math placement. Advisors are available in Dublin and at the Christiansburg site. Have an advisor identify the math you need before your first technical course and whether it fits alongside the class you want to start with.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Check residency before pricing a full year",
+        "For 2026–27, New River’s full-time in-state estimate includes $5,126 in fall and spring tuition and fees. Students from five West Virginia counties, including Mercer and Monroe, may qualify for resident pricing through reciprocity. Confirm eligibility with Admissions and Records, include school code 005223 on the FAFSA and check aid eligibility for your specific certificate.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Plan around the site on the schedule",
+        "Pulaski Area Transit stops at the Dublin campus. Blacksburg Transit serves the Christiansburg site. Look up the location of each lab before planning the return trip, particularly if a second class meets at a different site. New River also points students to a carpool matching service for travel between locations.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Arrange the first tutoring session",
+        "The Academic Success Center offers free tutoring. In Dublin, meet your tutor inside the library in Martin Hall 226. In Christiansburg, the meeting point is upstairs in room 202. Bring an example of a calculation you found difficult, then ask classmates to compare how they labeled the units during the next study break.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Use an older job fair list for research",
+        "New River’s March 2026 job fair listed Control Equipment Company and Corning among participating businesses. Look for current technician openings directly with employers and note the skills they request. Take one posting to an instructor and ask which lab would give you a concrete example to discuss in an interview.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "Compare a certificate project with degree work",
+        "Which measurement can a student explain by the end of the first term? What would a degree student add to the same project? Ask which labs meet in Dublin, how often they run and when you could resume if you took a job after a certificate.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "New River instrumentation curriculum and certificates",
+        "https://www.nr.edu/instrumentation/"
+      ],
+      [
+        "Instrumentation and Control Automation Technology AAS",
+        "https://www.nr.edu/instrumentation/degree.php"
+      ],
+      [
+        "New River placement and advising",
+        "https://www.nr.edu/admissions/newstudent.php"
+      ],
+      [
+        "New River full-time annual estimates",
+        "https://www.nr.edu/fa/costofattendance.php"
+      ],
+      [
+        "Tuition and West Virginia reciprocity",
+        "https://www.nr.edu/tuition/"
+      ],
+      [
+        "New River financial aid questions",
+        "https://www.nr.edu/fa/faq.php"
+      ],
+      [
+        "Transit options for both locations",
+        "https://www.nr.edu/transit/"
+      ],
+      [
+        "Academic Success Center meeting locations",
+        "https://www.nr.edu/asc/faq.php"
+      ],
+      [
+        "March 2026 job fair employer list",
+        "https://www.nr.edu/jobfair/"
+      ]
+    ]
+  },
+  "172918": {
+    "name": "Alexandria Technical & Community College",
+    "route": "/colleges/minnesota/alexandria-technical-and-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Alexandria College’s mechatronics diploma and AAS in Minnesota, including lab hours, transfer credits, payment dates and student housing.",
+    "question": "Does the mechatronics diploma at Alexandria College save a semester?",
+    "answer": "Alexandria Technical & Community College lays out four semesters for both the diploma and the associate degree. The difference shows up in the final spring. The diploma plan lists 11 credits and 17 class hours a week, while the AAS lists 17 credits and 23 weekly hours.",
+    "sections": {
+      "path": [
+        "Look at the busiest fall first",
+        "The 66-credit diploma and 72-credit AAS both put you in hydraulic components and programmable logic controls labs in the third semester. Those two labs alone take 12 hours a week. The AAS adds two Minnesota Transfer Curriculum electives in the last spring. If you’re interested in finishing a bachelor’s later, ask the receiving college which electives would move you closer.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Could technical writing come off your schedule?",
+        "Alexandria’s application asks for your previous colleges and intended program. If you’ve already taken technical writing or public speaking, bring the course descriptions to advising. Ask whether they meet ENGL 1460 or COMM 1415 requirements. Transfer credit could free up time for a job even if the sequence of lab courses keeps you on the four-semester plan.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Check the payment date before aid arrives",
+        "Alexandria lists January 15 as the spring 2027 payment deadline and February 16 as the date the full balance is due. Check eServices for your account. If you plan to rely on a FAFSA submission to hold your classes, the college asks for at least a week of processing time before registration cancellation. Ask about the down payment option if timing is tight.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "What comes with a Foundation apartment?",
+        "The Foundation housing units beside campus come furnished, with kitchens and Wi-Fi. Compare a studio with a shared two- or four-bedroom unit and an Alexandria rental from the college’s roommate group. Housing applications open January 1 and processing starts in February. Ask when the lease ends if you plan to leave after your final spring lab.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Make the most of the gap between labs",
+        "Free tutoring is available online and in person. On campus, look for Room 305 in the main building. Bring your proposed work shifts to a success coach in Room 113 and block off both lab time and the hours you’ll need to finish drawings and reports.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Try explaining a machine to a teammate",
+        "The department records past SkillsUSA mechatronics team competitions. Ask about the current team and how partners divide the work. For a job interview, practice showing how you used a drawing from class to explain a mechanical problem to someone working on the electrical controls.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Compare the two final springs in person",
+        "Can I see a manufacturing automation project that both groups complete? Where do students practice between scheduled lab periods? If a local employer offers me daytime hours, which spring sections give me room to take them?",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Alexandria mechatronics schedules and credits",
+        "https://www.alextech.edu/programs/mechatronics/curriculum"
+      ],
+      [
+        "Alexandria application checklist",
+        "https://www.alextech.edu/apply"
+      ],
+      [
+        "Course and credit transfer policy",
+        "https://www.alextech.edu/policies-procedures/course-credit-transfer-mntc"
+      ],
+      [
+        "Alexandria payment calendar and aid deadlines",
+        "https://www.alextech.edu/college-services/tuition-payments"
+      ],
+      [
+        "Foundation housing and roommate options",
+        "https://www.alextech.edu/campus-amenities/housing"
+      ],
+      [
+        "Tutoring and success coaching",
+        "https://www.alextech.edu/student-success"
+      ],
+      [
+        "Mechatronics SkillsUSA team history",
+        "https://www.alextech.edu/programs/mechatronics/skillsusa"
+      ],
+      [
+        "Alexandria mechatronics labs and awards",
+        "https://www.alextech.edu/programs/mechatronics"
+      ]
+    ]
+  },
+  "172963": {
+    "name": "Anoka-Ramsey Community College",
+    "route": "/colleges/minnesota/anoka-ramsey-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore music at Anoka-Ramsey’s Coon Rapids campus. Find open ensembles, recording resources, scholarship options and questions to ask before transfer.",
+    "question": "Can I play in a band at Anoka-Ramsey before choosing a music major?",
+    "answer": "Yes. Anoka-Ramsey lists Rock and Pop Band, Concert Band and Jazz Ensemble among its open groups. Chamber Singers and Musical Theatre Ensemble require auditions. At Coon Rapids, even students majoring in another subject can use the Music Building’s practice rooms.",
+    "sections": {
+      "path": [
+        "Do you want to rehearse, write or record?",
+        "Joining an ensemble lets you try regular rehearsals alongside another major. For a more intensive schedule, look at the Music AFA. The program combines opportunities for individual instruction with subjects such as theory, songwriting and music business. Try bringing an original melody to a campus visit and asking where you’d learn to arrange it for other players.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Put rehearsals on the registration plan",
+        "First-time students complete online orientation after placement in English, reading and math. Watch your student email for advising instructions afterward. Bring your preferred ensemble and a backup to the meeting. If transfer is the goal, ask which agreements are current and whether the four-year department evaluates music theory, lessons and ensemble credits separately.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Would an online class make rehearsal days easier?",
+        "Anoka-Ramsey lists separate per-credit tuition rates for online and standard classroom courses. Price the same general education course both ways before trading a drive for an online section. Ask the music department about its foundation scholarships, then check which expenses for lessons, sheet music or instrument rental would still come out of pocket.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Try the trip with an instrument case",
+        "Use 11200 Mississippi Boulevard NW for the Coon Rapids campus. Visitor parking is free. Open the campus map and walk from the lot to the Music Building, then over to the Performing Arts Center, where the college typically holds concerts. A bass player may want to ask about unloading and storage before a long day of classes.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Give a song and an essay separate workspaces",
+        "The six individual practice rooms each have a Mac with music software. For a paper on a composer or a concert review, the Coon Rapids Writing Center is in SC163 inside the Academic Support Center. Upload a draft for emailed feedback if rehearsal uses up your break between classes.",
+        [
+          1,
+          5
+        ]
+      ],
+      "career": [
+        "Make a recording you can explain",
+        "Music students can use the Music Library’s audio and video recording services during regular business hours in fall and spring. Ask permission to record a rehearsal and keep notes on your role. When searching Handshake through your StarID, compare what local performance and production openings ask applicants to submit.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Hear the difference between two groups",
+        "Can I sit in on an open rehearsal before registration? Which ensemble plays student arrangements? If I’m preparing a transfer audition, how far ahead should I arrange a recording session and who can help me choose a take?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Anoka-Ramsey ensembles and recording services",
+        "https://www.anokaramsey.edu/life-at-arcc/art-creative-writing-music-and-theatre/index.html"
+      ],
+      [
+        "Music AFA in Coon Rapids",
+        "https://www.anokaramsey.edu/academics/all-degrees-and-certificates/music.html"
+      ],
+      [
+        "First-time student application and advising",
+        "https://www.anokaramsey.edu/admissions/how-to-apply/first-time-student.html"
+      ],
+      [
+        "Anoka-Ramsey tuition and fees",
+        "https://www.anokaramsey.edu/admissions/tuition-and-fees/index.html"
+      ],
+      [
+        "Coon Rapids campus map and address",
+        "https://www.anokaramsey.edu/locations/index.html"
+      ],
+      [
+        "Coon Rapids Writing Center",
+        "https://anokaramsey.edu/support/academic-support/tutoring-services/writing-services.html"
+      ],
+      [
+        "Anoka-Ramsey job and internship search",
+        "https://anokaramsey.edu/support/career-support/job-and-internship-opportunities.html"
+      ]
+    ]
+  },
+  "173063": {
+    "name": "Riverland Community College",
+    "route": "/colleges/minnesota/riverland-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Riverland’s Theatre and Musical Theatre pathways in Austin, Minnesota. Check entry terms, transfer questions, production roles and scholarships.",
+    "question": "Can I start a theatre degree at Riverland in the spring?",
+    "answer": "Riverland’s Austin course plans list both fall and spring entry for Theatre and a fall start for Musical Theatre. If you’re ready in January and want to sing on stage, ask which shared courses you can take before the musical theatre sequence begins.",
+    "sections": {
+      "path": [
+        "What would you practice each week?",
+        "Both four-semester plans include Beginning Acting and Theatre Activities. On the Theatre plan you’ll also see Speech for Performance. Musical Theatre includes both American Musical Theatre and Musical Theatre Performance. Think about your last rehearsal. Would you have liked more time working on how a line carries across the room, or figuring out how to move from dialogue into a song?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Confirm the degree title before mapping a transfer",
+        "Riverland’s Theatre program page calls the degree an Associate of Fine Arts, while the course sheet says Associate in Arts. Ask admissions to confirm the award for your entry term in writing. Share that plan with the university you’re considering and ask which courses apply to its theatre major and whether you’ll need a separate audition.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Two applications for an Austin student to check",
+        "Start with the Riverland Foundation’s general scholarship application. Students from Austin should also check the Hormel Foundation Austin Assurance Scholarship, which has its own requirements and application. If a travel course like London Dash is part of your plan, ask for a separate expense list and find out whether any award can cover the trip.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Plan the drive for the last rehearsal",
+        "Riverland lists two Austin buildings on 8th Avenue NW. East is at 1600 and West is at 1900. Confirm which entrance your director uses for evening rehearsals at the Frank W. Bridges Theatre. If someone is picking you up, agree on the exact door and leave time for putting away props.",
+        [
+          4,
+          2
+        ]
+      ],
+      "support": [
+        "Find a way into a show before you audition",
+        "The department welcomes students interested in building sets, running a show backstage and managing the stage. Find out when the crew first meets. For a script analysis assignment, Riverland’s tutors offer help with organizing an essay in person or online, which can be handy as opening night approaches.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Build a record of what happened backstage",
+        "Riverland’s summer partner, Summerset Theatre, offers student roles. Ask how to get involved and what a first production assignment might entail. A prospective stage manager could save an annotated rehearsal schedule, with permission, and be ready to explain how the team handled a late change.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Follow a set from the shop to the stage",
+        "Can a first-semester student see the scene shop and rehearsal space? Who teaches students to work with the lighting and sound teams? If I join a spring production, when would I need to be in Austin outside regular class hours?",
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Riverland Theatre course plan",
+        "https://www.riverland.edu/sheet/Theatre/index.cfm.html"
+      ],
+      [
+        "Musical Theatre course plan",
+        "https://riverland.edu/sheet/MusicalTheatreTransfer/index.html"
+      ],
+      [
+        "Riverland Theatre Transfer Pathway",
+        "https://riverland.edu/academics/programs/theatre-transfer-pathway-afa/description/"
+      ],
+      [
+        "Riverland Foundation and community scholarships",
+        "https://www.riverland.edu/tuition-aid/scholarships/"
+      ],
+      [
+        "Austin campus maps and hours",
+        "https://www.riverland.edu/about-riverland/driving-directions-hours-and-building-maps/index.html"
+      ],
+      [
+        "Riverland Theatre and Summerset opportunities",
+        "https://riverland.edu/student-life/fine-arts/theatre/index.html"
+      ],
+      [
+        "Riverland tutoring services",
+        "https://www.riverland.edu/student-services/tutoring-services/"
+      ]
+    ]
   }
 }

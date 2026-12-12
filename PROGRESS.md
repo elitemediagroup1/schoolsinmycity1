@@ -1,3 +1,27 @@
+# College-first progress · 2026-12-12
+
+[Draft PR #3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Full profiles and citations](content/college-profiles-local.json) · [Reviewed exceptions](content/college-status-review.json) · [Previous 20-profile build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48964079148/artifacts/16613065934)
+
+Five batches added 91 full profiles, 70 previously uncovered and 21 upgrades. The three original Long Island guides remain. The latest 18 cover Illinois, Michigan, Minnesota, North Carolina, Texas and Virginia. Campus directories, mobile and desktop navigation and 147 citations passed for that group. Each of the 94 profiles matched an active, open, degree-granting [HD2025](https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip) UNITID. The site retains its HD2024 names and routes, with the current Hillsborough and Alvin names explained in the guides.
+
+| Local reconciliation | Count |
+| --- | ---: |
+| Full guides in 13 states | 94 |
+| Short college answers still needing full profiles | 1,294 |
+| Colleges awaiting initial guidance | 2,487 |
+| Held college records | 72 |
+| Active college profiles outstanding | 3,781 |
+| City guides outstanding | 33,511 |
+| K–12 answers outstanding | 121,776 |
+
+The college union has 1,388 sourced records. The full-guide count is a subset. The 50 state answers, 1,725 city guides and 1,601 school answers are separate. Four new status reviews preserve historical routes and earn no coverage. St. Augustine, Lancaster Theological Seminary and Salus have successor institutions. Miller-Motte confirms Wilmington closed, although the institutional history and federal file give different dates. Its prior support-services answer has been retired.
+
+All 94 guides passed focused checks for early answers, citations, internal references, canonical URLs, typed structured data and exact duplicates. The 91 new profiles had 691 citation checks. Of those, 658 returned HTTP 200 directly and 33 were verified via independent web reads after automated access was blocked. This checkpoint is local. Check the new nationwide artifact against its source head before using it. Real provider playback, external performance, indexing and a final all-state content audit remain open.
+
+## Next research handoff
+
+Use the newest successful coverage export and current registries. The [queue tool](scripts/college_batch.py) now accepts `--hd2025 HD2025.zip` to flag campus identity differences. Eighty pending IDs have one or more flags, including 36 with no HD2025 match. A flag alone never establishes a closure. Keep the HD2024 route and verify each exception with the institution. Use `python scripts/test_college_cards.py --site STAGE --directory --ids UNITID ...` for new national guides and omit the final two options for the legacy card journeys. The previous [western cohort](https://github.com/elitemediagroup1/schoolsinmycity1/commit/105b6937b9554c7a4a305e54cda3d5a780335600) explains the remaining citation challenges.
+
 # Nationwide profile expansion · 2026-12-12
 
 After the [three-state card checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/81bda833f41a9c35530541d58230cc0a2899beea), 18 previously uncovered colleges in Arizona, Colorado, Oregon and Washington received individual guides. Each opened through its state directory at 375px and 1280px. The 135 official citations included 17 Maricopa college pages that blocked scripted requests but opened with their substantive content in web checks. Everett uses Washington state workforce and college preparation resources alongside the local transit agency. Phoenix College lists conflicting ASL lab registration codes. The guide directs students to confirm their section.

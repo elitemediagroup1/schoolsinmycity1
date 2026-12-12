@@ -578,5 +578,42 @@
       "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip",
       "https://nces.ed.gov/ipeds/complete-data-files/HD2025_Dict.zip"
     ]
+  },
+  "148876": {
+    "name": "St. Augustine College",
+    "status": "merged",
+    "reason": "St. Augustine College joined Lewis University. The federal directory now connects this Chicago record to Lewis University (UNITID 146612). Use Lewis’s St. Augustine information to check where your classes meet.",
+    "source_urls": [
+      "https://www.lewisu.edu/st-augustine/",
+      "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
+    ]
+  },
+  "213446": {
+    "name": "Lancaster Theological Seminary",
+    "status": "merged",
+    "reason": "Moravian University announced completion of the acquisition of Lancaster Theological Seminary in August 2025. Look for the School of Theology at Moravian when comparing degree options and confirm which courses meet in Lancaster.",
+    "source_urls": [
+      "https://news.moravian.edu/2025/08/12/new-school-of-theology/",
+      "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
+    ]
+  },
+  "214564": {
+    "name": "Salus University",
+    "status": "merged",
+    "reason": "Drexel announced final approval of the Salus merger in July 2025. Search Drexel’s Elkins Park campus for program contacts and visit information. Confirm the campus before booking travel to Philadelphia.",
+    "source_urls": [
+      "https://drexel.edu/about/salus",
+      "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
+    ]
+  },
+  "198978": {
+    "name": "Miller-Motte College-Wilmington",
+    "status": "closed",
+    "reason": "Miller-Motte confirms its Wilmington campus closed. Its history gives 2024, while the federal directory records a closure date in April 2025. The Wilmington address is historical. Use the college’s current campus list when checking where a program is offered.",
+    "source_urls": [
+      "https://www.miller-motte.edu/blog/news/the-history-of-miller-motte-college/",
+      "https://www.miller-motte.edu/about-miller-motte-college/",
+      "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
+    ]
   }
 }
