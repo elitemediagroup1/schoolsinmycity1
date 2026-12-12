@@ -1798,5 +1798,2305 @@
       ]
     ],
     "name": "Florida International University"
+  },
+  "187134": {
+    "name": "The College of New Jersey",
+    "route": "/colleges/new-jersey/the-college-of-new-jersey/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan TCNJ’s elementary education dual major, compare in-state costs and see how classroom placements affect a student’s commute from Ewing.",
+    "question": "Do elementary education students at The College of New Jersey need a second major?",
+    "answer": "Yes. TCNJ pairs elementary education with a second major in one of 12 approved subjects. Someone drawn to teaching children through art, math or Spanish can study that subject in depth while preparing for New Jersey certification in kindergarten through sixth grade.",
+    "sections": {
+      "path": [
+        "Try planning two versions of the first year",
+        "Take two subjects you would enjoy teaching and compare the first-year course sequences. For example, biology and integrative STEM education are both options. Ask each adviser which classes must come first and where classroom observations fit. That comparison may tell you more about the workload than the names of the majors.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Transferring with credits in one subject",
+        "TCNJ weighs the college transcript more heavily as a transfer applicant accumulates credits. At a transfer information session, bring your course list and mark which classes you expect to count toward the second major. Ask whether a missing education course would push back the start of your teaching practicum.",
+        [
+          4,
+          0
+        ]
+      ],
+      "cost": [
+        "Set aside money for school visits",
+        "TCNJ’s 2026–27 in-state undergraduate budget lists $16,384 for tuition and $4,602 in mandatory fees. Complete the FAFSA and watch for verification requests. The college budgets $2,000 for transportation. Compare that allowance with your own travel costs for a semester of full-time student teaching.",
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Where would you leave from each morning?",
+        "TCNJ places candidates in partner districts within 35 miles of campus. Even a student living in Ewing may need a plan for an early school arrival. On a housing tour, compare the connected lounges of Allen, Brewster and Ely with Centennial Hall’s location between Lake Sylvia and the library.",
+        [
+          1,
+          7
+        ]
+      ],
+      "support": [
+        "Meet other future teachers",
+        "The department lists Educators4Equity and the Teachers of Young Children Association among its student groups. Ask which meetings welcome first-year students. For help organizing written reflections after a classroom visit, the Tutoring Center allows up to three writing consultations a week.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Build a record of how your teaching changes",
+        "TCNJ describes a progression from first-year observations to junior teaching practica and a full semester teaching as a senior. Keep a sample lesson plan and revise it after feedback so you can explain your decisions in a job interview.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Take one question to the placement office",
+        "How do candidates get to a partner school without a car? Ask how far in advance you learn the address and whether a second major affects the grade levels or subjects you observe.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Elementary education and second majors",
+        "https://eeced.tcnj.edu/programs/elementary-education/"
+      ],
+      [
+        "Classroom observations and student teaching",
+        "https://education.tcnj.edu/careers-and-networking/student-teaching/"
+      ],
+      [
+        "In-state undergraduate expenses",
+        "https://financialaid.tcnj.edu/undergraduate-in-state-cost-of-attendance-for-2026-27/"
+      ],
+      [
+        "Federal and state aid applications",
+        "https://financialaid.tcnj.edu/sources-of-financial-aid/financial-assistance-for-undergraduate-students/"
+      ],
+      [
+        "Transfer review and information sessions",
+        "https://admissions.tcnj.edu/applications/transferapplicants/"
+      ],
+      [
+        "Education student organizations",
+        "https://eeced.tcnj.edu/department-info/student-organizations/"
+      ],
+      [
+        "Tutoring and writing consultation policy",
+        "https://tutoringcenter.tcnj.edu/apply-for-a-tutor/tutoring-center-appointment-and-cancellation-policy/"
+      ],
+      [
+        "First-year residence halls",
+        "https://housing.tcnj.edu/freshman-year-experience/"
+      ]
+    ],
+    "template_sha256": "2f830f27376c008d483020122754bd2b717f636a40b0f315550f991a3658de2c"
+  },
+  "186201": {
+    "name": "Ramapo College of New Jersey",
+    "route": "/colleges/new-jersey/ramapo-college-of-new-jersey/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check Ramapo’s direct nursing application, four-year BSN sequence and clinical travel expectations before deciding where to live in Mahwah.",
+    "question": "Can I start undecided at Ramapo College and switch into nursing?",
+    "answer": "No. For Ramapo’s traditional four-year nursing degree, you must select nursing on the application. The college says students admitted under another major or as undecided cannot switch into nursing later. This makes the Mahwah program a better fit for someone ready to choose nursing before admission.",
+    "sections": {
+      "path": [
+        "When does nursing practice enter the schedule?",
+        "Ramapo’s plan for students entering the major in 2026–27 includes two terms of anatomy and physiology with labs. In the fall of year three, Foundations of Nursing Practice and Integrative Clinical Strategies I appear alongside research and health assessment. Compare that semester with your current work commitments before assuming you can keep the same shifts all four years.",
+        [
+          7
+        ]
+      ],
+      "admission": [
+        "Which application date matters?",
+        "The traditional BSN program lists December 15 as its deadline for the following fall. Ramapo encourages medical work or volunteering and accepts applicants without that experience. If you hope to add a minor, bring a proposed course list to the nursing adviser at orientation.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Build a budget around the clinical calendar",
+        "For fall 2026 and spring 2027, Ramapo lists a flat in-state tuition rate of $9,160 per semester for 12 to 18 credits. Use school code 009344 on the FAFSA. Include trips to clinical sites in your budget, even if you plan to live in a residence hall.",
+        [
+          2,
+          6,
+          1
+        ]
+      ],
+      "daily": [
+        "A trip to Mahwah is only part of the commute",
+        "Nursing students arrange their own transportation to clinical sites. Ramapo identifies The Valley Hospital as a major partner and also lists community agencies. Check the route for an early start once you have an assignment. Between classes on campus, J. Lee’s is a gathering spot for commuters.",
+        [
+          1,
+          5
+        ]
+      ],
+      "support": [
+        "Find a mentor before the first rotation",
+        "The Nursing Student Organization offers peer mentoring and panel discussions. Ask a student a year ahead how they scheduled practice in the skills lab and how much notice they had before a change of clinical location.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Look beyond the hospital floor",
+        "The college’s partners include Valley Home Care and the Bergen County Department of Public Health. Through the student organization’s alumni conversations, ask how responsibilities differ in a home visit, a community program and a hospital unit.",
+        [
+          1,
+          4
+        ]
+      ],
+      "visit": [
+        "Walk through a simulated patient encounter",
+        "At the simulation lab, ask who observes the exercise and how students get feedback. What can you repeat before you see a patient in a clinical setting? Where would you go to practice a skill between scheduled sessions?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Nursing skills and simulation labs",
+        "https://www.ramapo.edu/academics/nursing-health-programs/"
+      ],
+      [
+        "Clinical partners and travel expectations",
+        "https://www.ramapo.edu/nursing/bsn-generic/clinical-unique-experiences/"
+      ],
+      [
+        "Ramapo tuition and housing rates",
+        "https://www.ramapo.edu/consumer-information/undergraduate-cost-of-attendance/"
+      ],
+      [
+        "Traditional BSN admissions questions",
+        "https://www.ramapo.edu/nursing/bsn-generic/faq/"
+      ],
+      [
+        "Nursing Student Organization mentoring",
+        "https://www.ramapo.edu/clubs/organization/nursing-student-organization-nso/"
+      ],
+      [
+        "Commuter spaces and student activities",
+        "https://www.ramapo.edu/csi/commuter-affairs/involvement-frequently-asked-questions/"
+      ],
+      [
+        "Ramapo financial aid application guide",
+        "https://www.ramapo.edu/finaid/faqs/"
+      ],
+      [
+        "2026–27 four-year nursing plan",
+        "https://www.ramapo.edu/recommended-graduation-plan-2026/snh/nursing/"
+      ]
+    ],
+    "template_sha256": "27eebc5c5ecaaec16e2661eeeaeedeff71b97b322698c3b9cd3366cdbfb84684"
+  },
+  "186867": {
+    "name": "Stevens Institute of Technology",
+    "route": "/colleges/new-jersey/stevens-institute-of-technology/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how a paid Stevens co-op fits an engineering degree, which fees continue during work terms and how to plan a commute through Hoboken.",
+    "question": "Can I alternate paid work and engineering classes at Stevens?",
+    "answer": "Yes. Stevens offers a competitive co-op program that alternates academic semesters with full-time paid work related to your degree. A student weighing an offer should map the job dates against the engineering design courses and set aside money for fees during the work term.",
+    "sections": {
+      "path": [
+        "From a first design brief to the Innovation Expo",
+        "Stevens puts hands-on design into every semester of its engineering curriculum. The senior project spans two semesters and brings students together to solve a technical problem. One team combined computer and software engineering to build a greenhouse monitoring system. If that sounds appealing, consider which part you’d like to own, from choosing sensors to interpreting what they report.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check the senior-year math schedule",
+        "For engineering, computer science and applied sciences applicants, Stevens recommends four years of math including calculus, along with biology, chemistry and physics as lab sciences. If your school offers precalculus as its last course, ask admissions how to explain the options available to you.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Which charges continue on co-op?",
+        "Stevens lists full-time tuition of $32,765 per semester for incoming first-year students taking 12 to 18 credits in 2026–27. General service and student activity fees also apply on co-op. Request an example work-term bill before budgeting a paycheck. Domestic applicants pursuing need-based Stevens aid should file both the CSS Profile and the FAFSA.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "Test the last part of the trip through Hoboken",
+        "The free Stevens Shuttle provides shared rides on demand between campus sites and selected Hoboken locations. Use the shuttle app to check where you can board after class. Check your employer’s address separately when deciding whether to stay in Hoboken for a work term.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "A place to try robotics and get help on a course",
+        "Stevens IEEE welcomes students interested in robotics and wireless communications. If the first design course exposes a gap in your math preparation, the Academic Support Center offers free individual tutoring as well as walk-in help.",
+        [
+          7,
+          5
+        ]
+      ],
+      "career": [
+        "Choose a role that adds a new skill",
+        "Eligible programs include computer engineering, civil engineering and cybersecurity. Bring a design project to the Career Center and identify one skill missing from your portfolio. Use it to compare what each employer expects you to do on a typical day.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask a capstone team about timing",
+        "Did a co-op influence your choice of project? How did you schedule a return to campus for both capstone semesters? Which prototype did the team abandon before the Innovation Expo, and why?",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Stevens cooperative education and eligible programs",
+        "https://www.stevens.edu/career-center/cooperative-education-program"
+      ],
+      [
+        "Engineering design sequence and senior projects",
+        "https://www.stevens.edu/school-engineering-science/undergraduate-studies/design-spine"
+      ],
+      [
+        "Undergraduate tuition and co-op fees",
+        "https://www.stevens.edu/page-chapter/tuition-and-fees"
+      ],
+      [
+        "First-year academic preparation",
+        "https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-students"
+      ],
+      [
+        "Stevens Shuttle service",
+        "https://www.stevens.edu/transportation-and-parking/stevens-shuttle"
+      ],
+      [
+        "First-year tutoring and academic support",
+        "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/first-year-academics"
+      ],
+      [
+        "Financial aid application forms",
+        "https://www.stevens.edu/page-right-nav/applying-for-financial-aid"
+      ],
+      [
+        "Stevens IEEE student group",
+        "https://ducklink.stevens.edu/IEEE/club_signup"
+      ]
+    ],
+    "template_sha256": "a127609eac2cba85600d3f661de703a28a99726e2e3b50e070af0768a0971465"
+  },
+  "186876": {
+    "name": "Stockton University",
+    "route": "/colleges/new-jersey/stockton-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Stockton’s marine science degrees, plan a trip from Galloway to the Port Republic field station and budget for tuition and field days.",
+    "question": "Where do Stockton University marine science students go for fieldwork?",
+    "answer": "Stockton’s Marine Field Station is in Port Republic, a separate destination from the Galloway campus. Students can work on estuaries and nearshore waters there. Before choosing a place to live, find out where your first field course meets and how early you need to arrive.",
+    "sections": {
+      "path": [
+        "Start with a question about the coast",
+        "If you want to understand what moves sediment along the Jersey Shore, look at geological oceanography. If you’re drawn to the organisms living in those waters, explore marine biology. Stockton describes the B.S. as a common route toward technical work or graduate study and the B.A. as a choice for students interested in teaching. Ask an adviser to compare the math and physics commitments.",
+        [
+          7
+        ]
+      ],
+      "admission": [
+        "Include the course you took in high school",
+        "Stockton asks transfer applicants for transcripts from every college attended. That includes college coursework completed in high school, even a single class. Applicants with 16 to 24 earned credits also need proof of high school graduation. If you took a science course with a lab, ask how each part fits the marine science sequence.",
+        [
+          3,
+          7
+        ]
+      ],
+      "cost": [
+        "What would a full year in Galloway cost?",
+        "For 2026–27, Stockton lists $17,256 in annual in-state tuition and fees before housing and meals. File the FAFSA each year for federal and state aid consideration. When comparing a residence hall with commuting, price travel for field days separately from your regular campus trips.",
+        [
+          2,
+          8,
+          1
+        ]
+      ],
+      "daily": [
+        "Map three destinations",
+        "A Stockton ID gets you on the free shuttle between Galloway and Atlantic City. The station in Port Republic needs its own travel plan. Ask the instructor whether the group meets on campus or at the station, especially if you have another class after the boat returns.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "An aquarium group and a place to work on math",
+        "The Aquarium & Aquaculture Club brings students together around aquatic husbandry. For help with a quantitative course, select it in Ospreys Navigate to find the available math tutors and drop-in hours.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "What can you learn aboard a research vessel?",
+        "Field station training includes line handling and small vessel operations. Stockton also lists sonar systems and a remotely operated vehicle among its equipment. Ask which student jobs involve collecting data and which involve interpreting a survey back on shore.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to follow one survey",
+        "How does the crew decide where to sample? When weather cuts a trip short, what happens to the class project? Ask whether visiting the Port Republic facilities requires a separate appointment.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Marine science facilities and student research",
+        "https://stockton.edu/sciences-math/mars-facilities.html"
+      ],
+      [
+        "Port Republic Marine Field Station",
+        "https://stockton.edu/marine/"
+      ],
+      [
+        "Stockton tuition and fees",
+        "https://stockton.edu/admissions/costs.html"
+      ],
+      [
+        "Transfer transcript requirements",
+        "https://stockton.edu/admissions/transfer-requirements.html"
+      ],
+      [
+        "Galloway and Atlantic City shuttle",
+        "https://stockton.edu/parking/atlantic-city-shuttle.html"
+      ],
+      [
+        "Marine science clubs and societies",
+        "https://www.stockton.edu/sciences-math/mars-club.html"
+      ],
+      [
+        "Ospreys Navigate math tutoring",
+        "https://stockton.edu/tutoring-center/math-center/find-a-tutor.html"
+      ],
+      [
+        "Degrees and marine science concentrations",
+        "https://stockton.edu/sciences-math/mars-interest.html"
+      ],
+      [
+        "Annual financial aid requirements",
+        "https://stockton.edu/financial-aid/financial-aid-essential-information/terms-and-conditions.html"
+      ]
+    ],
+    "template_sha256": "4b2a4f94ac9c2f12f38359c8d5d33e22acbf856f32e842e3ad5ae4231b633241"
+  },
+  "183743": {
+    "name": "Bergen Community College",
+    "route": "/colleges/new-jersey/bergen-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Bergen Community College’s culinary certificate fits an associate degree, where students cook in Paramus and when to check the bistro calendar.",
+    "question": "Can I earn a culinary certificate at Bergen and keep the credits for an associate degree?",
+    "answer": "Yes. Bergen Community College says all 30 credits from its culinary arts certificate can count toward its 60-credit AAS pathway. Students typically finish the certificate in two semesters, so you can earn a credential before deciding how far to take hospitality studies.",
+    "sections": {
+      "path": [
+        "Choose between a kitchen class and a credential",
+        "If you want to try a technique for a few evenings, look at Bergen’s continuing education options. The academic certificate is a different commitment, with training in professional kitchens and restaurant service. If you want to manage a dining room, ask how the certificate fits the hotel and restaurant management degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Put the right program in Self Service",
+        "Complete placement or submit a waiver and set up Self Service before meeting an adviser. Bring the certificate and degree plans to that conversation. Confirm which program you’re entering and how your first kitchen course fits both plans. You’ll use Self Service to choose the actual class times and register.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Does your home county offer culinary training?",
+        "Bergen County residents taking at least six credits can check Bergen’s tuition assistance criteria and file the FAFSA. If you live elsewhere in New Jersey and your county college lacks the program or an available seat, ask about a chargeback. Home county approval can bring your tuition down to the in-county rate.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Locate the kitchens before planning a second class",
+        "R. Neil Ender Hall houses teaching kitchens on the east side of the Paramus campus. If your schedule also includes Lyndhurst, the free Bergen shuttle leaves from the Student Center at Pitkin. It runs on weekdays during classes, with no summer or weekend service. Allow time to finish cleanup and reach the pickup point.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Find a classmate who knows the service routine",
+        "The Hospitality Management Club is a place to ask students how they handle shifts alongside coursework. If a job keeps you away from Paramus between classes, check whether the tutoring center covers your course online through WebEx.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Watch how the dining room and kitchen work together",
+        "At the Bergen Room Bistro, students rotate stations under faculty supervision. The college announced a fall 2026 closure for the student café. Check the latest service calendar before planning a lunch visit. Ask an instructor how students practice timing orders and responding to guest feedback during a service.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Follow one order from start to finish",
+        "Which course first puts me on a service team? How much time should I allow for setup and cleanup beyond the posted lab hours? Can I see the equipment list before I decide whether to keep a weekend restaurant shift?",
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Bergen culinary arts certificate and degree options",
+        "https://bergen.edu/culinary/"
+      ],
+      [
+        "New student advising and registration",
+        "https://bergen.edu/admissions/new-student-advising/new-student-checklist/"
+      ],
+      [
+        "Bergen tuition assistance",
+        "https://free.bergen.edu/"
+      ],
+      [
+        "Bursar’s county chargeback process",
+        "https://bergen.edu/bursar/chargebacks/"
+      ],
+      [
+        "Ender Hall teaching kitchens",
+        "https://bergen.edu/about-us/locations/paramus/r-neil-ender-hall/"
+      ],
+      [
+        "Paramus and Meadowlands shuttle service",
+        "https://bergen.edu/student-life/bcc-shuttle/"
+      ],
+      [
+        "Bergen student clubs",
+        "https://bergen.edu/student-life/clubs-associations-and-organizations/"
+      ],
+      [
+        "Tutoring Center services",
+        "https://bergen.edu/tutoring/tutoring-center/"
+      ],
+      [
+        "Bergen Room Bistro service updates and student roles",
+        "https://bergen.edu/culinary/more-info/the-bergen-room/"
+      ]
+    ],
+    "template_sha256": "d8c2bba5cfb728f72b63afd9398b9e4d2d862bac1355d0451867a0b5d7010f4f"
+  },
+  "183859": {
+    "name": "Brookdale Community College",
+    "route": "/colleges/new-jersey/brookdale-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Brookdale’s GM dealership program with general automotive training in Lincroft. Check placement, financial aid and travel between school and work.",
+    "question": "How much of Brookdale’s GM automotive program happens at a dealership?",
+    "answer": "Brookdale divides each semester of its two-year GM-ASEP degree between classes at the college and work at a GM dealership. Ask the program coordinator for the dates of both blocks before setting hours with another employer.",
+    "sections": {
+      "path": [
+        "Compare two ways into auto service",
+        "The dealership rotation is the defining feature of GM-ASEP. If you’re still choosing a type of shop, compare the General Automotive degree with the 43-credit certificate. Brookdale includes service advising and parts counter work among the certificate’s possible career paths. Ask to see a week of lab assignments for each route.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check two sets of testing rules",
+        "GM-ASEP has its own testing and prerequisites. Contact the automotive coordinator about those even if you qualify for a college placement waiver. For example, Brookdale’s full waiver based on 24 college credits requires grades of C or better and coursework in English composition and math above elementary algebra.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Read your aid offer again after registration",
+        "Brookdale checks enrolled courses for aid eligibility overnight. The day after you register, open My Student Account and compare tuition and fees with anticipated aid. Ask how the dealership portion appears on your schedule and get a separate estimate for tools and travel before using a projected refund to cover them.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Make two trips before you commit",
+        "For the Lincroft campus, look for the roundabout on Newman Springs Road. Brookdale points visitors to Lot 5 for admissions and Bankier Library. Once you know where your dealership would be, try that commute at the proposed start time too. A short ride to class tells you little about the work block.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Stay connected during a dealership block",
+        "Brookdale lists a Car Club among its active groups. Ask members when they meet and whether events fit your work rotation. If you’re taking a math course, the Math Lab lists sessions in Lincroft and online appointments that could save a second trip to campus.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Read a job posting like a training plan",
+        "Use Brookdale’s Handshake listings to compare a service adviser opening with a technician role. Bring the requirements to the automotive department and ask which skills you’ll practice in the 12-bay lab and which you’d learn at the dealership. Ask how to document that experience for a future employer.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask the ASEP coordinator about the handoff",
+        "Who finds the dealership, and when would I know its location? What happens to my semester if a placement changes? Could I look at the checklist instructors and supervisors use when a student comes back to campus?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Brookdale automotive degrees and GM-ASEP schedule",
+        "https://www.brookdalecc.edu/academics/division-mathematics-technology/automotive-technology/"
+      ],
+      [
+        "College placement and waiver criteria",
+        "https://www.brookdalecc.edu/testing-services/placement-testing/"
+      ],
+      [
+        "Brookdale aid offers and course eligibility",
+        "https://www.brookdalecc.edu/financial-aid/about-your-award/"
+      ],
+      [
+        "Lincroft entrance and parking guide",
+        "https://www.brookdalecc.edu/about/maps-and-directions/"
+      ],
+      [
+        "Active clubs at Brookdale",
+        "https://www.brookdalecc.edu/student-life-activities/clubs/"
+      ],
+      [
+        "Math Lab and online tutoring appointments",
+        "https://www.brookdalecc.edu/academic-tutoring/schedule-a-tutoring-appointment/"
+      ],
+      [
+        "Brookdale Career Center and Handshake",
+        "https://www.brookdalecc.edu/career-center/career-center-resources/handshake-for-students/"
+      ]
+    ],
+    "template_sha256": "4f25271f5228181c5b01d5f57c4fa187f30b28e19d914d70aa5bc571f53d38c2"
+  },
+  "184180": {
+    "name": "County College of Morris",
+    "route": "/colleges/new-jersey/county-college-of-morris/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Start with a six-credit certificate at County College of Morris and see how it fits a mechanical engineering technology degree in Randolph.",
+    "question": "Can I try mechanical engineering technology at County College of Morris before committing to a degree?",
+    "answer": "Yes. CCM offers a six-credit Assembly and Testing certificate whose courses can count toward an associate degree. It’s a short way to see whether you enjoy testing a product and checking the quality of the finished work.",
+    "sections": {
+      "path": [
+        "From a drawing to a finished part",
+        "Compare Assembly and Testing with the Mechanical CAD certificate if you’d prefer to draw parts on a computer. The mechanical engineering technology AAS brings those interests together. Its 40-credit technical core includes drafting, materials, manufacturing and circuits, and students complete a final project. Ask to see how a student team checked whether its finished part matched the drawing.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Find your starting point in math",
+        "Send official college transcripts if you want transfer credit. CCM also reviews prior work for testing exemptions. Before your new student advising session, gather the course descriptions for math and physics you’ve already taken. Ask where you can enter the sequence leading to Technical Physics I and II.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Will a short certificate qualify for aid?",
+        "CCM lists a six-credit minimum per term for New Jersey’s Community College Opportunity Grant. Six credits spread across two terms would miss that threshold in both. Confirm that your specific certificate and courses qualify before budgeting for aid. If you recently moved to Morris County, check the residency declaration process for billing.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Walk from Lot 6 to the lab",
+        "The Randolph campus bus stop is in Lot 6 by the lower entrance to the Student Center. Find your lab building on the campus map and walk back to the stop at the end of a typical lab period. Check the return bus time before choosing an evening section.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Meet other builders in Randolph",
+        "The Engineering Club connects students with classmates and professional resources. Ask members which math topics came up most in their first labs. For help after a work shift, check Blackboard for subjects covered by Brainfuse. CCM also offers in-person tutoring and science review sessions.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Decide where you want to work on a production team",
+        "A CAD designer and a quality assurance technician can look at the same drawing with very different questions. Ask about local co-op roles that involve revising a model or measuring a finished part. Find out which lab classes employers expect before you apply.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Take a certificate plan to the department",
+        "Which Assembly and Testing courses would I take first? When could I use the coordinate measuring machine, and how would those classes fit my degree plan if I later wanted to transfer to NJIT?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Mechanical engineering technology degrees, certificates and labs",
+        "https://www.ccm.edu/programs/mechanical-engineering/"
+      ],
+      [
+        "New student application and placement steps",
+        "https://www.ccm.edu/admissions/for-new-students/"
+      ],
+      [
+        "CCM state grant requirements",
+        "https://www.ccm.edu/financial-aid/state-grants/"
+      ],
+      [
+        "Morris County residency and billing",
+        "https://www.ccm.edu/admissions/records-registration/residency/"
+      ],
+      [
+        "Randolph campus map and bus stop",
+        "https://www.ccm.edu/meet-ccm/about/maps-directions/"
+      ],
+      [
+        "CCM Engineering Club and other organizations",
+        "https://www.ccm.edu/meet-ccm/campus-life/student-clubs-and-organizations/"
+      ],
+      [
+        "CCM tutoring and Blackboard support",
+        "https://www.ccm.edu/student-support/tutoring-academic-support/"
+      ]
+    ],
+    "template_sha256": "5521080c1d71239b1e00260ce5669a15d4495fef8e004d7d5fe3e21c779f4a6f"
+  },
+  "185262": {
+    "name": "Kean University",
+    "route": "/colleges/new-jersey/kean-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Kean University’s industrial design degree in Union, from portfolio review and prototype costs to the train ride and internship options.",
+    "question": "What goes into an industrial design portfolio for Kean University?",
+    "answer": "Michael Graves College asks for 10 to 12 original pieces, plus a response to the essay or questions in the application portal. For industrial design, pick work that lets a reviewer see how you turn an observation into a sketch and a sketch into an object.",
+    "sections": {
+      "path": [
+        "Start with something you use every day",
+        "Take a water bottle that’s awkward to open with one hand. Would you enjoy watching people use it, drawing a different cap and building a model to test? Kean’s Bachelor of Industrial Design takes students from drawing and three-dimensional design into computer modeling, user research and fabrication. Studio time means revisiting ideas after someone tries them.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Separate the pieces before uploading",
+        "Michael Graves College sends portfolio instructions by email after you apply. Its guidelines call for individual uploads, with exceptions for a sketchbook or details of a single piece. You can mix school assignments with work made on your own. A current Kean student applying to change into the program also needs a portfolio.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What’s included in the semester bill?",
+        "For 2026–27, Kean lists $8,185.34 in standard undergraduate tuition and mandatory fees per semester for 12 to 19 credits. Ask which model materials you’ll need to buy separately. Eligible incoming fall freshmen can check Kean Tuition Promise for help covering tuition and fees remaining after other aid.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the trip with a model in hand",
+        "Union Station on the Raritan Valley Line sits across from Kean’s main campus on Green Lane. Elizabeth Station is about two miles away. Time the trip from Union Station to your studio, then ask where you could store a large prototype between a morning critique and the ride home.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Practice the pitch before your critique",
+        "Kean’s Learning Support Services and Writing Center offer help with presentations on the first floor of the Nancy Thompson Learning Commons. Bring a draft explanation of what changed between two prototypes. Cougar Link lists student organizations and events where you can meet people outside your studio group.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Build a portfolio for the next audience",
+        "Kean requires an internship or practicum in industrial design. Save early sketches, tests and discarded versions as you go. At a professional portfolio review, those images can help you explain why you changed a material or moved a control, even when the final product looks simple.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see a prototype twice",
+        "Could I see the first model and the final version of one student project? What did the designer learn from a user? Which fabrication tools could I book on my own, and which require a supervised studio session?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Kean industrial design studios and professional experience",
+        "https://www.kean.edu/academics/programs/industrial-design"
+      ],
+      [
+        "Michael Graves College portfolio requirements",
+        "https://www.kean.edu/michaelgravescollege/admissions-mgc"
+      ],
+      [
+        "Kean 2026–27 tuition and fees",
+        "https://www.kean.edu/offices/student-accounting/tuition-and-fees-2026-2027"
+      ],
+      [
+        "Kean Tuition Promise eligibility",
+        "https://www.kean.edu/tuition-promise"
+      ],
+      [
+        "Union campus train and bus directions",
+        "https://www.kean.edu/map-and-directions"
+      ],
+      [
+        "Kean student support and presentation coaching",
+        "https://www.kean.edu/offices/student-success-and-retention/kean-university-campus-resources"
+      ],
+      [
+        "Cougar Link groups and events",
+        "https://www.kean.edu/offices/center-leadership-and-service/cougar-link-overview"
+      ]
+    ],
+    "template_sha256": "8178d42c1ace10a4c10bdb5c0ff82c61aed6a8222a708adf072e464759205afd"
+  },
+  "190521": {
+    "name": "CUNY Borough of Manhattan Community College",
+    "route": "/colleges/new-york/cuny-borough-of-manhattan-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare BMCC’s video production classes, studio work and internship options with tuition, financial aid and the commute to Lower Manhattan.",
+    "question": "Does BMCC require a production internship to earn the video arts degree?",
+    "answer": "No. In BMCC’s Video Arts and Technology AS, you can meet the experiential learning requirement through MEA 371, the internship, or MEA 201, Career Planning. That choice matters if you want production experience and need to keep a regular work shift while studying in Lower Manhattan.",
+    "sections": {
+      "path": [
+        "What happens before the first edit?",
+        "In VAT 100, you work with cameras, lights and microphones while learning how a picture forms and what happens when files are compressed. The degree also covers scripts, sound and post-production. If your favorite part is assembling clips, try recording an interview in a noisy room. Deciding what to fix on location is part of the job too.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Applying with an earlier college transcript",
+        "Choose the freshman or transfer application through CUNY and follow BMCC’s transcript instructions for that category. The college prefers official digital records sent directly from the school. If you took a production course elsewhere, bring the outline to advising and ask how its lab hours compare with VAT 100 before planning the rest of your sequence.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Price the schedule you can keep",
+        "In December 2026, BMCC listed $2,400 per semester in tuition for a full-time New York City resident pursuing a degree on campus and $210 per credit for part-time study. That puts nine credits at $1,890 before fees. If aid is missing from CUNYfirst, check for BMCC’s federal code, 002691, on your FAFSA and ask how a lighter schedule changes your award.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Which Chambers Street exit gets you close?",
+        "For the main building at 199 Chambers Street, BMCC puts the walk west at two blocks from the 1, 2 or 3 and three blocks from the A or C. Check the building on each course listing before relying on that trip time. Leave a margin for returning gear after a lab.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Find a crew on Wednesday",
+        "BMCC sets aside Wednesdays from 2 to 3:50 p.m. for clubs in fall and spring. Ask a group planning an event if it wants a short video. Agree on permission, the audience and where the piece will appear before recording. For feedback on presenting that project to an employer, book a career appointment through Handshake.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Decide which experience you need next",
+        "Look through BMCC’s Film, Video and Entertainment internship resources and pick two openings. If both ask for samples, identify the class project that best shows your own contribution. Ask a faculty member about eligibility for MEA 371 and whether Career Planning would be a better fit while you build that reel.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to trace one shoot through the building",
+        "When can a student book a studio with a green screen? Which parts of the shoot require staff supervision? Can I finish an edit on campus between evening classes, and what should I bring for backing up the footage?",
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "BMCC video arts curriculum and requirements",
+        "https://www.bmcc.cuny.edu/academics/departments/media-arts-and-technology/video-arts-and-technology/"
+      ],
+      [
+        "BMCC application instructions",
+        "https://help.bmcc.cuny.edu/37085/kb/article/100431/how-to-apply-%20How-do-I-apply-to--BMCC"
+      ],
+      [
+        "Official transcript delivery",
+        "https://help.bmcc.cuny.edu/37085/kb/article/101917/transcripts-address-mailing-where-send"
+      ],
+      [
+        "BMCC bursar’s tuition table",
+        "https://www.bmcc.cuny.edu/students/bursar/tuition-and-fees/"
+      ],
+      [
+        "BMCC financial aid status and FAFSA code",
+        "https://help.bmcc.cuny.edu/37085/kb/article/101364/financial-aid-status"
+      ],
+      [
+        "BMCC directions by building",
+        "https://www.bmcc.cuny.edu/about-bmcc/directions/"
+      ],
+      [
+        "BMCC club hours",
+        "https://www.bmcc.cuny.edu/student-affairs/student-activities/clubs/"
+      ],
+      [
+        "Internship search and industry guides",
+        "https://www.bmcc.cuny.edu/academics/experiential/students/opportunities/"
+      ],
+      [
+        "Media Center studio facilities",
+        "https://www.bmcc.cuny.edu/irt/media-center/media-labs-studios/"
+      ]
+    ]
+  },
+  "190594": {
+    "name": "CUNY Hunter College",
+    "route": "/colleges/new-york/cuny-hunter-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Hunter College path to teaching grades 1–6 through QUEST, from declaring a second major to scheduling fieldwork at New York City schools.",
+    "question": "Can I study a liberal arts subject at Hunter and prepare to teach elementary school?",
+    "answer": "Yes. Hunter’s QUEST program pairs a qualifying liberal arts or sciences BA major with childhood education for grades 1 through 6. You apply for the education major separately. Keep both sets of courses on the same calendar because classroom placements take time away from the Lexington Avenue campus.",
+    "sections": {
+      "path": [
+        "Start with the ages you want to teach",
+        "Hunter’s early childhood option covers birth through second grade. QUEST covers grades 1 through 6. If you’re drawn to first grade, think about which other ages you want to work with. For students entering QUEST in fall 2026 or later, Hunter posts a five-semester sequence for the 43 education credits alongside the primary major and CUNY core.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When to bring your transcript to Hunter",
+        "Attend an Undergraduate Teacher Education Pathway information session and complete the follow-up form. Hunter expects at least 30 completed credits before you start the education major. The childhood program considers a minimum 3.0 GPA, your declared BA major and writing-intensive coursework. Seats are limited. Transfer students should bring a credit evaluation and ask which writing classes meet the review criteria.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Check the semester when both majors overlap",
+        "In December 2026, Hunter listed full-time tuition of $6,930 per year for New York residents pursuing an undergraduate degree. An accelerated study fee applies at 18 credits. Price a heavy semester against spreading the work out. If the second option puts you below full time, ask how that affects your Pell award and eligibility for part-time TAP.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan two commutes",
+        "The 6 stops under Hunter at 68th Street. Search the campus map with the building prefix as well as the room number. For a fieldwork day, plan a separate route from the placement school to your next Hunter class. Ask how early you’ll know the school location before agreeing to an afternoon shift.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Make time for writing between classes",
+        "Hunter’s Rockowitz Writing Center offers live tutoring, asynchronous feedback and requests for regular weekly sessions. Bring a draft with a question about a specific paragraph. If you’re looking for people who share your other major, Hunter’s club directory includes academic groups open to active students across the college.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How will I get classroom practice?",
+        "QUEST includes fieldwork tied to coursework and supervised student teaching. For courses with more than 30 hours of fieldwork, students apply through the Office of Clinical Experience for placement at a partner school. Ask the clinical placement specialist when to begin fingerprint clearance and what must be submitted before your first classroom day.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Take both degree plans to advising",
+        "Where does my last required BA seminar fall in the QUEST sequence? Which semester has the longest school-day commitment? If I need to apply again for a seat, which classes would let me keep moving toward my primary degree in the meantime?",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Hunter undergraduate education pathways",
+        "https://education.hunter.cuny.edu/admissions/undergraduate-programs/"
+      ],
+      [
+        "QUEST course sequence and clinical placements",
+        "https://education.hunter.cuny.edu/academics/undergraduate-programs/childhood-education-quest-ba/"
+      ],
+      [
+        "Hunter childhood education eligibility",
+        "https://education.hunter.cuny.edu/admissions/undergraduate-programs/childhood-education/"
+      ],
+      [
+        "Hunter tuition and accelerated study fee",
+        "https://www.hunter.cuny.edu/students/tuition-and-payment/tuition-and-fees/"
+      ],
+      [
+        "Hunter financial aid enrollment rules",
+        "https://www.hunter.cuny.edu/students/financial-aid/faq/"
+      ],
+      [
+        "Hunter’s 68th Street campus map",
+        "https://www.hunter.cuny.edu/about/campus-information/68th-street-campus/"
+      ],
+      [
+        "Rockowitz Writing Center appointments",
+        "https://www.hunter.cuny.edu/rockowitz-writing-center/"
+      ],
+      [
+        "Hunter student club directory",
+        "https://www.hunter.cuny.edu/students/campus-life/student-clubs/"
+      ]
+    ],
+    "template_sha256": "bbe32982c20f062c8cf4eccea95b176180ac8493235a8ef702d4a52006035e17"
+  },
+  "196079": {
+    "name": "Binghamton University",
+    "route": "/colleges/new-york/binghamton-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Binghamton’s first-year engineering projects, transfer credit rules, residential communities and senior capstone before visiting Watson College.",
+    "question": "Can I start engineering at Binghamton before settling on a specialty?",
+    "answer": "Yes. Watson College gives first-year engineering students a common start in math, science and design. You can meet faculty across five engineering fields while tackling three hands-on projects over the year, a useful way to compare specialties before choosing one.",
+    "sections": {
+      "path": [
+        "What would you change about a prototype?",
+        "In EDD 111 and 112, students encounter biomedical, computer, electrical, mechanical, and industrial and systems engineering. After each project, write down the problem you kept coming back to. Were you drawn to a moving part, the electronics that controlled it or the way the team organized production? Take that example to a faculty meeting and ask which sophomore lab explores it.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Before transferring an engineering science degree",
+        "Watson publishes articulation agreements and conducts individual transcript reviews. It requires letter grades of C− or better for transfer courses. Check with an advisor before taking a required class pass/fail. A transcript review should tell you how your previous design work fits the sequence and which technical classes you can take together in your first semester.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Separate the housing choice from tuition",
+        "Binghamton’s 2026–27 estimate for a New York resident includes $7,070 in tuition, $3,497 in fees and $20,179 for housing and meals. The housing line assumes a standard double and an average meal plan. Transfers can live off campus. Ask financial aid to compare your grant package under both arrangements, then include groceries and transportation in the rental estimate.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Dickinson or Mountainview?",
+        "Dickinson hosts the Computers, Robotics and Engineering community known as CoRE. Mountainview has an Engineering community. Residential Life sets aside some classes for residents. Compare the actual offerings for your entering term and ask whether there’s a separate application before you and a potential roommate commit to the same building.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Make the first project a conversation starter",
+        "Watson introduces students to engineering clubs and professional societies alongside coursework. Visit a meeting and ask how a beginner can contribute to a build. For help explaining that work to an employer, the Watson career office reviews engineering résumés and runs practice interviews. Bring a sketch of your contribution and try explaining why you chose that design.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Look at the final year from the start",
+        "Every graduating Watson engineering student completes a yearlong senior project. Teams work with faculty and partner mentors on an open problem and present a prototype with technical documentation. Ask a team what changed after feedback from the partner. That story can tell you how much time the work takes beyond the scheduled meeting.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Compare two teams on the Vestal campus",
+        "Can I see a first-year design project and a senior prototype from the same field? What could a first-year student build independently? If I arrive with calculus credit, where would you put the time I gain, and would it change when I can start a technical elective?",
+        [
+          0,
+          2,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Watson first-year engineering projects",
+        "https://www.binghamton.edu/engineering-design/first-year-program/"
+      ],
+      [
+        "Engineering Design Division courses",
+        "https://www.binghamton.edu/engineering-design/first-year-program/courses.html"
+      ],
+      [
+        "Watson transfer advising",
+        "https://www.binghamton.edu/watson/student-services/advising/transfer.html"
+      ],
+      [
+        "Binghamton annual undergraduate budget",
+        "https://www.binghamton.edu/admissions/undergraduate/cost/"
+      ],
+      [
+        "Binghamton residential learning communities",
+        "https://www.binghamton.edu/residential-life/student-resources/learning-communities.html"
+      ],
+      [
+        "Watson career services",
+        "https://www.binghamton.edu/watson/student-services/career-connection/"
+      ],
+      [
+        "Watson senior engineering capstone",
+        "https://www.binghamton.edu/watson/capstone/"
+      ]
+    ],
+    "template_sha256": "268ae71eae30fcae56b85c83be9f572d6d47fb26d8bc916cd8462d6b48d46111"
+  },
+  "196176": {
+    "name": "State University of New York at New Paltz",
+    "route": "/colleges/new-york/suny-new-paltz/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Learn when SUNY New Paltz asks for an art portfolio, how a studio BFA review works and what to budget for supplies and travel in the Hudson Valley.",
+    "question": "Do I need a finished portfolio to start visual arts at SUNY New Paltz?",
+    "answer": "First-year students admitted to New Paltz can declare Art and begin the visual arts BA without an entrance portfolio. The department reviews work from the foundation year. Transfer applicants need a portfolio up front, and the studio BFA has its own selection process.",
+    "sections": {
+      "path": [
+        "Choosing one medium or sampling several",
+        "A photographer drawn to printmaking has a decision to make after the foundation review. The visual arts BS leaves room to try different media. For a BFA in photography, you take basic studio work in that field and apply directly to the program with a portfolio and interview. Graphic design has its own admissions process in the Department of Design.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which studio credits can transfer?",
+        "New Paltz can accept up to 12 equivalent foundation credits from the transcript alone. Match your courses to both Visual Thinking drawing classes and the Color and Form design classes. For work beyond that level, label portfolio pieces with the course, materials and process. Faculty use the review to decide both credit and placement.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "How far will the supplies allowance go?",
+        "The 2026–27 aid budget sets aside $1,300 for books and supplies for the year. The allowance covers your whole schedule. Ask for the materials list from two introductory studios and price the items you don’t own. Compare that total with what remains from grants and scholarships after billed costs, especially if you need supplies before classes begin.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Check the pickup point before buying a bus ticket",
+        "For a weekend trip back to New York City, look for the campus stop when checking Trailways departures. The campus transportation hub is in Lot 28 on Route 32, across from Undergraduate Admissions. Time the walk from your last studio and allow for cleanup if you’re leaving straight after class.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Meet students outside your studio",
+        "The Dorsky Museum Ambassadors organize gallery talks, workshops and performances. Helping put on an event is a way to meet people in other disciplines before you have work ready to exhibit. If studio deadlines start crowding out other courses, stop at the Center for Student Success in Old Main B106 or its Sojourner Truth Library location.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Try the work behind a gallery opening",
+        "Graduating BFA students install thesis exhibitions with Dorsky staff. To explore museum work earlier, pitch an independent study or ask about an internship for credit. First-year students entering directly can also look into the campus internship program for their second semester. Check which offices are hosting that year.",
+        [
+          4,
+          6
+        ]
+      ],
+      "visit": [
+        "Bring one piece you’ve revised",
+        "Where would I document the steps between a rough study and the final print? Can I see how a student assembled a foundation portfolio and how it changed for the BFA interview? At the Dorsky, ask when visitors can see the next thesis installation.",
+        [
+          0,
+          1,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Art Department portfolio and transfer policy",
+        "https://www.newpaltz.edu/fpa/art/apply/"
+      ],
+      [
+        "New Paltz BFA catalog and studio options",
+        "https://catalog.newpaltz.edu/undergraduate/school-fine-performing-arts/art/majors-fine-arts-bfa/"
+      ],
+      [
+        "New Paltz cost of attendance",
+        "https://www.newpaltz.edu/financialaid/costs.html"
+      ],
+      [
+        "Campus transportation hub and tickets",
+        "https://www.newpaltz.edu/studentengagement/transportation.html"
+      ],
+      [
+        "Dorsky Museum student opportunities",
+        "https://www.newpaltz.edu/museum/about/student-opportunities/"
+      ],
+      [
+        "Center for Student Success locations",
+        "https://www.newpaltz.edu/studentsuccess/"
+      ],
+      [
+        "New Paltz first-year internships",
+        "https://www.newpaltz.edu/careers/events--programs/"
+      ]
+    ],
+    "template_sha256": "8e0f95cdb5ebe6d6036614820f87ee6ab269d05e051b584b8a47f7ef2fa92a26"
+  },
+  "132709": {
+    "name": "Broward College",
+    "route": "/colleges/florida/broward-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Choose between film production certificates and an associate degree at Broward College. Check Central Campus travel, transfer records and aid.",
+    "question": "Can I study film editing at Broward College without signing up for the whole associate degree?",
+    "answer": "Yes. Broward offers a 16-credit Motion Picture Post Production certificate alongside its 64-credit Film Production Technology A.S. Plan on traveling to Central Campus in Davie for film courses. Both paths have fall, spring and summer starts.",
+    "sections": {
+      "path": [
+        "Do you want to shoot the scene or cut it together?",
+        "If the best part of making a short film is deciding when to cut away or how a sound changes the mood, start by comparing the post-production certificate with the full degree. The A.S. takes you through screenwriting, producing and shooting as well as editing. Broward also lists separate certificates in production and production management for students who prefer working on set or coordinating a crew.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How to bring in a previous semester of film school",
+        "Request official transcripts from every college you attended and have them sent to Broward before the term begins. Transfer students with fewer than 24 college-level credits also need an official high school transcript. Bring the syllabus for any editing class to advising and ask how it applies to the certificate and to the degree. The answers may affect which program you declare.",
+        [
+          5,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare aid for the two paths",
+        "Broward’s example for one full-time fall term lists $984 in tuition and $431 in fees for Florida residents. Get a personalized estimate if you plan to spread 16 credits over two terms. Ask about aid eligibility for the exact certificate code, 6345. Broward recalculates Pell estimates based on enrollment and whether classes count toward the declared degree.",
+        [
+          1,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Try the Davie trip with your equipment in mind",
+        "Use 3501 Davie Road for Central Campus. Check how long it takes to get there at the hour of your first production class. Before scheduling work directly afterward, find out where you’ll return gear and whether a crew can arrange pickup and return on different days.",
+        [
+          2,
+          0
+        ]
+      ],
+      "support": [
+        "Build a crew outside class",
+        "Visit Student Life in Building 19, Room 101, to find groups that need help filming an event. For a quieter place to work between shoots, the Central Campus Academic Success Center offers group study, tutoring and a computer commons. Ask which assignments you can finish there without specialized editing software.",
+        [
+          3,
+          2
+        ]
+      ],
+      "career": [
+        "Make a reel for a particular job",
+        "Broward lists production assistant and boom operator among possible crew roles. Try preparing two versions of a sample project. For a sound job, let a reviewer hear the difference between raw and edited audio. For a production job, include your schedule and explain how the crew handled a delay.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What happens to the footage after class?",
+        "Ask where students store a project between editing sessions, how late they can use a workstation and what permissions they need to show a class film to a prospective employer. Those answers help you decide what equipment and storage to budget for at home.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Broward film programs and career paths",
+        "https://www.broward.edu/academics/ahcd/film.html"
+      ],
+      [
+        "Broward’s sample tuition and expense budget",
+        "https://www.broward.edu/admissions/tuition-costs/cost-of-attendance.html"
+      ],
+      [
+        "Central Campus Academic Success Center",
+        "https://www.broward.edu/students/asc/central-asc/"
+      ],
+      [
+        "Central Campus Student Life office",
+        "https://www.broward.edu/students/student-life/contact-us.html"
+      ],
+      [
+        "Pell calculations and grant requirements",
+        "https://www.broward.edu/admissions/financial-aid/grants.html"
+      ],
+      [
+        "Registrar’s transfer records checklist",
+        "https://www.broward.edu/registrar/"
+      ]
+    ],
+    "template_sha256": "2ec7211e14820b7e710f96b9e8180e7226f845b1d2037c556cabc4d2449a9bf3"
+  },
+  "133669": {
+    "name": "Florida Atlantic University",
+    "route": "/colleges/florida/florida-atlantic-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Florida Atlantic’s ocean engineering degree connects Boca Raton coursework with research in Dania Beach, plus transfer credits and costs.",
+    "question": "Where should I visit for ocean engineering at Florida Atlantic University?",
+    "answer": "Start with engineering advising in Boca Raton, then ask about a separate visit to SeaTech in Dania Beach. FAU’s ocean engineering degree covers the science behind working at sea. The Dania Beach research center is where you can ask how researchers put those ideas to the test in seawater.",
+    "sections": {
+      "path": [
+        "What happens when a design goes into salt water?",
+        "Imagine a sensor that works perfectly on the bench and fails after a month at sea. Would you want to find out whether currents moved it, salt attacked its housing or the signal failed to reach shore? The ocean engineering curriculum brings together hydrodynamics, materials, acoustics and controls. Be ready to spend time on calculus and physics as well as marine projects.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Bring the lab credits along with the lecture grades",
+        "FAU expects A.A. transfers into ocean engineering to have completed a three-course calculus sequence, calculus-based physics with labs and differential equations, among other courses. You can make up missing work at FAU. Ask how a missing physics lab would affect your earliest start in the next engineering course, and check the department’s pre-professional requirements separately.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Run the numbers for commuting from home",
+        "FAU’s 2026–27 nine-month budget for a full-time Florida resident undergraduate estimates $5,984 in tuition and fees. For students living with parents it also allows $3,562 for transportation. Compare that with your actual drive, including any planned trips to Dania Beach. When you review your aid offer, distinguish charges on the FAU bill from expenses you’ll pay along the way.",
+        [
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "Map two different destinations",
+        "The campus shuttle in Boca Raton requires an Owl Card. For an appointment at the Dania Beach research center, use 101 North Beach Road and confirm transportation separately. Before choosing housing, ask which courses in your own sequence meet at each location and how often you’d travel.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Who can help you find a project?",
+        "Prospective students can use the engineering advising center’s in-person or virtual drop-ins. These run about 15 minutes, enough to review one transfer question. For a student perspective, look up the Human Powered Submarine Club in Owl Central and ask what a new member can contribute during the first semester.",
+        [
+          1,
+          4
+        ]
+      ],
+      "career": [
+        "Make one design decision you can explain",
+        "FAU lists a project course in ocean engineering systems control and design, EOC 4804L. Ask a senior how the team measured success. Save your own early predictions and test results so you can show an internship interviewer which finding made you rethink a design.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "A question for the marine materials lab",
+        "The Dania Beach corrosion lab has access to flowing natural seawater. Ask how researchers compare materials exposed to it with samples kept indoors. What training would an undergraduate need to help document those changes, and how long would the experiment run?",
+        [
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "FAU ocean engineering curriculum and admission",
+        "https://www.fau.edu/engineering/areas-of-study/ocean/index.php"
+      ],
+      [
+        "Center for Advising and Student Engagement",
+        "https://www.fau.edu/engineering/resources/advising/programs/undergraduate/"
+      ],
+      [
+        "Florida Atlantic student budgets for 2026–27",
+        "https://www.fau.edu/financial-aid/cost-of-attendance/index.php"
+      ],
+      [
+        "Boca Raton shuttle service",
+        "https://www.fau.edu/resources/oncampus/parking/shuttles/"
+      ],
+      [
+        "Engineering student clubs",
+        "https://www.fau.edu/engineering/resources/clubs/"
+      ],
+      [
+        "Dania Beach research center and labs",
+        "https://www.fau.edu/campus/locations/dania-beach/"
+      ],
+      [
+        "SeaTech research areas",
+        "https://www.fau.edu/engineering/research/seatech/"
+      ]
+    ],
+    "template_sha256": "7c02c3780381da60b8a2fb5aece8781ade87d665ddffe5787db5080942192c6e"
+  },
+  "135391": {
+    "name": "State College of Florida-Manatee-Sarasota",
+    "route": "/colleges/florida/state-college-of-florida-manatee-sarasota/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for dental hygiene at State College of Florida, Manatee-Sarasota, from January applications to Bradenton clinic hours, costs and career options.",
+    "question": "Can I start the dental hygiene program at State College of Florida in the fall?",
+    "answer": "SCF starts one dental hygiene class each summer at its Bradenton campus. Apply to the program in January, after finishing the prerequisites by the end of the previous fall. The six-term sequence includes a second summer, so keep both summers open.",
+    "sections": {
+      "path": [
+        "What happens before you see a patient?",
+        "The dental hygiene associate degree combines classroom demonstrations, practice with classmates and supervised work in a teaching clinic. You’ll also learn how to explain preventive care to patients. Think about how comfortable you are giving and receiving feedback at close quarters. During a formal skills assessment, instructors expect you to work without prompts.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which grades count in January?",
+        "College admission and selection for dental hygiene are separate steps. Have an advisor check your anatomy and physiology lab, chemistry and statistics credits against the program list. The selection rubric considers completed general education classes, prior degrees and dental experience or observation. Courses still in progress during the application window won’t help your score. If you miss out on a seat, you must apply again the following year.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Separate the application fee from the clinic budget",
+        "SCF lists a $35 dental hygiene application fee that covers three consecutive application cycles. Open the program’s tuition and fee estimate before comparing it with another associate degree. Ask which supplies you’ll pay for before your first clinic day. File the FAFSA each year for grant consideration, aiming for SCF’s May 1 priority date for many awards.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Try the trip to Building 2",
+        "The clinic is at 5840 26th Street West in Bradenton, with parking beside the building. Try that drive on a weekday morning. Students follow a set sequence and should expect full-time study beginning in the fall. Ask about evening classes and occasional Saturday community events before agreeing to regular weekend shifts.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Where to find classmates and extra practice",
+        "SCF lists a student chapter of the American Dental Hygienists’ Association. Ask a member how they practice between demonstrations and evaluations. For a technique you’re struggling with, the department allows students to request individual instruction from a full-time faculty member.",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "Private practice or public health?",
+        "Clinical work extends into community facilities, and the program includes public health education. Ask to compare a day spent educating a group with one spent working individually with patients. Which skills would you want a supervisor to evaluate before you apply for a job in either setting?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Why does one appointment take so long?",
+        "The teaching clinic asks patients to allow about three and a half hours per appointment. Ask how students divide that time between care, instruction and faculty checks. Then walk to the Student Union café to see how much of a break you’d need for lunch between sessions.",
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "SCF dental hygiene selection and course sequence",
+        "https://www.scf.edu/academics/academic-departments/nursing-and-health-professions/dental-hygiene/"
+      ],
+      [
+        "Bradenton teaching clinic",
+        "https://www.scf.edu/explore/dental-hygiene-clinic/"
+      ],
+      [
+        "SCF grants and priority filing",
+        "https://www.scf.edu/paying-for-college/financial-aid/grants/"
+      ],
+      [
+        "Student organizations at SCF",
+        "https://www.scf.edu/explore/student-life/student-clubs/"
+      ],
+      [
+        "Bradenton campus and Student Union",
+        "https://www.scf.edu/about/locations-directions/scf-bradenton-campus/"
+      ]
+    ],
+    "template_sha256": "4ddc9ea5a13e28f7659efbe866dd14883a866050e321a3fd4e6c24dbf5a41dca"
+  },
+  "135726": {
+    "name": "University of Miami",
+    "route": "/colleges/florida/university-of-miami/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Frost’s performing and songwriting track at the University of Miami with your own goals, from auditions and lesson fees to life in Coral Gables.",
+    "question": "Can I keep performing while I learn the business of music at the University of Miami?",
+    "answer": "Yes. The Frost School of Music offers a Bachelor of Music in Modern Artist Development and Entrepreneurship, known as MADE. Its sample plan pairs four years of lessons and ensemble work with courses in the live entertainment industry, songwriting and running a business as a musician.",
+    "sections": {
+      "path": [
+        "How much of the week goes to playing?",
+        "Take the second year of the sample plan. You’ll find a studio class, an ensemble and musicianship alongside a fall course on live entertainment and a spring course on technology. That mix suits an artist who wants to understand how a show gets booked and produced. If you’d prefer to spend most of your time managing other artists, compare the hours you’d devote to your own instrument with the hours left for business electives.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "What happens to music credits when you transfer?",
+        "Ask Frost Admissions which performance or portfolio materials your degree requires before you submit the university application. Frost may accept previous theory courses and may use an in-person exam to determine placement. Its rules exclude transferred applied lessons from degree completion. Ask for a semester plan that shows exactly how many studio terms you have left.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Budget beyond the flat tuition rate",
+        "Miami lists $33,156 per semester for 12 to 20 undergraduate credits in 2026–27, with extra charges for private instruction. Request an itemized estimate for your instrument. If Frost offers a scholarship, review the renewal conditions with your award letter. Both term and cumulative GPAs must stay at 3.0 or higher, and there are separate lesson requirements.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Plan around evening rehearsals in Coral Gables",
+        "First-time full-time college students living in university housing on the Coral Gables campus face a restriction on buying a campus parking permit in their first year. Before bringing a car, trace the route from a prospective residence to rehearsal and ask where you can leave a large instrument between classes.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Get your ensemble on the calendar",
+        "Take your rehearsal times and your list of required courses to your Cane Navigator each semester. That meeting clears the advising hold for registration. For life beyond the rehearsal room, ask the residential staff which events in your building take place on your free nights.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Turn a show into a work sample",
+        "The MADE plan ends with a senior project or portfolio. Save a rehearsal recording, a show budget and your production notes as you go. Toppel offers drop-in career coaching, and students can find internship leads through Career Resources in the my.frost portal.",
+        [
+          1,
+          4
+        ]
+      ],
+      "visit": [
+        "Ask a student to walk you through one set",
+        "How did you choose the material for your last ensemble performance? Who arranged the parts, who ran rehearsal and which of those choices counted toward a class? Ask to see where the group practiced between lessons.",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Frost admissions, lessons and scholarship policies",
+        "https://bulletin.miami.edu/undergraduate-academic-programs/music/"
+      ],
+      [
+        "MADE curriculum and four-year sample plan",
+        "https://bulletin.miami.edu/undergraduate-academic-programs/music/modern-artist-development-and-entrepreneurship/modern-artist-development-and-entrepreneurship-bm/"
+      ],
+      [
+        "Coral Gables parking rules",
+        "https://bulletin.miami.edu/general-university-information/university-policies/financial-payment-policies/parking-transportation/"
+      ],
+      [
+        "University of Miami tuition and fees for 2026–27",
+        "https://bulletin.miami.edu/general-university-information/university-policies/financial-payment-policies/tuition-fees/"
+      ],
+      [
+        "Toppel career coaching and Frost opportunities",
+        "https://customcareer.miami.edu/channels/communication-music-entertainment/"
+      ],
+      [
+        "Undergraduate housing and residence life",
+        "https://bulletin.miami.edu/general-university-information/university-policies/student-services/residence-life/"
+      ]
+    ],
+    "template_sha256": "eabfad015106f260cb451bbc5ff338d746d922ce2d880a5d1bc6ef8d553fa200"
+  },
+  "132471": {
+    "name": "Barry University",
+    "route": "/colleges/florida/barry-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Barry University social work degree in Miami Shores. Check transfer credit, senior field hours, scholarship renewal and travel to agency sites.",
+    "question": "Can I use my social services job for credit toward a Barry BSW?",
+    "answer": "Barry requires the social work internship even if you already have years of paid experience. The bigger scheduling question for a working student in Miami Shores is how to fit two senior practicums at the same agency around a job. Together they add up to 400 hours of supervised practice.",
+    "sections": {
+      "path": [
+        "Try agency work before senior year",
+        "Barry’s Bachelor of Social Work gives you an early test of whether you enjoy working directly with people. In SW 323, students spend 60 hours at a social service agency. Pair that experience with a look at SW 206, which asks how your own background shapes the kind of help you offer. Those conversations can matter as much as the hours on site.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which application fits your college credits?",
+        "Barry’s BSW program treats high school students bringing AP or college credit as first-year applicants. If you attended college after high school, check whether you have 12 transferable credits from a regionally accredited institution, the threshold for transfer review. Bring syllabi and ask which courses would let you start the practice sequence sooner.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Protect your scholarship when planning work shifts",
+        "Barry automatically considers incoming first-year and transfer applicants for academic merit awards toward tuition. Its renewal conditions include continuous full-time study in a traditional main-campus program. Before cutting your course load to keep a paid shift during practicum, ask financial aid to price both schedules. Include the income you’d give up by working fewer hours.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Map the trip from a residence hall to an agency",
+        "New residents apply through the Applications tab in MyHousing. Before paying the nonrefundable application fee, ask the program for examples of recent field sites. SW 323 describes work in Miami-Dade and neighboring counties. A short walk to class could still leave you with a long ride to an agency.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Get another student’s perspective on fieldwork",
+        "The Student Social Work Association brings different cohorts together and lists service projects including a diaper drive. Ask an older student how they organized a placement week. For a second reader on a research paper, check the Glenn Hubert Learning Center’s term schedule for Writing Center appointments.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "What changes between the two senior practicums?",
+        "Students start with 150 supervised hours in SW 495 and continue for another 250 in SW 497. Staying at the same agency gives you time to follow a skill from first attempt to independent use. Ask how a clinical educator observes your work with families and when you’ll get feedback.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring a week from your real calendar",
+        "Which hours can a placement supervisor offer if you work mornings? How far in advance do students learn their agency location? Ask to see how a senior scheduled supervision, classes and those longer second-practicum weeks before you commit to a work schedule.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Barry BSW courses and practicum hours",
+        "https://www.barry.edu/en/academics/social-work/bachelor-of-social-work/course-descriptions/"
+      ],
+      [
+        "BSW first-year and transfer requirements",
+        "https://www.barry.edu/en/academics/social-work/bachelor-of-social-work/admissions-requirements"
+      ],
+      [
+        "Barry merit aid and renewal",
+        "https://www.barry.edu/en/financial-aid/undergraduate/merit-based-scholarships/"
+      ],
+      [
+        "Housing application steps",
+        "https://www.barry.edu/en/housing-and-residence-life/how-to-apply-for-housing"
+      ],
+      [
+        "Student Social Work Association",
+        "https://www.barry.edu/en/academics/social-work/student-social-work-association/"
+      ],
+      [
+        "Glenn Hubert Learning Center schedule",
+        "https://www.barry.edu/en/academic-affairs/casa/tutoring-schedule"
+      ]
+    ],
+    "template_sha256": "a3f0881d9b672dc1c9277807029ac3fa2604aec370ea96c937126f02f68a656b"
+  },
+  "136215": {
+    "name": "Nova Southeastern University",
+    "route": "/colleges/florida/nova-southeastern-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare NSU’s seven- and eight-year optometry routes in Fort Lauderdale and Davie, including chemistry credit, costs, Shark Preview and clinical work.",
+    "question": "Can I finish optometry at Nova Southeastern in seven years without college chemistry credit?",
+    "answer": "NSU places students without transferable chemistry credit on the eight-year Dual Admission track. For a shot at the seven-year route, bring your college science record to advising. NSU uses the credits it accepts and your academic background to confirm where you start.",
+    "sections": {
+      "path": [
+        "When do you earn the bachelor’s degree?",
+        "On the accelerated route, you follow a prescribed undergraduate plan for three years and earn your bachelor’s after passing the first year of optometry school. The four-plus-four route lets you finish the bachelor’s before entering professional study. If you want room to explore another health career, ask which electives you could try with that extra undergraduate year.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What to bring to Shark Preview",
+        "Optometry Dual Admission is for first-time college students. NSU can consider college work completed through an advanced high school program. After undergraduate admission, follow the supplemental application steps for Shark Preview. Bring your chemistry syllabus and lab details, and check what the interview involves. You can apply to only one Dual Admission program.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare two sets of tuition bills",
+        "For 2026–27, NSU estimates $40,500 in annual tuition for full-time traditional undergraduates before scholarships or discounts. Housing, fees and supplies are separate. Ask how long your undergraduate awards would last on each track. Price all four professional years separately, including the first one that overlaps with completion of the accelerated bachelor’s degree.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Try the ride to the health buildings",
+        "On the Fort Lauderdale/Davie campus, open the live SharkShuttle tracker and look for the HPD Annex on the current route map. NSU advises allowing for traffic even with buses spaced about 20 minutes apart. Time the walk from the stop to an actual lab and check the last return for the semester you’ll attend.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Meet people outside your lab section",
+        "Browse student groups in SharkHub and look for a meeting that fits your science schedule. Once enrolled, join the Pre-Health Office’s Canvas course for advising resources. Ask about shadowing and health immersion labs if you’re still deciding how much patient contact you want in a career.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "When does patient care start to shape the week?",
+        "The first professional year includes training in eye examinations. During the summer between the second and third professional years, students work with patients at NSU Health Eye Care. Ask a clinical instructor how a student learns to explain an exam finding to a patient and how that conversation gets evaluated.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Test the plan against a tough science semester",
+        "Which of my chemistry credits count toward accelerated entry? Can an advisor show how a repeated course affects the science GPA for Dual Admission? When would I take the Optometry Admission Test if I also wanted a summer shadowing experience?",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "NSU optometry tracks and progression rules",
+        "https://undergrad.nova.edu/academics/premier-programs/dual-admission/optometry/index.html"
+      ],
+      [
+        "NSU Dual Admission choices",
+        "https://undergrad.nova.edu/academics/premier-programs/dual-admission/"
+      ],
+      [
+        "Shark Preview application and interviews",
+        "https://undergraduate.nova.edu/academics/premier-programs/shark-preview/"
+      ],
+      [
+        "NSU undergraduate costs for 2026–27",
+        "https://undergraduate.nova.edu/funding/tuition-fees.html"
+      ],
+      [
+        "NSU undergraduate grants and scholarships",
+        "https://www.nova.edu/financial-aid/grants-scholarships/undergraduate.html"
+      ],
+      [
+        "Fort Lauderdale/Davie shuttle tracker",
+        "https://www.nova.edu/facilities/shuttle.html"
+      ],
+      [
+        "SharkHub student organizations",
+        "https://nova.edu/campus-life/organizations/sharkhub.html"
+      ],
+      [
+        "NSU Pre-Health Office",
+        "https://www.nova.edu/pre-health-advising/"
+      ],
+      [
+        "Doctor of Optometry clinical curriculum",
+        "https://optometry.nova.edu/degrees/od.html"
+      ]
+    ],
+    "template_sha256": "dd95ffbe35691c889c8acb7b18560636a4321b03e6aaaacfb03e0ceb9239b413"
+  },
+  "136950": {
+    "name": "Rollins College",
+    "route": "/colleges/florida/rollins-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Map the five-year Rollins College MBA path in Winter Park, including studio time, the Crummer application, internship credit, housing and aid.",
+    "question": "Can a studio art major at Rollins earn an MBA in five years?",
+    "answer": "Yes, if you can fit the undergraduate work into the first three years and earn admission to Crummer. Rollins’ Accelerated Management Program welcomes liberal arts majors, including studio art. Students on the five-year plan earn the bachelor’s degree after year four and the MBA after year five.",
+    "sections": {
+      "path": [
+        "Make room for the last studio course",
+        "Crummer expects you to finish general education and the requirements for your major and any minor before starting the full-time MBA. Take a blank six-semester calendar to the art department. Put courses with prerequisites on it first, then the studio blocks you’d like to repeat. If you want another year to develop a body of work, weigh that against starting business school sooner.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Two decisions on the way to Crummer",
+        "You can indicate interest in AMP on the Rollins or Common Application. Students who discover it later can ask about the invitation process after their first semester. Joining AMP gives you workshops and a schedule to follow. In junior year you still apply separately for MBA admission, which remains competitive.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Find the term when your aid changes",
+        "Crummer says undergraduate scholarships and aid continue until you finish your bachelor’s requirements. Have the aid office mark the last covered term on a sample bill. The fall 2026 AMP tuition sheet for students finishing liberal arts requirements in May 2027 excludes travel for the Global Business Experience. Request the estimate for your own cohort and add those travel costs.",
+        [
+          0,
+          1
+        ]
+      ],
+      "daily": [
+        "Can a Winter Park family plan on commuting?",
+        "Full-time College of Liberal Arts students generally live on campus for six semesters. Living with a parent or guardian at a permanent address within 30 miles is one potential exception. Request an exemption in My Housing through MyRollins and wait for a decision before removing room costs from your plan.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Start with a project you’d like to run",
+        "Use Get Involved to find a student organization planning a public event. Offer to help estimate printing costs for a show or prepare a sponsor pitch. At the Tutoring and Writing Center, book at least two hours ahead if you want another reader for your proposal.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "Watch the credit count on an internship",
+        "Rollins lists the Winter Park History Center among past internship sites. A museum project could help you try exhibition planning before the MBA. AMP requires a verified internship, and going over 121 credits can affect scholarships. Ask the head of AMP about approval for a noncredit placement if you’re close.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Bring the art and business calendars together",
+        "What happens if a required studio course conflicts with an AMP workshop? Which projects from a gallery placement could you discuss in the Crummer application? Ask to see a plan that still finishes the art degree if you decide against the MBA.",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Crummer Accelerated Management Program",
+        "https://crummer.rollins.edu/academic-programs/accelerated-management-program/"
+      ],
+      [
+        "Fall 2026 AMP tuition details (PDF)",
+        "https://crummer.rollins.edu/wp-content/uploads/2026/03/Accelerated-Management-Program-Tuition-Fall-2026.pdf"
+      ],
+      [
+        "Rollins housing and exemptions",
+        "https://www.rollins.edu/student-life/residence-life/housing-information/"
+      ],
+      [
+        "Rollins student involvement offices",
+        "https://www.rollins.edu/parents-families/offices/"
+      ],
+      [
+        "Tutoring and Writing Center appointments",
+        "https://libguides.rollins.edu/twc/tutoring-appointment"
+      ],
+      [
+        "Rollins internship options and sites",
+        "https://www.rollins.edu/student-life/career-life-planning/internships/"
+      ]
+    ],
+    "template_sha256": "d39598c628fb98566974b6452e7e757ff6d9a9b4199d5766e1ba23f5071d2b0f"
+  },
+  "137546": {
+    "name": "Stetson University",
+    "route": "/colleges/florida/stetson-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore music education at Stetson University in DeLand, from the audition and talent aid to ensemble commitments, housing and student teaching.",
+    "question": "Can I keep performing while I train to teach music at Stetson?",
+    "answer": "Yes. In DeLand, Stetson’s instrumental and general music education degree requires a senior recital as well as student teaching. Plan to finish the recital and proficiency requirements before the teaching internship. A recital delay can affect when you get into a classroom.",
+    "sections": {
+      "path": [
+        "One instrument gets you started",
+        "A clarinetist who wants to lead a school band will need to help beginners on other instruments. Stetson’s instrumental and general music education plan has you choose three techniques courses from strings, woodwinds, brass and percussion. Alongside conducting and your own lessons, you’ll study how to teach reading and work with English learners in music class.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What does a recorded audition cover?",
+        "You can submit a recording of prepared music, though Stetson prefers a live audition. There’s still a live skills test or interview, available in person or electronically. Transfers also take diagnostics in theory, aural skills and keyboard. Get those results before deciding how much time your earlier coursework will save.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the rehearsal commitment",
+        "The School of Music considers audition performance for talent awards. Students can also seek need-based aid. Read the performance obligations in your scholarship agreement and ask which rehearsals they involve. If you plan to cover expenses with paid gigs, check those dates against ensemble commitments before counting the earnings in your budget.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "Do dual-enrollment credits change the housing plan?",
+        "Stetson has a three-year residency requirement. An incoming transfer with at least 30 college credits may qualify for an exemption. Credits earned while still in high school alone don’t put you in that transfer category. Ask Residential Living and Learning in University Hall to review your circumstances before signing a lease in DeLand.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Find a score and a second reader",
+        "At duPont-Ball Library you can find music scores, work with classmates in a group study room and get peer feedback at the main-floor Writing Center. Music education students also join the collegiate chapter of the National Association for Music Education. Ask members how they practice teaching a piece to beginners.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "Get in front of a class earlier",
+        "Stetson recommends applying to teacher education during sophomore year. Methods classes include field experiences before student teaching. The Community School of Music also offers opportunities to assist with groups such as Youth Strings. Ask what a student assistant actually leads and how a supervising teacher reviews the lesson.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Try scheduling recital week",
+        "Where would you rehearse with an accompanist? Can you see a senior’s calendar showing the last proficiency checks, recital and first day in a school? Ask how a transfer student fits the weekly music education meeting around required classes.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Instrumental and general music education degree plan (PDF)",
+        "https://catalog.stetson.edu/undergraduate/music/bachelor-music-education-instrumental-general/bachelor-music-education-instrumental-general.pdf"
+      ],
+      [
+        "School of Music admission and aid (PDF)",
+        "https://catalog.stetson.edu/undergraduate/music/student-policies/admission-financial-assistance/admission-financial-assistance.pdf"
+      ],
+      [
+        "Stetson residency and exemptions (PDF)",
+        "https://catalog.stetson.edu/undergraduate/student-policy/residential-living-learning/residential-living-learning.pdf"
+      ],
+      [
+        "DeLand library and student support (PDF)",
+        "https://catalog.stetson.edu/university-libraries/university-libraries.pdf"
+      ],
+      [
+        "Stetson music education policies (PDF)",
+        "https://catalog.stetson.edu/undergraduate/music/student-policies/music-education/music-education.pdf"
+      ]
+    ],
+    "template_sha256": "68c3aa2a024a62015f1095ae04a8b540c2accdfea838f2eb9835f2dae3978f52"
+  },
+  "133650": {
+    "name": "Florida Agricultural and Mechanical University",
+    "route": "/colleges/florida/florida-aandm-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan an engineering degree through Florida A&M in Tallahassee. Check pre-engineering requirements, FAMU aid, buses to the shared campus and tutoring.",
+    "question": "If I study at the joint FAMU–FSU College of Engineering, which university awards my degree?",
+    "answer": "If you enroll through Florida A&M, you graduate from FAMU. Once you complete the prerequisites, you’ll share engineering classes, instructors and facilities with Florida State students. Your home university matters from the beginning for admission, budgeting and where you spend time between classes.",
+    "sections": {
+      "path": [
+        "What kind of problem keeps your attention?",
+        "Imagine a neighborhood dealing with flooding. You might want to design drainage, or you might be drawn to the electronics that tell a pump when to switch on. Compare the environmental option in civil engineering with electrical engineering. Ask each department for a project that shows what its students actually build and test.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What does pre-engineering mean on my record?",
+        "Apply through FAMU if that’s where you want to enroll. Students begin in pre-engineering and move into a specific program after meeting its course requirements. If you’ve already taken calculus or physics elsewhere, bring the course descriptions and lab details. Ask which requirements remain before you can start the next engineering class.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Use the FAMU housing and aid figures",
+        "Start with FAMU’s undergraduate net price calculator. Its published aid budget assumes double occupancy for on-campus housing, and the estimate can change with your meal plan and building. Compare your actual room offer and grants against that starting point, then price the meals you might buy between labs away from the main campus.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Make the connection at Gamble Street",
+        "For the trip from FAMU to the engineering campus, the college recommends boarding the southbound StarMetro Dogwood bus at Gamble Street and Wahnish Way. The route operates on weekdays. Check the timetable for both directions before pairing a main-campus class with an engineering lab, especially if the lab can run late.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find help on both campuses",
+        "For STEM tutoring on the FAMU side, look for IRIS in Benjamin Banneker Building B, room 207. Online help is available too. Students interested in chemical or biomedical engineering can also meet classmates through the AIChE chapter’s social events, outreach and student-led tutoring.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Plan backward from the engineering fair",
+        "In September 2026 the college scheduled a résumé review ahead of its engineering career fair. Look for the next review as soon as the calendar comes out. Bring a project description that names a constraint, the solution you tried and the test that showed whether it worked.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Leave time for a second stop",
+        "Can I visit the engineering makerspace after touring FAMU? What training would I need to use a tool there, and can I start a personal project while I’m still completing pre-engineering courses?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Life at the joint engineering college",
+        "https://eng.famu.fsu.edu/node/16774"
+      ],
+      [
+        "Undergraduate engineering admissions",
+        "https://eng.famu.fsu.edu/prospective/undergraduate"
+      ],
+      [
+        "FAMU undergraduate cost estimates",
+        "https://www.famu.edu/students/office-of-financial-aid/cost-of-attendance/cost-of-attendance-undergrad.php"
+      ],
+      [
+        "Engineering campus bus connections",
+        "https://eng.famu.fsu.edu/students/bus-routes"
+      ],
+      [
+        "Campus tutoring locations",
+        "https://eng.famu.fsu.edu/students/library-and-tutoring-centers"
+      ],
+      [
+        "AIChE student chapter",
+        "https://eng.famu.fsu.edu/student-org/aiche"
+      ],
+      [
+        "Engineering career week, September 2026",
+        "https://eng.famu.fsu.edu/news/career-week-services"
+      ]
+    ],
+    "template_sha256": "8caaa691366b68b176ea437958468d1dac04591e5472fd4346e24408b3db4263"
+  },
+  "134097": {
+    "name": "Florida State University",
+    "route": "/colleges/florida/florida-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how Florida State’s film production BFA works in Tallahassee, from application checklists and summer costs to finding a crew and touring studios.",
+    "question": "How long does the Florida State film production degree take after transferring?",
+    "answer": "FSU’s production BFA places transfer students in the sophomore sequence. Plan for eight semesters, including two summers, in Tallahassee. A student arriving with an associate degree should map those summers before budgeting for housing or promising to return home for work.",
+    "sections": {
+      "path": [
+        "Picture your first day on a film crew",
+        "The program centers on fictional stories. You might be drawn to directing, but consider whether you’d also enjoy lighting someone else’s scene or finding the sound that makes a cut feel natural. Students entering as freshmen focus on general education in year one, then spend the next three years in production courses leading to a capstone film.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Look for the second checklist",
+        "First-year applicants select a Motion Picture Arts major on the FSU application. After submitting, look on the status page for both the university and film school checklists. You can start uploading creative work before an admission decision. Transfer applicants should consult the film advisor about finishing general education before entering the sequence.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Who pays for the capstone?",
+        "FSU says the college covers most production expenses, including for capstone films. Ask for an example budget showing what the crew still has to pay. The university’s 2026–27 Tallahassee aid estimate assumes 13 undergraduate credits each fall and spring. Request a separate summer estimate and check when aid would arrive.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Time the trip from the stadium",
+        "Film school facilities are inside Doak Campbell Stadium. Ride the Seminole Express from a neighborhood you’re considering, then walk to the film school entrance. On the way out, check the last ride back. Ask a student how they get home when sound editing takes longer than planned.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Try a set before picking a role",
+        "The college takes volunteer registrations for students’ productions. If you’d rather act, explore casting notices and the Close-Up actor directory. Joining a shoot can help you find collaborators and decide whether you enjoy the waiting and repetition that go into a few seconds of finished footage.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Show an employer how you made a decision",
+        "FSU lists a professional internship course, FIL 4945. Ask when it fits around production blocks. When preparing a reel, seek permission to include two versions of a scene and explain how you changed the rhythm in the edit or fixed a sound problem.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Follow one screenplay through the building",
+        "On a BFA tour, ask where students get feedback on a script. How do crews reserve a sound stage? Who reviews the first cut, and how much time can the editor book for revisions before a screening?",
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "FSU production degree and transfer sequence",
+        "https://academic-guide.fsu.edu/node/731"
+      ],
+      [
+        "Freshman film application questions",
+        "https://film.fsu.edu/about/freshmen-application-faqs/"
+      ],
+      [
+        "FSU fall and spring aid budgets",
+        "https://tuition.fsu.edu/cost-attendance/cost-estimates-fall-2026-spring-2027"
+      ],
+      [
+        "Seminole Express bus service",
+        "https://transportation.fsu.edu/bus"
+      ],
+      [
+        "College of Motion Picture Arts visits",
+        "https://film.fsu.edu/visit/"
+      ],
+      [
+        "Student film volunteering and auditions",
+        "https://film.fsu.edu/getinvolved/"
+      ],
+      [
+        "FSU film production facilities",
+        "https://film.fsu.edu/facilities/"
+      ]
+    ],
+    "template_sha256": "80195b9af34b43f74f3c11618102bd8f8e1ac89d9a698101c301a864a9e8e330"
+  },
+  "134130": {
+    "name": "University of Florida",
+    "route": "/colleges/florida/university-of-florida/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Weigh a University of Florida PaCE offer against your major, transfer credits, Gainesville rent and the change in tuition when you move to campus.",
+    "question": "If I already have 45 college credits, can I start on campus at UF through PaCE?",
+    "answer": "You’ll still start online. UF requires at least two semesters and 15 credits through UF Online, even if you bring in 45 credits. Moving to campus also takes 60 total credits and completion of your major’s transition requirements.",
+    "sections": {
+      "path": [
+        "Check your major before looking at apartments",
+        "Pick a PaCE major you would be happy to finish. For someone considering a health profession, UF points to options including Microbiology and Cell Science and Nutritional Sciences. Check how each professional school treats online science courses. One school’s lab policy could change the order in which you want to take biology and chemistry.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which credits move you closer to Gainesville?",
+        "Bring AP scores and dual enrollment records to advising. Ask the advisor to mark each course that meets a specific transition requirement and circle credits that count only toward the total. A student who has almost reached 60 could still need two courses that have to be taken in sequence.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Make a second budget for the move",
+        "For 2026–27, UF estimates $3,876 in tuition and fees for a Florida resident taking 30 UF Online credits across fall and spring. Standard undergraduate rates apply after the campus transition. Ask financial aid to model both years, including how Bright Futures might apply if you qualify and what happens if you take fewer credits.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Should you move to Gainesville right away?",
+        "You can stay home during the online portion. UF residence halls are unavailable to PaCE students until they transition. Before signing an off-campus lease, walk from the building to a study spot and find the bus stop for the trip home. Compare the rent for the whole lease with the cost of occasional visits.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "What comes with the optional fees?",
+        "UF’s optional package includes access to campus fitness facilities, intramurals and fare-free rides on Gainesville’s RTS buses. If you’ll study from home, start with the UF Online Student Hub in Canvas. OneStop can help sort out an account hold or a payment question.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "Start career planning from home",
+        "UF Online students can use the Career Connections Center for remote workshops, interview practice and résumé help. Bring a posting for a lab assistant or another job near home. Ask which skills you could develop locally before approaching a Gainesville employer.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Ask for two possible start dates",
+        "When would I be ready for campus if all my accelerated credits apply? What changes if I need an extra science course? Which date should I use when talking with a landlord, and when can I apply for university housing?",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "UF PaCE transition rules",
+        "https://admissions.ufl.edu/apply/freshman/pace/academics"
+      ],
+      [
+        "UF Online PaCE admissions",
+        "https://ufonline.ufl.edu/apply/pace-program/"
+      ],
+      [
+        "UF financial aid and PaCE budgets",
+        "https://www.sfa.ufl.edu/cost/uf-pace/"
+      ],
+      [
+        "Housing, activities and optional services",
+        "https://admissions.ufl.edu/apply/freshman/pace/student-involvement"
+      ],
+      [
+        "UF Online student resources",
+        "https://ufonline.ufl.edu/current-students/student-success/"
+      ],
+      [
+        "Career coaching for online students",
+        "https://ufonline.ufl.edu/why-uf-online/network-and-career/"
+      ]
+    ],
+    "template_sha256": "70978d9afee67937b4c5d7907b00586cf39596bb8e355f88963183ba8f01d3cf"
+  },
+  "433660": {
+    "name": "Florida Gulf Coast University",
+    "route": "/colleges/florida/florida-gulf-coast-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Fit FGCU’s resort and hospitality degree around 1,000 hours of industry experience, transfer credits, Fort Myers housing and travel to an internship.",
+    "question": "How much work experience does FGCU’s Resort and Hospitality Administration degree require?",
+    "answer": "Plan for 500 hours of industry experience followed by a 500-hour internship in your area of interest. At 20 hours a week, the first block alone would take 25 weeks. If you already work at a hotel or restaurant, check which shifts the school will accept before counting them.",
+    "sections": {
+      "path": [
+        "Would you rather price a room or plan a wedding?",
+        "FGCU combines accounting, economics and finance with hospitality operations. A student who likes figuring out how much to charge on a busy weekend might explore Resort and Lodging Management. If coordinating vendors and a last-minute change to a seating plan sounds more appealing, compare Event Management. Food and beverage and club management are other options.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring two records to a transfer appointment",
+        "Book an appointment with Transfer Admissions to discuss your transcript. Use the business prerequisites and core requirements to see which classes you still need. Then take your work history to the hospitality program. Ask separately how to document hours you’ve worked and when you could begin an approved internship.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What does a room change in the budget?",
+        "For transfer and upper-level students in 2026–27, FGCU lists a North Lake Village two-bedroom double at $2,790 per person per semester. A four-bedroom single costs $3,413 there. The difference over fall and spring is $1,246. Compare that with travel costs to an employer and ask about the hospitality school’s scholarship opportunities.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Map the shift after the shuttle stops",
+        "The Eagle Express connects housing with the main campus on weekdays when fall and spring classes are in session. For a Saturday banquet or early hotel shift, build a separate transportation plan. Try the trip at your likely start time and include the walk from staff parking or the nearest bus stop.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Meet students who work in private clubs",
+        "FGCU’s CMAA chapter brings students interested in club management together for professional development and networking. Ask members what they learned about working with returning members over a season. If work schedules repeatedly clash with classes, the Lutgert Student Advisory Board takes student concerns to the dean.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Use the internship to try a new responsibility",
+        "The school groups employer partners by sector, including hotels, events, spas and private clubs. A front desk employee interested in revenue management could ask a potential supervisor about working with booking forecasts. Find out who reviews your work and what you may share in a future interview.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Ask for a sample work calendar",
+        "Can I complete the first 500 hours with more than one employer? When does the school approve an internship site? If a resort cuts my hours after peak season, what options would I have for finishing on schedule?",
+        [
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Resort and Hospitality Administration B.S.",
+        "https://www.fgcu.edu/cob/srhm/resort-and-hospitality-administration-bs"
+      ],
+      [
+        "FGCU transfer appointments",
+        "https://www.fgcu.edu/admissionsandaid/undergraduateadmissions/transferadmissions"
+      ],
+      [
+        "Hospitality work and internship requirements",
+        "https://www.fgcu.edu/cob/srhm/internships"
+      ],
+      [
+        "North Lake Village housing rates",
+        "https://www.fgcu.edu/studentlife/housing/thefgculife/"
+      ],
+      [
+        "FGCU shuttle service",
+        "https://www.fgcu.edu/adminservices/business-services/shuttles/"
+      ],
+      [
+        "Business and hospitality organizations",
+        "https://www.fgcu.edu/cob/organizations"
+      ],
+      [
+        "Lutgert Student Advisory Board",
+        "https://www.fgcu.edu/cob/lsab"
+      ]
+    ],
+    "template_sha256": "d5aedf1442f331b3cf96993dda4be32431949d8f891790fcad1bd3d81d369aa9"
   }
 }

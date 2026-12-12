@@ -112,8 +112,10 @@ def render_guide(output, row, profile, original):
         output = output.replace('after the professor, pulse, cost, and fit questions.', 'after reviewing the costs and academic path.')
         output = output.replace('school-hub-grid"', 'school-hub-grid guide-hero"', 1)
     else:
-        # Keep authored pages intact. New directory pages already contain their campus details.
-        output = output.replace('</main>', guide + '</main>', 1)
+        # Put the guide ahead of the federal data. Keep the original profile and controls.
+        guide += ('<div class="row-actions"><a class="btn" href="/blueprint.html">Build My Shortlist</a>'
+                  '<a class="btn alt" href="/rori.html">Ask Rori</a></div>')
+        output = re.sub(r'</h1>', lambda _: '</h1>' + guide, output, count=1)
     name = re.search(r'<h1[^>]*>(.*?)</h1>', output, re.S)[1]
     title = name + ' | Admissions, costs and campus life | Schools In My City'
     description = esc(profile['description'])
@@ -142,5 +144,7 @@ def verify_guide(markup, uid, profile):
     required += [f'href="{esc(url)}"' for _, url in profile['sources']]
     if profile.get('template_sha256'):
         required += ['blueprint.html', 'href="#ask-rori"', 'id="ask-rori"', 'saveCollege(']
+    else:
+        required += ['href="/blueprint.html"', 'href="/rori.html"']
     if any(item not in markup for item in required) or 'SIMC Fit Score' in markup:
         raise ValueError(f'Rendered college guide failed review for {uid}')

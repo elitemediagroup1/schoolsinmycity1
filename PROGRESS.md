@@ -1,3 +1,11 @@
+# Three-state college cards · 2026-12-12
+
+Following [the first 17 new guides](https://github.com/elitemediagroup1/schoolsinmycity1/commit/cdc671e109d1c77da6ab14158ed6883d309395bc), 24 additional college guides passed local rendering and card navigation checks. Twelve add previously uncovered institutions and twelve expand existing notes. The combined registry has 44 full guides, 1,299 short-only records and 2,536 active colleges awaiting initial guidance. Of the original 95 card placements, 94 lead to 58 distinct internal routes and one leads to the official Northbridge campus directory. All 44 full guides have incoming card links.
+
+Checks included both viewport widths, every new guide's displayed citations and section links, college names, canonical routes, Rori and Blueprint navigation. Of 171 new citation checks, 163 returned HTTP 200 directly. Eight TCNJ references returned 403 to automated requests but were readable through a separate web check. The earlier nine local district or school links that challenged automated requests also opened independently. School Commons mobile layout and provider fallback tests passed for the six approved records. Simulated media cannot verify external playback.
+
+Use `python scripts/college_batch.py --site STAGE --coverage COVERAGE --workers 6` to queue nonoverlapping assignments after a college build. Each row includes route, UNITID, any previous short answer and candidate research links. Reserve previously authored notes as separate evidence. Combine completed, individually reviewed research files with `--combine` and a new `--out` path, then test the resulting registry before committing it. Review every source and any updates to legacy pages before accepting a new template checksum.
+
 # College guide checkpoint · 2026-12-12
 
 [Draft PR #3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) continues from the post-launch college card fixes. The [prior coverage export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48962925432/artifacts/16612425004) at f1d4cd9 has 1,319 sourced college entries, including three multi-section guides. This batch preserves those three, adds 12 previously uncovered institutions and expands five existing short answers into full profiles. The five original notes remain separately visible.
