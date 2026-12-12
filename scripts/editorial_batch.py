@@ -18,7 +18,7 @@ from urllib.parse import urlsplit
 REGISTRIES = {
     "school": ("school",),
     "city": ("capital", "west", "midwest", "south", "northeast"),
-    "college": ("college",),
+    "college": ("college", "college-profiles"),
 }
 QUEUES = {"school": "k12-schools", "city": "cities", "college": "colleges"}
 

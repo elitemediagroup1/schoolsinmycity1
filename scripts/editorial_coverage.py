@@ -15,6 +15,7 @@ import re
 from urllib.parse import urlsplit
 
 from cities import SOURCE as CENSUS_DOWNLOAD
+from render_college_guides import REGISTRY, load_profiles, verify_guide
 from colleges import MEDAILLE_ARCHIVE, MEDAILLE_CLOSURE_DATE, MEDAILLE_CLOSURE_SOURCE
 from k12_directory import attach_school_notes
 from render_directory import CITY_EDITORIAL_BATCHES, city_route, load_city_notes, make_localities, read_json
@@ -181,6 +182,8 @@ def collect(root, site, cities, schools, colleges, checked, output):
     school_file = root/'content/school-local.json'
     attach_school_notes(schools,school_file)
     school_notes = read_json(school_file) if school_file.is_file() else {}
+    profiles = load_profiles(root, colleges)
+    tracker = {}
     college_file = root/'content/college-local.json'
     college_notes = read_json(college_file) if college_file.exists() else {}
     legacy = {row['path']: row for row in read_json(root/'content/college_inventory_three_state.json')}
@@ -322,13 +325,28 @@ def collect(root, site, cities, schools, colleges, checked, output):
             years['college'][str(row.get('vintage') or 'unknown')]+=1
             if note:
                 check_note(read_page(site,path),path,note)
+            profile = profiles.get(ident)
+            evidence = [citation(note,'content/college-local.json')] if note else []
+            if profile:
+                if review:
+                    raise ValueError(f'Profile on held college {ident}')
+                verify_guide((site/path).read_text(encoding="utf8"),ident,profile)
+                evidence.append({'origin':'full_profile','file':REGISTRY,'heading':profile.get('question') or note['heading'],
+                                 'sources':[u for _,u in profile['sources']]})
+            tracker[ident] = {
+                'route':'/'+path.removesuffix('index.html'),
+                'status':('verified_full' if profile else 'status_review' if review else
+                          'short_answer_only' if note else 'needs_review'),
+                'checked':profile['checked'] if profile else None,
+                'citations': [u for e in evidence for u in e['sources']] or (review or {}).get('source_urls',[]),
+            }
             status=save('college',state,{
                 'id':ident,'name':row['name'],'route':'/'+path.removesuffix('index.html'),
                 'city_id':city_id,'address_locality':row.get('city') or None,'geography':geo,
                 'existing_content':'legacy_institution_profile' if existing else 'ipeds_directory_profile',
                 'source_vintage':row.get('vintage') or None,'directory_source_url':college_source,
                 'institution_website_candidate':institution_url, 'reported_topic_links':research_links,
-            },[citation(note,'content/college-local.json')] if note else [],review)
+            },evidence,review)
             if existing:
                 flags[{'individualized_editorial':'legacy_colleges_with_new_sourced_note',
                        'awaiting_individualized_editorial':'legacy_colleges_needing_source_review',
@@ -349,13 +367,16 @@ def collect(root, site, cities, schools, colleges, checked, output):
                 'remaining':remaining,'reviewed_status_exceptions':reviewed}
     legacy_total=flags['colleges_with_legacy_profiles']
     new_profiles=len(colleges)-legacy_total
-    new_authored=len(college_notes)-flags['legacy_colleges_with_new_sourced_note']
+    (output/'college-profile-tracker.json').write_text(json.dumps(tracker,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+    new_authored=len(college_notes.keys() | profiles.keys())-flags['legacy_colleges_with_new_sourced_note']
     summary={
         'schema_version':2,'generated_utc':datetime.now(timezone.utc).isoformat(),
         'repository':os.environ.get('GITHUB_REPOSITORY'), **build_revisions(),
         'workflow_run_id':os.environ.get('GITHUB_RUN_ID'),'workflow_run_attempt':os.environ.get('GITHUB_RUN_ATTEMPT'),
         'totals':{entity:counts(values) for entity,values in sorted(totals.items())},
         'k12_by_sector':{sector:counts(values) for sector,values in sorted(sectors.items())},
+        'college_full_profiles':{'file':'college-profile-tracker.json',
+                                 'counts':dict(Counter(t['status'] for t in tracker.values()))},
         'college_profile_reconciliation':{
             'existing_legacy_profiles':legacy_total,
             'legacy_with_registered_editorial':flags['legacy_colleges_with_new_sourced_note'],

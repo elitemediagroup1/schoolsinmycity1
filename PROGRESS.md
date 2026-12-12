@@ -1,3 +1,19 @@
+# College guide checkpoint · 2026-12-12
+
+[Draft PR #3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) continues from the post-launch college card fixes. The [prior coverage export](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48962925432/artifacts/16612425004) at f1d4cd9 has 1,319 sourced college entries, including three multi-section guides. This batch preserves those three, adds 12 previously uncovered institutions and expands five existing short answers into full profiles. The five original notes remain separately visible.
+
+The [profile registry](content/college-profiles-local.json) uses IPEDS UNITID, exact route, date, status and citations. The nationwide build writes college-profile-tracker.json for every institution after checking the rendered sections and links. New guides have a direct answer and seven sourced sections. The guard on generic template replacement stops the build if the underlying page has changed. Check the working copy before refreshing any template checksum.
+
+| Local check | Result |
+| --- | --- |
+| College inventory | 3,947 routes rendered across 50 states |
+| Profile coverage | 20 full, 1,311 short answers only, 2,548 remaining without sourced guidance, 68 held records |
+| New profile QA | 134 citation checks returned HTTP 200. All 17 card journeys passed at 375 and 1280 CSS pixels, including guide links, canonicals and Blueprint saves. |
+| Local additions | Eight New Jersey city guides and eight K–12 answers matched to queue routes and NCES IDs |
+| Expected coverage | 50 states, 1,725 city guides, 1,601 K–12 notes and 1,331 college entries with some original guidance |
+
+Remaining scope includes 3,859 active college profiles, 33,511 cities and 121,776 K–12 schools. Prioritize the remaining three-state card destinations, including checking the official external Northbridge destination separately from IPEDS pages. CSI’s own pages differ on transfer credit limits for ASAP. Both sources are linked, and the guide directs students to the program for a determination. The local checks do not establish production deployment, provider playback or completion of the nationwide audit.
+
 # Nationwide release checkpoint · 2026-12-11
 
 ## Preview verification and editorial corrections

@@ -1366,5 +1366,53 @@
     "text": "The American College of Financial Services says to submit its accommodation form with medical documentation at least one month before the desired testing appointment. That deadline differs from the two-week window listed for English-language extra-time requests.",
     "source_label": "American College of Financial Services student FAQs",
     "source_url": "https://www.theamericancollege.edu/learn/faqs"
+  },
+  "new-jersey/cherry-hill": {
+    "heading": "When can a Cherry Hill student request East or West through open enrollment?",
+    "text": "For a student already in the district, the usual window comes as they enter ninth grade. Cherry Hill lists the first full week of February through the first full week of March for requests. Students new to the district in grades 9–12 can also ask about this option. Talk through all four years before accepting a place, since changing schools afterward requires a waiver request.",
+    "source_label": "Cherry Hill Public Schools high school open enrollment policy",
+    "source_url": "https://www.chclc.org/academics/high-school-course-selection-booklet/general-information/secondary-school-open-enrollment"
+  },
+  "new-jersey/east-brunswick": {
+    "heading": "We’re staying with family in East Brunswick. How do we start school registration?",
+    "text": "If you live with an East Brunswick resident and have no lease or deed of your own, call 732-613-6980 about the residency form and affidavit. For 2026–27, the district asks families in that situation to complete this step with the superintendent’s office before registering a child. Keep paper copies for the next step, since the online form collects only preliminary information.",
+    "source_label": "East Brunswick Public Schools registration and proof of residency",
+    "source_url": "https://www.ebnet.org/parents/register-your-child-new/registration-home/2026-2027-school-year-grades-k-12-registration"
+  },
+  "new-jersey/livingston": {
+    "heading": "Does paying for a Livingston subscription bus pass secure a seat?",
+    "text": "A seat still depends on room along the route. For 2026–27, Livingston families seeking paid bus service need to complete both the application under Forms in the Genesis Parent Portal and the payment in MySchoolBucks. Check Genesis for the result before counting on the bus for the morning commute.",
+    "source_label": "Livingston Public Schools subscription bus application and payment",
+    "source_url": "https://www.livingston.org/67162_4"
+  },
+  "new-jersey/piscataway": {
+    "heading": "Can siblings in fifth and sixth grade both use Piscataway’s aftercare?",
+    "text": "Yes. Piscataway Township Schools offers care from dismissal until 6 p.m. through eighth grade. The morning cutoff is different. Before Care starts at 7 a.m. where enough children enroll, and fifth grade is the last year it covers. A family moving up to middle school may need a new morning plan even if afternoon pickup stays the same.",
+    "source_label": "Piscataway Township Schools before and after school care",
+    "source_url": "https://www.piscatawayschools.org/79114_3"
+  },
+  "new-jersey/scotch-plains": {
+    "heading": "Can a Scotch Plains student get feedback on a draft after the library closes?",
+    "text": "Yes. Open Brainfuse HelpNow through Scotch Plains Public Library, sign in with a library card number and PIN, and send the draft to the Writing Lab. A student can submit work at any hour and come back for comments. For a math problem or a science assignment, choose the 24/7 Center instead.",
+    "source_label": "Scotch Plains Public Library Brainfuse sign-in and homework tools",
+    "source_url": "https://scotchplainslibrary.org/brainfuse/"
+  },
+  "new-jersey/summit": {
+    "heading": "How often does a Summit kindergartner have Spanish class?",
+    "text": "Summit’s 2026–27 elementary language schedule gives kindergarten two Spanish classes each week, one lasting 20 minutes and the other 30. In first through fifth grade, both periods last 30 minutes. For a child joining partway through elementary school, ask which games and paired activities the class already knows so they can join in quickly.",
+    "source_label": "Summit Public Schools elementary world language schedule",
+    "source_url": "https://wl.summit.k12.nj.us/elementary"
+  },
+  "new-jersey/toms-river": {
+    "heading": "Which Toms River form do I need to move my child’s bus stop?",
+    "text": "For a permanent switch to an existing stop served by a bus for your school, contact the Transportation Office directly. To add or relocate a stop because of a safety concern, use the district’s Bus Stop Addition or Location Change form and describe the hazard. Allow ten working days for a response. Transportation to a babysitter has its own request process.",
+    "source_label": "Toms River Regional Schools bus stop requests",
+    "source_url": "https://www.trschools.com/parents/transportation"
+  },
+  "new-jersey/westfield": {
+    "heading": "What happens to Westfield’s half-day kindergarten sessions on a delayed opening?",
+    "text": "For 2026–27, the morning session runs from 10:15 a.m. to 12:45 p.m. on a delayed opening. The afternoon session starts just five minutes later at 12:50 p.m. and still ends at 3:20 p.m. If someone else handles pickup, flag the morning change for them. On a regular day that class lets out at 11:40 a.m.",
+    "source_label": "Westfield Public Schools 2026–27 schedule by session",
+    "source_url": "https://www.westfieldnjk12.org/article/3086948"
   }
 }

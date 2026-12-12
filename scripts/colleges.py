@@ -15,6 +15,7 @@ import zipfile
 from collections import defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
+from render_college_guides import load_profiles, render_guide, verify_guide
 from school_status import attach_status_reviews, status_label, status_section
 
 ORIGIN = "https://schoolsinmycity.com"
@@ -328,11 +329,9 @@ def main():
     existing = json.loads((args.root/"content/college_inventory_three_state.json").read_text())
     records = import_directory(args.archive, existing)
     attach_status_reviews(records, args.root/"content/college-status-review.json", lambda r: r["unitid"])
+    profiles = load_profiles(args.root, records)
     notes_file = args.root / "content/college-local.json"
     editorial = json.loads(notes_file.read_text(encoding="utf-8")) if notes_file.exists() else {}
-    profiles = json.loads((args.root / "content/college-profiles-local.json").read_text(encoding="utf-8"))
-    if profiles.keys() - editorial.keys():
-        raise ValueError("Full profiles require an individually sourced college note")
     unknown = editorial.keys() - {r["unitid"] for r in records}
     if unknown:
         raise ValueError(f"College notes have unknown IPEDS identifiers: {sorted(unknown)}")
@@ -354,6 +353,12 @@ def main():
         else:
             peers = cities[(r["stateCode"],r["city"].casefold())]
             output = render_profile(r, any(peer["unitid"] != r["unitid"] and peer["name"].casefold() == r["name"].casefold() for peer in peers))
+        profile = profiles.get(r["unitid"])
+        original_guide = profile and isinstance(profile["sections"], list)
+        if original_guide and r["unitid"] not in editorial:
+            raise ValueError("Original college guides require a sourced lead answer")
+        if profile and not original_guide:
+            output = render_guide(output, r, profile, original)
         if r["unitid"] in editorial:
             note = editorial[r["unitid"]]
             if not all(isinstance(note.get(k),str) and note[k].strip()
@@ -364,11 +369,7 @@ def main():
                 raise ValueError(f"Invalid college editorial source for {r['unitid']}")
             section = (f'<section class="wrap"><h2>{esc(note["heading"])}</h2>'
                        f'<p>{esc(note["text"])}</p><p>{link(note["source_url"],note["source_label"])}</p></section>')
-            if profile := profiles.get(r["unitid"]):
-                route = "/" + r["path"].removesuffix("index.html")
-                if (r.get("status_review") or profile["route"] != route or profile["name"] != r["name"]
-                        or profile["status"] != "complete" or len(profile["sections"]) < 4):
-                    raise ValueError(f"Review college profile identity or completeness at {route}")
+            if original_guide:
                 for item in profile["sections"]:
                     ref = urlsplit(item["source_url"])
                     if ref.scheme != "https" or not ref.hostname or ref.username or ref.password:
@@ -379,18 +380,20 @@ def main():
                            f'<p>Sources checked {esc(profile["checked"])}</p>'
                            '<div class="row-actions"><a class="btn" href="/blueprint.html">Build My Shortlist</a>'
                            '<a class="btn alt" href="/rori.html">Ask Rori</a></div></div>')
-            output = insert_college_section(output, section, after_lede=True)
-        elif not r.get("status_review"):
+            output = insert_college_section(output, section, after_lede=not profile or original_guide)
+        elif not profile and not r.get("status_review"):
             questions = visit_questions(r)
             if questions:
                 output = insert_college_section(output, questions)
         peers = nearby_section(r, cities[(r["stateCode"],r["city"].casefold())])
         if peers:
             output = insert_college_section(output, peers)
-        if not original.is_file() and r["unitid"] not in editorial and not r.get("status_review"):
+        if not profile and not original.is_file() and r["unitid"] not in editorial and not r.get("status_review"):
             output = re.sub(r'<meta\b[^>]*\bname=["\']robots["\'][^>]*>', '', output, flags=re.I)
             output = output.replace('</head>', '<meta name="robots" content="noindex,follow"></head>', 1)
         r["indexable"] = not re.search(r'<meta\b[^>]*noindex[^>]*>', output, re.I)
+        if profile:
+            verify_guide(output, r["unitid"], profile)
         p.write_text(output,encoding="utf-8")
         groups[r["state"]].append(r)
     for state,group in groups.items():

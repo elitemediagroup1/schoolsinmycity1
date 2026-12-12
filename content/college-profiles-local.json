@@ -106,5 +106,1697 @@
         "source_url": "https://sunysuffolk.edu/current-students/career-services/college-central.jsp"
       }
     ]
+  },
+  "196060": {
+    "route": "/colleges/new-york/suny-albany/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "742fde750731f23503632fa43d45cb8d723da60645be3b4e7dfa103d3ae85e22",
+    "description": "Explore the New York State Assembly internship at UAlbany, compare public policy paths and plan for SUNY Albany housing, transfer credit and travel downtown.",
+    "question": "Can I work in the New York State Assembly through UAlbany if I’m still deciding on a major?",
+    "answer": "Yes. Qualified students in any major can apply to the Assembly session internship through UAlbany. If you want fieldwork built into your degree, Rockefeller College’s public policy and management BA requires an internship. Ask the department which placements can count before committing to one.",
+    "sections": {
+      "path": [
+        "Would you rather plan a bus route or study who rides it?",
+        "Try that question on two of Rockefeller’s concentrations. Local Government covers urban planning and public finance. Quantitative Tools looks at how changes in population affect policy decisions. Both sit on a foundation that includes microeconomics, macroeconomics and American politics. If you like debating elections, see how you feel about working through a budget, too.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring both economics syllabi",
+        "UAlbany’s Transfer Course Equivalency Portal shows matches the university has approved before. Look up micro and macro separately. If a course is missing, save its description or syllabus for review. Ask an advisor which requirements each course would satisfy before you use your first Albany registration slot on economics.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What does a year on campus cost?",
+        "For fall 2026 and spring 2027 together, UAlbany lists $7,070 in full-time tuition for a New York resident. The same row reaches $27,921 with fees, campus housing and a meal plan. Subtract grants and scholarships from the figure that matches your living arrangement. If a field placement changes your credit load, ask Financial Aid how dropping below 12 credits could affect federal borrowing.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Time the trip from Uptown",
+        "The CDTA Purple Line, route 910, connects the Uptown Campus Center, Downtown Campus and SUNY Plaza. Current students can board with a UAlbany ID. For an office shift downtown, walk the last few blocks from the stop you’d actually use and check the return schedule against your next class.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find a community before move-in",
+        "Look for a first-year living-learning community focused on community service or leadership. A seminar gives residents a place to get to know classmates and faculty. Apply when registering for Connection Day and complete the housing application separately. Hoping to room with a friend? Both students need acceptance into the same community.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Prepare for a public service interview",
+        "Rockefeller runs job and internship fairs focused on public service. Pick a posting in Handshake, then use the college’s Big Interview resource to practice explaining a policy issue to someone unfamiliar with it. Take the recording and the job description to a career appointment for feedback.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Ask for a semester on paper",
+        "Could an Assembly placement fulfill my applied public affairs capstone? Which courses would I take alongside it, and when would I need to apply? Ask to compare that schedule with a local government internship so you can see where a part-time job might fit.",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Rockefeller College’s public policy and management BA",
+        "https://www.albany.edu/rockefeller/programs/ba-public-policy-and-management"
+      ],
+      [
+        "UAlbany transfer credit review",
+        "https://www.albany.edu/registrar/students/transfer-credits"
+      ],
+      [
+        "UAlbany undergraduate tuition and fees",
+        "https://www.albany.edu/cost-aid/tuition-fees/undergraduate-students"
+      ],
+      [
+        "UAlbany financial aid and enrollment changes",
+        "https://www.albany.edu/cost-aid/financial-aid"
+      ],
+      [
+        "UAlbany bus routes and ID access",
+        "https://www.albany.edu/parking-transit/mass-transit"
+      ],
+      [
+        "UAlbany first-year communities and seminars",
+        "https://www.albany.edu/fye/first-year-students"
+      ],
+      [
+        "Rockefeller College career services",
+        "https://www.albany.edu/rockefeller/career-services"
+      ],
+      [
+        "Rockefeller College Assembly internship and other placements",
+        "https://www.albany.edu/rockefeller/opportunities"
+      ]
+    ],
+    "name": "University at Albany"
+  },
+  "195003": {
+    "route": "/colleges/new-york/rochester-institute-of-technology/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "13c972f127240bf24fdca114046c415c5195188def927ce9ab8135650ba216b6",
+    "description": "Compare software engineering and cybersecurity at RIT, from Computing Exploration to co-op schedules, transfer decisions and living costs in Rochester.",
+    "question": "Can I start at RIT without choosing between software engineering and cybersecurity?",
+    "answer": "Yes. RIT’s Computing Exploration option gives you up to two semesters to choose a computing major. Both software engineering and cybersecurity accept the exploration coursework, so you can try programming and meet students in each field while earning credits that count toward either degree.",
+    "sections": {
+      "path": [
+        "What you’ll try before choosing",
+        "The one-credit exploration seminar introduces the labs, faculty and career options across seven computing majors. The program also includes sequences in programming and math. If you enjoy building an app but keep wondering why people struggle to use it, put human-centered computing on your list alongside software engineering. Ask your advisor to compare the next project in each program.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Transferring in with programming experience",
+        "RIT considers college courses with a C or better for transfer credit. Check your sequence in the equivalency tool before applying. The official evaluation comes after acceptance. Ask which course you’d enter next and whether starting directly in your intended major would let you reach its co-op prerequisites sooner.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Build two budgets for Rochester",
+        "In December 2026, RIT’s standard undergraduate table listed $31,754 in tuition for one semester of 12 to 18 credits for students entering from fall 2020 onward. Add fees and living costs, then apply your award. Run the numbers again for a required co-op term. RIT charges no tuition for co-op enrollment, and its institutional grants and scholarships don’t apply that term. Ask what aid can still cover rent.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where will you live between work terms?",
+        "RIT allows students with Rochester or remote co-ops to stay in campus housing. An out-of-town offer can mean finding a temporary place near the employer. Before accepting, compare the move-in deposit and travel costs with any housing assistance the employer offers. Check the spring housing application schedule before leaving Rochester for the fall.",
+        [
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "Two places to take a tricky assignment",
+        "For introductory programming help, find the computing college’s tutoring center in GOL 2410. If you’d also like to meet students further along in the major, the Society of Software Engineers posts a live mentor schedule. Ask a mentor how they went from a class project to something they could discuss in a job interview.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Count backward from the first co-op",
+        "RIT’s cybersecurity BS requires two paid co-op experiences. Its department recommends summers after the second and third years. Before the first placement, students need the co-op seminar, CSEC 99, and typically finish the first two years of coursework before heading out. Transfer students should ask about the department’s usual year of study at RIT before eligibility.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Ask to compare two calendars",
+        "What would my spring classes look like if I declared in December? What changes if I wait until May? Have an advisor mark the first possible work term on each calendar, then ask a student how early they started applying and where they lived during that first job.",
+        [
+          0,
+          2,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "RIT Computing Exploration curriculum",
+        "https://www.rit.edu/study/computing-exploration"
+      ],
+      [
+        "RIT transfer credit evaluation",
+        "https://www.rit.edu/admissions/transfer/transferring-credits"
+      ],
+      [
+        "Cybersecurity degree and co-op requirements",
+        "https://www.rit.edu/computing/cybersecurity-undergraduate-and-bs-ms-resources"
+      ],
+      [
+        "RIT undergraduate charges by cohort",
+        "https://www.rit.edu/sfs/undergraduate-students"
+      ],
+      [
+        "RIT financial aid during co-op",
+        "https://www.rit.edu/admissions/aid/policies/co-op-and-financial-aid"
+      ],
+      [
+        "RIT cooperative education and housing",
+        "https://www.rit.edu/careerservices/students/co-op"
+      ],
+      [
+        "Golisano College tutoring locations",
+        "https://www.rit.edu/computing/help"
+      ],
+      [
+        "RIT Society of Software Engineers mentoring",
+        "https://sse.rit.edu/"
+      ]
+    ],
+    "name": "Rochester Institute of Technology"
+  },
+  "184782": {
+    "route": "/colleges/new-jersey/rowan-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "6d4bbe2a7856daeb154602847744d2c178d439cfe0caf9087bd9cb90b6f56355",
+    "description": "See how Rowan’s Engineering Clinics fit a four-year or transfer plan in Glassboro. Review fees, housing rules and questions to ask a project team.",
+    "question": "When do Rowan engineering students start working on projects in Glassboro?",
+    "answer": "Engineering Clinic starts in the first year and runs every semester. That makes Rowan worth a close look for a student who wants regular practice designing and explaining solutions. For a transfer student, fitting those clinics into the time left to graduate deserves an early conversation.",
+    "sections": {
+      "path": [
+        "From learning the tools to choosing a project",
+        "The first year introduces basic engineering skills. Sophomores combine design with communication coursework. For junior and senior clinics, faculty propose projects and students select eight that interest them through Clinic Match. Browse several project descriptions together. Would you still be excited about a semester of work on your fourth or fifth choice?",
+        [
+          0,
+          8,
+          1
+        ]
+      ],
+      "admission": [
+        "Check the civil engineering column before transferring",
+        "Rowan’s summer 2026 transfer guidelines list scientific programming alongside composition, Calculus I and II, chemistry and introductory mechanics for civil engineering. The courses or their equivalents must be complete or in progress when you apply. If your transcript lists an introductory coding class, ask whether it matches CS 01.104 while you can still change your schedule.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Include the engineering fee in both semesters",
+        "For 2026–27, Rowan lists a $1,500 engineering fee each semester for full-time students who started in fall 2024 or later. That adds $3,000 over two semesters. After filing the FAFSA, check whether your aid estimate already includes this charge before adding it to the cost of attending in Glassboro.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you live at home during the first two years?",
+        "Rowan generally requires first- and second-year students to live on campus. The university describes an exception for students commuting from a parent’s or guardian’s home within 40 miles. Confirm your address qualifies before pricing out a commute, and try the drive at the time a late clinic meeting would wrap up.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Try a design idea outside class",
+        "Rowan’s 3D Printing Club welcomes students across majors and experience levels. If club builds and clinic deadlines start competing for the same evenings, undergraduates can book a Success Coach through the Rowan Success Network. Bring a week’s calendar and identify which tasks depend on a teammate.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "What would working with an engineering firm involve?",
+        "Civil and environmental engineering students can explore PIPES, a junior or senior clinic option with an outside engineering firm. Ask the department how students join a firm’s project, who reviews their work and which drawings or analyses they can share in an interview.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to follow a project from proposal to handoff",
+        "At the engineering college, ask a team to show how a design changed after feedback. Which decision did a student own? How often did the group need the lab outside scheduled clinic hours, and could a commuter make those sessions?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Civil and environmental engineering clinics and PIPES",
+        "https://engineering.rowan.edu/programs/civilenvironmental/clinics/"
+      ],
+      [
+        "How Clinic Match assigns projects",
+        "https://engineering.rowan.edu/academics/current_students/clinicmatch/current-students/"
+      ],
+      [
+        "External transfer requirements by engineering major (PDF)",
+        "https://engineering.rowan.edu/_docs/prospective_students/transfers-enginr-guidelines2026.pdf"
+      ],
+      [
+        "Glassboro tuition and engineering fees",
+        "https://sites.rowan.edu/bursar/tuitionfees/2026-27-tuition-and-fees/2026-27-undergraduate-tuition-and-fees/"
+      ],
+      [
+        "Rowan financial aid applications",
+        "https://sites.rowan.edu/financial-aid/"
+      ],
+      [
+        "Housing and commuter policy",
+        "https://www.rowan.edu/student-life/housing-dining/"
+      ],
+      [
+        "Engineering clubs and organizations",
+        "https://engineering.rowan.edu/academics/current_students/organizations/"
+      ],
+      [
+        "Booking a Success Coach",
+        "https://sites.rowan.edu/student-success/student-support-services/student-success-coaching/contact-us.html"
+      ],
+      [
+        "First-year and sophomore clinic sequence",
+        "https://engineering.rowan.edu/programs/exeed/eningeering_clinics/"
+      ]
+    ],
+    "name": "Rowan University"
+  },
+  "185828": {
+    "route": "/colleges/new-jersey/new-jersey-institute-of-technology/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "5fe0602b69ba16f91602dddb94041e7499ca5355ac57489f85e22e6abbf83cb9",
+    "description": "Plan a computer science degree at NJIT around the Newark commute, senior team projects, transfer math credits, financial aid and co-op timing.",
+    "question": "Can I commute to NJIT and still do a team software project?",
+    "answer": "Yes. The computer science bachelor’s program in Newark builds a team project into senior year. The real scheduling question for a commuter is how much time you can leave between your last class and the train home for testing code with other students.",
+    "sections": {
+      "path": [
+        "How a project makes it onto the transcript",
+        "The sample plan puts Intensive Programming in Linux and Principles of Operating Systems in the third year. In the fourth, students tackle software design in CS 490 before the Senior Project in CS 491. You need at least a C in CS 490 to move on. If you like building things with a group, ask to see what one team delivered and how it divided the work.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "Which math course travels with you?",
+        "NJIT’s transfer criteria call for at least 15 semester hours, including English composition and math. Most majors require precalculus. A student finishing a community college programming sequence should send official transcripts from every college attended and ask where the math credit places them in the computer science plan.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Price the year from your own front door",
+        "For two full-time semesters in 2026–27, NJIT lists $22,426 in tuition and fees for New Jersey residents. Its budget for students living with parents includes $9,000 for housing and food. Use your household’s actual contribution and transit costs in a personal budget. After filing the FAFSA, New Jersey applicants should check NJFAMS for state aid document requests.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the Newark Penn connection",
+        "Take Newark Light Rail from Newark Penn Station to Warren Street and time the walk to your first building. For long days, bring your student ID and a lock to the first-floor Campus Center information desk to request a semester locker downstairs.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Find a coding community between classes",
+        "NJIT’s chapter of the Association for Computing Machinery runs workshops and tutoring sessions. Bring a debugging question to a session, then check which workshops line up with the days you already spend in Newark.",
+        [
+          8
+        ]
+      ],
+      "career": [
+        "Keep an elective open for a co-op",
+        "The Ying Wu College of Computing lists junior standing with at least 57 credits, a cumulative GPA of 2.7 or higher and good academic standing for undergraduate co-ops. Completing the associated work experience course can earn three credits toward a free elective. Have an adviser identify that space before you choose electives.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Two questions for a senior on the way to Warren Street",
+        "Where did your team meet when a build failed close to the deadline? If you took a co-op, which semester did you choose so you could still take CS 490 before CS 491?",
+        [
+          0,
+          6,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Computer science bachelor’s degree plan",
+        "https://catalog.njit.edu/undergraduate/computing-sciences/computer-science/bs/"
+      ],
+      [
+        "NJIT transfer application criteria",
+        "https://www.njit.edu/admissions/transfer-students"
+      ],
+      [
+        "Undergraduate tuition and cost estimates",
+        "https://www.njit.edu/admissions/tuition-costs"
+      ],
+      [
+        "Family guide to financial aid",
+        "https://www.njit.edu/financialaid/parents-guide"
+      ],
+      [
+        "Newark Light Rail to campus",
+        "https://www.njit.edu/parking/nj-transit-newark-light-rail"
+      ],
+      [
+        "Commuter lockers and services",
+        "https://www.njit.edu/commuters/commuting-njit"
+      ],
+      [
+        "Computing co-op eligibility and credit",
+        "https://computing.njit.edu/cooperative-education-co-op"
+      ],
+      [
+        "Computer science course prerequisites",
+        "https://catalog.njit.edu/undergraduate/computing-sciences/computer-science/"
+      ],
+      [
+        "Computing clubs and tutoring",
+        "https://computing.njit.edu/student-clubsorganizations"
+      ]
+    ],
+    "name": "New Jersey Institute of Technology"
+  },
+  "136172": {
+    "route": "/colleges/florida/university-of-north-florida/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "386cd12eaf6d6cfe86da3bee7441ca7fb310f8394ae119b3d7f3fb3e1d4aed59",
+    "description": "Plan a logistics degree at the University of North Florida around summer course limits, transfer credits, Jacksonville travel and hands-on experience.",
+    "question": "Can I finish a logistics degree faster by taking summer classes at the University of North Florida?",
+    "answer": "Plan most of your logistics coursework for fall and spring. UNF’s 2026–27 catalog says UNF rarely offers courses with the TRA prefix in summer. Ask an advisor which business requirements you could take over the summer to free up space for those classes.",
+    "sections": {
+      "path": [
+        "Follow a shipment through Jacksonville",
+        "If you like figuring out why a shipment sat in a warehouse when it could have been on a train, take a look at Coggin’s Bachelor of Business Administration in Transportation and Logistics. Jacksonville gives you port, highway, rail and air freight to study. The degree combines logistics systems and international shipping with accounting, business calculus and statistics. Students committed to another field can also explore a logistics minor for non-business majors.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How much of your associate degree counts?",
+        "UNF uses its upper-level transfer process for students who earned at least 60 transferable college credits after high school. Admission is tied to a particular start term. Before choosing one, compare your transcript with the business degree’s 21 credits of prerequisites. Ask specifically whether your statistics class meets the STA 2023 requirement and whether you have both accounting courses.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for the months you’ll be enrolled",
+        "UNF’s 2026–27 undergraduate estimate puts Florida resident tuition and fees at $6,390 for fall and spring combined, assuming 15 credits each term. The university adjusts tuition and book allowances after registration. If you move a business class into summer, ask One-Stop Student Services how that changes your aid for each term and what you’ll need to pay before summer starts.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Include the ride from Lot 18",
+        "While classes are in session, visitors can use the free Osprey Connector. On a weekday, ride from Lot 18 toward the library or Student Union, then walk to your proposed first class. Time the whole trip. If you’re deciding whether to bring a car, also check the schedule for service to St. Johns Town Center.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I meet people in the major?",
+        "Start with the Transportation & Logistics Society and ask members which industry events helped them choose a specialty. For help fitting that specialty into your degree, find your advisor in myNest. Coggin advising is in Building 10, Room 1100.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Pick an elective with a job in mind",
+        "The catalog lists both Warehouse Management and a logistics internship among the major electives. For the internship, TRA 4945, talk with the logistics program director before accepting a position. Bring the proposed duties and ask which tasks would let you analyze a real delivery problem.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What can undergraduates do in the logistics lab?",
+        "Ask to see a student exercise from UNF’s LITSLAB. Which course first puts you in front of supply chain software? Can students compare the cost and delivery time of two routes for the same shipment? Ask how they’d explain the result to a customer.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "UNF logistics program, lab and student society",
+        "https://www.unf.edu/coggin/transportation-logistics/index.html"
+      ],
+      [
+        "Transportation and Logistics BBA requirements for 2026–27",
+        "https://www.unf.edu/catalog/programs/ug/coggin/CCB-BBABTRL.html"
+      ],
+      [
+        "Upper-level transfer admission",
+        "https://www.unf.edu/admissions/transfer/upper-level.html"
+      ],
+      [
+        "UNF’s 2026–27 cost of attendance",
+        "https://www.unf.edu/catalog/financial/academics/Cost-of-Attendance.html"
+      ],
+      [
+        "Osprey Connector routes",
+        "https://www.unf.edu/parking/shuttle/index.html"
+      ],
+      [
+        "Coggin College of Business advising",
+        "https://www.unf.edu/advising/CCB.html"
+      ]
+    ],
+    "name": "University of North Florida"
+  },
+  "138187": {
+    "route": "/colleges/florida/valencia-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "dbc8f9591af1c218175522bdbd05db569a6a970f240493d9a96a71bc4740ad1a",
+    "description": "Explore Valencia College’s part-time culinary program, Downtown Campus kitchens, Orlando transit, financial aid and work experience.",
+    "question": "Can I study culinary management part time at Valencia College in Orlando?",
+    "answer": "Yes. Valencia lays out a part-time Culinary Management A.S. with six to nine credits per term. The kitchen training takes place at the Downtown Campus, so check when you can get there for labs before promising your manager another shift.",
+    "sections": {
+      "path": [
+        "Which Downtown degree fits your plans?",
+        "The part-time culinary plan starts with math and science. Food sanitation follows in the second term, with baking, cost control and banquet management further along. If you’re still deciding between cooking professionally and going on to a bachelor’s degree in a different field, compare the courses you’d take right away with Valencia’s exploratory A.A. or its Digital Media A.A. pathway at the same campus.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Bring your previous training into the conversation",
+        "Have each previous college send official transcripts directly or through an approved provider. Valencia evaluates them after admission and requires you to earn at least a quarter of the college-level credits for your degree at Valencia. Bring industry certificates to your Student Success Coach, too. Ask which kitchen courses you can enter first and which credits would carry into a future bachelor’s program.",
+        [
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "What changes when you drop from nine credits to six?",
+        "For Florida residents, Valencia’s 2026–27 fall and spring budget estimates $1,998 for lower-division tuition and fees at nine credits each term and $1,332 at six. That $666 difference is only part of the calculation. Financial aid starts with a full-time assumption and gets adjusted for enrollment. Get a revised award estimate and a list of supplies for your first lab.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Try the trip through LYNX Central Station",
+        "Valencia students can ride LYNX free and walk from Central Station to Downtown Campus. Try the return trip at the hour you’d finish cleaning up after lab. Drivers need a campus permit, and a permit won’t cover metered city parking.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Make a gap between classes useful",
+        "Look up tutoring by course in the Downtown session search while you’re choosing your math section. For a break from coursework, visit Student Development in Union West, Suite 200, or check MyVC for clubs that meet on days you’ll already be downtown.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Decide what you want to practice on the job",
+        "The part-time plan lists a culinary internship, FSS 2942, with a department-approved elective alternative. If you already cook for a living, ask whether a placement can give you a turn at purchasing or inventory. Compare that experience with taking a course in the same skills.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Questions for a culinary center tour",
+        "At the Walt Disney World Center for Culinary Arts and Hospitality, ask where students store their gear. How early do you need to arrive to set up a station? If your work schedule changes, when is the next section of the lab you need?",
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Downtown degree options",
+        "https://valenciacollege.edu/locations/downtown/degrees-and-certificates.php"
+      ],
+      [
+        "Part-time Culinary Management plan for 2026–27",
+        "https://valenciacollege.edu/students/degree-pathways/as-culinary-management-pt.php"
+      ],
+      [
+        "Valencia’s culinary and hospitality center",
+        "https://valenciacollege.edu/locations/downtown/walt-disney-world-center-for-culinary-arts-and-hospitality.php"
+      ],
+      [
+        "Transfer credit evaluation",
+        "https://www.valenciacollege.edu/admissions/transcripts/transcript-evaluation.php"
+      ],
+      [
+        "Valencia’s 2026–27 financial aid budgets",
+        "https://valenciacollege.edu/finaid/attendance-cost.php"
+      ],
+      [
+        "Getting to Downtown Campus",
+        "https://valenciacollege.edu/locations/downtown/transportation.php"
+      ],
+      [
+        "Student Development offices and clubs",
+        "https://valenciacollege.edu/students/student-development/"
+      ],
+      [
+        "Downtown tutoring search",
+        "https://imathas.valenciacollege.edu/dtctutoring.html"
+      ]
+    ],
+    "name": "Valencia College"
+  },
+  "186371": {
+    "route": "/colleges/new-jersey/rutgers-university-camden/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "88b08d06634e3f779ec6a0faea420190f0f3dc56b7d2fec301e2bc1c89c896ea",
+    "description": "Compare criminal justice and sociology at Rutgers–Camden, check the PATCO commute and plan for transfer credit, financial aid and an internship.",
+    "question": "Can I commute to Rutgers–Camden by train and study criminal justice?",
+    "answer": "Yes. PATCO and the River Line both stop near Rutgers–Camden. The criminal justice BA pairs the study of courts and corrections with social research, so it’s a good place to explore why a policy works and who it affects. If you plan to intern, map the trip to the placement separately.",
+    "sections": {
+      "path": [
+        "Would sociology suit me better?",
+        "Camden’s criminal justice and sociology majors share a course in social research methods. Look at what follows it. Criminal justice takes you into criminal courts, confinement and ethics. Sociology students can count an urban studies elective such as Housing Policy and Its Impact on Urban Areas. Would you rather trace what happens to a case in court or investigate why a neighborhood’s housing options have changed?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Bring two syllabi to a transfer conversation",
+        "Applying from another college? Rutgers’ transfer application calls for at least 12 college credits after high school with final grades on a transcript by the required date. If you’ve taken both introductory criminal justice and a research course, bring the outlines. Ask which will satisfy Camden’s major requirements and which will land in your elective credits.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What would Bridging the Gap leave me to pay?",
+        "Camden applies this award after other grants and scholarships toward eligible tuition and mandatory fees. Its published rules call for full-time study and New Jersey eligibility. Leave the new student fee, books, meals and travel in your budget. If you plan to live on campus, housing is also outside the award.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Find the right platform home",
+        "Coming from Philadelphia on PATCO, get off at City Hall in Camden and walk north toward Cooper Street. Riding the River Line? The southbound stop is at Third and Cooper, while the northbound stop is at Second and Cooper. Walk both ends of that trip once before your first class.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Use the hour between classes",
+        "Look up a student organization in Raptor Connect and check when it meets. Then visit the Center for Learning and Student Success to ask about a Study Buddy or a student-led review session. A group that meets on your regular train days is easier to stick with through midterms.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Try out a justice career before senior year",
+        "Camden’s Career Advancement Center recommends starting an internship search at least a semester ahead. Search Handshake for two very different jobs, perhaps a research role and a position working directly with clients. Ask the center to review your résumé for each and check whether the shifts fit around class.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask for a look at the work",
+        "Could I see a sample research methods assignment and a project from a criminal justice elective? If I pursue an internship, who signs off on credit, and how often would I need to travel from Cooper Street to the site?",
+        [
+          1,
+          4,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Camden criminal justice BA",
+        "https://camden.rutgers.edu/academics/undergraduate/programs/criminal-justice-ba"
+      ],
+      [
+        "Criminal justice and sociology requirements",
+        "https://sociology.camden.rutgers.edu/undergraduate/major-requirements/"
+      ],
+      [
+        "Rutgers transfer credentials",
+        "https://admissions.camden.rutgers.edu/apply/transfer-applicants"
+      ],
+      [
+        "Bridging the Gap eligibility and exclusions",
+        "https://admissions.camden.rutgers.edu/bridging-the-gap"
+      ],
+      [
+        "Camden rail stops and transit directions",
+        "https://camden.rutgers.edu/visit/public-transportation"
+      ],
+      [
+        "Raptor Connect student organizations",
+        "https://camden.rutgers.edu/office-student-involvement/organizations/find-organization"
+      ],
+      [
+        "Center for Learning and Student Success",
+        "https://camden.rutgers.edu/sas/class"
+      ],
+      [
+        "Camden internship search and academic credit",
+        "https://camden.rutgers.edu/career-advancement-center/students-alumni/employment-internship-resources/internships"
+      ]
+    ],
+    "name": "Rutgers University-Camden"
+  },
+  "186399": {
+    "route": "/colleges/new-jersey/rutgers-university-newark/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "440e558772e3d5e4c8c23e7740911967e41583001927f59fefb9dc1219dbaed8",
+    "description": "Fit a public administration degree at Rutgers–Newark around paid work. Check field hours, transfer credit, aid and the trip to Washington Street.",
+    "question": "Can I study public administration at Rutgers–Newark and keep my job?",
+    "answer": "Possibly. The public administration BA at Rutgers–Newark includes a required service-learning internship. Before committing, find out when you’d need to be at a host organization and whether those hours would compete with your paid shifts.",
+    "sections": {
+      "path": [
+        "Choose a second field with a purpose",
+        "The School of Public Affairs and Administration (SPAA) pairs a 35-credit major with an 18-credit second concentration within the 120-credit degree. Think of a public problem you’d want to work on. If you’re curious about how a city supports its arts scene, look at the arts and culture elective and ask which second concentration could give you experience on the arts side.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Where could community college work count?",
+        "Transfer applicants coming from outside Rutgers can apply to SPAA after high school with at least 12 credits at an accredited college. SPAA caps credit from a two-year school at 65. Check your courses in NJ Transfer, then ask an adviser to mark which credits would satisfy that second concentration. An elective-heavy evaluation could change your graduation date.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Run the numbers for a lighter semester",
+        "Newark’s Chancellor’s Scholarship lists two years of potential funding for selected transfer students. Renewal calls for at least 15 degree credits per semester, 30 completed each year and a GPA of 3.0 or better. If your work schedule allows only 12 credits during the internship term, get a revised aid estimate before you cut a class.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Time the trip to Washington Street",
+        "Use 111 Washington Street, the SPAA building, as one destination for a trial commute. Rutgers lists NJ Transit light rail among the ways to reach Newark. After the trip, add the time it would take to get from the school to your workplace. That second leg could decide whether an afternoon course works.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "A place to go between a shift and a seminar",
+        "The Paul Robeson Campus Center has a third-floor commuter lounge, food court and campus events. Look for an event during a break you already have. When a paper comes due, bring the prompt and a rough outline to the Newark Writing Center, which offers tutoring and workshops for enrolled undergraduates.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "What will I do before the internship?",
+        "The required Career Explorations course includes mock interviews and résumé work. SPAA also describes past classes at Newark City Hall and other local organizations. Ask a practitioner which entry-level tasks would teach you the most, then look for a supervised placement that includes one of those responsibilities.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Bring your shift calendar to SPAA",
+        "Can I split internship hours across several shorter days? Who reviews a proposed host if I already work for a nonprofit? When does the class that accompanies the placement meet, and which part of the week should I leave open?",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Public administration BA curriculum and field experiences",
+        "https://spaa.newark.rutgers.edu/ba"
+      ],
+      [
+        "SPAA transfer credits and agreements",
+        "https://spaa.newark.rutgers.edu/undergraduate-transfer-students-outside-rutgers"
+      ],
+      [
+        "Rutgers–Newark scholarship and renewal rules",
+        "https://www.admissions.rutgers.edu/newark-scholarships"
+      ],
+      [
+        "Visit the SPAA building",
+        "https://spaa.newark.rutgers.edu/visit"
+      ],
+      [
+        "Getting to Rutgers–Newark",
+        "https://www.newark.rutgers.edu/visit/directions-campus"
+      ],
+      [
+        "Paul Robeson Campus Center facilities and events",
+        "https://studentaffairs.newark.rutgers.edu/campus-life-events/paul-robeson-campus-center"
+      ],
+      [
+        "Newark Writing Center",
+        "https://myrun.newark.rutgers.edu/writing-center"
+      ],
+      [
+        "SPAA internships and fellowships",
+        "https://spaa.newark.rutgers.edu/internships"
+      ]
+    ],
+    "name": "Rutgers University-Newark"
+  },
+  "135717": {
+    "route": "/colleges/florida/miami-dade-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "3f91eaabd48f3c85aa7695d366191ff55c23bdbcef3ac4e1cdf276099bcba000",
+    "description": "Compare Miami Dade College’s animation A.S. with an A.A. transfer plan. Check studio costs, the Wolfson commute and how to build a reel at MAGIC.",
+    "question": "Should I start with animation or a transfer degree at Miami Dade College?",
+    "answer": "Choose MDC’s Animation and Game Art A.S. if you want to help make a short film while you study. If a particular bachelor’s degree is your goal, map its prerequisites against an A.A. first. The two plans can send you into very different classrooms from the first term.",
+    "sections": {
+      "path": [
+        "What a studio semester asks of you",
+        "At the Miami Animation and Gaming International Complex (MAGIC), telling a story means making technical decisions. How does the light change as a character enters a room? What should the audience hear before they see anything? The 60-credit Animation and Game Art degree mixes computing with modeling, movement, lighting and sound. If writing game mechanics interests you more than shaping a scene, compare the game development curriculum before picking a track.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Work backward from the receiving department",
+        "For a student aiming at FIU, ask an MDC transfer advisor about Connect4Success and the A.A. completion window. Bring the requirements for the exact bachelor’s program. Mark the math and other prerequisites on a term plan, then ask which MAGIC courses could take an elective slot. Get the department’s answer before assuming every studio credit will advance the major.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Separate tuition from the cost of making work",
+        "In December 2026, MDC’s animation page estimated $7,093.20 in tuition for the degree. Ask for your own rate and a list of required equipment, software and storage. A lab that stays open when you can work may change what you need to buy. Submit MDC’s scholarship application and check the MAGIC funding page for separate portfolio requirements and dates.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Time the last leg into downtown Miami",
+        "If you come in on Metrorail, MDC directs Wolfson students to change at Government Center for the Metromover. Try College North and College/Bayside on your visit. Walk to the building where your class meets and check the trip home at the hour you expect to finish a group project.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find collaborators and a reader for your pitch",
+        "Look up MAGIC Club on Wolfson’s Student Life list and check EngageMDC for its next meeting. If a project idea makes sense in pictures but falls apart on paper, check the Wolfson Writer’s Studio schedule for help revising the written pitch.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Build a reel that shows your part",
+        "MAGIC publishes student productions and describes how selected projects are paired with industry mentors. Pick one film and watch the credits. For the role you want, ask what you could save from each stage of production to demonstrate your own contribution in an interview.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to follow a scene from sketch to screen",
+        "Can a first-year student see an early storyboard and its finished scene? Who decides which pitches move into production? If your shift at work overlaps a team session, which parts can you complete independently, and when will you need a campus workstation?",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "MDC Animation and Game Art A.S.",
+        "https://www.mdc.edu/animationgameart/"
+      ],
+      [
+        "MAGIC programs and courses",
+        "https://magic.mdc.edu/programs-and-courses/"
+      ],
+      [
+        "MDC transfer agreements",
+        "https://www.mdc.edu/transfer-information/florida2-2/"
+      ],
+      [
+        "MAGIC scholarships and careers",
+        "https://magic.mdc.edu/scholarships-and-career/"
+      ],
+      [
+        "Wolfson campus directions",
+        "https://www.mdc.edu/college_wide/campus_finder/Pages/wolfson.asp"
+      ],
+      [
+        "Wolfson clubs and events",
+        "https://www.mdc.edu/Wolfson/student-life.aspx"
+      ],
+      [
+        "Wolfson Writer’s Studio",
+        "https://libraryguides.mdc.edu/WolfsonWritersStudio"
+      ],
+      [
+        "MAGIC student productions",
+        "https://magic.mdc.edu/productions/"
+      ]
+    ],
+    "name": "Miami Dade College"
+  },
+  "190512": {
+    "route": "/colleges/new-york/baruch-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "1a65e1adc44c68978fa525176aabdb5672b4e8efb24a51121a07b9ce4673db0e",
+    "description": "Plan a public affairs degree at Baruch College, from a neighborhood budget proposal to a city internship. Check tuition, the plaza commute and club hours.",
+    "question": "Can I study how New York City spends money at Baruch?",
+    "answer": "Yes. Baruch’s Marxe School offers a public affairs BS that pairs economic analysis with research in communities. Its electives include participatory budgeting, where the question becomes who gets a say in how public money is spent. Ask when that course will run next.",
+    "sections": {
+      "path": [
+        "Follow one neighborhood proposal",
+        "Imagine a block asking for a safer crossing. Would you want to interview pedestrians, analyze traffic counts or explain the proposal at a public meeting? The Marxe core asks you to develop all three skills through qualitative research, quantitative methods and public communication. Leave room for the capstone, or explore the two-course honors thesis if you want to pursue one question longer and can secure permission.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When do you declare public affairs?",
+        "Select public affairs on your application, then file the Marxe declaration form once you arrive. If you’re transferring, look for PAF 1250 or POL 1101 in your Baruch credit report. Either can meet the pre-Marxe course requirement. An ELEC 1111 entry means the Transfer Center needs your syllabus to evaluate that course.",
+        [
+          1,
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Check the 12th credit twice",
+        "Baruch’s rate table effective fall 2025 lists $3,465 in semester tuition before fees for full-time New York resident undergraduates pursuing a degree on campus. Full-time Tuition Assistance Program eligibility generally requires 12 credits that count toward your degree. If one transferred class duplicates a course in your schedule, ask the registrar to check your aid eligibility before registration closes.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Start at the right end of the plaza",
+        "Coming down from Grand Central, take the 6 to 23rd Street. Unless your reservation specifies another meeting point, head to the Admissions Welcome Center at 137A East 25th Street on the north side of the pedestrian plaza. After the tour, walk to Marxe advising at 135 East 22nd Street and time the trip between buildings.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Keep Thursday lunch open",
+        "Most undergraduate clubs meet on Thursdays from 12:40 to 2:20 p.m. If that’s your best chance to meet classmates outside a lecture, save it. The Student Academic Consulting Center offers online peer tutoring on Saturdays in fall and spring for students enrolled in supported courses.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Turn a city agency posting into practice",
+        "Marxe’s public affairs internship course pairs work at a government office or nonprofit with class discussion. Eligible students can apply separately for a Hagedorn stipend. Once you find a role, email your résumé and the job description to a Starr career advisor ahead of a practice interview.",
+        [
+          1,
+          8
+        ]
+      ],
+      "visit": [
+        "Ask to see a student’s final project",
+        "How did a student turn neighborhood interviews into a recommendation? Which electives helped them prepare? If I already work during the day, how would the internship schedule fit around a shift and the classroom part of the course?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Marxe public affairs curriculum",
+        "https://marxe.baruch.cuny.edu/homepage/academics/undergraduateprograms/the-bachelor-of-science-in-public-affairs-bspa/bspa-curriculum/"
+      ],
+      [
+        "Public affairs declaration and internship",
+        "https://marxe.baruch.cuny.edu/homepage/academics/undergraduateprograms/the-bachelor-of-science-in-public-affairs-bspa/"
+      ],
+      [
+        "Reading a Baruch transfer credit report",
+        "https://enrollmentmanagement.baruch.cuny.edu/undergraduate-admissions/transfer-credit-evaluation/"
+      ],
+      [
+        "Baruch undergraduate tuition and fees",
+        "https://adminfinance.baruch.cuny.edu/bursar/tuition/"
+      ],
+      [
+        "Baruch registrar’s TAP course rules",
+        "https://enrollmentmanagement.baruch.cuny.edu/registrar/tap-course-compliance/"
+      ],
+      [
+        "Baruch tour meeting point and transit",
+        "https://enrollmentmanagement.baruch.cuny.edu/undergraduate-admissions/directions/"
+      ],
+      [
+        "Baruch student club hours",
+        "https://studentaffairs.baruch.cuny.edu/studentlife/student-activities/student-clubs-organizations/"
+      ],
+      [
+        "Baruch tutoring eligibility and hours",
+        "https://sacc.baruch.cuny.edu/faq_general/"
+      ],
+      [
+        "Starr Career Development Center for students",
+        "https://studentaffairs.baruch.cuny.edu/starr-career-development-center/welcome-students/"
+      ]
+    ],
+    "name": "CUNY Bernard M Baruch College"
+  },
+  "190558": {
+    "route": "/colleges/new-york/cuny-college-of-staten-island/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "32323a3bcce0e2dc383bf37292cf122cdbc68ef08fec20631799abdec7f57070",
+    "description": "Map a business associate degree to a bachelor’s at the College of Staten Island. Check ASAP limits, Dolphin Cove costs and internship credit.",
+    "question": "Can I start with a two-year business degree at CSI and stay for a bachelor’s?",
+    "answer": "Yes. The College of Staten Island maps its business associate degree to several bachelor’s programs on the same campus. Students in CSI’s ASAP support program who finish the associate degree within three years can seek up to two more years of support toward the bachelor’s.",
+    "sections": {
+      "path": [
+        "Which business courses carry forward?",
+        "CSI’s program map connects the business AAS to accounting, marketing and other business degrees, plus information systems and informatics. If you’re torn between studying a customer’s buying habits and building the systems that track orders, ask for the marketing and information systems course plans. Circle the first semester when the classes differ.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Already have college credits?",
+        "Get an eligibility check from ASAP recruitment before choosing your next classes. In December 2026, CSI’s main ASAP page listed a limit of 15 completed credits for continuing or transfer students, while its separate eligibility page listed 21. Send your completed and current courses to asap.recruitment@csi.cuny.edu and ask which limit applies to your entering class.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "What would ASAP cover?",
+        "CSI lists a tuition and fee gap award for participants receiving financial aid. File the applicable aid forms and ask which charges remain on your bill. CSI’s FAFSA code is 002698 and its New York TAP code is 1417. If you commute, compare the program’s unlimited OMNY option with the campus parking permit before buying either yourself.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Add meals to a Dolphin Cove quote",
+        "First-time Dolphin Cove residents must buy one of three meal plans for their first two consecutive semesters. Under CSI’s 2026–27 agreement, the least expensive qualifying option is Green at $1,050 per semester. That adds $2,100 across two terms to consider alongside rent when comparing campus living with staying home.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Protect time for the rest of college",
+        "ASAP calls for at least 15 credits a semester and regular meetings with a dedicated advisor. Take a weekly work schedule to that first conversation. CSI reserves Tuesday and Thursday afternoons for club activities starting at 2:30. Keeping one of those windows free can save a commuter another trip to Willowbrook.",
+        [
+          3,
+          6
+        ]
+      ],
+      "career": [
+        "Get an internship approved before counting the credits",
+        "Use the career center’s Résumé Book to draft an application, then take it in for review. For an internship to earn course credit, CSI directs students to get department approval and register with the department’s internship code. Ask your ASAP advisor where those credits fit in the business sequence.",
+        [
+          7,
+          3
+        ]
+      ],
+      "visit": [
+        "Bring two versions of the same semester",
+        "Stop at the ASAP office in Building 5N, Room 112. Ask how changing the business specialization would affect the 30-credit annual target. If a required class moves to summer, when can you apply for help paying for that session?",
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "CSI ASAP support and recruitment contacts",
+        "https://www.csi.cuny.edu/academics-and-research/specialized-programs/opportunity-diversity-programs/asap"
+      ],
+      [
+        "CSI associate-to-bachelor’s degree map",
+        "https://www.csi.cuny.edu/academics-and-research/specialized-programs/opportunity-diversity-programs/asap/programs-study-approved-majors"
+      ],
+      [
+        "CSI ASAP eligibility details",
+        "https://www.csi.cuny.edu/academics-and-research/specialized-programs/opportunity-diversity-programs/asap/eligibility"
+      ],
+      [
+        "ASAP commitments and benefits",
+        "https://www.csi.cuny.edu/academics-and-research/specialized-programs/opportunity-diversity-programs/asap/benefits-requirements"
+      ],
+      [
+        "CSI financial aid application codes",
+        "https://www.csi.cuny.edu/admissions/paying-college/financial-aid/application-process"
+      ],
+      [
+        "CSI 2026–27 meal plan agreement (PDF)",
+        "https://www.csi.cuny.edu/sites/default/files/pdf/dolphincard/mealplan_agreement.pdf#page=1"
+      ],
+      [
+        "CSI student organizations and club hours",
+        "https://www.csi.cuny.edu/campus-life/student-involvement/clubs-organizations"
+      ],
+      [
+        "CSI résumé review and internship credit",
+        "https://www.csi.cuny.edu/campus-life/student-services/center-career-and-professional-development/resumes-and-finding-internship-or-job"
+      ]
+    ],
+    "name": "College of Staten Island CUNY"
+  },
+  "185590": {
+    "route": "/colleges/new-jersey/montclair-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "9e78f08956819c19b9a4e536a5f6c5ca99399dc4eb38e8ff80f2f627cb6ec88f",
+    "description": "Compare journalism with film and television at Montclair State, including transfer projects, commuter trains, upper-level costs and portfolio work.",
+    "question": "Should I study film and television or journalism at Montclair State?",
+    "answer": "Choose Film and Television if you want to shape a scene from the storyboard through the final edit. If you’d rather interview people, verify what happened and report a story on deadline, start with Journalism and Digital Media. Both let you work with video on Montclair’s main campus.",
+    "sections": {
+      "path": [
+        "Same camera, different assignments",
+        "Picture covering a Red Hawks game. Would you rather plan a live broadcast and mix the sound, or interview the coach and write a story that works on several platforms? Film and Television students explore studio and remote production, including student programming for Hawk+. The journalism BA pairs field reporting and ethics with electives such as Cross-Platform Sports Writing.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How will my community college projects count?",
+        "Book a remote appointment with Transfer Admissions to ask how to submit previous coursework and whether you can change your intended major. Save a syllabus and a finished piece from each production class. Ask an academic adviser which classes let you advance to the next studio course. Transfer admissions appointments cover application questions and credits, while registration comes later.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Price the semester when you reach 60 credits",
+        "Montclair counts accepted transfer credits toward the Red Hawk Advantage Award limit. Eligible New Jersey students with fewer than 60 earned credits may get help with tuition and required fees after other grants and scholarships. At 60 credits, ask about the Garden State Guarantee. Leave room in your estimate for train fares and meals on long shooting days.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Which station is closer to your first assignment?",
+        "The Montclair–Boonton Line serves two campus stops. Montclair Heights is by Panzer Hall and Montclair State University Station is near the Village. Check the walk from each to the building where you’ll work. Before taking an evening crew assignment, look up the return train for that particular day.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where to recharge between shoots",
+        "Use the Commuter Life Office’s Pit Stop map to find a table and an outlet to charge a laptop. The office also runs a commuter mentorship program. For a way to meet collaborators, ask Montclair News Lab how students split up audio, video and reporting duties on a story.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Show an editor what you contributed",
+        "For a group project, save an approved clip and spell out your part in the credits. In Handshake, go to Career Center appointments and select the College of Communication and Media. Bring the clip and an internship description so a career adviser can help you explain your editing, reporting or sound work.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to follow one story through production",
+        "How does a student pitch a segment to Hawk+ or a story to Montclair News Lab? When can a new student check out equipment, who gives feedback on the first cut, and what permission would I need to use it in my reel?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Film and Television BA and Hawk+ productions",
+        "https://www.montclair.edu/academics/programs/ba-film-and-television"
+      ],
+      [
+        "Journalism and Digital Media BA and Montclair News Lab",
+        "https://www.montclair.edu/academics/programs/ba-journalism-and-digital-media"
+      ],
+      [
+        "Montclair transfer admissions appointments",
+        "https://www.montclair.edu/admissions-aid/visit-and-tour/transfer-information-sessions"
+      ],
+      [
+        "Red Hawk Advantage and Garden State Guarantee",
+        "https://www.montclair.edu/admissions-aid/undergraduate-admissions/tuition-free-programs"
+      ],
+      [
+        "Main campus transit stops and parking",
+        "https://inside.montclair.edu/campus-life-and-recreation/commuter-life-office/getting-around-campus"
+      ],
+      [
+        "Commuter Life mentoring and Pit Stop map",
+        "https://inside.montclair.edu/campus-life-and-recreation/commuter-life-office"
+      ],
+      [
+        "College of Communication and Media career appointments",
+        "https://inside.montclair.edu/colleges-schools-research/college-communication-and-media/ccom-student-resources/ccom-career-services"
+      ]
+    ],
+    "name": "Montclair State University"
+  },
+  "186380": {
+    "route": "/colleges/new-jersey/rutgers-university-new-brunswick/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "cf61ff50fab0ecf440ee962cd4bf189177a1fee1a46622f79a015b830a8b3f15",
+    "description": "Explore engineering at Rutgers–New Brunswick. Plan a first-year schedule, the trip between campuses, aid and a possible co-op.",
+    "question": "Do I have to pick an engineering major before starting at Rutgers–New Brunswick?",
+    "answer": "No. First-year students in the School of Engineering share a curriculum and choose a field in the spring before registering for sophomore classes. That gives you time to compare fields, though you start the math and science sequence right away.",
+    "sections": {
+      "path": [
+        "Test your interests in the design sequence",
+        "Rutgers’ two introductory design courses give teams a chance to tackle problems using data and computation while exploring different branches of engineering. Pay attention to what draws you in. Did you like modeling a solution, building it, or figuring out why a test failed? Take that example to the school’s spring major events and ask where you’d do more of that work.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check the kind of physics on your transcript",
+        "For a transfer from outside Rutgers, Engineering requires two semesters of calculus plus a semester each of chemistry and calculus-based physics. An algebra-based physics class could leave a gap. Students at New Jersey community colleges can compare their exact course numbers in NJ Transfer before picking next term’s science classes.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which Scarlet Guarantee rules apply?",
+        "For students entering in fall 2026 or later, the New Brunswick program lists a family adjusted gross income ceiling of $65,000. Eligible full-time New Jersey students can get help with remaining tuition and eligible fees for up to four semesters in the first two years. Estimate housing, books and meals separately, then price the upper-level years with financial aid.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Can I get from Busch to College Avenue in half an hour?",
+        "WebReg requires a 40-minute gap for that pairing. It makes exceptions for Busch to Livingston and College Avenue to downtown New Brunswick. Try a trip during a class change using Rutgers’ TripShot tracker, including the walk to your lab. A timetable that passes registration can still feel tight.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "Find people who like solving the same problems",
+        "Rutgers Formula Racing and Rutgers Solar Car give you two places to ask what a first-year team member can build. If you’re losing ground in a course, the engineering school offers peer tutoring to its own students. Check which subjects are available and complete the tutoring agreement before your first session.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Fit six months of work into a degree",
+        "The six-credit engineering co-op calls for six months of full-time work. A summer internship can be easier to fit between required labs. Ask the undergraduate director which elective the experience could satisfy and check with One Stop about aid and housing if you’d register for fewer than 12 credits.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Bring two sophomore schedules",
+        "If I’m deciding between mechanical and electrical engineering, which fall courses would be hardest to make up after a switch? Where does the first design team meet, and could I try the trip there from a residence hall I’m considering?",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Rutgers engineering curriculum and major selection",
+        "https://soe.rutgers.edu/academics/undergraduate/engineering-curriculum"
+      ],
+      [
+        "External transfer prerequisites for engineering",
+        "https://soe.rutgers.edu/admissions-and-aid/undergraduate-admissions/transferring-from-outside-Rutgers"
+      ],
+      [
+        "Scarlet Guarantee rules by entry year",
+        "https://newbrunswick.rutgers.edu/admissions-cost/scarlet-guarantee"
+      ],
+      [
+        "Campus bus tracking in New Brunswick",
+        "https://ipo.rutgers.edu/transportation/buses/nb/faqs"
+      ],
+      [
+        "Engineering clubs and competition teams",
+        "https://soe.rutgers.edu/student-experience/student-organizations"
+      ],
+      [
+        "School of Engineering tutoring and peer support",
+        "https://soe.rutgers.edu/academic-advising-and-policies/tutoring-and-academic-support"
+      ],
+      [
+        "Engineering internship and co-op policies",
+        "https://soe.rutgers.edu/academic-advising-and-policies/academic-policies/internships-and-co-ops"
+      ],
+      [
+        "New Brunswick registration and travel times",
+        "https://nbregistrar.rutgers.edu/credit-registration"
+      ]
+    ],
+    "name": "Rutgers University-New Brunswick"
+  },
+  "184995": {
+    "route": "/colleges/new-jersey/hudson-county-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "858f6b283d6237850e5f5d52313ca26b344bd3164a91655e103a7ad3c3195af2",
+    "description": "Plan a culinary degree at Hudson County Community College around kitchen labs, placement, the trip to Journal Square and externship hours.",
+    "question": "How much time should I set aside for the culinary arts degree at Hudson County Community College?",
+    "answer": "The two-year Culinary Arts AAS includes a 600-hour externship in restaurants or hotels. At 20 hours a week, that would take 30 weeks. If you already work a regular shift, find out how the institute schedules those hours before you commit to a course load.",
+    "sections": {
+      "path": [
+        "What happens on the dining room side of the kitchen?",
+        "The degree takes students from food preparation and baking into purchasing, menu planning and table service. That breadth matters if you hope to manage a restaurant one day. If your goal is a particular station in the kitchen, compare the AAS course list with HCCC’s hot food, cold food or baking and pastry certificates.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Line up placement with your first lab",
+        "After admission, first-time college students can complete placement remotely or in person. Check whether you qualify for an exemption. Bring a proposed work schedule to registration and ask which kitchen lab you need first to reach the advanced courses on time.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What the in-county estimate leaves out",
+        "HCCC estimates $6,961 in tuition and fees for a Hudson County resident taking 12 credits each semester in 2026–27. Culinary Arts carries extra charges. Request the current price of the required uniform and knife kit before the first lab. New Jersey aid applicants should check both the filing deadline and the separate date to complete their NJFAMS record.",
+        [
+          3,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Walk the Journal Square route with your schedule",
+        "The Jersey City campus spreads across several buildings around Journal Square. Use HCCC’s campus map to trace the walk from your arrival stop to the lab, then to your next classroom. Include time to change out of uniform before deciding how soon you can start a shift.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help after a late shift?",
+        "The Culinary Club offers mentoring and tutorials. For a writing assignment due the morning after work, HCCC also offers a round-the-clock online Writing Lab through Brainfuse. During regular hours, students can schedule a tutor through Navigate.",
+        [
+          7,
+          6
+        ]
+      ],
+      "career": [
+        "Use the externship to test a job you haven’t tried",
+        "A student who already works on a line might want hotel experience or a chance to follow an order through dining room service. Ask the institute how it approves sites and whether a supervisor can evaluate you on the skills you want to develop.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Questions for the Culinary Arts Institute",
+        "How do students divide their hours between CAI-125 and CAI-225? Can you show me a recent week that includes classes, a kitchen lab and a restaurant shift? Which costs come due before I can enter the lab?",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Culinary Arts AAS classes and lab supplies",
+        "https://www.hccc.edu/programs-courses/academic-pathways/business-culinary-hospitality/culinary-arts-aas.html"
+      ],
+      [
+        "HCCC culinary program catalog",
+        "https://catalog.hccc.edu/programs/CULINARY.AAS"
+      ],
+      [
+        "First-time student placement and enrollment",
+        "https://www.hccc.edu/admissions/applyinghccc/first-time-college-student.html"
+      ],
+      [
+        "In-county costs and excluded program charges",
+        "https://www.hccc.edu/paying-for-college/tuition-fees/cost-of-attendance.html"
+      ],
+      [
+        "State and federal aid deadlines",
+        "https://www.hccc.edu/paying-for-college/financial-aid/deadlines-disbursement-dates/index.html"
+      ],
+      [
+        "Journal Square campus maps",
+        "https://www.hccc.edu/locations/"
+      ],
+      [
+        "Academic Support Services and Brainfuse",
+        "https://www.hccc.edu/student-success/tutoring-services.html"
+      ],
+      [
+        "HCCC student organizations and Culinary Club",
+        "https://www.hccc.edu/student-success/studentlife-leadership/clubs-organizations/index.html"
+      ]
+    ],
+    "name": "Hudson County Community College"
+  },
+  "186131": {
+    "route": "/colleges/new-jersey/princeton-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "d9a4012d00e5ea623619f88a10ee0a83fc12cd065e4d8789b16c01e269747e3e",
+    "description": "Compare computer science paths at Princeton, including senior thesis options, the transfer process, financial aid and residential college life.",
+    "question": "Do Princeton computer science students have to write a senior thesis?",
+    "answer": "It depends on the degree. For the Class of 2028 onward, Princeton’s computer science A.B. requires junior independent work and a senior thesis. The engineering degree, the B.S.E., requires at least one term of independent work and leaves the thesis optional.",
+    "sections": {
+      "path": [
+        "How soon do you want to choose a major?",
+        "Computer science students on the engineering track declare in the spring of their first year. The A.B. allows until spring of sophomore year. Both routes include COS 217 and COS 226 among their prerequisites. Sketch out where those courses fit alongside a second subject you want to explore, then decide how much room you want for a yearlong research question.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What happens to a community college transcript?",
+        "Princeton specifically encourages community college students to apply for transfer. Faculty and college deans evaluate credit to determine class standing. Students may enter as first-years, sophomores or juniors. A prospective junior should ask how the department would handle independent work if a prerequisite still needs to be completed after arrival.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Compare two years of attendance estimates",
+        "Princeton’s 2026–27 budget lists $94,624 for a first-year student and $96,034 for a junior, with transportation varying by student. The university says it covers full demonstrated need with grants. Use its net price calculator, then check your aid offer against the budget for the class year Princeton assigns you.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where will I eat and study?",
+        "For the first two years, students live in one of seven residential colleges. Each offers advising and social activities. Older students can stay in the college system or consider junior and senior dorms. If you like to cook with friends, ask how a dining cooperative divides shopping, cooking and cleanup.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Get a student perspective on independent work",
+        "The undergraduate COS Council connects students and the computer science department. Ask a council member how they found a faculty adviser, when they began talking about topics and what they brought to their first research meeting.",
+        [
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "Try explaining a hard problem to a beginner",
+        "The department uses student lab teaching assistants in courses including COS 126. If teaching appeals to you, ask what preparation the position requires. A career adviser can also help you look for internships where explaining technical decisions is part of the job.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to see how a thesis took shape",
+        "What did the original proposal look like? When did the adviser suggest narrowing the question? Ask an engineering student how they decided between finishing after one term of independent work and taking a project further.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Computer science independent work and thesis rules",
+        "https://www.cs.princeton.edu/ugrad/independent-work-thesis"
+      ],
+      [
+        "A.B. and B.S.E. requirements by class year",
+        "https://www.cs.princeton.edu/ugrad/undergraduate-degrees-requirements"
+      ],
+      [
+        "Transfer admission and class standing",
+        "https://admission.princeton.edu/transfer-students"
+      ],
+      [
+        "Princeton grant aid and net price calculator",
+        "https://admission.princeton.edu/cost-aid"
+      ],
+      [
+        "Student budget by class year",
+        "https://finaid.princeton.edu/how-aid-works/student-budget"
+      ],
+      [
+        "Residential colleges and dining choices",
+        "https://admission.princeton.edu/community"
+      ],
+      [
+        "Computer science teaching roles and career advising",
+        "https://www.cs.princeton.edu/ugrad/jobs-careers"
+      ],
+      [
+        "Undergraduate COS Council and computing groups",
+        "https://www.cs.princeton.edu/ugrad/student-life"
+      ]
+    ],
+    "name": "Princeton University"
+  },
+  "132903": {
+    "route": "/colleges/florida/university-of-central-florida/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "48a0c7d8f762d3e19dba2c9bc16222440b6b86ca6bab3400bc0765ac8c8aabb0",
+    "description": "Plan a visit to UCF Downtown for game design. Check course sequencing, computer costs, transportation, studio projects and portfolio preparation.",
+    "question": "Which UCF campus should I tour for game design?",
+    "answer": "Head to UCF Downtown in Orlando. The Nicholson School runs its Digital Media bachelor’s program there, including the Game Design track. Leave time for the Communication and Media Building, where the school has invited the public to play games made by students.",
+    "sections": {
+      "path": [
+        "Would you enjoy building the same game twice?",
+        "Think about the last game you played. If someone handed you a rough version, would you want to draw a new environment, rewrite the controls or figure out why players keep getting stuck? Game Design students build prototypes and longer games, both alone and in teams. If you enjoy improving website layouts and navigation, compare the Web and Interactive Media track within the same degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Work backward from the fall game design course",
+        "Digital Media has restricted admission. Nicholson lists active status in the major and three prerequisites for its fall Game Design course, DIG 4713. Have advising check your digital imaging, video and interactive design credits against DIG 2109, DIG 2030 and DIG 2500. Ask which fall you could take DIG 4713 and what happens if you miss the required B.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Will the computer you already own do the job?",
+        "For 2026–27, UCF estimates $5,954 in undergraduate tuition and fees for Florida residents taking 28 credits across fall and spring. Digital Media requires ongoing computer access even with campus labs available. Get the current hardware requirements before buying a laptop. If an upgrade would leave a gap after grants and scholarships, ask Student Financial Assistance about your options.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Check the Friday ride back",
+        "The shuttle connects the main campus LYNX Transit Center with the entrance to Dr. Phillips Academic Commons downtown. Check the asterisks on the timetable. Some late departures skip Fridays, a detail that matters if you plan to stay for a team meeting or an evening playtest.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find help and future teammates",
+        "Look for free group tutoring in Room 330 of Dr. Phillips Academic Commons. Check the semester’s list for your course first. To meet students who work on different parts of a game, ask Nicholson about the next game jam and how a first-time participant can join a team.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Give a portfolio reviewer something to try",
+        "UCF’s December 2026 open house invitation advertised playable student projects. Use that format to plan your own portfolio. Save an early build, describe one problem players ran into and let a reviewer try your fix. On a team project, identify exactly which part you made.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What to ask at a student demo",
+        "How did the team divide art and programming work? Which class gave them time to test a new idea with players? Ask where they worked together after class and which equipment they needed at home to finish the build.",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Nicholson’s Digital Media tracks and entry requirements",
+        "https://communication.ucf.edu/degree/digital-media/"
+      ],
+      [
+        "UCF course grades and computer requirements",
+        "https://www.ucf.edu/degree/digital-media-ba/"
+      ],
+      [
+        "Undergraduate tuition and financial aid for 2026–27",
+        "https://www.ucf.edu/admissions/undergraduate/tuition-aid/"
+      ],
+      [
+        "Downtown shuttle stops and departures",
+        "https://parking.ucf.edu/transportation/ucf-downtown/"
+      ],
+      [
+        "Student Academic Resource Center tutoring",
+        "https://sarc.sswb.ucf.edu/services/"
+      ],
+      [
+        "December 2026 Digital Media open house",
+        "https://events.ucf.edu/event/4263642/2026-fall-digital-media-open-house/"
+      ]
+    ],
+    "name": "University of Central Florida"
+  },
+  "133951": {
+    "route": "/colleges/florida/florida-international-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "06315f8780723c4e22c9d3d3a670c50262777fbeeeded898d66fb431722d53e2",
+    "description": "Explore marine biology research at FIU’s Biscayne Bay Campus, transfer labs, living costs, field experience and questions to ask a mentor.",
+    "question": "Can undergraduates do their own marine biology research at Florida International University?",
+    "answer": "Yes. FIU’s Marine Biology honors option pairs students with a faculty mentor to carry out original research, write a thesis and present it at a departmental seminar. If you’d like to try field or lab work before committing to a thesis, FIU’s coastal wetlands lab also welcomes inquiries about volunteering.",
+    "sections": {
+      "path": [
+        "Which part of the coast would you study?",
+        "FIU’s Marine Biology B.S. covers coral reefs, fisheries and the way coastal ecosystems respond to change. A student drawn to the water should weigh the appeal of field trips against the hours spent analyzing samples and explaining results. The degree takes at least 120 credits, including 45 or more at the upper level. Ask where you can fit a research project alongside those advanced courses.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Transferring with science labs",
+        "FIU directs applicants to have each high school and college send official transcripts before applying. If you studied at a university outside the United States, check the course-by-course evaluation and translation rules. Bring the syllabi for any separately graded labs to a marine biology advising conversation. Ask which lecture and lab combinations you’ll still need for your first advanced class.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What could living at home save in Miami?",
+        "FIU’s 2026–27 fall and spring budgets for Florida resident undergraduates estimate $20,560 at home and $29,804 on campus. The at-home estimate includes more for transportation. Replace those figures with your own travel and housing costs, then use OneStop’s net price calculator to estimate how much aid could cover.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Check the address before signing a lease",
+        "FIU lists Bayview Student Living at Biscayne Bay as a housing option for marine biology students for spring 2027. Check availability for your term. Compare the proposed lease with the locations of your actual lab sections and find out where any early field trips leave from.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Spend a day at Biscayne Bay",
+        "The Center for Academic Success offers tutoring at Biscayne Bay as well as Modesto Maidique. Look up your course before planning a study session. To get on the water with classmates outside a lab, check Adventure Recreation’s calendar for guided kayaking on the bay.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "What does a coastal scientist measure?",
+        "FIU’s Wetland Ecosystems and Coastal Sustainability Lab studies how mangroves store and release carbon in the Everglades. It lists volunteer work and part-time technician roles. Ask about current openings, what training you’d get to measure decomposition and how much of the work takes place in the field.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Ask about the Aquarium Room",
+        "FIU’s Marine Science building at Biscayne Bay has a ground-floor wet lab with filtered seawater and a coral rack. Which undergraduate projects use it? Who trains students to monitor water conditions? Ask about access in advance if you hope to see the room during a visit.",
+        [
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "FIU Marine Biology degree and honors research",
+        "https://case.fiu.edu/biology/students/undergraduate-programs/bs-in-marine-biology/"
+      ],
+      [
+        "FIU transcript and transfer instructions",
+        "https://admissions.fiu.edu/how-to-apply/submit-transcripts/"
+      ],
+      [
+        "OneStop’s 2026–27 student budgets and calculators",
+        "https://onestop.fiu.edu/finances/estimate-your-costs/"
+      ],
+      [
+        "Spring 2027 housing at FIU",
+        "https://housing.fiu.edu/apply/spring-2027/"
+      ],
+      [
+        "Center for Academic Success tutoring",
+        "https://dasa.fiu.edu/all-departments/center-for-academic-success/tutoring/"
+      ],
+      [
+        "Adventure Recreation at Biscayne Bay",
+        "https://dasa.fiu.edu/all-departments/wellness-recreation-centers/programs/adventure-recreation/"
+      ],
+      [
+        "Coastal wetlands lab research and openings",
+        "https://wetland.fiu.edu/opportunities"
+      ],
+      [
+        "Biscayne Bay marine research facilities",
+        "https://environment.fiu.edu/facilities-research-groups/marine-research-facilities-fleet/"
+      ]
+    ],
+    "name": "Florida International University"
   }
 }
