@@ -1505,12 +1505,6 @@
     "source_label": "Lewis University Disability Support Services",
     "source_url": "https://www.lewisu.edu/case/disabilityservices/index.htm"
   },
-  "illinois/melrose-park": {
-    "heading": "What does Lincoln Tech’s net price calculator include?",
-    "text": "Use Lincoln Tech’s calculator as an estimate of program cost after expected aid, then compare the result with the Melrose Park program and campus details. It is a planning tool, not a final financial-aid award or binding price.",
-    "source_label": "Lincoln Tech net price calculator",
-    "source_url": "https://www.lincolntech.edu/net-price-calculator"
-  },
   "illinois/rock-island": {
     "heading": "Where can a Trinity College nursing applicant compare aid with program costs?",
     "text": "Use Trinity College of Nursing and Health Sciences’ tuition and financial-aid hub. It links tuition and fees, aid forms, financial-aid resources, military-student information, refunds and the net price calculator in one place.",
@@ -1529,23 +1523,11 @@
     "source_label": "Millikin University accessibility",
     "source_url": "https://millikin.edu/campus-life/campus-services/health-wellness/accessibility"
   },
-  "illinois/monmouth": {
-    "heading": "Can a Monmouth College applicant visit before deciding where to apply?",
-    "text": "Yes. Monmouth’s admission page provides separate visit, application and information-request routes. Use the visit option to see the campus and ask how the student’s intended field, housing plan and financial-aid questions fit together.",
-    "source_label": "Monmouth College admission and aid",
-    "source_url": "https://www.monmouthcollege.edu/admission/"
-  },
   "illinois/palos-hills": {
     "heading": "Can a visiting university student take classes at Moraine Valley?",
     "text": "Yes. Moraine Valley lists a visiting-university-student admissions path alongside first-time, returning, international and adult routes. Start with that category, then compare tuition, aid and the class schedule before assuming a course will transfer.",
     "source_label": "Moraine Valley Community College tuition and admissions",
     "source_url": "https://www.morainevalley.edu/cost-and-aid"
-  },
-  "illinois/cicero": {
-    "heading": "Is Morton College’s calculator the same as a financial-aid offer?",
-    "text": "No. Use the net price calculator for an early estimate, then complete Morton’s admissions and financial-aid steps for an actual award. Keep residency, enrollment load, housing and personal circumstances consistent when comparing the estimate with another college.",
-    "source_label": "Morton College net price calculator",
-    "source_url": "https://www.morton.edu/net-price-calculator/"
   },
   "illinois/lombard": {
     "heading": "What documentation does a National University of Health Sciences student need?",
@@ -1558,12 +1540,6 @@
     "text": "Oakton says flexible class times and part-time and online options allow many students to keep working. Compare the delivery format for the exact program, then use an adviser to map a schedule and any transfer goal.",
     "source_label": "Oakton College admission",
     "source_url": "https://www.oakton.edu/admission/"
-  },
-  "illinois/bourbonnais": {
-    "heading": "Where should an Olivet applicant compare tuition with financial aid?",
-    "text": "Use Olivet’s new-student tuition and financial-aid page, then follow its current scholarship and aid links for the intended program. Compare grants, loans and remaining costs instead of relying on the university’s general affordability description.",
-    "source_label": "Olivet Nazarene University financial aid",
-    "source_url": "https://www.olivet.edu/financial-aid/"
   },
   "missouri/point-lookout": {
     "heading": "Where can a College of the Ozarks applicant compare admission steps and costs?",

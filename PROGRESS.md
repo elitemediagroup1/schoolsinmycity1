@@ -1,5 +1,15 @@
 # Nationwide release checkpoint · 2026-12-11
 
+## First production release preparation
+
+The indexing candidate at `1b1d4c1` rendered and reconciled 4,680 individually sourced guides. Newly generated city directories without sourced guidance and new college profiles without an authored answer or verified status get `noindex,follow` and stay available through directory links. Existing routes and 50 state hubs remain available. [Nationwide build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913011997) · [Coverage and research queues](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913011997/artifacts/16589089265) · [School Commons mobile and draft checks](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913012021)
+
+The packaged indexing candidate included all 415 current live sitemap URLs in its 3,982 destinations. The check confirmed an intentionally unindexed listing route and all six approved Commons embeds. [Packaged site](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48913011997/artifacts/16589312229)
+
+Prelaunch review returned 94 city notes to the research queue. Ninety repeated the main answer and source of an existing college profile, and four lacked a substantive city-specific answer. The college profiles retain their guidance. This checkpoint adds 91 school-specific guides from Orange County Public Schools and Issaquah, Bellingham and Bellevue, Washington. It records two district-confirmed consolidations and 22 IPEDS closures with exact UNITID matches, documented closure dates and consistent status codes. These 24 records retain their historical routes and receive no editorial credit. [IPEDS directory](https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip) · [IPEDS codebook](https://nces.ed.gov/ipeds/complete-data-files/HD2025_Dict.zip) · [Chickasaw notice](https://chickasawes.ocps.net/site_map) · [Bonneville notice](https://bonnevillees.ocps.net/extended-day)
+
+Expected totals after reconciliation are 4,677 individual guides, 87 documented status exceptions and 157,865 records awaiting research. Before releasing this revision, repeat the packaged sitemap comparison, test the matching deploy preview, and review the integrated crawl and mobile checks. The full national editorial audit remains due at completion.
+
 ## Verified 4,340-guide checkpoint and next 340 guides
 
 Commit `66a837f` passed the nationwide build and School Commons mobile workflow. It reconciled 1,711 city, 1,362 K–12, 1,217 college and all 50 state guides: 4,340 individually sourced entries, with 63 evidence-backed exceptions and 158,226 records remaining. [Coverage and queues](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48908781780/artifacts/16588250714) · [Mobile and draft visibility](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48908781810)

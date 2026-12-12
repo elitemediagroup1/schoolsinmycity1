@@ -186,5 +186,23 @@
     "source_urls": [
       "https://www.bostonpublicschools.org/about-bps/capital-planning/closures"
     ]
+  },
+  "public-120144001418": {
+    "name": "Chickasaw Elementary",
+    "status": "closed",
+    "effective_school_year": "2026–27",
+    "reason": "Orange County Public Schools reports that this campus was consolidated with another district location effective June 30, 2026. The official notice does not name the receiving campus.",
+    "source_urls": [
+      "https://chickasawes.ocps.net/site_map"
+    ]
+  },
+  "public-120144001422": {
+    "name": "Bonneville Elementary",
+    "status": "closed",
+    "effective_school_year": "2026–27",
+    "reason": "Orange County Public Schools reports that this campus was consolidated with another district location effective June 30, 2026. The official notice does not name the receiving campus.",
+    "source_urls": [
+      "https://bonnevillees.ocps.net/extended-day"
+    ]
   }
 }
