@@ -1,0 +1,21 @@
+.school-hub-grid.guide-hero { align-items: center; }
+.guide-hero .campus-intro { background: #fff; color: #281843; border-radius: 1.5rem; padding: clamp(1.25rem, 4vw, 3rem); }
+.guide-hero .campus-intro p { color: #281843; line-height: 1.6; font-size: 1.14rem; }
+.campus-guide, .guide-hero > *, .campus-guide .card { min-width: 0; overflow-wrap: anywhere; }
+.campus-guide { padding-block: 2.5rem; }
+.campus-guide #advisor-read { max-width: 76ch; }
+.campus-guide #advisor-read p, .campus-guide .card p { line-height: 1.7; color: #34294a; }
+.campus-guide nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-bottom: 1.5rem; }
+.campus-guide nav a { padding-block: .6rem; }
+.campus-guide a { color: #50248a; text-decoration: underline; text-underline-offset: .2em; }
+.campus-guide :is(.card, #advisor-read) { scroll-margin-top: 7rem; }
+.campus-guide .guide-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.campus-guide .guide-links { font-size: .94rem; }
+.campus-guide article:last-child { grid-column: 1/-1; background: #fff6db; }
+@media(max-width: 800px) {
+  .campus-guide .guide-grid, .school-hub-grid.guide-hero { grid-template-columns: minmax(0,1fr); }
+}
+.guide-hero .official-logo-box .school-logo-text { font-size: 1rem; overflow-wrap: normal; white-space: nowrap; }
+.guide-hero .official-logo-box { flex-shrink: 0; }
+.campus-guide .guide-links a { display: inline-block; padding-block: .3rem; }
+.guide-hero h2.advisor-lede { color: #fff; font-size: clamp(1.1rem, 2.2vw, 1.4rem); line-height: 1.42; letter-spacing: normal; font-weight: 600; }

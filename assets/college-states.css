@@ -1,0 +1,8 @@
+#collegeStateBrowser label { font-weight: 800; }
+#collegeStateJump { width: min(100%, 17rem); margin: .5rem .75rem .5rem 0; padding: .75rem; border: 1px solid #c4b4df; border-radius: 1rem; background: white; color: var(--deep); font: inherit; }
+#collegeStateBrowser > a { display: inline-block; padding-block: .7rem; color: var(--purple); font-weight: 750; }
+#collegeStateBrowser .college-state-summary-card, #allCollegeGrid { scroll-margin-top: 7rem; }
+#collegeStateBrowser .college-state-summary-card:focus { outline: 3px solid #008694; outline-offset: 3px; }
+@media(max-width: 600px) {
+  #collegeStateJump { display: block; width: 100%; margin-right: 0; }
+}

@@ -1660,5 +1660,11 @@
     "text": "Use ATSU Enrollment Services with the program list, because the university offers multiple doctoral and master’s health programs across Missouri, Arizona and California. Confirm the campus, professional prerequisites and application service for the exact Kirksville program.",
     "source_label": "A.T. Still University Enrollment Services",
     "source_url": "https://www.atsu.edu/department-of-student-affairs/enrollment-services"
+  },
+  "wisconsin/fennimore": {
+    "heading": "Which Fennimore school address should I put in my map?",
+    "text": "For an elementary appointment, use 830 Madison Street. Middle and high school families share the 510 7th Street address. The 1397 9th Street listing is the district contact address. If you have two conferences in one evening, check which building each teacher will be in before booking back-to-back times.",
+    "source_label": "Fennimore Community Schools building directory",
+    "source_url": "https://www.fennimore.k12.wi.us/"
   }
 }

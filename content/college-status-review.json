@@ -578,5 +578,229 @@
       "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip",
       "https://nces.ed.gov/ipeds/complete-data-files/HD2025_Dict.zip"
     ]
+  },
+  "148876": {
+    "name": "St. Augustine College",
+    "status": "merged",
+    "reason": "St. Augustine College joined Lewis University. The federal directory now connects this Chicago record to Lewis University (UNITID 146612). Use Lewis’s St. Augustine information to check where your classes meet.",
+    "source_urls": [
+      "https://www.lewisu.edu/st-augustine/",
+      "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
+    ]
+  },
+  "213446": {
+    "name": "Lancaster Theological Seminary",
+    "status": "merged",
+    "reason": "Moravian University announced completion of the acquisition of Lancaster Theological Seminary in August 2025. Look for the School of Theology at Moravian when comparing degree options and confirm which courses meet in Lancaster.",
+    "source_urls": [
+      "https://news.moravian.edu/2025/08/12/new-school-of-theology/",
+      "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
+    ]
+  },
+  "214564": {
+    "name": "Salus University",
+    "status": "merged",
+    "reason": "Drexel announced final approval of the Salus merger in July 2025. Search Drexel’s Elkins Park campus for program contacts and visit information. Confirm the campus before booking travel to Philadelphia.",
+    "source_urls": [
+      "https://drexel.edu/about/salus",
+      "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
+    ]
+  },
+  "198978": {
+    "name": "Miller-Motte College-Wilmington",
+    "status": "closed",
+    "reason": "Miller-Motte confirms its Wilmington campus closed. Its history gives 2024, while the federal directory records a closure date in April 2025. The Wilmington address is historical. Use the college’s current campus list when checking where a program is offered.",
+    "source_urls": [
+      "https://www.miller-motte.edu/blog/news/the-history-of-miller-motte-college/",
+      "https://www.miller-motte.edu/about-miller-motte-college/",
+      "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
+    ]
+  },
+  "486433": {
+    "name": "Presidio Graduate School",
+    "status": "merged",
+    "checked": "2026-12-12",
+    "reason": "The University of Redlands announced the completed merger with Presidio Graduate School on April 22, 2025. If you’re comparing sustainability programs, start with Redlands and its Presidio Center for Sustainable Solutions. The historical Presidio listing predates the merger.",
+    "source_urls": [
+      "https://www.redlands.edu/about/office-of-the-president/presidents-messages/2025/university-of-redlands-completes-merger-with-presidio-graduate-school-launches-presidio-center-for-sustainable-solutions",
+      "https://www.wscuc.org/institutions/university-of-redlands/"
+    ]
+  },
+  "180258": {
+    "name": "University of Providence",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "The University of Providence in Great Falls plans to end instruction on August 20, 2027. Its trustees announced the closure on October 27, 2026. Some records and student services will continue after the last classes. If you’re partway through a degree, ask your advisor which courses you can finish at Providence. Check the university’s teach-out updates before assuming another college will accept your credits or match your costs.",
+    "source_urls": [
+      "https://www.uprovidence.edu/about/news/university-of-providence-announces-closure-at-the-conclusion-of-the-2026-2027-academic-year/",
+      "https://www.uprovidence.edu/teach-out-information/"
+    ]
+  },
+  "486488": {
+    "name": "California Jazz Conservatory",
+    "status": "degree_programs_ended",
+    "checked": "2026-12-12",
+    "reason": "The conservatory announced that its Bachelor of Music and Associate of Arts programs would end after the fall 2024 semester. The announcement distinguishes those degrees from the Jazzschool’s community music classes. If you’re looking for a degree, check what credential a course leads to before registering.",
+    "source_urls": [
+      "https://jazzschool.org/news/an-important-message-to-our-cjc-community/"
+    ]
+  },
+  "177418": {
+    "name": "Fontbonne University",
+    "status": "closed",
+    "reason": "Fontbonne University ended operations in summer 2025. For a transcript or degree verification, contact the Office of the University Registrar at Saint Louis University. SLU became the permanent custodian of Fontbonne academic records in summer 2026.",
+    "source_urls": [
+      "https://fontbonne.edu/fontbonne-announcement-2025/",
+      "https://www.slu.edu/academics/fontbonne-students.php"
+    ]
+  },
+  "178439": {
+    "name": "University of Missouri-System Office",
+    "status": "system_administrative_office",
+    "reason": "This Columbia record identifies the University of Missouri System administration. For applications, tuition or a campus tour, choose the teaching institution you plan to attend. The system includes the universities in Columbia, Kansas City and St. Louis, plus Missouri University of Science and Technology.",
+    "source_urls": [
+      "https://www.umsystem.edu/policies/collected-rules/administration/chapter-20-organization/20010-general-organization",
+      "https://www.umsystem.edu/about"
+    ]
+  },
+  "214740": {
+    "name": "Pennsylvania State University-Penn State DuBois",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State DuBois is no longer taking new students. The campus is scheduled to close after spring 2027. If you are finishing an associate degree, take your degree audit to a navigation coach and check whether every remaining requirement is on the DuBois timetable before choosing your last semester of classes.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214759": {
+    "name": "Pennsylvania State University-Penn State Fayette- Eberly",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State plans to close its Fayette campus in Lemont Furnace after spring 2027. New students cannot start here. If you already study at Fayette and plan to change campuses, ask an advisor to map the courses you have completed against the major at your proposed destination. Check how the move would affect your aid and travel costs.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214625": {
+    "name": "Pennsylvania State University-Penn State New Kensington",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State New Kensington has stopped admitting new students ahead of its planned closure after spring 2027. Current students should review their graduation plans with a navigation coach. If a course you need will run after the campus closes, ask where you could take it and whether an earlier prerequisite is available in New Kensington.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214795": {
+    "name": "Pennsylvania State University-Penn State Mont Alto",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State Mont Alto is scheduled to close after spring 2027 and is closed to new admissions. For students partway through a degree, the university offers individual transition support. If you need a lab or a supervised placement, ask your advisor where you could complete it and what travel the change would involve.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214634": {
+    "name": "Pennsylvania State University-Penn State Shenango",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "Penn State is no longer admitting students to the Shenango campus in Sharon. Classes there are scheduled to end after spring 2027. If you commute to Sharon, ask a navigation coach to compare the actual weekly schedules at campuses that offer your remaining courses before committing to a new drive.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214643": {
+    "name": "Pennsylvania State University-Penn State Wilkes-Barre",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "The Wilkes-Barre campus in Dallas, Pennsylvania, will close after spring 2027 under Penn State’s approved plan. It is not accepting new students. Current students planning a campus change should check their remaining credits and ask a financial aid advisor which costs and awards would change at the new location.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "214829": {
+    "name": "Pennsylvania State University-Penn State York",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "New applicants cannot start at Penn State York. The university’s trustees approved closing the campus after spring 2027. If you are already enrolled and expect to finish later, work with a navigation coach to identify where your major continues. Ask when you need to arrange a campus change and how to avoid a gap between terms.",
+    "source_urls": [
+      "https://bulletins.psu.edu/undergraduate/campuses/",
+      "https://www.psu.edu/news/administration/story/trustees-ratify-plan-reshape-penn-states-commonwealth-campuses-long-term"
+    ]
+  },
+  "133997": {
+    "name": "Florida Career College-Miami",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "Florida lists the Miami campus as closed in its 2024–25 report. The transcript form offers separate Miami and Kendall choices. Check the campus on an old enrollment agreement before selecting one, even if your mailing address was in Miami for both.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487393": {
+    "name": "Florida Career College-West Palm Beach",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "West Palm Beach appears on the continuation of Florida’s closed school list in the 2024–25 report. For a job application, find out whether the employer needs education verification or a transcript before ordering. The records portal handles these as separate requests.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=56",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487409": {
+    "name": "Florida Career College-Hialeah",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "Hialeah is among the Florida Career College closures documented by the state for 2024–25. If you are transferring, confirm how your next college wants to receive an official transcript. The unofficial copy offered on the form lacks the seal and signature.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487418": {
+    "name": "Florida Career College-Lauderdale Lakes",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "The state reported the Lauderdale Lakes campus closed in its 2024–25 review. A third party seeking your student record must submit signed authorization with the request. Ask who will send that form before a background check starts.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487445": {
+    "name": "Florida Career College-Boynton Beach",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "Florida’s 2024–25 report lists the Boynton Beach location as closed. For a replacement diploma, the records portal requires that you received one at graduation. If you left the program early, ask whether a transcript will document the coursework you completed.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "487454": {
+    "name": "Florida Career College-Margate",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "The Margate location is on Florida’s list of closures for 2024–25. For your own files, the records portal offers an unofficial copy. Select Florida Career College and Margate before ordering, then check whether a future employer will also need a sealed record.",
+    "source_urls": [
+      "https://cdn.fldoe.org/file/7748/annualreport.pdf#page=55",
+      "https://transcript.floridacareercollege.com/"
+    ]
+  },
+  "453215": {
+    "name": "Strayer University-New Jersey",
+    "status": "closed",
+    "checked": "2026-12-12",
+    "reason": "New Jersey lists Strayer’s local operation as closed in 2026. The university removed Piscataway from its campus information in a September catalog update. If a directory still points you to Old New Brunswick Road, check directly with Strayer before traveling. The state lists Strayer University in Washington, DC for transcript requests.",
+    "source_urls": [
+      "https://www.nj.gov/highereducation/colleges/closed_renamed.shtml",
+      "https://coursecatalog.strayer.edu/2026-2027-addendum"
+    ]
   }
 }

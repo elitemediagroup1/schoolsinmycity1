@@ -280,7 +280,18 @@ def source_inventory(site):
     for p in (site/"content").glob("*-local.json"):
         data=json.loads(p.read_text())
         for key,row in data.items():
-            if isinstance(row,dict) and row.get("source_url"):urls.add(row["source_url"])
+            if not isinstance(row,dict):
+                continue
+            if row.get("source_url"):
+                urls.add(row["source_url"])
+            for note in row.get("additional_answers", []):
+                if note.get("source_url"):
+                    urls.add(note["source_url"])
+            if p.name == "college-profiles-local.json" and row.get("status") == "complete":
+                if isinstance(row["sections"], list):
+                    urls.update(item["source_url"] for item in row["sections"])
+                else:
+                    urls.update(url for label, url in row["sources"])
     registry=site/"content/school-commons.json"
     if registry.exists():
         for row in json.loads(registry.read_text()).get("activities",[]):
