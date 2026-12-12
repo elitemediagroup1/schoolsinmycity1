@@ -330,6 +330,9 @@ def main():
     attach_status_reviews(records, args.root/"content/college-status-review.json", lambda r: r["unitid"])
     notes_file = args.root / "content/college-local.json"
     editorial = json.loads(notes_file.read_text(encoding="utf-8")) if notes_file.exists() else {}
+    profiles = json.loads((args.root / "content/college-profiles-local.json").read_text(encoding="utf-8"))
+    if profiles.keys() - editorial.keys():
+        raise ValueError("Full profiles require an individually sourced college note")
     unknown = editorial.keys() - {r["unitid"] for r in records}
     if unknown:
         raise ValueError(f"College notes have unknown IPEDS identifiers: {sorted(unknown)}")
@@ -361,6 +364,21 @@ def main():
                 raise ValueError(f"Invalid college editorial source for {r['unitid']}")
             section = (f'<section class="wrap"><h2>{esc(note["heading"])}</h2>'
                        f'<p>{esc(note["text"])}</p><p>{link(note["source_url"],note["source_label"])}</p></section>')
+            if profile := profiles.get(r["unitid"]):
+                route = "/" + r["path"].removesuffix("index.html")
+                if (r.get("status_review") or profile["route"] != route or profile["name"] != r["name"]
+                        or profile["status"] != "complete" or len(profile["sections"]) < 4):
+                    raise ValueError(f"Review college profile identity or completeness at {route}")
+                for item in profile["sections"]:
+                    ref = urlsplit(item["source_url"])
+                    if ref.scheme != "https" or not ref.hostname or ref.username or ref.password:
+                        raise ValueError(f"Invalid profile citation at {route}")
+                    section += (f'<section><h2>{esc(item["heading"])}</h2><p>{esc(item["text"])}</p>'
+                                f'<p>{link(item["source_url"], item["source_label"])}</p></section>')
+                section = (f'<div class="college-advice">{section}'
+                           f'<p>Sources checked {esc(profile["checked"])}</p>'
+                           '<div class="row-actions"><a class="btn" href="/blueprint.html">Build My Shortlist</a>'
+                           '<a class="btn alt" href="/rori.html">Ask Rori</a></div></div>')
             output = insert_college_section(output, section, after_lede=True)
         elif not r.get("status_review"):
             questions = visit_questions(r)
