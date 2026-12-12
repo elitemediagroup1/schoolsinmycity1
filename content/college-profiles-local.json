@@ -11425,5 +11425,267 @@
         "https://www.nwtc.edu/about-nwtc/nwtc-locations/green-bay/great-lakes-energy-education-center"
       ]
     ]
+  },
+  "196167": {
+    "name": "SUNY College at Geneseo",
+    "route": "/colleges/new-york/suny-geneseo/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore undergraduate research at SUNY Geneseo, compare transfer requirements and plan a campus visit around Milne Library and the village bus.",
+    "question": "Could you present original work at SUNY Geneseo as an undergraduate?",
+    "answer": "Yes. GREAT Day gives students a place to share research, performances and creative projects. A useful first step is to find a presentation you admire and trace it back to the course or faculty mentor that helped it happen.",
+    "template_sha256": "98bc3a68e527309ad9321eb8dc4e018d2160dba72f68be95f511cff33e47f3a8",
+    "sources": [
+      [
+        "Undergraduate research at Geneseo",
+        "https://www.geneseo.edu/undergraduate_research/undergraduate-research-overview"
+      ],
+      [
+        "Transfer review criteria",
+        "https://www.geneseo.edu/transfer_admissions/transfer-admission-criteria/"
+      ],
+      [
+        "Scholarship information",
+        "https://www.geneseo.edu/financial_aid/scholarships/"
+      ],
+      [
+        "Geneseo bus routes",
+        "https://www.geneseo.edu/pts/bus-schedule"
+      ],
+      [
+        "Writing Center and peer leadership",
+        "https://www.geneseo.edu/english/leadership-and-hands-learning/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What could you show on GREAT Day?",
+        "Picture the work you want to do by senior year. Geneseo students have exhibited art, performed music and dance, and presented papers and posters at the same event. Ask a department for a recent example that began in an introductory course. How much of that work happened outside scheduled class time?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Read your transcript by subject",
+        "Geneseo’s transfer review considers how your college courses fit your proposed major, your grades in related subjects and your overall academic trend. Highlight the courses that best demonstrate readiness. If you changed direction midway through college, ask which prerequisite you could finish before transferring.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for the project as well as tuition",
+        "Geneseo separates institutional scholarship consideration from aid that may depend on a FAFSA. Check both before comparing offers. For a project involving travel, ask a mentor about Undergraduate Travel, Research and Creative grants. Keep that expense in your budget until a grant is confirmed.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Test a trip into the village",
+        "Geneseo lists campus, village and weekend RTS routes as free with college ID. Pick an errand you would run every week. Find the return bus first, then see how much time you would actually have in town after an afternoon seminar.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Bring a rough draft to Milne Library",
+        "The Writing Center offers free tutoring to students across majors. Ask how a session would work for a lab report or a poster abstract. For a first visit, bring the assignment and a paragraph you are unsure about rather than waiting for a finished paper.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Try the other side of the writing table",
+        "Peer writing tutoring gives a student interested in teaching, publishing or communications a chance to practice explaining editorial choices. Geneseo describes spring recruitment for positions beginning in the fall. Ask what preparation is expected and whether you can observe a session before applying.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Meet the student behind the poster",
+        "At a research presentation, ask the student what went wrong on the first attempt and how often they could meet their adviser. Follow up with the department about who helps new students find a project if they arrive without a topic in mind.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "196158": {
+    "name": "SUNY at Fredonia",
+    "route": "/colleges/new-york/suny-fredonia/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare SUNY Fredonia’s sound recording degree, music audition, rehearsal schedule, costs and internship planning before applying.",
+    "question": "Can you study recording at Fredonia if you also want to perform?",
+    "answer": "Fredonia’s Sound Recording Technology BS combines musicianship with audio engineering. Plan for an audition alongside university admission. A student who wants to spend all four years exclusively behind a mixing desk should look closely at the music requirements.",
+    "template_sha256": "ed1047dcd49c3e009e96df2f0ef96b2a76c3b9b95d684188a68817ed826509b1",
+    "sources": [
+      [
+        "Sound Recording Technology degree map",
+        "https://www.fredonia.edu/degreemap/sound-recording-technology-bs"
+      ],
+      [
+        "Undergraduate music auditions",
+        "https://www.fredonia.edu/academics/colleges-schools/school-music/music/undergradaudition"
+      ],
+      [
+        "Fredonia attendance costs",
+        "https://www.fredonia.edu/admissions-aid/financial-aid/affordable-fredonia"
+      ],
+      [
+        "Student Association services",
+        "https://www.fredonia.edu/student-life/student-association/services"
+      ],
+      [
+        "Campus tutoring",
+        "https://www.fredonia.edu/academics/tutoring-services/about"
+      ],
+      [
+        "Internships for credit",
+        "https://www.fredonia.edu/student-life/career-development-office/x-credit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow a recording from stage to studio",
+        "Sound Recording Technology students provide recording services for the School of Music and the wider community. Look through the degree map for the balance of performance, science and production. Ask when a student first takes responsibility for capturing a live performance and who reviews the recording afterward.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Track two admissions decisions",
+        "The university application and the School of Music audition have separate requirements. Set two reminders and check the repertoire for your instrument or voice before picking a date. If you hope to transfer, ask which parts of the music sequence you would enter after your audition.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare the first semester with a typical one",
+        "Use Fredonia’s attendance estimate to separate tuition and housing from expenses you control. Then ask the recording program what the studios supply. Put any required headphones, storage, instrument maintenance and travel to auditions in a separate column so a one-time cost does not become a four-year estimate.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "How late can you stay after a session?",
+        "The Student Association runs a Campus Community Bus that connects campus with the surrounding community and shopping stops. Check its last departure on the night you expect to rehearse. If a recording runs late, price an alternative ride before committing to an apartment along the route.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Choose the right tutoring stop",
+        "Fredonia lists free drop-in help at Reed Library and music tutoring in Mason Hall. Bring a specific passage or theory problem to the music session. For a science course in the same semester, check the subject schedule at Reed and find a time that avoids rehearsals.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Turn a studio opportunity into a credit plan",
+        "The Career Development Office provides an internship learning contract and a checklist for credit. Before accepting a placement, ask the supervisor which tasks you will perform, who will evaluate you and whether you can retain a work sample with permission from the performers.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Ask to see a real production week",
+        "Have a student walk you through a concert week on a calendar. Where do setup, sound check, performance and editing fit around classes? Ask what happens when the student assigned to record an event is also scheduled to perform in it.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "196291": {
+    "name": "SUNY Maritime College",
+    "route": "/colleges/new-york/suny-maritime-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a SUNY Maritime College visit around engine license coursework, transfer documentation, summer sea costs and the trip to Fort Schuyler.",
+    "question": "What changes when you choose an engine license at SUNY Maritime?",
+    "answer": "The Marine Operations engine license curriculum includes designated training courses. Map those requirements and the summer calendar before estimating graduation time. A transfer student may need separate documentation for prior professional training.",
+    "template_sha256": "231b578811bd3b3924806bbab8e6513962c5efe3765b14689fcba830b716ca77",
+    "sources": [
+      [
+        "Marine Operations curriculum, 2026–27",
+        "https://www.sunymaritime.edu/sites/default/files/2026-11/suny-mc-college-catalog-2026-27.pdf#page=99"
+      ],
+      [
+        "Undergraduate transfer policy",
+        "https://www.sunymaritime.edu/sites/default/files/2025-06/Undergraduate_Transfer_Credit_Policy_2025.pdf#page=3"
+      ],
+      [
+        "Tuition and sea term charges",
+        "https://www.sunymaritime.edu/cost-aid/tuition-fees"
+      ],
+      [
+        "Transportation to the gate",
+        "https://www.sunymaritime.edu/about/maps-directions/area-hotels-transportation"
+      ],
+      [
+        "Learning Center",
+        "https://www.sunymaritime.edu/learning-center"
+      ],
+      [
+        "Career Services",
+        "https://www.sunymaritime.edu/student-life/career-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Read the license column first",
+        "The Marine Operations engine license plan identifies courses that contribute to professional preparation, including basic safety training under international seafarer standards. Trace those courses through the catalog. Ask which ones must be finished before your first ship assignment and what happens if you need to repeat a lab.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring training records with your transcript",
+        "Maritime evaluates certain license courses from other maritime academies individually. Collect the transcript, relevant training record book and supporting documents. Request a written evaluation that separates credits toward the degree from training accepted toward the license. The distinction could change which summer you can sail.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Build a summer budget",
+        "Maritime lists Summer Sea Term and cadet shipping charges separately on its tuition page. Ask which experience your plan calls for and get an estimate for that year. Add travel to the departure point and any earnings you would give up over the summer before comparing two offers.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Time the walk beyond the bus stop",
+        "The college identifies the Bx40 drop-off at the front gate. A transit app may end your trip there. On a weekday visit, continue on foot to the building where you would report first. Repeat the trip after your last planned campus commitment to check the return connection.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find a place to work between labs",
+        "The Learning Center on the third floor of Heritage Hall has space for individual study, group work and tutoring. Take a sample engineering or navigation timetable and see where a weekly problem-solving session would fit. Check the current subject schedule before counting on a particular hour.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Practice explaining what you did aboard ship",
+        "Career Services offers mock interviews and career fairs. Prepare two explanations of one technical task, one for a shipboard supervisor and one for a shore-based employer. Ask a counselor which details demonstrate your own judgment and which assume knowledge an interviewer might lack.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Ask for two versions of the same calendar",
+        "Bring your transfer evaluation to a meeting with the program adviser. Have them sketch the earliest feasible sea term and a second path if a training requirement remains outstanding. Compare the extra tuition, summer expenses and possible graduation dates before deciding.",
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
   }
 }
