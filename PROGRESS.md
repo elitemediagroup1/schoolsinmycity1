@@ -1,3 +1,23 @@
+# 435 full college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Registry](content/college-profiles-local.json) · [Previous 385-profile inventory](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48985446695/artifacts/16621613038)
+
+The 50 additions since [385](https://github.com/elitemediagroup1/schoolsinmycity1/commit/324beff7e558e6d8cfbc42f99feb9c95d249101d) cover 12 states. The first group had 16 new guides and eight upgrades. The second had 13 of each. Across both groups, 29 colleges had no prior individual answer and 21 had short answers. Since 91c6b47 the increase is 185 across 38 states, including 138 first guides and 47 upgrades. All earlier registry records remain intact. No production deployment.
+
+| Coverage in this draft | Authored | Remaining | Status review |
+| --- | ---: | ---: | ---: |
+| Full college profiles | 435 | 3,437 | 75 |
+| Any college guidance including full profiles | 1,646 | 2,226 | 75 |
+| States | 50 | 0 | 0 |
+| Cities | 1,739 | 33,497 | 0 |
+| K–12 | 1,630 | 121,747 | 19 |
+
+- 1,211 colleges still have short answers only. Of the 3,437 queued colleges, 126 have original HTML to inspect first. IPEDS HD2025 provided 7,546 additional links for 3,037 campuses, solely for research.
+- Two city guides for Bayside and Forest Hills and four school answers use the NYC Public Schools audition instructions. Since 91c6b47 the total increase is nine city and 15 school answers. All 35,236 city keys and 123,396 school IDs reconciled.
+- Retained [the new responsive layout](https://github.com/elitemediagroup1/schoolsinmycity1/commit/91f8e28d1d198214f208f73035f66fdd19460ea4). All 50 new directory journeys passed at 320, 375, 390 and 1,280 pixels. At 375 and 1,280 pixels the three priority states had 94 internal card links to 58 distinct guides. Checked the Bronx guide jump, Rori and Blueprint at phone width. All 435 full pages passed focused discovery and schema checks. Every short note and status notice was checked for rendered text and citations. Historical notes still need individual review.
+- Reviewed 360 citations in this group. Automated requests encountered challenges on 20 Maricopa and eight Ouachita sources. Their official content opened separately. Recheck visitor access before launch. Corrected Idaho State’s museum link, Dartmouth gear guidance and Keene’s institute name. Arkansas State Three Rivers (107521) returned a JavaScript shell. East Central (175643), Delta State (175616) and East Mississippi (175652) need further usable sources. None count as full profiles.
+- The six School Commons activities passed original-link and layout checks at six widths. Streaming playback remains unconfirmed. The full editorial and SEO/AEO sign-off is pending.
+
 # 385 verified full guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [College registry](content/college-profiles-local.json) · [First 25 after 336](https://github.com/elitemediagroup1/schoolsinmycity1/commit/3b04728d9a1f9d39551a834da756dc8834d59262) · [336-profile coverage](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48981972051/artifacts/16619949854) · [336-profile search audit](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48981972051/artifacts/16620809345)
