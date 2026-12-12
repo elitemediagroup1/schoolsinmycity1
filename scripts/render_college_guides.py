@@ -115,6 +115,9 @@ def render_guide(output, row, profile, original, *, namesake=False):
         output = output[:start] + hero + guide + media + output[end:]
         output = output.replace('after the professor, pulse, cost, and fit questions.', 'after reviewing the costs and academic path.')
         output = output.replace('school-hub-grid"', 'school-hub-grid guide-hero"', 1)
+    elif '<main class="campus-profile">' in output:
+        # Keep the full-width identity panel intact and place the answer before the facts.
+        output = output.replace('</section>', '</section>' + guide, 1)
     else:
         # Put the guide ahead of the federal data. Keep the original profile and controls.
         guide += ('<div class="row-actions"><a class="btn" href="/blueprint.html">Build My Shortlist</a>'
