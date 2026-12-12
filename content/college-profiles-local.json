@@ -52542,5 +52542,2443 @@
         ]
       ]
     }
+  },
+  "240718": {
+    "name": "WyoTech",
+    "route": "/colleges/wyoming/wyotech/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Shop rules and admissions",
+        "https://www.wyotech.edu/about-wyotech/faq/"
+      ],
+      [
+        "Tuition and financial aid",
+        "https://www.wyotech.edu/student-life/tuition-aid/"
+      ],
+      [
+        "Registration on Venture Drive",
+        "https://www.wyotech.edu/registration/"
+      ],
+      [
+        "Student housing and transportation",
+        "https://www.wyotech.edu/student-life/housing/"
+      ],
+      [
+        "Training schedule and campus life",
+        "https://www.wyotech.edu/student-life/for-parents/"
+      ],
+      [
+        "Tutoring and student resources",
+        "https://www.wyotech.edu/student-resource-page/"
+      ],
+      [
+        "Career fairs and job services",
+        "https://www.wyotech.edu/student-life/career-services/"
+      ]
+    ],
+    "question": "Should I bring my own toolbox to WyoTech in Laramie?",
+    "answer": "Leave it out of your class budget. WyoTech supplies the tools and books required for coursework and generally keeps personal tools out of the school shops. You can bring your own for use elsewhere. Set aside money for the school’s tool deposit before registration.",
+    "description": "See which tools WyoTech provides, what the Laramie programs cost, how housing affects your commute and what to ask before committing to full-time shop training.",
+    "sections": {
+      "path": [
+        "How much of a week is spent in the shop?",
+        "WyoTech describes eight-hour training days, five days a week, with more than half the time spent in the shop. If you are weighing diesel against automotive, ask to observe a class in each. Watch how students move between instruction and practice. Then decide whether you prefer a concentrated week like this to spreading classes around a work schedule.",
+        [
+          4
+        ]
+      ],
+      "admission": [
+        "What happens before I get to Venture Drive?",
+        "You need a high school diploma or a recognized equivalent and an admissions interview. Ask the representative to confirm your start date and check-in time in writing. You can upload proof of graduation through the portal before going to 1767 Venture Drive. Check the clothing and footwear rules before packing.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Is the deposit included in the nine-month price?",
+        "For 2026–27 the standard nine-month total of $36,100 combines $36,000 tuition with the $100 application fee. The schedule lists a separate $100 tool deposit, refundable at graduation after deductions for losses, damage or an unpaid balance. Oregon applicants have a lower fee. Use school code 009157 on the FAFSA and ask about the payment due before aid arrives.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Where could I live without a car?",
+        "From Campus Courtyards you can cross the parking lot to school. These furnished suites house four students, with bedroom arrangements subject to availability. For off-site housing managed by WyoTech, the school describes arranging carpools at registration. Ask how you would get home if you stay late for tutoring or a recruiting event.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where do I go when a class moves too quickly?",
+        "Student tutors are available across programs. Bring a particular assignment and point out the step where you lost track of the explanation. Before accepting evening work, compare tutoring times with the Student Life calendar so you still have room for an intramural team or a weekend event in Laramie.",
+        [
+          5,
+          4
+        ]
+      ],
+      "career": [
+        "Which recruiting event fits my start date?",
+        "The school lists campus career fairs in February, May, August and November. Circle the first one after you arrive and use it to ask employers what equipment new hires must supply. Save relevant openings in the career portal. A required tool list for a first job could look very different from your school packing list.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I check while I’m there?",
+        "Walk from a proposed residence to your training building and time the trip. Ask staff to show you how they track issued tools, where students report missing items and when you get a final accounting of the deposit. If you are comparing start dates, check which tuition year applies to each.",
+        [
+          1,
+          3,
+          2
+        ]
+      ]
+    }
+  },
+  "230597": {
+    "name": "Snow College",
+    "route": "/colleges/utah/snow-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Bachelor of Music audition and portfolio policies",
+        "https://richfield.snow.edu/academics/fineart/music/bachelormusicpolicies.html"
+      ],
+      [
+        "Horne School of Music programs",
+        "https://snow.edu/academics/fineart/music/"
+      ],
+      [
+        "Commercial Music degree overview",
+        "https://snow.edu/academics/fineart/music/bachelor_music.html"
+      ],
+      [
+        "February 2027 audition schedule",
+        "https://snow.edu/academics/fineart/music/audition.html"
+      ],
+      [
+        "2026–27 semester costs",
+        "https://snow.edu/admissions/cost.html"
+      ],
+      [
+        "Ephraim rooms and meal plans",
+        "https://snow.edu/offices/housing/cost.html"
+      ],
+      [
+        "Snow College student clubs",
+        "https://snow.edu/studentlife/office/clubs/index.html"
+      ],
+      [
+        "Music careers and project ideas",
+        "https://snow.edu/academics/fineart/music/careers.html"
+      ]
+    ],
+    "description": "Planning to produce music at Snow College in Ephraim? Find out what to play at the audition, which work samples to send and how to budget around rehearsals.",
+    "question": "Can a producer apply to Snow College’s commercial music degree with recordings alone?",
+    "answer": "No. Every Bachelor of Music applicant must audition on an instrument or voice. New students pursuing music production or songwriting and composition should also send a résumé and work samples to the relevant faculty contact. A recording can show what you produce, while the audition shows how you play or sing.",
+    "sections": {
+      "path": [
+        "Should I choose the two-year or four-year option?",
+        "The Horne School of Music offers both. The four-year commercial music program includes entrepreneurship and job preparation alongside performance. Imagine releasing an original track. If finding an audience and planning the business side interest you as much as the session itself, ask how those responsibilities feature in the bachelor’s program.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Do I need two audition appointments?",
+        "New students can use the annual scholarship auditions to audition for the degree. Submit the separate Bachelor of Music application as well. If you already study at Snow, the school encourages you to request an audition through your performance jury when possible. Ask your instructor where to mark the jury form.",
+        [
+          0,
+          3
+        ]
+      ],
+      "cost": [
+        "How much would the scholarship need to cover?",
+        "For 2026–27, Snow lists semester tuition of $2,096 for Utah residents and $7,400 for nonresidents, with a separate Western Undergraduate Exchange rate of $3,144. Verify your category before comparing offers. Include the $201.25 student fee and ask what additional costs apply to your instrument or studio work. Ask when a confirmed award would appear on your bill.",
+        [
+          4,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I cook after evening rehearsals?",
+        "Ask Residence Life for an apartment with cooking facilities if you want to prepare your own meals. Snow requires a meal plan in traditional non-cooking rooms and the Suites at Academy Square. Compare rehearsal end times with dining hours before deciding whether a larger meal plan would help.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Where could I find collaborators?",
+        "Browse the club list for a group planning an event that needs original music. Ask whether you could write a short theme or record an introduction. If you want to run a regular listening group, Snow invites students with at least five friends to apply to start a club.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What work could I show an employer?",
+        "The school’s career guide ranges from arranging to recording engineering. Pick a single track and document your own contribution. If you arranged the music, show how the parts changed. If you produced it, explain the choices you made with the performer and get permission before sharing their recording.",
+        [
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask at the Eccles Center?",
+        "Ask a faculty member to describe a recent collaboration between a producer and a performer. How did they book rehearsal space, agree on credits and get feedback? Find out whether you could attend a student performance while you are in Ephraim for the audition.",
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "230782": {
+    "name": "Weber State University",
+    "route": "/colleges/utah/weber-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Internship credit and field placements",
+        "https://www.weber.edu/hper/internships.html"
+      ],
+      [
+        "Recreation degree options",
+        "https://www.weber.edu/Majors/outdoor-community-recreation-education.html"
+      ],
+      [
+        "Transfer admission requirements",
+        "https://www.weber.edu/admissions/transfer-students.html"
+      ],
+      [
+        "Credit loads and tuition",
+        "https://www.weber.edu/financialaid/howcostsvary.html"
+      ],
+      [
+        "Recreation and parks scholarships",
+        "https://www.weber.edu/hper/scholarships.html"
+      ],
+      [
+        "Ogden shuttle and transit options",
+        "https://www.weber.edu/parking/alternative-transportation.html"
+      ],
+      [
+        "Outdoor Equipment Rental Center",
+        "https://www.weber.edu/outdoor/rentalcenter.html"
+      ],
+      [
+        "Outdoor and community recreation internship directory",
+        "https://www.weber.edu/hper/ocre-sites.html"
+      ]
+    ],
+    "description": "Plan Weber State recreation internship hours, compare park and city assignments near Ogden and see how the placement could affect your tuition and commute.",
+    "question": "How many hours should I reserve for a recreation internship at Weber State?",
+    "answer": "Budget 60 hours at the internship for each credit. Three credits would require 180 hours, or about twelve hours a week if spread evenly over fifteen weeks. Ask the Outdoor and Community Recreation Education advisor how many credits you need before agreeing to a supervisor’s schedule.",
+    "sections": {
+      "path": [
+        "Is this degree mostly about adventure sports?",
+        "You can choose an emphasis in community recreation administration or outdoor recreation administration. Weber also offers one-credit field courses in activities such as mountain biking. If your favorite part of a league is organizing the season, compare the community emphasis with the experience of someone who wants to lead outdoor programs.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "What should I send as a transfer applicant?",
+        "Request official transcripts from every college where you earned credit, even for concurrent enrollment during high school. Weber also asks for high school or GED documentation. When your evaluation comes back, have the internship advisor count upper-division hours separately. The department flags a minimum of forty for graduation.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Could I afford to add internship credits?",
+        "Weber says tuition generally stays the same from twelve through eighteen credits, although course fees can vary. Consider the cost of fewer paid work hours too. The Utah Recreation and Parks Association offers a graduating student scholarship for eligible majors preparing for internships. Check both the university application and the supplemental form.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I get from parking to campus without buying a permit?",
+        "Park free at the Dee Events Center and ride the OGX/Wildcat Shuttle to Shepherd Union. For a placement away from campus, map the whole journey separately. A UTA Ed Pass covers buses, FrontRunner and TRAX, but you still need to check the distance from the last stop to your reporting location.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "What can I try before I buy equipment?",
+        "The university’s Outdoor Equipment Rental Center lists gear for camping, climbing, winter sports and other activities. Take your proposed course equipment list to the counter and ask which items the class provides. Check current access notices before heading over with a car full of equipment to return.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Where could I try a city recreation job?",
+        "Weber’s internship directory includes Ogden City Recreation and North Ogden City Parks and Recreation, alongside state parks such as Antelope Island. Confirm openings directly. Ask a city supervisor how much of a typical week goes into serving participants, coordinating staff and planning the next event.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "What should I bring to advising?",
+        "Bring two possible internship calendars. Put a city program with regular shifts on one and a park assignment with longer weekend blocks on the other. Which hours count for credit, and what would happen to your graduation plan if an event were canceled near the end of the semester?",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "230807": {
+    "name": "Westminster University",
+    "route": "/colleges/utah/westminster-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Field semester timing, fees and application priorities",
+        "https://westminsteru.edu/academics/westminster-field-studies/outdoor-education-and-leadership-field-semester.html"
+      ],
+      [
+        "Outdoor Education and Leadership major and minor",
+        "https://westminsteru.edu/academics/programs/outdoor-education-and-leadership/index.html"
+      ],
+      [
+        "Transfer application options",
+        "https://westminsteru.edu/admissions/transfer-admissions/index.html"
+      ],
+      [
+        "Merit and income-based awards",
+        "https://westminsteru.edu/tuition-and-aid/financial-aid/scholarships/index.html"
+      ],
+      [
+        "Residency rules and exemptions",
+        "https://westminsteru.edu/student-life/residence-life/residency-exemptions.html"
+      ],
+      [
+        "Student-led Outdoor Program",
+        "https://westminsteru.edu/student-life/outdoor-program/index.html"
+      ],
+      [
+        "Internship registration and credit",
+        "https://westminsteru.edu/student-life/career-center/career-center-resources-for-students-and-alumni/internships/index.html"
+      ]
+    ],
+    "description": "Fit Westminster’s required outdoor field semester into a Salt Lake City degree plan, with transfer timing, housing questions and a breakdown of the field fee.",
+    "question": "Can I graduate in Outdoor Education and Leadership at Westminster without a semester away?",
+    "answer": "Westminster University requires its Outdoor Education and Leadership majors to complete the field semester. It runs in the fall every two years and carries 16 credits. If leaving Salt Lake City for an extended stretch would be difficult, discuss timing with the department before declaring the major.",
+    "sections": {
+      "path": [
+        "Can I join if I study something else?",
+        "Any Westminster student can apply. Priority goes first to majors in good standing and then to students who have completed OEL 120. The university also offers a minor. Ask which field courses would count toward your own degree before you set aside an entire fall to study in the Intermountain West.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Could the schedule delay my transfer graduation?",
+        "It could if your credits put you close to finishing just after a field cohort leaves. Transfer students can apply free through Westminster or the Common Application. Take a credit evaluation to the program and request a graduation plan showing the next confirmed field term, including any courses you need beforehand.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What did the field fee cover?",
+        "The page for the 2026 trip lists a $6,000 fee including a $500 nonrefundable deposit, meals, transportation, lodging, technical equipment and other expenses. Request an updated estimate alongside your tuition quote. Admitted undergraduates receive automatic merit consideration. Ask Financial Aid which awards can go toward the field charge itself.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Should I give up my room during the trip?",
+        "Check your agreement before changing housing plans. Westminster generally requires undergraduates to live on campus for their first two years. Living with family within twenty miles is a reason to request an exemption. You must still complete housing registration, and the university makes the final decision. Request the decision in writing before committing to another lease.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "What if I want to try a shorter outing first?",
+        "The campus Outdoor Program offers options ranging from evening hikes to weekend trips, most led by students. Try one before applying for the field semester. Ask the leader how the group shares responsibility and how they help a newcomer feel comfortable asking for a change of pace.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How do I turn a seasonal job into an internship?",
+        "Discuss the offer with the program before assuming it qualifies. Westminster uses Handshake Experiences for internships taken for credit. The supervisor needs to respond to an approval email, and students should check Canvas for academic work. Get those deadlines on the calendar before leaving for a seasonal position.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask a returning student?",
+        "Ask how they divided responsibilities during the first week, when students pack supplies and set group expectations. When did they first teach a session themselves? Ask for an example of feedback they used later in the semester and how it changed the way they led a group.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "154712": {
+    "name": "Benedictine College",
+    "route": "/colleges/kansas/benedictine-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Architecture curriculum in Atchison",
+        "https://www.benedictine.edu/academics/departments/architecture/"
+      ],
+      [
+        "Degree accreditation and graduate pathways",
+        "https://www.benedictine.edu/academics/departments/architecture/accreditation"
+      ],
+      [
+        "Application options and deadlines",
+        "https://www.benedictine.edu/admission/apply"
+      ],
+      [
+        "Institutional scholarship terms",
+        "https://www.benedictine.edu/admission/financial-aid/scholarships"
+      ],
+      [
+        "Residential options",
+        "https://www.benedictine.edu/student-life/residential"
+      ],
+      [
+        "Atelier BC galleries and events",
+        "https://www.benedictine.edu/academics/departments/architecture/club"
+      ],
+      [
+        "Peer writing tutors",
+        "https://www.benedictine.edu/academics/success/writing/meet-the-team"
+      ]
+    ],
+    "description": "Understand Benedictine College’s pre-professional Architecture BA, the next step toward an accredited degree and how studio work fits into life in Atchison.",
+    "question": "Does the Architecture BA at Benedictine College count as an accredited professional architecture degree?",
+    "answer": "No. The Atchison program awards a pre-professional BA. Benedictine says its architecture program does not hold NAAB accreditation. One route graduates pursue is admission to an accredited Master of Architecture program. Check your intended graduate school’s requirements before assuming how long the next degree will take.",
+    "sections": {
+      "path": [
+        "How much drawing will I do?",
+        "The design studio sits at the center of a classical architecture curriculum. Expect ink and watercolor rendering alongside construction principles, history and theory. Try looking at a familiar building long enough to draw the same doorway twice. Would studying its proportions and historical references change the second drawing? That’s a useful question to bring to studio.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which admission round should I choose?",
+        "Apply directly to Benedictine or through the Common App. The college lists November 15 for nonbinding Early Action and December 1 for nonbinding Regular Admission. Early Action gets you an earlier scholarship notification. Separately, ask the architecture department whether incoming students must reserve a studio place or prepare work before arriving.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How should I budget for the graduate route?",
+        "Make one estimate for the four undergraduate years and a second for a possible master’s elsewhere. Benedictine’s institutional undergraduate awards generally require full-time enrollment and exclude summer tuition. Ask which semesters your offer covers and price materials, printing and portfolio preparation separately. Avoid extending the award into graduate school in your calculations.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Would I want to carry a model across campus?",
+        "Benedictine lists residence halls as well as row houses and campus houses. Ask which options are available to new students. Trace a realistic route from an eligible hall to the studio. Find out what can stay at a shared desk overnight and where larger pieces are stored before a review.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Who could help me present a design?",
+        "Atelier BC runs student galleries and brings in speakers. For a written description to accompany a drawing, try the Writing Center’s peer tutors. A reader from another discipline can tell you whether someone unfamiliar with your assignment would understand why you placed a window or changed a material.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can I start a professional portfolio?",
+        "Atelier BC gives students a chance to show work to visiting architects and the Atchison community. Keep early studies alongside final renderings. At a gallery, ask a visitor what evidence of revision they look for when considering an applicant for a first position or a graduate studio.",
+        [
+          5,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask on a department visit?",
+        "Ask to compare a first-year ink drawing with a senior design presentation. Which construction decisions can you see in the later work? Then ask where recent graduates pursued accredited degrees and how each graduate school evaluated the undergraduate studio sequence when deciding placement.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "155681": {
+    "name": "Pittsburg State University",
+    "route": "/colleges/kansas/pittsburg-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Wood Product Manufacturing associate degree",
+        "https://www.pittstate.edu/twl/programs/wood-product-manufacturing-associate/index.html"
+      ],
+      [
+        "Crossland College of Technology",
+        "https://www.pittstate.edu/technology/index.html"
+      ],
+      [
+        "First-year admission requirements",
+        "https://www.pittstate.edu/admission/undergraduate/first-year-students.html"
+      ],
+      [
+        "2026–27 tuition and costs",
+        "https://catalog.pittstate.edu/admission/tuition-and-costs.html"
+      ],
+      [
+        "Student Financial Assistance",
+        "https://www.pittstate.edu/financial-aid/index.html"
+      ],
+      [
+        "Residence hall exceptions",
+        "https://www.pittstate.edu/policy/students/residency-policy.html"
+      ],
+      [
+        "University tutoring by subject",
+        "https://www.pittstate.edu/success/tutoring.html"
+      ]
+    ],
+    "description": "Compare Pitt State’s 60-credit wood manufacturing degree with further study, check regional tuition and learn when to request permission to commute.",
+    "question": "Can I study furniture making at Pittsburg State University without committing to a bachelor’s degree?",
+    "answer": "Yes. Pitt State offers a 60-credit Associate of Applied Science in Wood Product Manufacturing. Furniture design and construction are part of a broader program that also covers store fixtures, architectural woodworking and automated manufacturing. Expect to work with production systems as well as individual pieces.",
+    "sections": {
+      "path": [
+        "Do I want to build one cabinet or make a hundred?",
+        "The associate degree connects blueprint reading and material selection with CNC machining, automated assembly and quality control. Think about which problem interests you more, choosing a wood species for a particular design or keeping the hundredth door as consistent as the first. Ask the Crossland College of Technology how much lab time addresses each.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What if I have a strong transcript but no ACT score?",
+        "For a new freshman under twenty-one graduating from an accredited high school, Pitt State lists a cumulative 2.25 GPA on a four-point scale as one way to meet its admission standard. Separate criteria apply to homeschooled applicants. Ask whether the first woodworking course has additional placement requirements before choosing a start term.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Could I get the Kansas rate from Missouri?",
+        "Yes. Missouri is on Pitt State’s 2026–27 list of states eligible for in-state undergraduate tuition. The published flat semester rate including campus fees is $4,442. Ask what materials your shop courses require beyond the general supplies estimate. For federal aid, use school code 001926 on the FAFSA.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "How close to Pittsburg do I need to live to commute?",
+        "First-year students generally live on campus for two academic semesters. The university lists an exception for those living at home with parents or guardians and commuting within fifty miles of campus. Request approval before signing a housing contract. Check how early the first lab starts before choosing the drive.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Can I get help with a technical class?",
+        "The university tutoring directory lists Technology and Workforce Learning as well as mathematics. Check the course number before requesting an individual session. If a measurement keeps coming out wrong on paper, bring the drawing and your calculations so a tutor can help you locate the step where the units changed.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "What should I take away from an internship?",
+        "The department describes internship or capstone opportunities. Ask whether you could document a project from a customer’s drawing through a finished part. A cabinet shop may want to see joinery and finish work. A production employer might be more interested in how you checked repeated cuts for consistency.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Which labs should I ask to see?",
+        "Request a visit that follows a piece from the design stage through machining and assembly. Ask students where they get feedback on a first attempt and how much independent project time they have. If a bachelor’s degree remains possible, ask for a written comparison showing which associate courses would count.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "228769": {
+    "name": "The University of Texas at Arlington",
+    "route": "/colleges/texas/the-university-of-texas-at-arlington/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "CAPPA fall admission and placement",
+        "https://www.uta.edu/academics/schools-colleges/cappa/admissions/undergraduate"
+      ],
+      [
+        "Architecture portfolio review",
+        "https://www.uta.edu/academics/schools-colleges/cappa/general-advising/tools-resources/transfer-student-portfolio-review"
+      ],
+      [
+        "Undergraduate advising and orientation",
+        "https://www.uta.edu/academics/schools-colleges/cappa/admissions/undergraduate/advising"
+      ],
+      [
+        "Resident and nonresident financial aid budgets",
+        "https://www.uta.edu/administration/fao/average-cost"
+      ],
+      [
+        "2026–27 commuter parking map and hours",
+        "https://www.uta.edu/pats/news/2026/New%20Student%20Commuter%20Parking%20Zones%20Begin%20Fall%202025.php"
+      ],
+      [
+        "Academic Success Center",
+        "https://www.uta.edu/student-success/tutoring"
+      ],
+      [
+        "Mavs EDGE internships",
+        "https://www.uta.edu/student-affairs/careers/students-alumni/search-jobs-internships/internship-information"
+      ]
+    ],
+    "description": "Check UT Arlington architecture transfer timing, portfolio requirements and studio placement, then compare design costs and commuter parking zones.",
+    "question": "Can I transfer into architecture at UT Arlington in January?",
+    "answer": "No. UT Arlington lists fall entry only for its undergraduate architecture, interior design and sustainable urban design programs. If you selected spring on the university application, ask Admissions to move your entry term to fall. The college advises transfers to plan for at least eight semesters in these programs.",
+    "sections": {
+      "path": [
+        "Does previous studio work shorten the program?",
+        "A portfolio helps faculty determine where you belong in the studio sequence. Placement considers university acceptance of a course, a grade of B or better and the quality of the work itself. Ask what a higher placement would change in your weekly schedule before counting on an earlier graduation date.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should I send with my application?",
+        "Apply through university admissions. Portfolio review is for applicants with previous college design coursework. Label each project by class and identify your contribution to group work. A request for first-year design credit also involves the First Year Foundations Competency. Complete New Maverick Orientation and the required college session before meeting with an advisor.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Will the supply allowance cover models?",
+        "UTA’s 2026–27 in-state undergraduate aid budget allows $1,000 for books and supplies across fall and spring. That’s a campus estimate. Ask a studio instructor to price the materials for one recent assignment, including printing and any revisions. Compare a semester of those purchases with the amount left after textbooks.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Where can I park for a morning critique?",
+        "The 2026–27 commuter permit divides campus into West, East and South zones. During weekday restrictions from 7 a.m. to 1 p.m., park in your assigned zone. Try walking from a prospective lot with a large portfolio before choosing in MavPark. After 1 p.m., other student commuter lots become options.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How do I protect time for other courses?",
+        "Use the Academic Success Center’s course search to check tutoring, supplemental instruction and peer-led team learning availability. Put any recurring sessions on the calendar before your first long model build. If a conflict looks likely, ask your college advisor which required class has another section.",
+        [
+          5,
+          2
+        ]
+      ],
+      "career": [
+        "How early can I test a design career?",
+        "The Mavs EDGE program reserves internship opportunities for current UTA students. Check for openings that fit your studio hours. At an internship fair, ask what an intern can contribute before mastering the firm’s software and whether you can keep approved samples of your drawings for future applications.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What would make an Arlington visit useful?",
+        "Ask to compare a freehand drawing, a model and a digital version of one project. What did the student change between versions? For transfer planning, bring a course syllabus with weekly topics and graded assignments and ask what additional documentation the faculty reviewer will want. Confirm the submission date before leaving campus.",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "228802": {
+    "name": "The University of Texas at Tyler",
+    "route": "/colleges/texas/the-university-of-texas-at-tyler/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Surveying and Mapping emphasis",
+        "https://www.uttyler.edu/academics/colleges-schools/business/departments/technology/tech/survey-map/"
+      ],
+      [
+        "Transfer application and credit evaluation",
+        "https://www.uttyler.edu/admissions-aid/transfer/"
+      ],
+      [
+        "2026–27 undergraduate cost of attendance",
+        "https://www.uttyler.edu/admissions-aid/tuition-financial-aid-fees/tuition-fees/coa-odd/"
+      ],
+      [
+        "Undergraduate net cost calculator access",
+        "https://www.uttyler.edu/admissions-aid/tuition-financial-aid-fees/tuition-fees/"
+      ],
+      [
+        "Campus parking maps and Tyler bus schedule",
+        "https://www.uttyler.edu/offices/emergency-management/parking/"
+      ],
+      [
+        "Online parking permits",
+        "https://www.uttyler.edu/current-students/student-business-services/cashier-office/online-parking-permit/"
+      ],
+      [
+        "Math Learning Center",
+        "https://www.uttyler.edu/academics/colleges-schools/arts-sciences/departments/mathematics/math-learning-center/"
+      ],
+      [
+        "Career Success and Handshake",
+        "https://www.uttyler.edu/offices/academic-affairs/career-success/handshake/"
+      ]
+    ],
+    "description": "See how Tyler Junior College surveying classes can fit UT Tyler’s Industrial Technology BS, then check transfer records, travel costs and support.",
+    "question": "Can I bring surveying courses from Tyler Junior College into UT Tyler’s bachelor’s degree?",
+    "answer": "Yes. UT Tyler names Tyler Junior College as a partner for its Industrial Technology BS with an emphasis in Surveying and Mapping. The university describes a block of 30 to 41 hours of surveying and mapping coursework for the program core. Ask for an evaluation of your actual courses before assuming the full block will transfer.",
+    "sections": {
+      "path": [
+        "Do I need the technical classes before transferring?",
+        "The emphasis builds on coursework from participating two-year colleges. If your associate degree focused on general education, ask the Department of Technology to mark any gaps in surveying and mapping. Check which institution offers each missing class and whether you could finish the technical block before your first upper-level semester.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How should I document the block?",
+        "Request official transcripts from each college attended. UT Tyler’s application instructions flag high school records for students bringing 30 or fewer credits. If you’re right at 30, confirm which records Admissions wants before paying the $60 application fee. Keep your program’s course list ready for the separate degree evaluation.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How much does living at home change the travel budget?",
+        "The 2026–27 full-time estimate assumes 15 credits per semester. UT Tyler allows $2,960 annually for transportation for residents living with parents and $1,424 for those on campus. Replace those estimates with the cost of your actual weekly round trips. Use the net cost calculator to compare likely costs after aid.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I reach class without a parking permit?",
+        "Compare the City of Tyler bus schedule linked by the Parking Department with your earliest start and latest finish. Check whether any class meets away from University Boulevard. If driving makes more sense, locate your building on the campus parking map and purchase a permit through the university’s online portal.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I work on the math behind a measurement?",
+        "The Math Learning Center in RBN 4021 offers drop-in tutoring through Calculus II and space to work at a computer. If a surveying calculation goes wrong, separate the math from the equipment question. Bring the equation to the center and confirm your field procedure with the instructor.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "How can I use a two-year project in a job search?",
+        "The emphasis serves students interested in professional land surveying. Search Handshake for employers who hire students with mapping experience. Take a sample project you’re permitted to share and practice explaining how you collected measurements, checked the numbers and communicated uncertainty to another person on the team.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask when I visit Tyler?",
+        "Bring the degree plans from both schools. Ask where your final community college course appears on the university plan and which class uses that work first. If you want to keep a field job, ask how frequently the remaining required courses meet during business hours. Check whether those courses run every term.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "147767": {
+    "name": "Northwestern University",
+    "route": "/colleges/illinois/northwestern-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Medill’s undergraduate residency options",
+        "https://www.medill.northwestern.edu/journalism/undergraduate-journalism/exclusive-opportunities/journalism-residency.html"
+      ],
+      [
+        "Journalism Residency employer guidance",
+        "https://www.medill.northwestern.edu/employers/journalism-residency.html"
+      ],
+      [
+        "Journalism curriculum",
+        "https://www.medill.northwestern.edu/journalism/undergraduate-journalism/"
+      ],
+      [
+        "Medill admission",
+        "https://www.medill.northwestern.edu/journalism/undergraduate-journalism/admissions/"
+      ],
+      [
+        "Undergraduate cost and aid estimates",
+        "https://undergradaid.northwestern.edu/how-aid-works/estimate-your-cost-aid/"
+      ],
+      [
+        "Northwestern residential life",
+        "https://admissions.northwestern.edu/student-life/housing-dining.html"
+      ],
+      [
+        "Medill buildings in Evanston",
+        "https://www.medill.northwestern.edu/about-us/our-locations/evanston/"
+      ],
+      [
+        "Northwestern Career Advancement for journalism students",
+        "https://www.medill.northwestern.edu/journalism/undergraduate-journalism/careers/"
+      ]
+    ],
+    "description": "Plan a quarter in a newsroom at Northwestern’s Medill School, including how placements work, what to ask about stipends and where students study in Evanston.",
+    "question": "Do all Northwestern journalism students have to leave Evanston for a newsroom residency?",
+    "answer": "No. Medill’s undergraduate Journalism Residency is optional. If you participate, set aside an entire quarter for full-time work. Chicago is one possible location. A student interested in state politics could also explore the spring Illinois News Bureau option in Springfield.",
+    "sections": {
+      "path": [
+        "Which part of journalism would I try first?",
+        "Think about a local story such as a proposed school closure. Would you prefer to investigate the budget, record interviews for broadcast or explain a district’s decision on its behalf? Medill’s residency options include reporting and public relations. Use the journalism curriculum to explore the different responsibilities before asking for a placement.",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "Do I apply directly to Medill?",
+        "Submit your undergraduate application to Northwestern and indicate you want to attend Medill. The school lists both the Common Application and Coalition Application. Admission to journalism and the later match with a media organization are separate decisions. Keep examples of your reporting as you learn which medium suits you.",
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Can I count on a paycheck during the quarter?",
+        "Check the arrangement with your site. Medill’s employer guidance describes an hourly wage or a $2,500 grant from the host that supports student stipends. Ask how much you would actually receive and when. Compare travel and temporary rent with the estimate for a normal quarter. Medill also describes need-based residency help.",
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Where would I study the rest of the year?",
+        "Northwestern’s first two years include campus living for incoming first-year students. On your Evanston walk, locate Fisk Hall on Sheridan Road and the McCormick Foundation Center on Campus Drive. The broadcast studio is in McCormick. Time the trip from a residence hall if you want to work on video projects between classes.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Who helps if a placement is going off track?",
+        "A faculty mentor works with you during the residency, and the host assigns a site supervisor. Agree early on how to ask for feedback. If you spend the opening weeks on background research but want more experience interviewing, bring that goal to both people while time remains.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "How can I prepare before the match?",
+        "Medill suggests meeting with Northwestern Career Advancement in sophomore year for a résumé review and a conversation about summer internships. Bring two clips with different strengths. Ask which shows better evidence that you can check a difficult fact or turn a story around on deadline.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask about Springfield?",
+        "Find out how the spring bureau selects students and who reviews copy before publication through Capitol News Illinois. Ask a former participant how they built sources at the statehouse and how much time they had to revise a first story before the next assignment.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "146481": {
+    "name": "Lake Forest College",
+    "route": "/colleges/illinois/lake-forest-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "In The Loop requirements and semester budget",
+        "https://www.lakeforest.edu/chicago/lake-forest-college-in-the-loop"
+      ],
+      [
+        "Chicago learning options",
+        "https://www.lakeforest.edu/chicago"
+      ],
+      [
+        "First-year and transfer applications",
+        "https://www.lakeforest.edu/admissions/apply"
+      ],
+      [
+        "Financial aid office",
+        "https://www.lakeforest.edu/admissions/financial-aid"
+      ],
+      [
+        "Gorter Family Career Advancement Center",
+        "https://www.lakeforest.edu/careers/getting-started"
+      ],
+      [
+        "Academic Internship Program",
+        "https://www.lakeforest.edu/careers/internships"
+      ]
+    ],
+    "description": "Compare Lake Forest College’s residential semester in downtown Chicago with a campus-based internship, including transfer timing, meals and the Loop fee.",
+    "question": "Can I commute from home for Lake Forest College’s In The Loop semester?",
+    "answer": "No. Participants live at The Flats in Chicago’s South Loop, even if they usually commute to Lake Forest. If you need to live at home, talk to the Career Advancement Center about an academic internship outside the residential semester.",
+    "sections": {
+      "path": [
+        "How much of the semester goes toward work?",
+        "A two-credit internship accounts for 300 hours of the four-credit semester. You can combine it with courses taught downtown, at partner institutions or back at Lake Forest. Ask how LOOP 202, the professional development course, would fit with a required class in your major. Compare that schedule with a summer in Chicago if your department has a tight sequence.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How soon can a transfer student participate?",
+        "Plan to complete at least one semester on the Lake Forest campus and reach junior standing by the start of the program. The college gives priority to students with at least a 2.5 GPA and encourages students below that mark to show improvement. Bring your projected transfer credits to admissions to check the earliest realistic semester.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "What changes if I usually live at home?",
+        "The college’s 2027–28 Loop estimate adds a $7,660 program fee and a $500 nonrefundable deposit to tuition. Housing, a CTA pass and a meal stipend are included in the program fee. Ask financial aid for a comparison with your usual commuter bill and check whether your classes have extra lab charges.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Where would I buy groceries?",
+        "Start by walking out from The Flats in the Wabash Arts Corridor and locating a grocery store along your route home from work. The program describes a kitchen in the residence and eight meal stipend installments for 2027–28. Set aside enough for groceries until the next installment arrives.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Can I start looking for contacts as a first-year student?",
+        "Yes. The Gorter Family Career Advancement Center introduces its First-Year Fast Track at orientation. Use those workshops to narrow your interests. A student drawn to museums might ask for conversations with someone who works in collections and someone who develops exhibits for visitors.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What makes an internship count academically?",
+        "Lake Forest has a formal for-credit internship program. Before accepting an offer, ask the coordinator how to turn a proposed job description into a learning plan. Pick one assignment you want feedback on and check that your supervisor can review it during the semester.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Which trip should I try before choosing my classes?",
+        "If a course meets on the main campus, time the journey from your proposed Chicago worksite to Lake Forest. Ask whether a delayed departure would regularly put you at risk of missing class and which downtown course might cover the same academic need.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "174783": {
+    "name": "Saint Cloud State University",
+    "route": "/colleges/minnesota/saint-cloud-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Meteorology major and minor at St. Cloud State",
+        "https://www.stcloudstate.edu/programs/meteorology/"
+      ],
+      [
+        "Transfer admission transcript instructions",
+        "https://www.stcloudstate.edu/transfer/admissions/default.aspx"
+      ],
+      [
+        "2026–27 undergraduate tuition rules",
+        "https://www.stcloudstate.edu/businessservices/tuition/undergraduate.aspx"
+      ],
+      [
+        "Financial Aid Office attendance estimates",
+        "https://www.stcloudstate.edu/financialaid/cost-of-attendance.aspx"
+      ],
+      [
+        "Metro Bus and regional travel",
+        "https://www.stcloudstate.edu/parking/transportation.aspx"
+      ],
+      [
+        "Free math and science tutoring",
+        "https://www.stcloudstate.edu/academics/academic-support/tutoring.aspx?refid=d2l"
+      ],
+      [
+        "St. Cloud campus residence options",
+        "https://www.stcloudstate.edu/reslife/communities/"
+      ]
+    ],
+    "question": "Does every meteorology course plan at St. Cloud State meet National Weather Service requirements?",
+    "answer": "Electives matter. St. Cloud State says the meteorology program meets National Weather Service requirements with suitable elective choices. Ask an advisor to mark those courses on your degree plan. The university also offers a minor for students who want to study weather alongside another major.",
+    "description": "Map St. Cloud State meteorology electives, check transfer coursework and compare lab hours with transportation and tutoring options in central Minnesota.",
+    "sections": {
+      "path": [
+        "Do I want to forecast the weather or explain it to an audience?",
+        "The major combines physics and mathematics with research on changes in the atmosphere. Think about what you would enjoy doing when a forecast changes. If your first instinct is to explain the change to an audience, ask about science communication opportunities alongside the forecasting work. If collecting data appeals more, ask about fieldwork.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a transfer student bring to advising?",
+        "Start with the undergraduate application and arrange official transcripts from every institution outside the Minnesota State system that you attended. Put prior physics and math course descriptions in a separate folder. Ask the department to identify the first meteorology course you could enter and which remaining prerequisites might affect your elective choices.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Will adding a course change my bill?",
+        "St. Cloud State describes flat undergraduate tuition for 12 through 18 credits in a regular semester. Fees can still change with your load. Check the separate summer rules before moving a science course out of spring. The 2026–27 financial aid estimate assumes campus housing and a meal plan, so replace those amounts if you commute.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Could I get to a morning lab without a car?",
+        "Enrolled students ride St. Cloud Metro Bus free year-round. Use its trip planner to test an early arrival at the Robert H. Wick Science Building, including the walk from your stop. Compare that with walking from a residence hall. For off-campus fieldwork, ask the instructor where the group meets and how students travel.",
+        [
+          4,
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "Where can I get help with the math?",
+        "The university offers free tutoring in math and science. Check which courses have tutors before the first exam. Take a graph from class and practice explaining what each axis represents and how a change in the plotted values would affect your interpretation. That can help distinguish a math question from a weather question.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "How could I try public outreach before an internship?",
+        "The department lists community events including Science Fest and hosts the Northern Plains Weather Workshop. Ask which activities welcome new students and whether you could help prepare material for a general audience. A short explanation you developed for visitors could become a useful writing sample for a science communication application.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during a lab visit?",
+        "Ask to see a recent student research question and the observations used to answer it. Which parts took place in Wick, which required field time, and how did students schedule the work around other labs or part-time jobs?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "175005": {
+    "name": "St Catherine University",
+    "route": "/colleges/minnesota/st-catherine-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "St. Paul sonography tracks and clinical partners",
+        "https://www.stkate.edu/academics/academic-programs/cfw-sonography"
+      ],
+      [
+        "College for Women first-year application",
+        "https://www.stkate.edu/admission-and-aid/cfw/first-year-application-instructions"
+      ],
+      [
+        "Sonography allowance and College for Women budget",
+        "https://www.stkate.edu/admission-and-aid/financial-aid/cost-of-attendance"
+      ],
+      [
+        "University financial aid form and exemption",
+        "https://www.stkate.edu/admission-and-aid/financial-aid/financial-aid-application"
+      ],
+      [
+        "Room and meal charges for 2026–27",
+        "https://www.stkate.edu/life/housing/housing-and-meal-plan-rates"
+      ],
+      [
+        "Residence Life and community housing",
+        "https://www.stkate.edu/life/housing"
+      ]
+    ],
+    "question": "Will all 1,200 hours of St. Catherine University sonography fieldwork be in St. Paul?",
+    "answer": "Don’t plan on a single St. Paul location. St. Kate’s lists 1,200 clinical hours by graduation and partners across the Twin Cities and greater Minnesota. Ask about the range of placements for your track before signing a lease based on the drive to campus alone.",
+    "description": "Compare St. Kate’s general and cardiac sonography paths, clinical travel and the certification allowance in the St. Paul College for Women budget.",
+    "sections": {
+      "path": [
+        "Which track fits what I want to study?",
+        "Adult echocardiography concentrates on the heart and includes practice with an echo simulator. The general track includes abdominal and obstetric and gynecologic imaging. Ask to compare a week of assignments from each track. Look at the subjects you would spend time learning as well as the settings where you might work.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Does the first-year application settle my track choice?",
+        "Use St. Kate’s application or the Common Application for first-year College for Women admission. Prepare a transcript, recommendation and personal statement. ACT or SAT reporting is optional. Ask separately how the sonography program handles entry into each track, when you choose and what happens if your preferred cohort is full.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Is certification included in the aid estimate?",
+        "The College for Women budget includes a $250 allowance for professional certification or licensure fees in the third year of sonography. An allowance helps determine your financial aid budget. Check the amount you will actually owe. First-time first-year College for Women students are exempt from the university’s separate financial aid application. Confirm the forms needed in later years.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How much should I set aside for commuting?",
+        "The 2026–27 on-campus estimate includes $460 for transportation over two semesters. Map a potential trip to a partner such as Hennepin Healthcare, then compare it with a placement outside the Twin Cities. If documented costs exceed the allowance, ask about a case-by-case budget review. The college lists partners without promising your assignment.",
+        [
+          0,
+          2
+        ]
+      ],
+      "support": [
+        "How would residence hall life fit around early starts?",
+        "A standard double in Caecilian or St. Mary costs $3,300 per person per semester for 2026–27. First-year residents there take the Platinum meal plan. Ask Residence Life about shared kitchens, community housing and where you could prepare breakfast on a day when you leave before dining service begins.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "What should I ask about credentials?",
+        "St. Kate’s describes different exam preparations for the two tracks. Ask a faculty member to map the credentials relevant to your preferred jobs against the courses and field experiences you would complete. Ask which application and exam expenses could come due before graduation.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "What would make the scan lab visit useful?",
+        "Ask to see the echo simulator and hear how a student progresses from practice to supervised fieldwork. How often can students return for additional practice? Who helps if the assigned site’s hours make transportation difficult, and how early are students told their locations?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "175281": {
+    "name": "Mitchell Hamline School of Law",
+    "route": "/colleges/minnesota/mitchell-hamline-school-of-law/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Blended J.D. schedule by semester",
+        "https://mitchellhamline.edu/academics/blended-learning-semester-by-semester/"
+      ],
+      [
+        "Blended coursework and campus sessions",
+        "https://mitchellhamline.edu/academics/j-d-enrollment-options/blended-learning-at-mitchell-hamline/"
+      ],
+      [
+        "Application routes and fees",
+        "https://mitchellhamline.edu/admission/applying/"
+      ],
+      [
+        "First-year application instructions",
+        "https://mitchellhamline.edu/admission/applying/application-for-first-year-enrollment/"
+      ],
+      [
+        "2026–27 J.D. tuition and aid budget",
+        "https://mitchellhamline.edu/financial-aid/tuition-and-living-expenses-2026-27-j-d-degree/"
+      ],
+      [
+        "Summit Avenue campus parking",
+        "https://mitchellhamline.edu/dean-of-students/parking-and-transportation/"
+      ],
+      [
+        "Office of Academic Excellence tutoring",
+        "https://mitchellhamline.edu/academic-excellence/services/"
+      ],
+      [
+        "Externships and residencies",
+        "https://mitchellhamline.edu/field-placements/externships/"
+      ]
+    ],
+    "question": "How often will I have to travel to St. Paul for Mitchell Hamline’s blended J.D.?",
+    "answer": "Plan on five campus sessions in the first four semesters. You attend Prep Week at the start of semester one and Capstone Week at the end of each semester. Prep Weekends in semesters two through four meet live online. Later travel depends on the course formats you choose.",
+    "description": "Map Mitchell Hamline’s blended law degree around St. Paul visits, weekly online deadlines, semester charges and potential externships close to home.",
+    "sections": {
+      "path": [
+        "Can I reduce my travel after the second year?",
+        "Starting in semester five, Mitchell Hamline offers a mix of fully online, blended and campus courses. A blended choice still carries a Capstone Week. Mark the classes you most want to take and ask when each format usually runs. A lighter travel schedule could mean waiting for a particular elective.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How do I apply specifically for blended learning?",
+        "Use the blended learning option on the school’s application page to reach the Law School Admission Council application. Mitchell Hamline charges no application fee. Review the first-year instructions separately and budget for testing and application services. Before sending materials, check that you selected the format compatible with your work schedule.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Is the tuition lower when I study from home?",
+        "Mitchell Hamline charges the same tuition across delivery formats. For 2026–27, eight to eleven credits cost $20,670 per semester before fees. Compare the $1,206 semester transportation allowance in the financial aid budget with your actual travel quotes, especially for the first term when you make two trips.",
+        [
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Should I count on parking at the law school?",
+        "At 875 Summit Avenue, student parking is limited and spaces go to whoever arrives first. Nearby streets have restrictions. For a week with early sessions, compare a room within walking distance with the combined cost of a longer stay farther out, daily transport and parking. Check the route the night before.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help me learn to brief a case remotely?",
+        "The Office of Academic Excellence offers virtual tutoring in case briefing, outlining and other law school skills. Evening and weekend help is available. Submit the tutor request form and bring one brief you struggled to organize. Use the meeting to figure out which details keep slowing down your reading.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Can I get experience in my own community?",
+        "Externship students can earn credit working with practicing attorneys in their communities. Ask which arrangements need approval before approaching a local office. The school also describes more intensive residencies in the last three terms. Compare the supervision and weekly time commitment before deciding how much paid work to keep.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask before requesting time off?",
+        "Ask to see a recent Prep Week and Capstone Week calendar side by side. Which sessions required arrival the previous evening? What time did the last activity finish, and how much online work was due immediately before students left home? Use those answers to check whether your employer’s leave allowance covers travel days as well as classes.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "481155": {
+    "name": "Helms College",
+    "route": "/colleges/georgia/helms-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Culinary Arts program sequence",
+        "https://www.helms.edu/programs/school-of-hospitality/culinary-arts/"
+      ],
+      [
+        "Augusta baking and pastry diploma",
+        "https://www.helms.edu/programs/school-of-hospitality/baking-and-pastry-program/"
+      ],
+      [
+        "Application and entrance interview",
+        "https://www.helms.edu/admissions-aid/"
+      ],
+      [
+        "Program budgets and financial aid",
+        "https://www.helms.edu/admissions-aid/cost-scholarships-aid/"
+      ],
+      [
+        "Augusta campus and local transit",
+        "https://www.helms.edu/about/our-campuses/augusta-campus/"
+      ],
+      [
+        "Career Services for students and graduates",
+        "https://www.helms.edu/student-experience/career-services/"
+      ],
+      [
+        "Individual campus visits",
+        "https://www.helms.edu/admissions-aid/visit-helms-college/"
+      ]
+    ],
+    "description": "Compare Helms College’s Augusta culinary certificate, diploma and associate degree, including how credits carry forward and where students practice.",
+    "question": "Can I start with the culinary certificate at Helms College in Augusta and earn a degree later?",
+    "answer": "Yes. Helms says credits from its 22-week Culinary Arts certificate can apply toward the diploma and associate degree. You must complete the Culinary Arts diploma before entering the Culinary Arts AAS. Confirm when you could move into the next group if you take a break between credentials.",
+    "sections": {
+      "path": [
+        "Would I rather train in a bakery?",
+        "The culinary certificate covers both cooking and baking in 572 hours of instruction. The separate Baking and Pastry diploma in Augusta puts more emphasis on production at Edgar’s Bakehouse. If you like making desserts but also want experience on a restaurant line, ask to compare the weekly work assigned in each kitchen.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What happens after I apply?",
+        "Helms asks prospective students to complete an online application and schedule an admissions interview. You can discuss the Wonderlic entrance exam and take it during your visit if ready. Bring your education records and ask how the office would document your progression from the certificate into the 44-week diploma.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Should I add all three program prices together?",
+        "Ask for a written estimate that accounts for credits already earned. In December 2026 Helms listed totals of $13,300 for the certificate, $23,900 for the diploma and $37,600 for the Culinary Arts AAS. Ask which supplies and uniforms you can reuse and what aid each stage qualifies for before filing the FAFSA.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Can I reach the Augusta campus without a car?",
+        "Helms identifies the Washington Road stop at Furys Ferry Road as a short walk from campus. Check the return trip against the end of a kitchen shift, including cleanup time. For students driving from Martinez or North Augusta, the school also lists free campus parking.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who can help me juggle classes and restaurant hours?",
+        "Augusta offers academic support and a campus food pantry. Ask Student Services when you can meet someone outside kitchen hours and where to go if a change at work disrupts your weekly study plan. Try scheduling a standing check-in before the first busy stretch of the term.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Will my degree externship pay?",
+        "Helms leaves pay to the employer. Build your budget around completing the required hours without assuming wages. Ask Career Services to review a résumé that distinguishes the stations you have worked at Edgar’s Grille from the tasks you hope to learn during the placement.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I request on an individual visit?",
+        "Ask whether you can see the restaurant kitchen between services. Where would a new student begin, who checks each dish before it goes out and how do students rotate between preparation and service? Compare that routine with a production day at the bakery. Find out which locations you would travel to during the first term.",
+        [
+          6,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "493974": {
+    "name": "College of Athens",
+    "route": "/colleges/georgia/college-of-athens/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Degree options and Faith-in-Action requirements",
+        "https://collegeofathens.edu/degree-programs/"
+      ],
+      [
+        "Application portfolio and references",
+        "https://collegeofathens.edu/admissions/"
+      ],
+      [
+        "Tuition and funding options",
+        "https://collegeofathens.edu/tuition-financial-aid/"
+      ],
+      [
+        "Watkinsville location, classes and housing",
+        "https://collegeofathens.edu/frequently-asked-questions/"
+      ],
+      [
+        "Spring 2027 course formats and auditing",
+        "https://collegeofathens.edu/auditing-classes/"
+      ],
+      [
+        "Community job board and résumé help",
+        "https://collegeofathens.edu/community-job-board/"
+      ]
+    ],
+    "description": "Plan for a College of Athens degree in Watkinsville with a realistic look at service hours, ministry apprenticeships, online meetings and tuition.",
+    "question": "Do ministry apprenticeship hours cover my College of Athens volunteer requirement?",
+    "answer": "No. The college expects one hour of service at an approved site each semester for every credit hour you take. Those hours are separate from your mentored Faith-in-Action experience. A twelve-credit semester therefore calls for twelve service hours in addition to the apprenticeship.",
+    "sections": {
+      "path": [
+        "Does the Christian core apply to business students?",
+        "Yes. The Business and Leadership degrees sit alongside ministry and psychology options, and the college includes its Christian core across degree and certificate programs. Ask how a leadership project for a local organization might connect your business coursework with the college’s emphasis on ministry. If you’re unsure about enrolling, consider auditing a course first.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Which two references should I ask for?",
+        "Choose one person who can speak to your faith and another who can assess your readiness for college-level ministry studies. Each must have known you for at least a year. Prepare your own statement of faith and use the link emailed to you to return to the application while the recommendations are pending.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What should I ask before accepting an estimate?",
+        "The tuition page lists $295 per credit and a $100 semester technology fee. Its published full-time examples don’t reconcile with those figures alone. Request an itemized estimate for your actual credit load. Incoming students seeking aid should complete the FAFSA at least fourteen days before classes. Ask about available work-study hours.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Where do classes meet?",
+        "The spring 2027 schedule lists 1331 New High Shoals Road in Watkinsville. The college says it does not currently offer student housing. If you plan to rent in Athens, check the drive home after an evening class before choosing a neighborhood or signing a lease.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Can I study online around a changing work schedule?",
+        "Online classes still involve live meetings. The college describes two hours of scheduled video meetings per credit for online courses, with instructors polling students for availability. Classes labeled videoconference meet at regular times. Ask the academic advisor which format applies to your section before agreeing to rotating shifts.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What can I take from my apprenticeship into an interview?",
+        "Use the college’s community job board to identify a position you might want. Compare its duties with your experience and ask a faculty member to review the way you describe one project on your résumé. Include what you organized and how your mentor assessed the result.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I work out on a visit?",
+        "Bring your weekly schedule and the address of a service site you’re considering. Ask who approves the site, how you document completed hours and how the school selects an apprenticeship mentor. Leave with separate time estimates for the two commitments. Compare them with the hours you currently spend at work.",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "433387": {
+    "name": "Western Governors University",
+    "route": "/colleges/utah/western-governors-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Online accounting BS and transfer estimate",
+        "https://www.wgu.edu/online-business-degrees/accounting-bachelors-program.html"
+      ],
+      [
+        "WGU assessments and system check",
+        "https://www.wgu.edu/student-experience.html"
+      ],
+      [
+        "Undergraduate business admissions requirements",
+        "https://www.wgu.edu/admissions/business-requirements.html"
+      ],
+      [
+        "Transcript review and transfer credit",
+        "https://www.wgu.edu/admissions/transfers.html"
+      ],
+      [
+        "Business tuition by term",
+        "https://www.wgu.edu/financial-aid-tuition/tuition-business-degrees.html"
+      ],
+      [
+        "Federal aid application by start date",
+        "https://www.wgu.edu/financial-aid-tuition/financial-aid.html"
+      ],
+      [
+        "Student computer requirements",
+        "https://www.wgu.edu/admissions/computer-requirements.html"
+      ],
+      [
+        "Mentors, instructors and evaluators",
+        "https://www.wgu.edu/student-experience/how-you-learn/faculty.html"
+      ],
+      [
+        "Student groups and course communities",
+        "https://www.wgu.edu/student-experience/student-resources/communities.html"
+      ],
+      [
+        "Career support for alumni",
+        "https://www.wgu.edu/alumni/alumni-support/career-support.html"
+      ]
+    ],
+    "description": "See how a WGU accounting student can budget for six-month terms, compare transfer estimates with official credit and arrange coursework around a busy season.",
+    "question": "Does Western Governors University charge extra tuition if I finish more accounting courses in one term?",
+    "answer": "No. WGU charges a flat tuition rate for a six-month business term. Finishing another course during that term can lower the cost per course. The bigger savings come if you can finish the accounting BS in fewer paid terms. Check the rate for your own start date before projecting a total.",
+    "sections": {
+      "path": [
+        "Will my bookkeeping experience help me move faster?",
+        "WGU lets you move on once you demonstrate competence through an assessment. Familiarity with journal entries and ledgers could help you through some material. Plan a slower pace for unfamiliar topics. Try explaining how an entry changes financial performance to someone who has never read a ledger before judging how ready you are.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Does my associate degree settle my transfer credit?",
+        "An accredited AA or AS can establish business program readiness alongside the high school diploma or equivalent requirement. The number of courses left is a separate decision. WGU labels the estimate on its accounting page unofficial. Send transcripts for review before you tell an employer when you expect to graduate.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "cost": [
+        "Which aid year goes with a flexible start date?",
+        "For a term starting in June 2027, WGU directs students to the 2026–27 FAFSA. A July 2027 start falls under 2027–28. Ask for a cost estimate with one additional six-month term included, especially if your job gets busy at tax time and you might need to slow down.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Will I need to commute to Salt Lake City?",
+        "The accounting BS is online. Plan for a reliable workspace and your own equipment. WGU asks students to supply a computer that meets its technical requirements. Run the university’s system checker on your intended device and find out whether you can install required software before relying on a work laptop.",
+        [
+          0,
+          6,
+          1
+        ]
+      ],
+      "support": [
+        "Who can help when I fall behind?",
+        "Take scheduling problems to your program mentor and accounting questions to a course instructor. Evaluators give feedback on assessments. To get to know classmates, look for a course cohort or chat group and ask how other working students protect time for study during a demanding month.",
+        [
+          7,
+          8
+        ]
+      ],
+      "career": [
+        "How can I show what I know to an employer?",
+        "WGU offers alumni resources for portfolios, professional networking and informational interviews. Create a sample month-end report with fictional figures and a brief explanation for a business owner. Ask a working accountant which parts would help them assess an applicant and which skills they would want to discuss in person.",
+        [
+          9,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask in an enrollment meeting?",
+        "Request a walkthrough of the transfer evaluation alongside a first-term plan. If you finish a course earlier than expected, how does the next one get added? Ask where you would find an instructor’s contact information and how to arrange a meeting around your work schedule.",
+        [
+          1,
+          3,
+          7
+        ]
+      ]
+    }
+  },
+  "155177": {
+    "name": "Hesston College",
+    "route": "/colleges/kansas/hesston-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Flight lab charges and aviation scholarships",
+        "https://hesston.edu/academics/programs/aviation-pilot-b.s/aviation-scholarships/"
+      ],
+      [
+        "Professional Pilot BS",
+        "https://hesston.edu/academics/programs/aviation-pilot-b.s"
+      ],
+      [
+        "Aviation application and interview",
+        "https://hesston.edu/academics/programs/aviation-pilot-b.s/aviation-program-application/"
+      ],
+      [
+        "Cost of attendance and program fees",
+        "https://hesston.edu/admissions/cost-of-attendance/"
+      ],
+      [
+        "Residence halls and student groups",
+        "https://hesston.edu/student-life/residential-life/"
+      ],
+      [
+        "Access Lab and tutoring",
+        "https://hesston.edu/academics/student-success/"
+      ]
+    ],
+    "description": "Price Hesston College’s first two private pilot labs, see which tests cost extra and prepare for the aviation interview and first-year training schedule.",
+    "question": "How much do the first two private pilot labs cost at Hesston College?",
+    "answer": "Hesston lists $8,925 for Private Pilot I and $8,350 for Private Pilot II in 2026–27. That adds up to $17,275 in flight lab fees alone. Tuition, housing and meals are separate. Training beyond the planned hours can add to the total.",
+    "sections": {
+      "path": [
+        "Will I start flying in my first year?",
+        "Hesston starts flight training in year one of its Professional Pilot BS. Students train with Piper Archer aircraft and a simulator. If you have already earned a private pilot certificate, ask the director to explain where the Aviation Pilot Transition course fits before using the two introductory labs as your personal budget.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Is the college application enough?",
+        "The aviation program limits enrollment and includes an interview with its director or a delegate. Complete the college application and gather the aviation documents, including two references. Hesston gives priority consideration to eligible applicants who submit everything before April 1. You can arrange the interview during a campus visit or by video.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What does the lab bill leave out?",
+        "The listed charges cover aircraft rental, dual instruction and the designated examiner fee. Budget separately for aviation textbooks and knowledge tests. Ask financial aid to include aviation expenses in your individual cost estimate and check the scholarship list. Use the same academic year for tuition and lab fees when comparing totals.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "What would a training day look like from the dorm?",
+        "In Erb Hall and Kauffman Court, students live in small groups called nests. Ask a current student how they coordinate quiet hours with a roommate who starts class later. Before choosing a housing arrangement, find out where to report for the first training block and how students get there from campus.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Where can I study between training sessions?",
+        "Smith Center houses the Access Lab. Students can request tutoring for any course and meet with staff about managing their time. Bring a week of training appointments and assignment deadlines. Ask where you could fit a recurring study group and what to do when an appointment needs to move.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Does the SkyWest partnership mean a job offer?",
+        "Hesston identifies itself as a SkyWest partner school. Treat that as a reason to ask about the selection process. Find out when students can apply, what steps depend on an airline decision and how graduates build experience. Ask what other paths recent students took after completing instructor training.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What numbers should I take to the interview?",
+        "Bring the posted training hours for both private pilot courses. Ask what an extra hour costs, how students track charges and when the college would alert you that you’re approaching the planned total. If training extends into summer, ask about availability before counting on that time to finish.",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "156125": {
+    "name": "Wichita State University",
+    "route": "/colleges/kansas/wichita-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Aerospace engineering BS and capstone",
+        "https://catalog.wichita.edu/undergraduate/engineering/aerospace-engineering/aerospace-engineering-bs/"
+      ],
+      [
+        "Engineering+ activities and work requirements",
+        "https://catalog.wichita.edu/undergraduate/engineering/engineering-program/"
+      ],
+      [
+        "Domestic undergraduate application procedures",
+        "https://catalog.wichita.edu/undergraduate/admission/undergraduate-admission/"
+      ],
+      [
+        "Catalog fee schedule and rate year",
+        "https://catalog.wichita.edu/undergraduate/financial-information/comprehensive-fee-schedule/"
+      ],
+      [
+        "Financial assistance and Kansas awards",
+        "https://catalog.wichita.edu/undergraduate/financial-information/financial-assistance/"
+      ],
+      [
+        "First-year housing and exemptions",
+        "https://catalog.wichita.edu/undergraduate/admission/housing-residence-life/"
+      ],
+      [
+        "Student success and supplemental instruction",
+        "https://catalog.wichita.edu/undergraduate/wichita-state-resources/academic-resources/student-success-resources/"
+      ]
+    ],
+    "description": "Check how Wichita State’s aerospace design capstone fits with Engineering+, when an internship counts and which transfer credits matter before applying.",
+    "question": "Does every Wichita State aerospace engineering student have to get an internship?",
+    "answer": "No. The 2026–27 catalog allows the two-course aerospace design capstone to satisfy the degree’s applied learning requirement. Engineering+ separately calls for at least three of seven activities. An internship or co-op is one choice alongside options such as research, leadership and service learning.",
+    "sections": {
+      "path": [
+        "What does the capstone replace?",
+        "AE 528 and AE 628 together carry eight credits in the 129-credit aerospace engineering degree. They can cover the applied learning requirement. Keep a separate list of activities for Engineering+ and ask which ones you can complete alongside design work. Don’t assume that finishing the capstone satisfies all three activities.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Will earlier college work help with an internship?",
+        "Domestic transfers with fewer than twenty-four completed college hours should follow the admission checklist that includes high school records. Engineering+ also uses a twenty-four-credit threshold for internships, but nine hours must be in the major. Ask which transferred or high school credits count toward the major before promising an employer a start date.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Which tuition figures should I use?",
+        "Check the rate year closely. Wichita State’s 2026–27 catalog warns that its fee table still shows 2025–26 amounts. Get an updated estimate for your tuition category and include course charges. Kansas residents should check the state FAFSA priority date because some funding is limited and awarded in date order.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I live at home in Wichita?",
+        "The university generally requires first-year students to live on campus for two semesters. It lists an exception for residents of the greater Sedgwick County area. Check the approved county list with Housing and Residence Life before signing a lease. Map travel to a possible work site as well as your campus classes.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "How do I pick a section with extra help?",
+        "Look for Supplemental Instruction in the course schedule. It attaches to selected sections, so check before choosing between two meeting times. If the calculus section you need doesn’t offer it, use the campus tutoring directory to locate support. Plan around the times you can reliably stay after class.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Will one summer of full-time work count?",
+        "The Engineering+ summer option specifies forty hours a week for two summers. Other choices include forty hours a week for one fall or spring, or twenty each week across fall and spring. Check the 2.5 GPA threshold and enrollment rules with Applied Learning before accepting an offer for credit.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask the engineering advisor?",
+        "Bring a tentative work schedule and ask how it fits around both design courses. Which project meetings would require the whole team to be on campus? If a job falls through, ask which research or service activities still have time to meet their own Engineering+ requirements before graduation.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "228796": {
+    "name": "The University of Texas at El Paso",
+    "route": "/colleges/texas/the-university-of-texas-at-el-paso/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Multimedia Journalism at UTEP",
+        "https://www.utep.edu/programs/undergraduate/multimedia-journalism.html"
+      ],
+      [
+        "Digital Media Production",
+        "https://www.utep.edu/programs/undergraduate/digital-media-production.html"
+      ],
+      [
+        "Minero Magazine",
+        "https://www.utep.edu/student-affairs/student-publications/publications/minero-magazine.html"
+      ],
+      [
+        "Transfer admissions and EPCC resources",
+        "https://www.utep.edu/admissions/transfering-to-utep/"
+      ],
+      [
+        "Paydirt Promise requirements",
+        "https://www.utep.edu/financial-aid/types-of-aid/you-can-afford-an-excellent-education.html"
+      ],
+      [
+        "Student cost of attendance",
+        "https://www.utep.edu/financial-aid/more-information/cost-of-attendance.html"
+      ],
+      [
+        "Parking and Miner Metro",
+        "https://www.utep.edu/parking-and-transportation/permits-and-parking/"
+      ],
+      [
+        "Miner Learning Center support",
+        "https://www.utep.edu/mlc/"
+      ],
+      [
+        "UTEP Edge internships",
+        "https://www.utep.edu/edge/edge-experiences/internships-experience.html"
+      ]
+    ],
+    "description": "Compare UTEP’s reporting and production degrees, explore bilingual student media in El Paso and plan transfer, transportation and financial aid.",
+    "question": "Can I publish bilingual stories as a journalism student at UT El Paso?",
+    "answer": "Yes. UTEP points Multimedia Journalism students to Borderzine for bilingual digital reporting. Student Media also offers a chance to work on Minero Magazine, a bilingual publication that covers campus and the border region each fall and spring. Ask each editor how to pitch a first story.",
+    "sections": {
+      "path": [
+        "Which major gives me time behind the camera?",
+        "Both routes include production. Multimedia Journalism combines reporting and writing with photography, audio, video and data visualization. Digital Media Production puts more emphasis on making stories in the studio and on location, and students also minor in film. Compare the two by asking which assignments let you report a story you discovered yourself.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How do I bring work from El Paso Community College?",
+        "Start with the transfer page’s EPCC resources and core course comparisons. Have each college send official transcripts directly to UTEP, including any dual credit. Keep copies of production assignments and syllabi so you can discuss whether a previous class prepares you for the next studio course.",
+        [
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "Would Paydirt Promise cover reporting trips?",
+        "The promise covers tuition and fees for eligible students. Transportation is a separate expense in UTEP’s attendance budget. Ask financial aid to check your eligibility each year. Continuing requirements include registering for at least nine credits each fall and spring, earning at least 21 per academic year and maintaining satisfactory academic progress.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "What if I need to get equipment back between classes?",
+        "Check your permit’s designated lot and the free Miner Metro route. UTEP restricts several types of vehicles from driving past campus guard kiosks on weekdays from 7 a.m. to 5 p.m. Try the walk with your regular bag and ask where you can return borrowed equipment after a field assignment.",
+        [
+          6,
+          1
+        ]
+      ],
+      "support": [
+        "Where could I get help with a story’s background?",
+        "If you’re taking political science or history alongside reporting, check whether the Miner Learning Center supports your section. Its peer-led study sessions could help clarify how a public institution works before you interview someone about it. Bring your reporting questions to your editor separately.",
+        [
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "How would I build a bilingual portfolio?",
+        "Try pairing a Minero story with a digital piece that uses sound or visuals. Note whether you reported, translated, recorded or edited each piece. Before accepting an internship, ask your academic advisor whether the work qualifies for credit and confirm the pay and delivery format with the employer.",
+        [
+          2,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I ask on a studio visit?",
+        "UTEP lists KTEP-FM experience in both programs. Ask to hear how one assignment developed from a field recording to a finished segment. Who chose the language of the original interview? How did the team make it accessible to listeners who use the other language? Ask where beginning students learn those editing decisions.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "229018": {
+    "name": "The University of Texas Permian Basin",
+    "route": "/colleges/texas/the-university-of-texas-permian-basin/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Odessa and Midland campus maps",
+        "https://www.utpb.edu/life-at-utpb/maps-and-directions/campus-map"
+      ],
+      [
+        "Engineering Building facilities",
+        "https://www.utpb.edu/success/2023/12/engineering-building"
+      ],
+      [
+        "Petroleum Engineering BS",
+        "https://www.utpb.edu/academics/programs/petroleum-engineering/"
+      ],
+      [
+        "Transfer credit evaluation",
+        "https://www.utpb.edu/admissions-aid/apply-to-ut-permian-basin/transfer-student"
+      ],
+      [
+        "2026–27 in-state estimates",
+        "https://www.utpb.edu/admissions-aid/tuition-affordability/cost-to-attend/2026-2027-tuition-fees"
+      ],
+      [
+        "Falcon Free eligibility",
+        "https://www.utpb.edu/admissions-aid/scholarships/free-income-based"
+      ],
+      [
+        "Fall 2026 Midland shuttle timetable",
+        "https://www.utpb.edu/life-at-utpb/parking-and-transportation/shuttle-schedule"
+      ],
+      [
+        "Parking and transportation policies",
+        "https://www.utpb.edu/life-at-utpb/parking-and-transportation/"
+      ],
+      [
+        "Student Success Center",
+        "https://www.utpb.edu/academics/advising-and-support/student-success-center/"
+      ],
+      [
+        "Career Services opportunities",
+        "https://careers.utpb.edu/channels/find-an-opportunity/"
+      ]
+    ],
+    "description": "Locate UT Permian Basin’s engineering labs in Midland and plan the trip from Odessa, transfer credits, tuition assistance and field experience.",
+    "question": "Where are UT Permian Basin’s petroleum engineering labs if I live in Odessa?",
+    "answer": "Look on the Midland campus map for the Engineering Building, number 28, at 11105 W. Highway 191. It houses teaching and research labs serving petroleum engineering and other engineering fields. Check your section’s actual room before heading out from Odessa. The Falcon Shuttle connects the two campuses.",
+    "sections": {
+      "path": [
+        "How much geology comes with the engineering degree?",
+        "The BS combines technology and geology with logistics and business. Compare two kinds of work the department describes, estimating reserves and selecting production equipment. If the first sounds more appealing, ask which courses involve interpreting geological information and when an undergraduate can help with a research project.",
+        [
+          2,
+          1
+        ]
+      ],
+      "admission": [
+        "Will every transferred credit advance the major?",
+        "UTPB considers transfer applicants with at least 24 semester hours of college-level coursework. The university may accept a D toward the total credit count, but it won’t satisfy a major, minor or general education requirement. Review the official evaluation after admission before treating an earlier class as a completed prerequisite.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Does Falcon Free cover getting to Midland?",
+        "Falcon Free covers fall and spring tuition and mandatory fees for qualifying students. New spring and summer starters cannot receive it when they begin. Plan separately for travel. UTPB’s 2026–27 in-state undergraduate estimate at 15 hours per semester includes $2,456 for transportation when living with parents and $1,822 on campus.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Could I leave the car in Odessa?",
+        "The fall 2026 timetable listed a Monday and Wednesday departure from Parker Ranch House at 8:30 a.m., stopping at Visual Arts before arriving in Midland at 8:50. Check the current schedule for your term and the return trip after lab. If you drive instead, UTPB requires permits on both campuses.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Where could I get help between trips?",
+        "For feedback on a lab report, start with the Student Success Center’s Online Writing Lab. That could save a separate trip to campus. If chemistry is proving difficult, ask about peer-led workshops and compare meeting times with the shuttle schedule before choosing a session.",
+        [
+          8,
+          6
+        ]
+      ],
+      "career": [
+        "What could I learn on a field visit?",
+        "UTPB documents an April 2024 student visit to the Don-Nan Lufkin facility in Midland. Ask what visits are planned for your cohort. Look through Career Services opportunities for local employers and bring a question about the difference between a site tour and the duties of a summer intern.",
+        [
+          2,
+          9
+        ]
+      ],
+      "visit": [
+        "Which stops belong on a two-campus tour?",
+        "Start at the Mesa Building in Odessa for admissions and financial aid questions. Then time the trip to the Engineering Building. Ask to see an instructional lab and find out how often a student in your proposed first semester would actually need to make that crossing. Could two Midland sections fit on the same day without a trip back for another class?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "146719": {
+    "name": "Loyola University Chicago",
+    "route": "/colleges/illinois/loyola-university-chicago/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Engineering transfer requirements",
+        "https://www.luc.edu/engineering/programdetails/transferstudents/"
+      ],
+      [
+        "Specialization choices",
+        "https://www.luc.edu/engineering/curriculum/specializations/"
+      ],
+      [
+        "Undergraduate billing schedule",
+        "https://www.luc.edu/bursar/tuitionfees/2026-2027/undergraduate/"
+      ],
+      [
+        "Scholarship applications and aid",
+        "https://www.luc.edu/undergrad/tuitionscholarshipsandaid/scholarshipsandfinancialaid/"
+      ],
+      [
+        "Lake Shore Campus parking",
+        "https://www.luc.edu/campustransportation/generalinformation/lakeshorecampus/"
+      ],
+      [
+        "Department facilities",
+        "https://www.luc.edu/engineering/aboutus/ourfacilities/"
+      ],
+      [
+        "Seminar format and faculty contact",
+        "https://www.luc.edu/engineering/curriculum/studentengagement/"
+      ],
+      [
+        "Senior capstone projects",
+        "https://www.luc.edu/engineering/curriculum/capstonedesignprojects/"
+      ]
+    ],
+    "description": "Check the Loyola Chicago engineering transfer timeline, calculus readiness and options for a two-semester industry project on the Lake Shore Campus.",
+    "question": "Can I switch to engineering after my first year at Loyola Chicago and still graduate in four years total?",
+    "answer": "Loyola’s engineering department tells current students switching in to expect four more years. If you have at least a 3.0 GPA and meet its calculus readiness standard, contact the engineering chair. Students coming from another college face a different requirement involving first-year course equivalents.",
+    "sections": {
+      "path": [
+        "How early do I choose an engineering field?",
+        "You declare your specialization by registering for specialty courses for the sixth semester. Compare biomedical, computer and environmental engineering while you are still taking common classes. Someone who enjoys programming might ask whether testing software for a medical device or designing a semiconductor chip sounds more interesting for a long project.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "What evidence of calculus readiness can I use?",
+        "Loyola lists several options, including completion of MATH 161, an AP Calculus AB or BC score of 4 or 5, or a valid ALEKS score of at least 75. External transfers should also bring course descriptions so the department can compare their work to Loyola’s full first-year engineering curriculum.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What would the extra semesters cost?",
+        "At 2026–27 rates the standard full-time undergraduate charge is $28,465 a semester for 12 to 21 hours, before fees. Get an estimate for every term your original plan did not include. Compare any award in your admission letter with its renewal limits, then check the student portal for scholarships requiring separate applications.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where would I go for design work?",
+        "Find the freshman design classroom on the third floor of Cuneo Hall and compare the walk to the Flex Lab. If you drive to Lake Shore, the West Loyola Lot requires a permit. The main parking structure accepts credit cards, which gives you an option for trying the trip before committing to a permit.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "What if I learn by talking problems through?",
+        "In the department’s seminar format, instructors spend the opening minutes addressing readings or homework before students tackle problems in groups. The Flex Lab and freshman design room double as evening study spaces. Ask how to arrange badge access and find classmates who can meet before your last ride home.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How often do seniors meet an industry sponsor?",
+        "Capstone teams meet sponsors by video each week over a two-semester project. Brookfield Zoo Chicago and Fox River Water Reclamation District appear on the 2026–27 list. Ask what a sponsor actually reviews each week and how a team documents changes when a design falls short of an early target.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "What would I ask about ENGR 101?",
+        "Loyola describes guest engineers joining first-year students every third week for a talk, questions and dinner. Ask which guests students met last term and how those conversations affected their specialization choices. Find out whether the dinner schedule works with any evening job you plan to keep.",
+        [
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  "145813": {
+    "name": "Illinois State University",
+    "route": "/colleges/illinois/illinois-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Exam fee reimbursement instructions",
+        "https://about.illinoisstate.edu/actuary/exams/exams-reimbursement/"
+      ],
+      [
+        "Actuarial Science major",
+        "https://illinoisstate.edu/academics/actuarial-science/"
+      ],
+      [
+        "First-year applications",
+        "https://illinoisstate.edu/apply/"
+      ],
+      [
+        "Actuarial Scholars and exam support",
+        "https://about.illinoisstate.edu/actuary/scholarships/"
+      ],
+      [
+        "Financial Aid Office",
+        "https://financialaid.illinoisstate.edu/"
+      ],
+      [
+        "Summer housing in Normal",
+        "https://housing.illinoisstate.edu/"
+      ],
+      [
+        "Actuarial Club and program overview",
+        "https://about.illinoisstate.edu/actuary/prospective/"
+      ],
+      [
+        "Exam preparation seminars",
+        "https://about.illinoisstate.edu/actuary/exams/prep-courses/"
+      ],
+      [
+        "Actuarial internship and career contacts",
+        "https://illinoisstate.edu/academics/actuarial-science/careers/"
+      ]
+    ],
+    "description": "Plan an actuarial exam at Illinois State, from paying registration fees and choosing a prep seminar to timing a reimbursement request before graduation.",
+    "question": "Do I have to major in actuarial science for Illinois State to reimburse a preliminary exam fee?",
+    "answer": "No. The Actuarial Program accepts requests from students in any major who pass, subject to available funds. You must still be enrolled in at least one class. Send proof of payment to actuary@IllinoisState.edu within 90 days of the official results. Reimbursement goes to your student account.",
+    "sections": {
+      "path": [
+        "How can I tell if this major suits me?",
+        "Try describing why an insurer might collect one amount in premiums but set a different sum aside for future claims. If explaining the business decision interests you as much as calculating the figures, compare the actuarial curriculum with a more general mathematics program. Actuarial work also covers pensions and social programs.",
+        [
+          1,
+          8
+        ]
+      ],
+      "admission": [
+        "Is there a separate scholarship application?",
+        "For summer or fall 2027, freshmen can use Illinois State’s application or the Common App. The Actuarial Scholars award has a separate process for incoming freshmen. Current full-time undergraduates in actuarial science receive automatic consideration for that award. Check the application instructions while assembling your first-year materials.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "When will I actually need the money?",
+        "Plan to cover registration before exam day and keep the receipt showing what you paid. A passing result can arrive weeks after you have budgeted for the next term. If you are approaching graduation, ask about result dates before registering. File the FAFSA each year for general aid consideration separately from your exam request.",
+        [
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I stay in Normal for a summer internship?",
+        "University Housing lists summer options by the week or for the full season, even for people who are not taking summer classes. Match your internship dates to available contracts. Remember that permission to stay in housing does not establish active enrollment for an exam reimbursement.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I find people preparing for the same exams?",
+        "Start with the Actuarial Club in Gamma Iota Sigma. Ask how other students fit practice sessions around assignments. The program also offers online preparation seminars for Probability and Financial Mathematics. Check what is included in registration before buying a separate study manual.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "What should I bring to an internship conversation?",
+        "List the exams you have passed, your next planned sitting and an example of a time you explained a calculation to someone else. The major’s careers page identifies an internship coordinator in Stevenson and an industry liaison in Bone Student Center. Ask which employers value the skills you can already demonstrate.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "How can I make a campus visit useful?",
+        "Walk between Stevenson and Bone Student Center and schedule time to discuss recruiting. Ask an advisor to put the first exam, an internship search and the busiest math courses on one calendar. Where would a second exam attempt fit if you need one? Find out how early to contact employers for the summer and which campus events can help you practice introducing yourself.",
+        [
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "456959": {
+    "name": "University of Minnesota-Rochester",
+    "route": "/colleges/minnesota/university-of-minnesota-rochester/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Rochester and Twin Cities medical laboratory pathway",
+        "https://r.umn.edu/academics/get-forward-faster-programs/bshscertificate-medical-laboratory-sciences"
+      ],
+      [
+        "Health sciences capstone options",
+        "https://r.umn.edu/academics/undergraduate-programs/bachelor-science-health-sciences/capstone-experience"
+      ],
+      [
+        "First-year and transfer BSHS applications",
+        "https://r.umn.edu/admissions/undergraduate-admissions/bachelor-science-health-science-admission/bshs-apply-now"
+      ],
+      [
+        "Rochester One Stop attendance estimates",
+        "https://onestop.r.umn.edu/finances/costs/cost-attendance"
+      ],
+      [
+        "318 Commons apartment features",
+        "https://r.umn.edu/student-life/residential-life/318-commons"
+      ],
+      [
+        "Residence at Discovery Square",
+        "https://r.umn.edu/student-life/residential-life/residence-discovery-square"
+      ],
+      [
+        "Student Success Coach appointments",
+        "https://r.umn.edu/academics/student-success-coaches"
+      ]
+    ],
+    "question": "Which campus awards the medical laboratory sciences certificate if I start at the University of Minnesota Rochester?",
+    "answer": "The University of Minnesota Twin Cities awards the certificate. Rochester awards the Bachelor of Science in Health Sciences. Rochester describes a four-and-a-half-year route combining the two, with certificate study serving as the bachelor’s capstone. Confirm where each class and rotation meets before planning your final move.",
+    "description": "Plan the Rochester health sciences degree and Twin Cities laboratory certificate together. Check the capstone calendar, admissions steps, housing and extra terms.",
+    "sections": {
+      "path": [
+        "How does this change the final year?",
+        "Rochester students can personalize the health sciences capstone. Choosing the medical laboratory sciences certificate gives that period a specific sequence. Laboratory coursework runs through summer, fall and spring, with clinical rotations in a final summer or fall term. Compare that calendar with a research capstone if you are still deciding which direction to take.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Where do I send my transcripts?",
+        "First-year and transfer applicants can use Rochester’s Raptor App or the Common App for the health sciences degree. Transfers should provide records from every college attended and a final high school transcript if bringing fewer than 30 credits. Unofficial documents work for the admission review. Check the Twin Cities certificate requirements separately before choosing prerequisites.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Will the regular Rochester budget cover all four and a half years?",
+        "Use Rochester’s 2026–27 estimate of $16,570 in annual tuition and fees as a reference for a load of at least 13 credits each semester. Get separate quotes for certificate coursework and clinical terms. Ask One Stop which campus handles aid for each period and how summer registration changes your available funding.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Is it worth bringing furniture to Rochester?",
+        "Both 318 Commons and Residence at Discovery Square serve students in their third year or later. Apartments at 318 Commons come furnished, while Discovery Square lists unfurnished units. Utilities and internet are included at both. Check the lease dates against your certificate calendar before buying furniture you might soon need to move.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Who can help me compare the timelines?",
+        "Student Success Coaches help with course registration, pre-health planning and capstone preparation. Bring the medical laboratory sciences sample plan to an appointment. Ask your coach to identify the last point at which you could switch capstone directions without losing a term and which experiences might help you decide before then.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Which workplaces could I explore before applying?",
+        "The partnership page describes roles across clinical, research and forensic laboratories. Ask a coach for help finding a conversation with people in two different settings. Compare who uses their results, how much time they spend working with colleagues and what preparation helped them choose their first position.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Rochester visit?",
+        "Request a recent example of the transition from Rochester coursework to the certificate. Where did that student need to be during the first summer? Who confirmed the rotation site, and how far ahead could the student arrange housing for the last term?",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "475732": {
+    "name": "Chamberlain University-Georgia",
+    "route": "/colleges/georgia/chamberlain-university-georgia/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Atlanta BSN schedule and campus programs",
+        "https://www.chamberlain.edu/nursing-school/georgia/atlanta"
+      ],
+      [
+        "2026–27 academic calendar",
+        "https://www.chamberlain.edu/academic-resources/academic-calendar"
+      ],
+      [
+        "Prelicensure admission criteria",
+        "https://www.chamberlain.edu/admission-aid/admissions"
+      ],
+      [
+        "Campus tuition and session charges",
+        "https://www.chamberlain.edu/admission-aid/tuition-expenses"
+      ],
+      [
+        "Financial aid and FAFSA information",
+        "https://www.chamberlain.edu/admission-aid/financial-aid-scholarships"
+      ],
+      [
+        "Sandy Springs location and student experience",
+        "https://www.chamberlain.edu/blog/inside-look-at-chamberlain-sandy-springs-atlanta-campus"
+      ]
+    ],
+    "description": "Compare Chamberlain Atlanta’s daytime and evening nursing options, session fees, clinical commitments and the MARTA connection in Sandy Springs.",
+    "question": "Can I study nursing on evenings and weekends at Chamberlain’s Sandy Springs campus?",
+    "answer": "Yes. Chamberlain calls this location its Atlanta campus and offers an evening and weekend BSN option there. Expect a mix of online and in-person work. Confirm clinical shift times with the school before promising your employer that you will always be free on weekdays.",
+    "sections": {
+      "path": [
+        "How quickly will the classes change?",
+        "Chamberlain divides a sixteen-week semester into two eight-week sessions. Ask to compare the first two sessions of the daytime and evening options side by side. Mark the in-person labs and the online coursework separately. A timetable that fits your job for the first eight weeks could change halfway through the semester.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Should I schedule a new entrance exam?",
+        "First check the date on your last HESI A2, TEAS, ACT or SAT result. Chamberlain considers results valid for five years and requires the HESI A2 for prelicensure applicants without a valid prior result. Ask your Atlanta enrollment representative which transcripts and scores have arrived before scheduling the admissions interview.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Which fees repeat each session?",
+        "The September 2026 Atlanta BSN schedule lists tuition of $775 a credit, a $235 student services charge per session and a $15 campus activity fee per session. For two sessions, those two fees alone add up to $500. Ask Financial Aid for an estimate after transfer review and use FAFSA code 006385.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I take MARTA to class?",
+        "The campus at 1100 Altmore Avenue connects by pedestrian bridge to Medical Center station. Try the walk and the evening train home after an information session. Clinical days may involve another destination, so ask about recent assignments and check transit options for those sites separately.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Where could I get feedback between labs?",
+        "Atlanta’s Center for Academic Success offers academic help, and the campus also describes peer mentoring. After a simulation, take one point from your instructor’s evaluation to a support session. Ask how you can practice that skill before your next assessment and whether help is available outside daytime hours.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Can I try a specialty before graduation?",
+        "Chamberlain describes a third-year option combining a sixteen-week online course with eight weeks of clinical experience. Compare home health and perioperative nursing, for example. Ask which local sites participate, how students get a place and whether you could manage the shift pattern alongside your other obligations.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during a tour?",
+        "Ask to see the Atlanta simulation center and hear how a group session works. When does each student take a turn, and when does the group discuss what happened? Request an example from the evening cohort so you can judge the time needed after class. Find out how soon the following session’s schedule will be available.",
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "485111": {
+    "name": "Georgia Military College",
+    "route": "/colleges/georgia/georgia-military-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Milledgeville housing eligibility",
+        "https://www.gmc.edu/housing/"
+      ],
+      [
+        "Main campus location and student services",
+        "https://www.gmc.edu/locations/milledgeville/"
+      ],
+      [
+        "Business Administration AA and AS",
+        "https://www.gmc.edu/degree-programs/business-administration/"
+      ],
+      [
+        "GMC admissions process",
+        "https://www.gmc.edu/admissions-overview/"
+      ],
+      [
+        "2026–27 tuition and resource fees",
+        "https://www.gmc.edu/tuition-fees/"
+      ],
+      [
+        "Financial aid and deadlines",
+        "https://www.gmc.edu/financial-aid/"
+      ],
+      [
+        "Transfer agreements",
+        "https://www.gmc.edu/transfer-agreements/"
+      ],
+      [
+        "Commuter campus tours",
+        "https://www.gmc.edu/schedule-a-visit/"
+      ]
+    ],
+    "description": "Learn how civilian students attend Georgia Military College in Milledgeville, where they live and how a five-credit class fits into a transfer plan.",
+    "question": "Can I live on Georgia Military College’s Milledgeville campus as a civilian student?",
+    "answer": "No. GMC serves commuters at its main campus, but it reserves campus housing for members of the Corps of Cadets. If you are coming to Milledgeville as a civilian, plan for a commute from home or arrange your own housing nearby.",
+    "sections": {
+      "path": [
+        "How would I start a business degree here?",
+        "GMC offers both an AA and an AS in Business Administration. Start with the requirements of the bachelor’s program you might pursue after Milledgeville. Ask an advisor to show you where the two associate plans differ and which would leave room for the math course your intended business school expects.",
+        [
+          2,
+          6
+        ]
+      ],
+      "admission": [
+        "Will I need an SAT score to apply?",
+        "GMC’s open admission process accepts a high school diploma or GED without requiring SAT or ACT scores. Have transcripts sent from each previous institution, including any college where you took a class during high school. Ask your enrollment coach when you can see which credits count toward your specific degree.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "What would one class cost if I live outside Georgia?",
+        "GMC charges the same tuition regardless of state residency. For 2026–27 on the main campus, a five-credit course comes to $960 at $169 in tuition and $23 in course resources per credit. Check for special course fees and ask Financial Aid what your intended load means for grant eligibility.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Which campus should I use for directions?",
+        "Enter 201 East Greene Street in Milledgeville. Georgia College & State University also calls this town home, so check that the map shows GMC before starting your drive. Walk from your proposed parking location to the first classroom and allow time for a trip back to your car between commitments. Check whether the same parking area is available for evening classes. Baugh Barracks houses boarding cadets, so civilian students should include their off-campus route in that test.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Can commuters take part in campus activities?",
+        "The main campus lists clubs, intramural activities, a fitness center and running trails. Look for one activity that fits between two classes so you can try it without adding a second trip to town. At orientation, find Student Services and ask where to take portal and advising questions.",
+        [
+          1
+        ]
+      ],
+      "career": [
+        "How can I protect my transfer plan?",
+        "GMC has transfer agreements that depend on meeting the receiving school’s conditions. Ask whether the agreement covers entry to the business major itself. If accounting interests you, bring the next school’s accounting sequence and check which course you would be ready to take immediately after transferring.",
+        [
+          2,
+          6
+        ]
+      ],
+      "visit": [
+        "Which tour should I book?",
+        "Choose the commuter tour when scheduling a visit. GMC lists Wednesday afternoons for that group and separate sessions for prospective cadets. Confirm the date and ask to see places where commuters can study quietly or eat lunch during a long break between classes.",
+        [
+          7,
+          1
+        ]
+      ]
+    }
   }
 }

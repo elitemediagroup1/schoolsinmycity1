@@ -1,3 +1,22 @@
+# 564 full college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [539 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/d4b35b19e57666555c618528e986e657f64cbcad) · [Coverage input](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48993358150/artifacts/16625171818)
+
+Since 460, the branch gained 104 full guides across 19 states. Of these, 80 campuses gained their first editorial coverage and 24 had short answers upgraded. The latest 25 include 23 first guides plus Snow College and Weber State upgrades. Wyoming additions cover Rock River registration, high school dual enrollment credits, Laramie Middle attendance and Indian Paintbrush programs. Cumulative local additions total four cities and eight schools.
+
+| Type | Original answers or full guides | Outstanding | Separate status review |
+| --- | ---: | ---: | ---: |
+| States | 50 | 0 | 0 |
+| Cities | 1,746 | 33,490 | 0 |
+| K–12 | 1,642 | 121,735 | 19 |
+| Colleges | 564 | 3,299 | 84 |
+
+The regenerated college queue has 1,171 short answers awaiting full guides and 2,128 records without either. Each of the latest 187 citations resolved successfully, including two redirects. Washburn 156082 remains open after HTTP 503 errors. Upcoming review candidates include 188535, 189015, 497718 and 499370.
+
+All 104 additions passed mobile and desktop directory journeys at 320, 375, 390 and 1,280 pixels. All 2,692 internal links resolved, including fragments. Each full guide had a visible answer and a source in the main text. All 564 menus retained School Commons before Blueprint after two passes. The focused college scan returned no flags across 3,947 pages. The 50-state selector counts matched the inventory. The nationwide crawl runs separately and requires review at the final revision.
+
+Hosted samples checked at the earlier checkpoint include [Albany Medical](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-york/albany-medical-college/), [AIMS Education](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/new-jersey/american-institute-of-medical-sciences-and-education/) and [Concorde Miramar](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/florida/concorde-career-institute-miramar/). The newest edits have local preview checks only. No release or merge.
+
 # 539 full profiles · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Previous 514-profile checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/51e923c84643c218ed1adab450830db87cbce479)
