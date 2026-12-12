@@ -7,6 +7,10 @@ python scripts/college_batch.py --site STAGE --coverage COVERAGE --combine a.jso
 Run from the repository root after colleges.py. Review the proposed registry,
 copy it into content/college-profiles-local.json, rebuild and verify navigation.
 This helper never generates prose or marks a published page verified.
+With --hd2025, hd2025_leads lists only changed or additional research URLs
+for exact campus matches. Inspect them before citing. The inventory, routes
+and earlier leads retain their original vintage. Review any original HTML
+before deciding whether a campus can use the generic template upgrade.
 """
 import argparse
 import csv
@@ -18,10 +22,24 @@ import json
 from pathlib import Path
 import re
 from render_college_guides import REGISTRY, unique_keys
+from colleges import RESOURCES, external
 
 
 def read(path):
     return json.loads(path.read_text(encoding='utf8'), object_pairs_hook=unique_keys)
+
+
+def new_leads(row, campus):
+    """Keep separate, campus-reported leads beyond the baseline directory."""
+    fields = {**RESOURCES, 'application': 'APPLURL', 'veterans': 'VETURL', 'athletics': 'ATHURL'}
+    seen = set((campus.get('resources') or {}).values())
+    leads = {}
+    for topic, column in fields.items():
+        candidate = external(row.get(column) or '')
+        if candidate and candidate not in seen:
+            leads[topic] = candidate
+            seen.add(candidate)
+    return leads
 
 
 def compare_directory(archive, inventory):
@@ -34,7 +52,7 @@ def compare_directory(archive, inventory):
             if row['UNITID'] in latest:
                 raise ValueError('Duplicate UNITID in HD2025')
             latest[row['UNITID']] = row
-    flags = {}
+    flags, leads = {}, {}
     for campus in inventory:
         uid = campus['unitid']
         row = latest.get(uid)
@@ -51,7 +69,9 @@ def compare_directory(archive, inventory):
         if issues:
             flags[uid] = dict(issues=issues, name=(row or {}).get('INSTNM'),
                               state=(row or {}).get('STABBR'), closure_field=(row or {}).get('CLOSEDAT'))
-    return flags
+        else:
+            leads[uid] = new_leads(row, campus)
+    return flags, leads
 
 
 def main():
@@ -79,7 +99,7 @@ def main():
     states = set(args.state or ())
     if states - {r['stateCode'] for r in inventory}:
         parser.error('Use state codes present in the campus inventory.')
-    flags = compare_directory(args.hd2025, inventory) if args.hd2025 else {}
+    flags, leads = compare_directory(args.hd2025, inventory) if args.hd2025 else ({}, {})
     available = {}
     for filename in ('remaining-colleges.jsonl', 'individualized-editorial.jsonl'):
         with (args.coverage / filename).open(encoding='utf8') as stream:
@@ -117,7 +137,9 @@ def main():
         for number, uid in enumerate(sorted(work, key=priority)):
             row, route = work[uid]
             worker = owners.get(row['stateCode'], number % args.workers + 1)
-            print(json.dumps(dict(worker=worker, unitid=uid, name=row['name'],
+            print(json.dumps(dict(worker=worker, unitid=uid, name=row['name'], city=row['city'],
+                                  original_html=Path(row['path']).is_file(),
+                                  hd2025_leads=leads.get(uid, {}),
                                   route=route, cards=cards[route], existing_note=notes.get(uid),
                                   hd2025_review=flags.get(uid),
                                   leads=available[uid].get('reported_topic_links', {})), ensure_ascii=False))

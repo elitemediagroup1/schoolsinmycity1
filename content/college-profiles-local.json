@@ -26835,5 +26835,2456 @@
         "https://www.slcc.edu/community-engaged-learning/student/index.aspx"
       ]
     ]
+  },
+  "138716": {
+    "name": "Albany State University",
+    "route": "/colleges/georgia/albany-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for Albany State’s Dental Hygiene program. Compare observation hours, the separate application, instrument costs and full-time clinic schedules in Albany.",
+    "question": "Can I use my job in a dental office for all of Albany State’s observation hours?",
+    "answer": "No. Albany State allows eight hours at the office where you work if you directly observe a registered dental hygienist caring for patients. You need at least 16 hours across two general dentistry offices. Regular front desk duties and time assisting the dentist don’t count.",
+    "sections": {
+      "path": [
+        "Do you want to practice dental hygiene or become a dentist?",
+        "Albany State’s Dental Hygiene associate degree prepares students for the hygiene profession. If your goal is dental school, ask an advisor about a bachelor’s route instead. The professional hygiene sequence runs five semesters, including the summer between the two academic years. Count any prerequisite work separately when estimating your finish date.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Work backward from two deadlines",
+        "The department calls for full admission to Albany State and FAFSA submission before May 1. List Health Science as your primary major and Pre-Dental Hygiene as your secondary major. A separate program application is due June 1. Check the prerequisite list and leave time to gather your TEAS score and signed observation forms.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "When must you pay for the instruments?",
+        "The department estimates $3,500 for instruments and clinic supplies beyond tuition. Students face a kit purchase deadline before classes start. Ask RAM Central on West Campus what aid can cover and when funds will arrive. For summer 2027, Albany State lists April 1, 2027 as its financial aid deadline using the 2026–27 FAFSA.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you make an early start from East Campus?",
+        "Some program days begin as early as 7:15 a.m. Check where your first class or clinic meets against the Ram Rush schedule. The shuttle links designated East and West Campus stops for eligible students who have paid tuition and fees, including transportation. Arrange another ride for any off-campus destination.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Build study time around the lab calendar",
+        "Albany State lists peer tutoring at the Writing Centers on both campuses and virtual help under Study Aids in GAView. Ask which prerequisite courses tutors cover this term. If you usually study with classmates after work, try arranging a shorter review together between classes before the clinical schedule begins.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Compare how two hygienists explain care",
+        "Arrange observation directly with each office and bring Albany State’s verification form. Pay attention to how the hygienist explains a visit to someone who seems nervous. Without recording any patient details, identify what you learned about communication and why that part of the job appeals to you for the handwritten application essay.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask for a demanding week’s schedule",
+        "The department includes a clinic tour in West Campus orientation for accepted students. Before committing, ask for an example of a week with both labs and required seminars. Which days run late? The program won’t adjust clinical or class times for a job, so compare the example with your employer’s shift options.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Dental Hygiene observation and schedules",
+        "https://www.asurams.edu/academic-affairs/dchealthprof/health/dental-hygiene/faqs.php"
+      ],
+      [
+        "Program requirements and deadlines",
+        "https://asurams.edu/academic-affairs/dchealthprof/health/dental-hygiene/admissions-criteria.php"
+      ],
+      [
+        "Albany State undergraduate admission",
+        "https://www.asurams.edu/enrollment-management/admissions/index.php"
+      ],
+      [
+        "Dental Hygiene costs and kits",
+        "https://asurams.edu/academic-affairs/dchealthprof/health/dental-hygiene/cost-and-fees.php"
+      ],
+      [
+        "Financial aid calendar and RAM Central",
+        "https://www.asurams.edu/enrollment-management/financial-aid/index.php"
+      ],
+      [
+        "Ram Rush routes and eligibility",
+        "https://www.asurams.edu/fiscal-affairs/auxiliary-services/transit-services/"
+      ],
+      [
+        "Peer tutoring locations and GAView access",
+        "https://www.asurams.edu/enrollment-management/transitional-studies/peer-tutoring/index.php"
+      ]
+    ]
+  },
+  "138901": {
+    "name": "Atlanta Metropolitan State College",
+    "route": "/colleges/georgia/atlanta-metropolitan-state-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Georgia Film Academy courses through Atlanta Metropolitan State College. Compare studio travel, tuition, specialty crafts and internship requirements.",
+    "question": "How soon can I apply for a film production internship through Atlanta Metro?",
+    "answer": "The Georgia Film Academy requires at least 12 credits in the track first. Earn a B or better in both GFA 1000 and a specialty craft course before applying for the six-credit internship or apprenticeship. Selection is competitive, so plan an alternate way to finish the certification.",
+    "sections": {
+      "path": [
+        "Would you rather build a set or light it?",
+        "Atlanta Metropolitan State College belongs to the Georgia Film Consortium. The academy’s 18-credit Film & Television Production certification begins with GFA 1000, which introduces crew roles and on-set procedures. For a second course, compare Set Construction & Scenic Painting with Lighting & Electric. Students drawn to shaping footage after filming can explore a separate post-production track.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Who handles the college application and the studio class?",
+        "Atlanta Metro reviews college applications on a rolling basis and charges no fee at submission. Check residency details and the document deadline for your entry term. Once ready to choose a film course, contact the enrollment staff listed on Atlanta Metro’s Georgia Film Academy page. The academy follows the eCore calendar.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Could one more class change your fees?",
+        "The academy says University System of Georgia students pay their home college tuition rate and can avoid institutional fees when taking only academy courses. Ask Atlanta Metro to price an academy-only term and one that adds a general education course. Confirm which credits count toward your aid before choosing the cheaper schedule.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Check the studio address before picking a shift",
+        "The academy’s spring 2027 schedule lists GFA 1000 sections at Trilith Studios running from 10 a.m. to 4 p.m., including a Saturday option. Verify which sections Atlanta Metro students can enter. Try the trip to the studio on the day you expect to commute and leave room for the return journey.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Get feedback on a production proposal",
+        "The Atlanta Metropolitan Programming Board organizes student events. Ask whether members need help planning a screening or discussion. Take a one-page proposal to the Writing Center in Building 100, room 211, or schedule virtual feedback. Could someone outside your film class tell what space, equipment and permissions the event would need?",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Make your crew responsibilities visible",
+        "Atlanta Metro points students to individual job counseling through the academy. Bring a résumé draft that distinguishes your tasks from those of the entire crew. For a scenic project, describe a finish you helped achieve and how you responded to a change request. Ask which examples matter for the internship application.",
+        [
+          0,
+          8
+        ]
+      ],
+      "visit": [
+        "Walk through a scheduling conflict",
+        "Bring the academy calendar and a proposed Atlanta Metro timetable. Where would you report on your first studio day? If the next craft section conflicts with work, which other specialty keeps you eligible for the internship? Ask whether that course also advances the college credential you are pursuing.",
+        [
+          0,
+          1,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Atlanta Metro consortium enrollment and calendar",
+        "https://www.atlm.edu/academics/georgia-film-academy.aspx"
+      ],
+      [
+        "Production certification and specialty courses",
+        "https://georgiafilmacademy.edu/academics/courses-pathways/film-television-production"
+      ],
+      [
+        "Atlanta Metro recruitment and admissions",
+        "https://www.atlm.edu/students/admissions.aspx"
+      ],
+      [
+        "Academy tuition and aid policies",
+        "https://georgiafilmacademy.edu/about/faqs"
+      ],
+      [
+        "Atlanta Metro tuition schedules",
+        "https://www.atlm.edu/academics/tuition-and-fees.aspx"
+      ],
+      [
+        "Georgia Film Academy course schedule",
+        "https://georgiafilmacademy.edu/academics/course-schedule/"
+      ],
+      [
+        "Campus programming board",
+        "https://www.atlm.edu/students/student-clubs-and-organizations.aspx"
+      ],
+      [
+        "Atlanta Metro writing support",
+        "https://www.atlm.edu/adultlearner/academic-and-student-support-services.aspx"
+      ],
+      [
+        "Academy internship eligibility and selection",
+        "https://georgiafilmacademy.edu/academics/film-television-digital-entertainment-internship-apprenticeship"
+      ]
+    ]
+  },
+  "138947": {
+    "name": "Clark Atlanta University",
+    "route": "/colleges/georgia/clark-atlanta-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Clark Atlanta University’s fashion concentrations. Explore how a garment becomes a retail product, what tuition covers and how to prepare for internships.",
+    "question": "Which Clark Atlanta fashion concentration fits someone who wants to buy clothing for a retailer?",
+    "answer": "Merchandising is the closer fit. It covers target customers, merchandise planning and promotions, and Clark Atlanta identifies retail buying as a career option. Compare Fashion Design if you would rather work on the fabric, pattern and fit of the clothes before a buyer sees them.",
+    "sections": {
+      "path": [
+        "Follow a jacket from sketch to sales floor",
+        "Clark Atlanta offers both concentrations within its Fashion BA. A design student might change the sleeve pattern, drape a sample and evaluate a prototype. A merchandising student could decide which customers to reach and how to promote the jacket. Ask which projects let students work together on the same collection.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What if you took college courses in high school?",
+        "CAU treats students entering college for the first time with dual enrollment credit as first-year students. Arrange for every college that awarded credit to send an official transcript. Self-uploaded records count as unofficial. For priority merit scholarship consideration, submit the application and all required materials by the Early Action deadline for your cycle.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Ask for the cost of one studio project",
+        "Tuition for 12 to 18 credit hours is $13,981 per semester in 2026–27. Add mandatory fees, meals and any housing charges, then ask how much students spend on fabric and tools for a typical design assignment. You can review your financial aid award before paying CAU’s nonrefundable confirmation fee.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Could you commute from home in Atlanta?",
+        "CAU generally requires students with fewer than 58 earned hours to live on campus when space is available. New students receive housing on a first-come basis. If you hope to commute, check the exemption requirements and get a decision before signing a lease. Undergraduates also need a meal plan.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find an audience outside the fashion program",
+        "Student Organizations lists opportunities with the Campus Activities Board. Ask how to propose a small event, perhaps a clothing swap with a display about garment care. A merchandising student could try two ways of arranging the same pieces and ask classmates which display made it easier to find their size.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Practice defending a buying decision",
+        "Career and Professional Development offers mock interviews and résumé reviews. Prepare an example of choosing an assortment with a fixed budget. Which item would you cut if costs rose, and what customer information would change your mind? After review, upload your résumé to Handshake to explore internship listings.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Compare finished work from both concentrations",
+        "On an Atlanta visit, request a look at a student’s pattern and prototype alongside a merchandising plan. How often do students revise work after feedback? Ask when you must choose a concentration and which classes still count if you change your mind after a semester.",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Clark Atlanta Fashion BA concentrations",
+        "https://www.cau.edu/academics/undergraduate-programs/fashion"
+      ],
+      [
+        "Undergraduate application and merit review",
+        "https://www.cau.edu/admissions/undergraduate-admissions"
+      ],
+      [
+        "First-year enrollment and aid checklist",
+        "https://www.cau.edu/admissions/undergraduate-admissions/new-student-information"
+      ],
+      [
+        "CAU 2026–27 undergraduate charges",
+        "https://www.cau.edu/admissions/tuition-aid-scholarships/tuition-and-fees"
+      ],
+      [
+        "Housing requirements and meal plans",
+        "https://www.cau.edu/student-life/campus-life-community/housing/residence-life-requirements-procedures-resources"
+      ],
+      [
+        "Student Organizations and Campus Activities Board",
+        "https://www.cau.edu/student-life/campus-life-community/student-organizations"
+      ],
+      [
+        "Career coaching and application help",
+        "https://cpd.cau.edu/overview-of-cpd-services/"
+      ],
+      [
+        "CAU admissions and visits",
+        "https://www.cau.edu/admissions"
+      ]
+    ]
+  },
+  "487092": {
+    "name": "Emory University-Oxford College",
+    "route": "/colleges/georgia/emory-university-oxford-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Map an Oxford College start to Emory’s Goizueta business degree. Compare prerequisites, the Atlanta shuttle, housing costs and early internship support.",
+    "question": "Can I start at Oxford College and earn a business degree at Emory in Atlanta?",
+    "answer": "Yes. Complete Oxford’s Associate of Arts and the Goizueta business prerequisites, then move to Atlanta for the BBA. Declare your intent during your last Oxford semester. Goizueta reviews academic progress and involvement, so take your proposed schedule to a pre-business advisor well before that point.",
+    "sections": {
+      "path": [
+        "Which business course has to wait?",
+        "You need to demonstrate statistics proficiency before taking BUS 350, Data and Decision Analytics. Oxford lists several routes, including AP Statistics credit. Map your economics requirements and the asynchronous Excel course alongside that sequence. If your interest shifts, compare how those classes would fit a liberal arts major at Emory College.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Give yourself time to choose a starting campus",
+        "Emory lets you apply to Oxford College, Emory College or both through nonbinding Regular Decision. If both admit you, you choose where to begin. Consider how you feel about building a circle of friends at Oxford and then adjusting to a different campus around junior year.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What does one semester at Oxford include?",
+        "Oxford estimates about $46,927 per semester for tuition, fees, housing and food in 2026–27. Add books, personal expenses and health insurance if you will keep the student plan. Check Emory’s Oxford aid calendar for the CSS Profile and FAFSA deadlines. Request a separate estimate for the later Atlanta years.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you count on a morning ride to Atlanta?",
+        "The intercampus shuttle runs daily, with limited service before 1 p.m. Monday through Thursday. Check both directions before agreeing to a recurring morning meeting in Atlanta. For groceries closer to campus, reserve a local shopping shuttle seat in the Oxford Shuttles app and look for Newton Plaza.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Bring two questions to two advisors",
+        "Your first-semester Discovery Seminar instructor serves as a faculty advisor. Ask how you could explore a business question through a liberal arts course, perhaps by studying the history of a local industry. Take the resulting schedule to your assigned professional advisor to check progress on the Oxford degree.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Explore a summer project before the move",
+        "Oxford’s Center for Pathways and Purpose connects students with internships and community projects. It also coordinates the Arrendale Internship award. Ask whether an opportunity with a small business could qualify, when funding decisions arrive and what work you could share with a future employer after the summer.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Try scheduling around one missing class",
+        "Ask when a Goizueta advisor next visits Oxford or request a virtual conversation. Bring two possible schedules, one with statistics credit and one without. If BUS 350 moves back a term, when could you declare your intent and still begin the BBA on your preferred date?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Oxford requirements for the Goizueta BBA",
+        "https://oxford.emory.edu/catalog/emory-university/roberto-c-goizueta-business-school.html"
+      ],
+      [
+        "Continuing at Emory in Atlanta",
+        "https://oxford.emory.edu/life/about/emory.html"
+      ],
+      [
+        "Emory Regular Decision campus choices",
+        "https://apply.emory.edu/apply/plans-deadlines/regular-decision"
+      ],
+      [
+        "Oxford 2026–27 expenses",
+        "https://oxford.catalog.emory.edu/admission-and-aid/financial"
+      ],
+      [
+        "New student financial aid dates",
+        "https://studentaid.emory.edu/undergraduate/apply/new-students/index.html"
+      ],
+      [
+        "Oxford and Atlanta shuttle options",
+        "https://oxford.emory.edu/life/visiting/transportation.html"
+      ],
+      [
+        "Oxford advising network",
+        "https://welcome.oxford.emory.edu/academics/advising.html"
+      ],
+      [
+        "Center for Pathways and Purpose",
+        "https://oxford.emory.edu/catalog/academics/educational-resources.html"
+      ]
+    ]
+  },
+  "144005": {
+    "name": "Chicago State University",
+    "route": "/colleges/illinois/chicago-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Chicago State PharmD application from a science or non-science major. Check course matches, lab credits, housing costs and the rotation calendar.",
+    "question": "Can I apply to Chicago State University’s pharmacy school with a non-science major?",
+    "answer": "Yes. Chicago State accepts applicants from other majors who meet the pharmacy prerequisites. The admissions page for the June 1, 2027 deadline calls for at least 60 semester hours of qualifying coursework, completed or in progress. Map the labs first. A chemistry lecture alone can leave a gap.",
+    "sections": {
+      "path": [
+        "Find room for both parts of chemistry",
+        "At Chicago State, the first general chemistry requirement pairs CHEM 1400 with the CHEM 1410 lab. The equivalency sheet also lists two semesters of organic chemistry with labs, plus statistics, calculus and oral communication. If you’re pursuing another major, sketch out which requirements can fit into its elective slots and which will add a term.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check the sending college and the admission year",
+        "Chicago State lists separate course guides for the City Colleges of Chicago campuses. If your course title differs, send Pharmacy Admissions its description, title and credits for review. Use the 60-hour requirement on the current application page when planning. The curriculum page still mentions 54 hours under graduation requirements. Ask for a written evaluation before dropping a course.",
+        [
+          2,
+          3,
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Build two budgets for the same degree goal",
+        "Chicago State describes at least two years of preparation followed by four full-time years in pharmacy school. Ask financial aid to price one year at each stage and explain how your aid changes on entry to the professional program. The university’s 2026–27 attendance page separates billed charges from estimates for travel and supplies.",
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "daily": [
+        "Will housing simplify a rotation year?",
+        "Chicago State requires dining with housing. For a residence hall double, compare the room and meal plan together against the cost of commuting. Before renewing for the final year, ask where rotations can take place and whether a campus meal schedule would work on days spent at a practice site.",
+        [
+          7,
+          4
+        ]
+      ],
+      "support": [
+        "Talk with two different pharmacy groups",
+        "The activities directory lists both the Academy of Student Pharmacists and the American Association of Pharmaceutical Scientists. Ask whether prospective pharmacy students can attend a meeting. One useful question for current members is how they decided between spending extra time on research and seeking more patient contact.",
+        [
+          8
+        ]
+      ],
+      "career": [
+        "When do students start practicing patient conversations?",
+        "The first professional year includes Pharmacy Patient Skills and public health coursework. Advanced practice experiences appear across summer, fall and spring in year four. Ask how supervisors assess the ability to explain a complex topic clearly and how much choice students have in the settings where they practice.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Bring a transcript with one questionable course marked",
+        "Ask an advisor to walk through that course and its lab, then work backward from fall entry. Chicago State admits one pharmacy class each year. If your last lab ends in summer, what’s the latest day an official grade can arrive without delaying your start?",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Chicago State prerequisite equivalents",
+        "https://www.csu.edu/pharmacy/admissions/transferguide/csu.htm"
+      ],
+      [
+        "School of Pharmacy applicant questions",
+        "https://www.csu.edu/pharmacy/admissions/faq.htm"
+      ],
+      [
+        "Pharmacy transfer guides by college",
+        "https://www.csu.edu/pharmacy/admissions/transferguide/"
+      ],
+      [
+        "Admissions requirements and 2027 deadline",
+        "https://www.csu.edu/pharmacy/admissions/index.htm"
+      ],
+      [
+        "Professional curriculum and rotations",
+        "https://www.csu.edu/pharmacy/academicaffairs/curriculum.htm"
+      ],
+      [
+        "Attendance budgets by year",
+        "https://www.csu.edu/financialaid/cost_attendance.htm"
+      ],
+      [
+        "Student financial aid and FAFSA",
+        "https://www.csu.edu/financialaid/"
+      ],
+      [
+        "Housing rates and dining requirements",
+        "https://www.csu.edu/dosa/resources/housing/room_rates.htm"
+      ],
+      [
+        "Chicago State student organizations",
+        "https://www.csu.edu/dosa/studentactivities/clubs.htm"
+      ]
+    ]
+  },
+  "144351": {
+    "name": "Concordia University-Chicago",
+    "route": "/colleges/illinois/concordia-university-chicago/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check music scholarship audition rules at Concordia University Chicago, plus keyboard milestones, commuter facilities and early classroom work in River Forest.",
+    "question": "Can a non-music major earn a music scholarship at Concordia University Chicago?",
+    "answer": "Yes. New students can audition without declaring a music major or minor. Recipients take lessons and participate in an approved ensemble each semester. If you’re considering Music Education, the scholarship audition also serves as the entrance audition for incoming music majors.",
+    "sections": {
+      "path": [
+        "Is teaching part of the plan?",
+        "The Bachelor of Music Education combines ensemble work and conducting with a choice of choral, instrumental or general music. If you enjoy playing but haven’t tried leading a rehearsal, ask to observe a student conductor. Compare the time needed to prepare that lesson with the commitment of playing in one ensemble alongside another major.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Plan for an accompanist and a placement test",
+        "Concordia lists recorded submissions and in-person auditions, including February 13 and 15, 2027. Prepare two contrasting selections and arrange a live accompanist even for a recording. Music Education applicants should also review the catalog’s fundamentals test for placement into theory and aural skills. Confirm the test date when scheduling your audition.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "How much does the award change your bill?",
+        "Concordia estimates $39,920 in traditional full-time undergraduate tuition and $1,142 in mandatory fees for 2027–28. A music scholarship is split between two semesters, with no summer payment. Ask the financial aid team in Addison Hall how the award fits with your other grants and whether you’ll pay extra for private lessons.",
+        [
+          3,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the gap before evening rehearsal",
+        "The commuter lounge near the Library Cafe ramp has a carpool board. Locker requests go through the Koehneke Community Center office. If you carry a large instrument on the trip to River Forest, check whether it fits and ask about storage in Kretzmann Hall before counting on a locker.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Keep an eye on the keyboard sequence",
+        "Music Education students need at least a C in Keyboard Techniques I and II for College of Education admission. The fourth course requires a B or higher before the recital and student teaching stage. Ask faculty about practice help early. CULearn also offers free peer tutoring by subject for other coursework. Reserve a session around your rehearsal schedule.",
+        [
+          2,
+          6
+        ]
+      ],
+      "career": [
+        "Get feedback before student teaching",
+        "Concordia describes opportunities to observe, assist, teach and conduct in school classrooms before the internship. Ask whether you could try a general music lesson with younger children as well as a secondary ensemble rehearsal. Who watches you teach, and when can you try the lesson again after feedback?",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Walk the route to Kretzmann Hall",
+        "Visit the electronic piano lab and ask how students book a practice room between classes. Then find the rehearsal space for an ensemble you’d like to join. Would it meet the award requirement, and could you keep your place during a semester of school placements?",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Music scholarships and audition requirements",
+        "https://www.cuchicago.edu/admission-aid/undergraduate-admission-aid/grants-scholarships-and-awards/music-scholarships/"
+      ],
+      [
+        "Music Education emphases and facilities",
+        "https://www.cuchicago.edu/academics/colleges/college-of-theology-arts--humanities/division-of-arts/music/music-degree-programs/music-education-bme/"
+      ],
+      [
+        "2026–27 BME catalog and keyboard requirements",
+        "https://catalog.cuchicago.edu/undergraduate/college-education/pk-12-music-education-bme/"
+      ],
+      [
+        "Estimated 2027–28 undergraduate costs",
+        "https://www.cuchicago.edu/admission-aid/undergraduate-admission-aid/cost-of-attendance/"
+      ],
+      [
+        "Undergraduate admission and financial aid contacts",
+        "https://www.cuchicago.edu/admission-aid/undergraduate-admission-aid/"
+      ],
+      [
+        "Commuter facilities and locker requests",
+        "https://www.cuchicago.edu/concordia-experience/campus-life/commuter-students/"
+      ],
+      [
+        "CULearn academic support",
+        "https://www.cuchicago.edu/academics/academic-resources/academic-support/"
+      ]
+    ]
+  },
+  "144962": {
+    "name": "Elmhurst University",
+    "route": "/colleges/illinois/elmhurst-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Elmhurst University’s Music Industry BA, from interview essays and concert promotion courses to Chicago internships and the new role of WRSE Studios.",
+    "question": "What should I submit for Elmhurst University’s Music Industry interview?",
+    "answer": "Send the interview request and essay at least two weeks before your scheduled date. Cover how the industry works, the roles you’re considering, relevant music or business experience and what you want to accomplish at Elmhurst. Include a list of related achievements.",
+    "sections": {
+      "path": [
+        "Would you rather book a show or record one?",
+        "Elmhurst designed its Music Industry BA for people interested in the business even if they have little interest in performing. The curriculum includes accounting, concert promotion, entertainment law and sound recording. You can use electives to explore public relations, video editing or audio engineering. Look at which combination would let you produce a work sample you’d be excited to share.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check the exact degree name on the form",
+        "The department’s audition page lists Music Business under in-person auditions and provides a separate interview and essay link for Music Industry. Choose the BA’s specific instructions and confirm any performance requirements directly with the department. For your essay, take one accomplishment and explain a decision you made, such as choosing where to advertise a student concert.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What does your course load include?",
+        "For 2026–27, traditional full-time tuition is $45,258 for the year. The comprehensive rate covers 12 through 19 semester hours per semester. Ask whether the internship will fit within that range alongside your remaining classes. Your admission application covers most Elmhurst scholarships. Complete the separate financial aid steps for grants and work-study.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the return from a Chicago show",
+        "Elmhurst puts the Metra station two blocks from campus and the train ride downtown at about 30 minutes. Add the trip from the venue back to the station. If a promoter needs help after an audience leaves, find out when the crew actually finishes before agreeing to a regular evening shift.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "What happened to campus radio?",
+        "WRSE 88.7 FM stopped broadcasting in May 2026. The Department of Communication and Media now uses WRSE Studios for podcasts, livestreams and production work. Ask how Music Industry students can get involved. A short interview with a campus performer could give you a chance to practice both promotion and editing.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Choose an internship by the assignment",
+        "The BA includes MUS 468. The department lists past internships with Ravinia Festival and the Chicago Symphony Orchestra among others. Ask what recent interns actually produced, who reviewed their work and which projects students had permission to keep for a portfolio. Current openings can change.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask for a sample show budget",
+        "Bring a local concert listing to your interview. Where in MUS 341 would you learn to price tickets and estimate whether the venue could break even? Ask how the accounting class connects to that exercise and whether students ever compare their estimates with actual attendance.",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Music Industry BA requirements",
+        "https://www.elmhurst.edu/academics/departments/music/programs/b-a-in-music-industry/"
+      ],
+      [
+        "Music department audition and interview routes",
+        "https://www.elmhurst.edu/academics/departments/music/audition-process/"
+      ],
+      [
+        "Music Industry interview and essay instructions",
+        "https://www.elmhurst.edu/interview-request-form-essay-requirements-for-music-industry-majors/"
+      ],
+      [
+        "2026–27 undergraduate tuition",
+        "https://www.elmhurst.edu/admission/financial-aid/tuition-fees/undergraduate/"
+      ],
+      [
+        "Applying for scholarships and financial aid",
+        "https://www.elmhurst.edu/admission/financial-aid/apply-aid/"
+      ],
+      [
+        "Elmhurst and the train to Chicago",
+        "https://www.elmhurst.edu/about/location/city-elmhurst-chicago/"
+      ],
+      [
+        "WRSE Studios and the 2026 transition",
+        "https://www.elmhurst.edu/academics/departments/communication-media/wrse-studios/"
+      ],
+      [
+        "Past music internships and performance opportunities",
+        "https://www.elmhurst.edu/academics/departments/music/professional-experience/"
+      ]
+    ]
+  },
+  "145336": {
+    "name": "Governors State University",
+    "route": "/colleges/illinois/governors-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a City Colleges of Chicago transfer to Governors State. Check when to join the Dual Degree Program, apply for STAR support and test the Metra connection.",
+    "question": "When should a City Colleges of Chicago student join Governors State’s Dual Degree Program?",
+    "answer": "Join while you’re still earning your associate degree. Governors State encourages an early start so advisors at both schools can help plan your courses. The separate application for competitive transfer scholarships comes later, during the term you expect to finish your associate degree.",
+    "sections": {
+      "path": [
+        "Which accounting guide matches your transcript?",
+        "Governors State publishes separate City Colleges transfer guides for Accounting and for Accounting from an applied associate degree in the subject. Start with the guide matching your credential. Take a course you’ve already finished and ask the transfer specialist to point out exactly which bachelor’s requirement it satisfies before selecting another accounting elective.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Use both advisors before your last registration",
+        "You need to be in good academic standing at a partner community college to join. Use the City Colleges enrollment form to get started. Have your community college advisor check graduation requirements while the Governors State specialist works through the bachelor’s plan. Ask when to submit the university transfer application and final transcript.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How does Chicago STAR affect the budget?",
+        "City Colleges Chicago STAR recipients can compete for a DDP award covering either a two-year Prairie Place housing contract or a MyOneCard meal plan. Recipients must attend full-time. For comparison, Governors State’s 2026–27 U.S. resident undergraduate schedule shows $5,477 in tuition at 12 or more credits. Ask which rate applies under your DDP tuition lock and price fees separately.",
+        [
+          3,
+          4,
+          2
+        ]
+      ],
+      "daily": [
+        "Check each shuttle stop on the way home",
+        "The GSUXpress table includes runs to Metra and trips serving Prairie Place. Read across the row for your planned departure. Some trips skip the train station. Work backward from your train, leave room for weather delays and check the Saturday schedule separately if you expect weekend classes.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Meet classmates before you transfer",
+        "DDP offers social activities and early access to campus amenities while you’re still at City Colleges. Ask the transfer specialist for the next gathering. Try to meet a student who transferred from your campus and ask which services they could use before receiving their final associate degree transcript.",
+        [
+          1,
+          2
+        ]
+      ],
+      "career": [
+        "Fit an internship around your remaining credits",
+        "Career Services publishes an internship orientation guide and application form. Ask how employer supervision works and whether your intended department offers credit for a placement. If you hope to work during tax season, check how the busiest weeks would line up with accounting classes and scholarship enrollment rules.",
+        [
+          6,
+          3
+        ]
+      ],
+      "visit": [
+        "Try both versions of a campus day",
+        "Start at the Metra connection and time your trip to an advising appointment. Then visit Prairie Place and ask what living there under the STAR award would cover during breaks. Compare those answers with the meal plan option and the cost of a semester of commuting.",
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "City Colleges transfer guides by major",
+        "https://www.govst.edu/transfer-guides-city-colleges-chicago"
+      ],
+      [
+        "City Colleges Dual Degree enrollment and advising",
+        "https://www.govst.edu/dual-degree-program-city-colleges-chicago"
+      ],
+      [
+        "DDP eligibility and tuition lock",
+        "https://www.govst.edu/dual-degree-program"
+      ],
+      [
+        "DDP scholarships and Chicago STAR options",
+        "https://www.govst.edu/dual-degree-program-scholarships"
+      ],
+      [
+        "Governors State 2026–27 tuition and fees",
+        "https://www.govst.edu/tuition-and-fees-ay-2026-2027"
+      ],
+      [
+        "GSUXpress shuttle timetable",
+        "https://www.govst.edu/gsuxpress-shuttle-schedule"
+      ],
+      [
+        "Career Services internship resources",
+        "https://www.govst.edu/internships"
+      ]
+    ]
+  },
+  "168740": {
+    "name": "Andrews University",
+    "route": "/colleges/michigan/andrews-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan aviation training at Andrews University in Berrien Springs. Compare flight and maintenance options, extra fees, rides to the airfield and instructor jobs.",
+    "question": "Can I live on campus at Andrews University and walk straight from class to flight training?",
+    "answer": "Allow time for a separate trip. Andrews puts its airfield about a mile and a half from campus and makes students responsible for getting there and back. Plan a reliable ride for each flight block, including a backup for days when a classmate’s schedule changes.",
+    "sections": {
+      "path": [
+        "Do you want to fly the airplane or maintain it?",
+        "Andrews offers associate and bachelor’s options in flight and in aviation maintenance. A combined bachelor’s emphasis covers both interests. Ask the department to put its training sequence next to the flight-only plan. When would you start working on airframes, and how often would you fly during a term with maintenance labs?",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Choose references before you apply",
+        "The freshman application asks for two references outside your family. A teacher who has seen you troubleshoot a project and a counselor who knows your academic plans could offer different perspectives. Budget for the $30 application fee and check the supplemental document list in your account. Ask Aviation separately about requirements for beginning flight lessons.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What happens to unused flying hours?",
+        "Plan to use the hours in the semester you enroll. Flight fees are nonrefundable, and an extension requires departmental approval. Ask how the flight fee reduction affects your specific bill and how much additional training would cost. For 2026–27, Andrews directs domestic undergraduates seeking federal aid to the FAFSA and its Financial Information Sheet.",
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Match your housing plan to the airfield trip",
+        "Single undergraduates under 22 pursuing an on-campus degree at seven or more credits generally need residence hall housing and a meal plan. If you’re counting on staying with family near Berrien Springs, confirm approval first. Try the trip from your likely starting point at the hour you expect to train.",
+        [
+          1,
+          3
+        ]
+      ],
+      "support": [
+        "Keep a study group on the calendar",
+        "The Student Success Center offers free peer group tutoring for main-campus students, with walk-in and Zoom options Monday through Thursday. Ask which of your registered courses have groups this term. A virtual session may help if you have only a short gap between returning to campus and an evening commitment.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Could you teach while finishing your degree?",
+        "Andrews sometimes hires advanced students who qualify as flight instructors. Openings determine availability. Ask what credentials you would need by the hiring date, who observes your early lessons and how a teaching assignment fits around the rest of the degree. Leave those earnings out of your initial budget.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Compare time in the simulator and aircraft",
+        "Ask to see the flight training devices and where students meet their instructors at the airfield. Andrews uses single-engine Piper Archers and a twin-engine Seminole. How much of your first term would take place in each setting, and who explains changes to the training schedule when weather interrupts a lesson?",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Andrews aviation degrees and flight fee policies",
+        "https://www.andrews.edu/cp/aviation/program-fees.html"
+      ],
+      [
+        "Flight training facilities, transportation and instructor roles",
+        "https://www.andrews.edu/cp/aviation/aviation-flight.html"
+      ],
+      [
+        "Freshman admissions and campus visits",
+        "https://www.andrews.edu/admissions/freshman/"
+      ],
+      [
+        "Residence hall and meal plan policy",
+        "https://www.andrews.edu/life/housing/residentiallivingpolicy/index.html"
+      ],
+      [
+        "Department of Aviation and fee reductions",
+        "https://www.andrews.edu/cp/aviation/index.html"
+      ],
+      [
+        "2026–27 financial aid application steps",
+        "https://www.andrews.edu/services/sfs/general_information/aid/"
+      ],
+      [
+        "Student Success Center tutoring",
+        "https://www.andrews.edu/services/sscenter/"
+      ]
+    ]
+  },
+  "168883": {
+    "name": "Bay de Noc Community College",
+    "route": "/colleges/michigan/bay-de-noc-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Bay College’s Water Technology certificate and Water Resource Management degree. Plan online study, Escanaba lab visits and a shift-friendly schedule.",
+    "question": "Can I take water operator courses online at Bay College and keep working?",
+    "answer": "Yes. Bay College’s BayFlex option lets working operators complete competency-based water courses online and earn college credit alongside continuing education. Check the category of credit you need for renewal before registering. A new operator may prefer to spend time in the Escanaba training facilities.",
+    "sections": {
+      "path": [
+        "Start with a certificate or aim for the degree?",
+        "The Water Technology certificate prepares students for entry-level maintenance and laboratory roles. It counts toward the Water Resource Management associate degree, which goes deeper into water and wastewater treatment. Ask an advisor to mark where the certificate ends on the degree plan and which later courses require experience at a plant.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Account for older coursework",
+        "If you took college chemistry before going to work, look up the course through the Michigan Transfer Network. Send an official transcript to Bay College for evaluation. Compare the requirements it satisfies with the skills you can demonstrate through BayFlex. Those are two different ways to avoid repeating work you already know.",
+        [
+          3,
+          0
+        ]
+      ],
+      "cost": [
+        "Which hours drive the bill?",
+        "Bay publishes tuition by contact hour and residency. Its Delta County example totals $3,210 in tuition and fees for 15 contact hours. For a self-paced course, ask Student Accounts how the college calculates those hours and whether your address qualifies for that rate. The foundation scholarship application lists March 30 for priority consideration.",
+        [
+          6,
+          7
+        ]
+      ],
+      "daily": [
+        "Plan for Eastern time in Escanaba",
+        "The online option uses Blackboard Ultra. If you intend to visit between shifts, separate building access from office hours. During fall and winter, Bay lists weekday office hours of 8 a.m. to 5 p.m. Eastern in Escanaba. Check whether your instructor will be there before making the trip from another time zone.",
+        [
+          0,
+          8
+        ]
+      ],
+      "support": [
+        "Get help before the first online assignment",
+        "Bay’s Adult Student Success Coach helps new students find their way around college accounts after acceptance. Ask to practice signing in and finding a course before your shift rotation changes. Then meet with a Success Advisor for registration and ask which orientation option fits your work calendar.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Where would you actually work?",
+        "In October 2025 Bay described Water to Work, a partnership pairing online certificate classes with paid municipal internships coordinated through Grand Rapids Community College and local utilities. Ask where the next openings are and who accepts applications. Living in the Upper Peninsula makes the work location as important as the online course schedule.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Compare a lab task with an online assessment",
+        "Ask to see the water technology lab and maintenance training room during a campus visit. How would a new student practice a task there? How would an experienced operator demonstrate the same skill online? Request a sample assignment before deciding between formats.",
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "BayFlex online water courses",
+        "https://www.baycollege.edu/academics/programs/water-technology-cbe.php"
+      ],
+      [
+        "Water Resource Management AAS",
+        "https://www.baycollege.edu/academics/programs/water-resource-management-aas.php"
+      ],
+      [
+        "Water Technology certificate and training rooms",
+        "https://www.baycollege.edu/academics/programs/water-technology-certificate.php"
+      ],
+      [
+        "Transfer credit evaluation at Bay College",
+        "https://www.baycollege.edu/admissions/transfer/transfer-to-bay-college.php"
+      ],
+      [
+        "Adult learner advising and orientation",
+        "https://www.baycollege.edu/admissions/how-to-apply/adult-learners.php"
+      ],
+      [
+        "October 2025 Water to Work program report",
+        "https://www.baycollege.edu/news/2025/bay-college-water-program-honored-with-national-workforce-award.php"
+      ],
+      [
+        "Contact-hour rates by residency",
+        "https://www.baycollege.edu/admissions/paying-for-college/tuition-costs.php"
+      ],
+      [
+        "Foundation scholarship dates",
+        "https://www.baycollege.edu/admissions/paying-for-college/scholarships.php"
+      ],
+      [
+        "Escanaba office and building hours",
+        "https://www.baycollege.edu/about/facilities/escanaba-campus.php"
+      ]
+    ]
+  },
+  "169479": {
+    "name": "Davenport University",
+    "route": "/colleges/michigan/davenport-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Davenport University’s online and Grand Rapids Cyber Defense BS. Check Michigan tuition, transfer pathways, lab access and housing costs before enrolling.",
+    "question": "Does taking Davenport’s cyber defense degree online lower tuition for a Michigan resident?",
+    "answer": "The 2026–27 undergraduate rate is $1,059 per credit for Michigan residents online and for students in the classroom. The Cyber Defense BS allows a mix of online and in-person study. For a local student, the savings may come from fewer trips to Grand Rapids.",
+    "sections": {
+      "path": [
+        "What kind of organization do you want to serve?",
+        "Davenport’s 120-credit minimum BS pairs technical work with management and professional ethics. The university lists two specialties, health care information and assurance or information security. If you’re drawn to hospitals, ask how often a health care course puts students in the position of explaining a privacy decision to clinical staff.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Compare two ways to transfer",
+        "Bring your associate degree audit and any professional certifications to a transfer representative. Davenport can accept up to 90 transfer credits. Its A2B route can count an entire associate degree with 60 credits still to complete. Ask for a comparison specific to Cyber Defense that shows which required courses each option leaves on your schedule.",
+        [
+          1,
+          6
+        ]
+      ],
+      "cost": [
+        "Run the same semester through both budgets",
+        "At the published Michigan rate, 12 credits cost $12,708 in tuition for one semester. Add fees and books to both versions of your budget. Include travel or housing for W.A. Lettinga and any home equipment costs for Global Campus. Use the net price calculator to separate grants and scholarships from loans.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Where might a transfer student live?",
+        "Grand Rapids transfers get upperclass housing according to availability. Cook and Meijer require a meal plan. For 2026–27, a quad in either hall costs $3,665 per person each semester before the listed $1,401 meal plan. Compare that combined cost with an apartment and groceries if you expect to cook between classes.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Who can help after an evening shift?",
+        "Davenport offers free online tutoring through Tutor.com around the clock, with drop-in and scheduled options. Look for your course before an assignment is due. If a specialized lab falls outside the tutor’s subjects, ask your instructor where remote students can get help from the technology department.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Ask about the audience for your work",
+        "Davenport lists local public school systems among internship partners. Ask whether a placement includes preparing a report or explaining a recommendation to staff. Find out how an online student outside Grand Rapids can arrange supervision nearby and which parts of the experience can be discussed in interviews.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Try the same lab from two locations",
+        "Request a demonstration at the W.A. Lettinga Campus of a simulated exercise that students can also complete online. How do remote classmates collaborate? Who can see their progress, and when do they get feedback? Ask whether moving between formats affects access to the next required class. Bring your work calendar to compare sections that meet your needs.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Cyber Defense BS curriculum and formats",
+        "https://www.davenport.edu/academics/areas/technology/bachelors-cyber-defense"
+      ],
+      [
+        "Davenport credit transfer options",
+        "https://www.davenport.edu/transfer"
+      ],
+      [
+        "2026–27 tuition and financial aid estimates",
+        "https://www.davenport.edu/admissions-aid/tuition-fees"
+      ],
+      [
+        "Transfer housing and dining rules",
+        "https://www.davenport.edu/campus-life/housing/housing-faq"
+      ],
+      [
+        "Online tutoring services",
+        "https://www.davenport.edu/tutoring"
+      ],
+      [
+        "2026–27 Grand Rapids room and dining rates",
+        "https://www.davenport.edu/campus-life/housing/housing-rates"
+      ],
+      [
+        "Community college transfer plans",
+        "https://www.davenport.edu/transfer/community-colleges"
+      ]
+    ]
+  },
+  "169716": {
+    "name": "University of Detroit Mercy",
+    "route": "/colleges/michigan/university-of-detroit-mercy/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Detroit Mercy’s four-year architecture BS and five-year M.Arch. Check transfer portfolios, studio supplies, co-op credits and separate tuition rates.",
+    "question": "Can I finish all my Detroit Mercy architecture co-op credits before the master’s year?",
+    "answer": "Yes. University of Detroit Mercy allows all four co-op credits in its professional architecture sequence to count during the bachelor’s portion. You can also complete two during the BS and two during the M.Arch. The bachelor’s alone requires at least two.",
+    "sections": {
+      "path": [
+        "What changes after year four?",
+        "Detroit Mercy’s four-year BS in Architecture is a pre-professional degree requiring at least 132 credits. The accelerated route adds 36 credits for the accredited professional M.Arch. If you’re deciding whether to continue, ask how the school reviews candidates for the master’s year and how the advanced work builds on earlier Detroit design projects.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Transferring from an architecture studio",
+        "The school sets a 3.0 overall GPA minimum for transfers and expects architecture transfers to have at least a 3.0 in design studios. Prepare a portfolio covering every previous drawing and design course. Label the work by course and ask which studio you’d enter after review. Placement can change your graduation date.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check the architecture column twice",
+        "For 2026–27, tuition for 12 to 18 credits runs $17,749 per term in undergraduate architecture and $19,348 in graduate architecture. Ask financial aid which awards extend into the master’s year. Get separate estimates for a lighter co-op term and for semesters when you’ll need to print drawings and build models.",
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "Will a model fit in your room?",
+        "Residence Life lists a desk with a hutch among the room furnishings. Bring the dimensions of a typical studio board on your tour. Where could you store work between reviews without taking over a roommate’s space? Ask what can stay in the studio overnight and where students collect large prints.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Find help before the first deadline",
+        "The school posts separate guidance for plotting, 3D printing and the drawing kit. Ask a current student how long printing takes during critiques. Detroit Mercy’s fall 2025 list included the American Institute of Architecture Students. Check with Student Life for current contacts if you’d like a peer perspective on supplies.",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Plan the second placement around a skill",
+        "If your first co-op involves drawing revisions, ask how the next one might include meetings with community partners. Detroit Mercy’s curriculum connects studio work to urban revitalization and environmental justice. Could you bring a neighborhood design proposal to an interview and explain how resident feedback changed your approach?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Walk the route a project takes",
+        "Schedule a weekday transfer tour and request time with the architecture school. Can you follow a project from the first sketch to a model and then to a review? Ask who teaches the woodshop orientation and whether transfer students can complete it before their first studio assignment.",
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Architecture curricula and co-op requirements",
+        "https://architecture.udmercy.edu/programs/architecture.php"
+      ],
+      [
+        "Portfolio and post-degree admissions",
+        "https://architecture.udmercy.edu/programs/transfers-architecture.php"
+      ],
+      [
+        "Detroit Mercy tuition by college for 2026–27",
+        "https://www.udmercy.edu/current-students/accounting/tuition-fees.php"
+      ],
+      [
+        "Scholarship and Financial Aid Office",
+        "https://www.udmercy.edu/admission/financial-aid/"
+      ],
+      [
+        "Residence hall furniture and room guide",
+        "https://www.udmercy.edu/life/on-campus/guide.php"
+      ],
+      [
+        "Registered student organizations",
+        "https://www.udmercy.edu/life/groups/registered-orgs.php"
+      ],
+      [
+        "Drawing, printing and shop resources",
+        "https://architecture.udmercy.edu/school/students.php"
+      ],
+      [
+        "Detroit Mercy campus visits",
+        "https://admission.udmercy.edu/portal/visit"
+      ]
+    ]
+  },
+  "184205": {
+    "name": "Rowan College of South Jersey-Cumberland Campus",
+    "route": "/colleges/new-jersey/rowan-college-of-south-jersey-cumberland-campus/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Cumberland ceramics certificate",
+        "https://www.rcsj.edu/programs/ceramics-technology/"
+      ],
+      [
+        "2026–27 academic catalog, page 85 (PDF)",
+        "https://www.rcsj.edu/wp-content/uploads/RCSJ_Academic-Catalog-2026-27_final-web-8-4-26.pdf"
+      ],
+      [
+        "2026–27 student handbook (PDF)",
+        "https://www.rcsj.edu/wp-content/uploads/RCSJ-Student-Handbook-2026-27_Final_web-w-addendum.pdf"
+      ],
+      [
+        "Cumberland and Gloucester offices",
+        "https://www.rcsj.edu/about/contact-us/"
+      ]
+    ],
+    "description": "Plan a Cumberland ceramics certificate at Rowan College of South Jersey. Compare the three-term course sequence, co-op choices and trips to Millville.",
+    "question": "Can I finish Rowan College of South Jersey’s ceramics certificate in two semesters?",
+    "answer": "Plan for a third semester at Cumberland unless your advisor confirms a shorter route. The program page describes a one-year certificate, but the 2026–27 catalog puts nine of the 33 required credits in a second fall. That’s when the sample schedule includes Ceramics III, a co-op and Craft Business Practices.",
+    "sections": {
+      "path": [
+        "Do you want to try the wheel or run a studio?",
+        "Clay College offers both credit courses and continuing education. For a first attempt at throwing a pot, look at the noncredit choices. If you want to understand how a studio operates, the certificate goes beyond hand building and wheel work to cover glaze formulation, kiln operation and equipment maintenance.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Could previous art credits shorten the sequence?",
+        "Ask Cumberland advising to have earlier coursework evaluated and applied to your transcript. Bring the course descriptions for drawing and three-dimensional design. Even if both transfer, ask which term you can take Ceramics II and when your preferred co-op runs. Fewer credits to pay for may still mean three terms of commuting.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Budget for the second fall",
+        "The 2026–27 handbook lists tuition of $155 per credit for Cumberland and Gloucester county residents. At that rate, the last nine credits alone would cost $1,395 in tuition before fees. Ask about clay, firing and tool costs separately. Check which aid year covers that last term so you can renew your FAFSA in time.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Check the street address on every studio class",
+        "The Cumberland campus is on College Drive in Vineland. The handbook places Clay College at the Arts & Innovation Center at 321 High Street in Millville. Before pairing English composition with Ceramics I on the same day, check the building for each section and allow time for cleanup and the trip between sites.",
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "support": [
+        "Use the gap between classes for feedback",
+        "Cumberland’s Tutoring Center is in Arpino 207. The college also offers online tutoring. If your studio days keep you in Millville, ask for a remote writing appointment. Bring a draft artist statement and see whether a reader who hasn’t watched you work understands why you chose a particular surface or form.",
+        [
+          2,
+          1
+        ]
+      ],
+      "career": [
+        "Which clay co-op fits your plans?",
+        "The catalog offers a gallery option, CERS 110, and a studio option, CERS 112. If you hope to sell your work, compare what you could learn about pricing and presenting a collection with what you could learn about producing consistent pieces on a deadline. Ask each site what responsibility you’d have.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Follow one piece from the wheel to the gallery",
+        "At the Millville center, ask to see the kilns and galleries. How do students reserve time to fire a piece? Who selects student work for display? If you work weekends, ask to see the actual evening schedule for the required courses before assuming that a weekend workshop time will work for the certificate.",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "192022": {
+    "name": "Jefferson Community College",
+    "route": "/colleges/new-york/jefferson-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check the Zoo Technology admissions pause at Jefferson in Watertown and explore a biology transfer route, East Hall costs and a science shadow visit.",
+    "question": "Is Jefferson Community College taking Zoo Technology applications?",
+    "answer": "No. In December 2026 Jefferson’s Zoo Technology page says applications are on hold. If your goal is a wildlife bachelor’s degree, ask about the Biological Science concentration in Natural Sciences. It prepares you to transfer. Ask separately how to get supervised experience working with animals.",
+    "sections": {
+      "path": [
+        "Which second biology course fits a wildlife major?",
+        "Jefferson’s sample plans both begin with cellular and molecular biology. Later, one includes anatomy and physiology while another includes BIO 132, which covers evolution, diversity and ecology. Bring your intended wildlife or forestry program’s requirements to advising and see where each course would land. The choice matters as early as your second semester.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which campus should review your choices?",
+        "Apply to Jefferson for free and send official high school and prior college transcripts to Enrollment Services in the Jules Center. Jefferson lists SUNY ESF among its transfer partners. Ask both schools for a current plan specific to the bachelor’s major you want and mark any electives that need advance approval.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What does the Watertown commuter estimate cover?",
+        "For 2026–27, Jefferson’s full-time New York resident example without housing lists $5,664 in tuition and $960 in fees over fall and spring. Submit the county residency form to avoid the nonresident charge. Check your FAFSA and any New York TAP award against that figure, then add the actual cost of getting to labs.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Who gets a single in East Hall?",
+        "The six-person suite layout has two double bedrooms and two singles. Ask how housing staff assign the rooms and whether the rate changes with the bedroom type. You’ll need to include a meal plan even with a kitchenette. Compare that total with a commute timed for the earliest science section.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can you work between labs?",
+        "Jefferson’s TRIO program offers a quiet computer lab and individual tutoring for students it accepts. Check eligibility separately from college admission. If you plan to take chemistry and biology together, ask when tutoring is available for each and whether you can bring a lab report in progress.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Would you rather manage animals or study populations?",
+        "Jefferson describes its Zoo Technology training as preparation for entry-level keeper work, including animal husbandry and observing behavior. Biology leads toward further study in fields including wildlife science. If direct animal care is what draws you, ask a potential employer which supervised experiences they expect before you invest in a transfer degree.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Spend part of the day in a science class",
+        "Ask Enrollment Services to arrange a shadow visit while classes are meeting. See whether you can observe biology and talk to a faculty member afterward. What opportunities are available to collect field observations, and which require a separate trip from the Coffeen Street campus?",
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Biological Science pathways and transfer partners",
+        "https://sunyjefferson.edu/academics/programs/allied-health-biological-sciences.php"
+      ],
+      [
+        "How to apply to Jefferson",
+        "https://sunyjefferson.edu/admissions/apply/"
+      ],
+      [
+        "2026–27 cost of attendance",
+        "https://sunyjefferson.edu/costs-aid/tuition-fees.php"
+      ],
+      [
+        "Applying for aid",
+        "https://sunyjefferson.edu/costs-aid/financial-aid/apply/"
+      ],
+      [
+        "East Hall floor plans and meal requirements",
+        "https://sunyjefferson.edu/student-life/housing/suite-options-rates.php"
+      ],
+      [
+        "Jefferson TRIO services",
+        "https://sunyjefferson.edu/academics/support-services/opportunity-programs/trio.php"
+      ],
+      [
+        "Zoo Technology application status and career preparation",
+        "https://sunyjefferson.edu/academics/programs/zoo-technology-aas.php"
+      ],
+      [
+        "Campus tours and shadow visits",
+        "https://sunyjefferson.edu/admissions/visit-campus/"
+      ]
+    ]
+  },
+  "193326": {
+    "name": "Monroe Community College",
+    "route": "/colleges/new-york/monroe-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore optics training at Monroe Community College in Brighton. See how three fabrication courses fit the certificate and degree and what to ask in the labs.",
+    "question": "Can I start with one semester of optics at Monroe Community College and keep the credits?",
+    "answer": "Yes. At the Brighton Campus, Optical Fabrication Essentials consists of three courses totaling 12 credits, typically completed in one full-time semester. MCC says those courses can apply to both its Optical Systems Technology certificate and its associate degree. Ask an advisor to map the next semester before you register.",
+    "sections": {
+      "path": [
+        "What do you gain by staying longer?",
+        "The 27-credit certificate prepares students for work such as optical assembly. The 60–63 credit AAS goes further into how parts work together, including evaluating systems and setting up electro-optical equipment. If you enjoy figuring out why an assembled device performs differently than expected, ask to compare a certificate project with a second-year testing assignment.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start with the right credential on the application",
+        "First-time college students use the free SUNY application and can request transcripts through Parchment or directly from their school. If your plan is to earn the microcredential on the way to a degree, ask Admissions which program to select. Find out whether switching later would require a new application or an internal change.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Do 12 credits make the short option eligible for aid?",
+        "Credit load alone won’t answer that. MCC’s 2026–27 tuition schedule starts full-time billing at 12 credits, with a $2,675 semester rate for qualifying New York residents before fees. MCC identifies the optics degree as a SUNY Reconnect option. Ask Financial Aid about the standalone microcredential separately and watch myMCC for verification requests.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where would you eat after lab?",
+        "MCC’s residence halls are on the Brighton Campus, where you’ll also find the Sydor Optics Advanced Technology Center. Residents can live there without buying a meal plan. Check the last dining hours against your longest lab day and ask whether a single semester of enrollment fits the housing agreement.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Take your measurement notes to tutoring",
+        "The Tutoring and Academic Assistance Center offers free support across hundreds of courses. Check coverage for your math class and bring a worked example with units marked at every step. If two results disagree, separate the arithmetic you can review with a tutor from equipment questions for the lab instructor.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Would you rather make a lens or inspect it?",
+        "Fabrication involves steps such as grinding and polishing. In quality assurance, a technician has to decide whether measurements meet a specification. Ask a career counselor to compare two Rochester job descriptions and identify which skills you could demonstrate after one semester and which need more lab experience.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request the optics tour by name",
+        "Ask Admissions to arrange a visit to the Sydor Optics center on the Brighton Campus. In the finishing and systems labs, could someone show you how a component moves from production to inspection? Ask what a student records when a measurement falls outside the acceptable range.",
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "MCC optics credentials and careers",
+        "https://www.monroecc.edu/academics/programs/optical-systems-technology/index.html"
+      ],
+      [
+        "First-time applicants",
+        "https://www.monroecc.edu/admissions/how-to-apply/first-time-college-student.html"
+      ],
+      [
+        "MCC 2026–27 tuition schedule",
+        "https://notes.monroecc.edu/etsdbs/MCCatPub.nsf/Financial+Information/A.?OpenDocument"
+      ],
+      [
+        "Financial aid application and follow-up",
+        "https://www.monroecc.edu/student-services/financial-aid/how-to-apply-for-financial-aid/index.html"
+      ],
+      [
+        "Residence hall dining and parking",
+        "https://www.monroecc.edu/student-services/housing/housing-policy-manual/campus-living.html"
+      ],
+      [
+        "Sydor Optics Advanced Technology Center",
+        "https://www.monroecc.edu/campus-info/locations/sydor-optics-advanced-technology-center.html"
+      ],
+      [
+        "Free tutoring at MCC",
+        "https://www.monroecc.edu/academics/academic-support/tutoring/index.html"
+      ],
+      [
+        "Admissions tours and optics visits",
+        "https://www.monroecc.edu/admissions/visit-us.html"
+      ]
+    ]
+  },
+  "193283": {
+    "name": "Mohawk Valley Community College",
+    "route": "/colleges/new-york/mohawk-valley-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare illustration with graphic design at Mohawk Valley Community College. Plan a Utica studio visit, a portfolio review and a ride home from Payne Hall.",
+    "question": "Where can I study graphic novels and storyboarding at Mohawk Valley Community College?",
+    "answer": "Choose the Illustration AAS if you want to tell a story in a sequence of drawings. MVCC puts graphic novels, storyboarding and book illustration into the second year. If you would rather design a book’s typography, layout and promotion, compare the Graphic Design program’s publication and poster work.",
+    "sections": {
+      "path": [
+        "How much drawing comes before a finished book?",
+        "Illustration students start with observational drawing, digital painting and figure illustration. Try sketching one character from three angles, then show the same person taking an action across several panels. If you enjoy keeping the character recognizable as the viewpoint changes, ask how the first year builds toward that kind of sequence.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Will a previous art course shorten the sequence?",
+        "MVCC takes applications on a rolling basis. Send an official high school transcript or equivalency results, then request official transcripts from each college if you want transfer credit. For a prior drawing class, bring the syllabus and examples of your work to advising. Find out whether it satisfies a specific first-year requirement or counts as an elective that still leaves the drawing course on your schedule.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Put supplies on the same calendar as tuition",
+        "MVCC lists 2026–27 full-time tuition of $2,740 per semester for qualifying New York residents, before mandatory fees. Ask for the supply lists for figure illustration and digital painting before buying a tablet. Check what equipment students can use on campus and when any aid from your FAFSA could cover remaining purchases.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Can you get a large portfolio home by bus?",
+        "In Utica, the Mohawk and James Street lines stop in front of Payne Hall on Sherman Drive. Try the walk from the studio with the case you expect to carry. Compare your weekly fares with the bookstore’s semester pass and check the last departure after an evening critique.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Test a story without showing the pictures",
+        "The Writing Lab offers help in Wilcox Hall in Utica and online through Teams. Bring the written pitch for your book and ask whether the reader understands what the main character wants. Then compare that feedback with what classmates infer from the drawings alone.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What should an editor see in your portfolio?",
+        "The second year includes capstone and portfolio work. For an editorial illustration pitch, ask whether you can show several rejected thumbnail sketches alongside the finished image. For storyboard work, try a short uninterrupted sequence. Have someone unfamiliar with the project mark where the action becomes hard to follow.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Compare two portfolios in one trip",
+        "Contact Admissions to arrange an individual appointment and tour. Ask whether someone from the School of Art can show you an illustration capstone and a publication design project. Who chose the text, who drew the images, and which decisions did each student have to defend during critique?",
+        [
+          7,
+          8,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Illustration AAS curriculum and student work",
+        "https://www.mvcc.edu/academics/arts/illustration.php"
+      ],
+      [
+        "Graphic Design curriculum",
+        "https://mvcc.edu/academics/arts/graphic-design.php"
+      ],
+      [
+        "MVCC application and transfer records",
+        "https://mvcc.edu/admissions/faq.php"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.mvcc.edu/business-office/tuition-and-fees.php"
+      ],
+      [
+        "Financial aid and FAFSA",
+        "https://www.mvcc.edu/financial-aid/index.php"
+      ],
+      [
+        "Centro stops and bus pass",
+        "https://www.mvcc.edu/c3/transportation.php"
+      ],
+      [
+        "Writing Lab in Utica and online",
+        "https://www.mvcc.edu/learning-commons/writing-lab/index.php"
+      ],
+      [
+        "Individual admissions appointments and tours",
+        "https://www.mvcc.edu/admissions/office.php"
+      ],
+      [
+        "School of Art programs",
+        "https://www.mvcc.edu/academics/arts/index.php"
+      ]
+    ]
+  },
+  "194222": {
+    "name": "Onondaga Community College",
+    "route": "/colleges/new-york/onondaga-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Onondaga’s electromechanical degree near Syracuse. Compare semiconductor internships in Albany and Virginia, lab skills, commuting and per-credit fees.",
+    "question": "Can I try semiconductor work through Onondaga Community College without spending a whole summer away?",
+    "answer": "OCC has offered a shorter route. In April 2026, the college reported that students completed a paid three-day NY CREATES experience in Albany. Participants toured a cleanroom and worked in labs. Ask the Electromechanical Technology department whether another short session is planned and how students are selected.",
+    "sections": {
+      "path": [
+        "What else could you do with the degree?",
+        "OCC’s Electromechanical Technology AAS covers how electrical signals control moving equipment. Students interpret blueprints, take precise measurements and diagnose mechanical and electrical problems. Those skills also apply to automation and robotics. If a local semiconductor opening takes longer than you expect, which other Syracuse-area manufacturers use the systems you’ll be learning?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When do you choose a lab section?",
+        "Send OCC a high school transcript or GED to help move your application along. New Student Orientation and Registration includes time with an academic advisor to build a schedule. Bring your work hours and ask which first-term labs lead into the next semester’s classes. Check how missing a section would affect your progress.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Why does adding one class change the bill?",
+        "OCC’s 2026–27 resident rate is $2,781 per full-time semester for Onondaga County residents or students with a qualifying residence certificate. The technology fee still runs $25 per credit, so an extra three credits add $75 in that fee alone. Use OCC’s FAFSA code 002875 and TAP code 2185 when applying for aid.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where do commuters pick up a permit?",
+        "Commuter parking is free with a permit from Student Central in Gordon Student Center or Campus Safety and Security. Students living in the halls pay for separate parking by their buildings. If you plan to drive in from work, walk the route from a commuter lot to your lab during a class change.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who can help with a measurement problem?",
+        "Start in Gordon G202 for free tutoring through the Learning Center. Bring the diagram and show where your calculation stopped making sense. If work keeps you away on weekdays, check the weekend sessions at Coulter Library or sign in to STAR-NY for after-hours help.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Look beyond the cleanroom",
+        "The Albany experience introduced students to water treatment and facilities operations as well as equipment service. In July 2025 OCC also reported a 12-week Micron internship in Manassas, Virginia. Before applying for a longer placement, find out where you’d live, which expenses are covered and what you would learn to do independently.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Try a tour after work",
+        "OCC offers evening and weekend tours alongside weekday visits. Ask Admissions to connect you with an instructor in advance. Could you see a lab assignment where students trace a fault back to a signal or a moving part? Ask what evidence they need to show before calling the problem solved.",
+        [
+          8,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Electromechanical Technology AAS",
+        "https://www.sunyocc.edu/programs/electromechanical-technology-aas"
+      ],
+      [
+        "OCC application and registration",
+        "https://www.sunyocc.edu/apply"
+      ],
+      [
+        "OCC resident tuition and fees",
+        "https://www.sunyocc.edu/tuition"
+      ],
+      [
+        "Financial aid applications and codes",
+        "https://www.sunyocc.edu/financial-aid/apply-aid"
+      ],
+      [
+        "Parking permits and lots",
+        "https://www.sunyocc.edu/getting-around-campus"
+      ],
+      [
+        "Learning Center tutoring options",
+        "https://www.sunyocc.edu/learning-center"
+      ],
+      [
+        "April 2026 NY CREATES internships in Albany",
+        "https://www.sunyocc.edu/news/ny-creates-internships-help-occ-students-discover-careers-beyond-classroom"
+      ],
+      [
+        "July 2025 Micron internships in Virginia",
+        "https://www.sunyocc.edu/news/occ-students-shaping-their-future-micron-internships"
+      ],
+      [
+        "Visit options and Admissions",
+        "https://www.sunyocc.edu/connect"
+      ]
+    ]
+  },
+  "203483": {
+    "name": "Kent State University at Tuscarawas",
+    "route": "/colleges/ohio/kent-state-university-at-tuscarawas/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check Kent State Tuscarawas vet tech admission steps, New Philadelphia commuting options, scholarship dates and the veterinary hospital practicum.",
+    "question": "Does getting into Kent State Tuscarawas guarantee a spot in Veterinary Technology?",
+    "answer": "No. The Tuscarawas campus takes a general application, then selects students separately for technical study. Attend the required information session before applying to the program. You need acceptance into technical study before you can register for Veterinary Technology courses.",
+    "sections": {
+      "path": [
+        "Could you finish the degree in New Philadelphia?",
+        "Yes. Kent State offers the entire Veterinary Technology associate degree at Tuscarawas. You can study small animal anatomy, clinical laboratory work and veterinary nursing here without changing campuses to Trumbull. The courses build on one another in a required sequence. Ask when you could rejoin the sequence if you needed to repeat a course.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Put the information session on your calendar",
+        "Select Tuscarawas on the university application. The program page links separately to the fall 2027 Vet Tech application and sets a minimum overall high school or college GPA of 2.50. Check which record the program will use if you took college classes during high school and when the next information session meets.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Which scholarship deadline applies?",
+        "For 2026–27, Tuscarawas lists $7,834 in yearly tuition for full-time Ohio residents taking lower-division courses. Incoming freshmen need admission by February 1 for priority campus scholarship consideration. Returning students submit a scholarship application by May 1. Ask for a separate estimate of lab supplies and any costs specific to the hospital practicum.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan for two destinations",
+        "Campus parking is free, and the university doesn’t sponsor housing at Tuscarawas. If you’ll rent in New Philadelphia, compare the trip from each potential apartment to campus. Before signing, find out how the program assigns hospitals for the practicum and whether your transportation plan could handle an early shift away from campus.",
+        [
+          3,
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Get a study plan before finals",
+        "Visit the Academic Learning Commons in Founders Hall and look for help with your first chemistry class. KSU Navigate lets you schedule tutoring or academic coaching. The fall 2026 schedule excludes finals week, so bring a sample set of problems in time to practice independently afterward.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "What does hospital experience involve?",
+        "The degree includes a veterinary hospital practicum. Ask which responsibilities students can demonstrate under supervision and how the hospital documents progress. If diagnostic laboratories interest you more than a busy front office, find out how much of the placement involves lab work and how supervisors assess accuracy. What feedback will you receive after each shift?",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to follow a sample through the lab",
+        "On a personal visit, ask where students practice receiving a specimen, recording the result and passing information to the care team. Which skills do instructors check before sending students to a hospital? Could you talk to someone finishing that placement about balancing shifts and classes?",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Tuscarawas Veterinary Technology and application",
+        "https://www.kent.edu/tusc/veterinary-technology"
+      ],
+      [
+        "Associate degree requirements and practicum",
+        "https://catalog.kent.edu/colleges/ap/veterinary-technology-aas/"
+      ],
+      [
+        "Tuscarawas admission questions",
+        "https://www.kent.edu/tusc/admissions-faq"
+      ],
+      [
+        "2026–27 tuition and parking",
+        "https://www.kent.edu/tusc/facts-and-figures"
+      ],
+      [
+        "Foundation scholarship deadlines",
+        "https://www.kent.edu/tusc/foundation-student-scholarship-opportunities"
+      ],
+      [
+        "First-year visits and housing",
+        "https://www.kent.edu/tusc/first-year-students"
+      ],
+      [
+        "Founders Hall tutoring",
+        "https://www.kent.edu/tusc/tutoring-services"
+      ]
+    ]
+  },
+  "203492": {
+    "name": "Kent State University at Salem",
+    "route": "/colleges/ohio/kent-state-university-at-salem/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Apply to Kent State Salem’s summer 2027 Radiologic Technology class, identify the right Salem address and plan for the gap in summer tuition grants.",
+    "question": "Will the Salem Community Foundation tuition grant cover the summer start of Kent State Salem’s Radiologic Technology degree?",
+    "answer": "No. The foundation program covers fall and spring only. Salem lists summer 2027 as the start for its Radiologic Technology AAS. Get a summer bill estimate from the campus and ask Financial Aid which other funds could arrive before that first payment is due.",
+    "sections": {
+      "path": [
+        "Choose the imaging route that matches your goal",
+        "The associate program combines hospital experience with practice in positioning patients, handling radiographic equipment and communicating during procedures. Salem also offers a bachelor’s degree with concentrations including MRI and radiation therapy. If you want one of those specialties, ask what additional training and applications come after the associate degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Work backward from February 1",
+        "For the summer 2027 group, Salem requires admission to Kent State by February 1. Select the correct summer term and AAS major, send official high school and college transcripts and file the separate program application. Review the Salem packet’s checklist before arranging job shadowing. The catalog also lists an interview, and available clinical spots limit admission.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Check your district before counting on local aid",
+        "For 2026–27, the foundation lists five eligible school districts. They include West Branch, South Range, United and Leetonia Village as well as Salem. Check the one-year permanent residence requirement. Current and transfer students need a cumulative 2.00 GPA. Ask about the next award cycle separately if you’ll first attend in summer 2027.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Which Salem building should you drive to?",
+        "The imaging labs are on the campus at 2491 State Route 45 South. The City Center is downtown at 230 North Lincoln Avenue. Check each class location before mapping your week, then ask where clinical students report on hospital days. A single drive to campus won’t tell you the whole commute.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Make room for chemistry help",
+        "The Learning Center offers both individual and group tutoring in chemistry, math and writing. Ask for the Salem schedule and see whether a faculty-led Power Hour fits between classes. If you’re still working through prerequisites, bring your grades along so an adviser can check them against the technical study requirements.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Look for growth across six clinical courses",
+        "The catalog lists Clinical Education I through VI. Ask how students progress from practicing in the lab to working with patients under supervision. During shadowing, notice how the technologist explains an unfamiliar procedure to someone who is nervous. Would that part of the job appeal to you as much as operating equipment?",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Request the Salem tour",
+        "Choose Salem on the shared Columbiana County visit calendar. The confirmation includes parking directions. Ask whether the tour can include the imaging lab and whether a program representative can show you a recent clinical schedule. How often did students need to leave home before their usual class day began?",
+        [
+          6,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Salem’s summer 2027 application",
+        "https://www.kent.edu/columbiana/radiologic-technology-aas"
+      ],
+      [
+        "Radiologic Technology requirements",
+        "https://catalog.kent.edu/colleges/ap/radiologic-technology-aas/"
+      ],
+      [
+        "Foundation grant eligibility and terms",
+        "https://www.kent.edu/columbiana/salem-community-foundation-tuition-grant"
+      ],
+      [
+        "Salem scholarships",
+        "https://www.kent.edu/columbiana/scholarship-opportunities-salem"
+      ],
+      [
+        "Salem buildings and imaging laboratories",
+        "https://www.kent.edu/campus-locations"
+      ],
+      [
+        "Learning Center and Power Hour",
+        "https://www.kent.edu/columbiana/learning-center"
+      ],
+      [
+        "Salem campus tours",
+        "https://apply.kent.edu/portal/col_campus_visits"
+      ]
+    ]
+  },
+  "203517": {
+    "name": "Kent State University at Kent",
+    "route": "/colleges/ohio/kent-state-university-at-kent/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Map Kent State’s Fashion Merchandising BS from the Kent campus to New York. Compare NYC Studio credits, internship hours, housing rules and study away costs.",
+    "question": "Can I count my Kent State fashion internship toward the 12 credits required at the NYC Studio?",
+    "answer": "No. Kent State’s NYC Studio counts its 12 credits separately from the internship course. If you plan to do both in the same semester, fit the studio classes into your calendar first, then check how many working hours the employer needs and when you’ll travel between the two.",
+    "sections": {
+      "path": [
+        "Buying a collection or creating it?",
+        "Imagine a jacket that sold out in one color and barely moved in another. If you’d want to study the sales figures and plan the next order, look at the Fashion Merchandising BS. If you’d change the fabric or rebuild the silhouette, compare the Fashion Design BA. Both paths include study away.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What if you’ve already started college?",
+        "The merchandising program lists a minimum overall GPA of 2.75 for first-year applicants. Its transfer criteria use at least 24 college-level credits from an accredited institution. Applicants meeting the GPA threshold with fewer credits receive freshman evaluation. Ask when your transcript will be read if you’ll reach 24 hours this spring.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Set a budget for each location",
+        "Kent campus lists annual undergraduate tuition of $13,850 for Ohio residents in the fall 2026 entering class. For a New York term, add a separate estimate for housing, transit and getting there. Ask the School of Fashion which study away scholarships cover domestic programs and when the next application opens.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Check the commute rule in Ohio",
+        "For fall and spring, Kent’s policy generally requires first- and second-year students taking at least nine credits on the Kent campus to live in residence halls and have a meal plan until junior standing. Students commuting from a parent’s or guardian’s main home within 50 driving miles can request an exemption. Seek approval before classes begin.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Try a show before choosing a role",
+        "The Fashion Student Organization runs shows, photo shoots and workshops. Ask to help with styling on one project and publicity on another. Seeing which problems you enjoy solving under a deadline could help you choose between a creative brief and a business assignment for your first portfolio.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Can the internship fit another term?",
+        "Kent’s fashion school requires an approved internship. The NYC Studio describes 230 hours of supervised work for the semester. Ask the internship adviser whether you could complete that experience closer to home instead and use your New York term for classes and shorter industry visits. How early should you submit an employer for approval?",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask for two sample calendars",
+        "The school lists New York in summer, fall and spring. Have an adviser compare a summer plan with a fall schedule that includes the merchandising internship. Which earlier courses unlock that internship, and which Kent classes would you have to move if your first choice of term filled?",
+        [
+          8,
+          7
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Fashion Merchandising BS",
+        "https://www.kent.edu/fashion/fashion-merchandising-bs"
+      ],
+      [
+        "Fashion Design BA",
+        "https://www.kent.edu/fashion/fashion-design-ba"
+      ],
+      [
+        "Kent campus tuition and housing",
+        "https://www.kent.edu/fbe-center/tuition-and-other-costs"
+      ],
+      [
+        "Study away financial aid",
+        "https://www.kent.edu/fashion/financial-aid-study-away"
+      ],
+      [
+        "Kent campus housing policy",
+        "https://www.kent.edu/policyreg/university-policy-regarding-student-housing"
+      ],
+      [
+        "Fashion Student Organization",
+        "https://www.kent.edu/fashion/fashion-student-organization"
+      ],
+      [
+        "Internship advising and approval",
+        "https://www.kent.edu/fashion/schedule-appointment-industry-and-internship-advising"
+      ],
+      [
+        "NYC Studio credit and work requirements",
+        "https://www.kent.edu/fashion/nycfashion/kent-state-university-students"
+      ],
+      [
+        "School of Fashion study away choices",
+        "https://www.kent.edu/fashion/study-away"
+      ]
+    ]
+  },
+  "203526": {
+    "name": "Kent State University at Geauga",
+    "route": "/colleges/ohio/kent-state-university-at-geauga/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Check which term Kent State Geauga offers the BSN professional sequence, how transfers qualify and what to budget for classes and clinical travel from Burton.",
+    "question": "Can I start the BSN Professional Nursing Sequence at Kent State Geauga in spring?",
+    "answer": "Kent State lists Geauga for fall entry to the professional sequence. Its spring list includes Kent, Salem and Stark. If Burton is the only campus you can reach regularly, work backward from a fall start and ask which prerequisites you could finish there in spring.",
+    "sections": {
+      "path": [
+        "Where would you spend all four years?",
+        "Geauga offers the full four-year BSN. For someone starting without a nursing license, that means you can plan on a Burton campus base through graduation while allowing for travel to clinical sites. Already a registered nurse? Compare the university’s online RN to BSN route before planning a new sequence of campus courses.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Finish the university step before nursing review",
+        "Transfers must have university admission by the time the nursing application comes up for review. Start by checking prior courses in the Flash Credit Estimator and ask an adviser to confirm science equivalencies. If you’ve completed a lab or clinical course in another accredited BSN program, flag that early because separate transfer criteria apply.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Build a second budget for advanced classes",
+        "Kent State’s 2026–27 rate for full-time Ohio residents entering in fall 2026 is $7,834 a year for lower-division regional coursework. Ask for the upper-division price before extending that figure over four years. Completing your ScholarshipUniverse profile shows possible matches. You still need to apply for individual awards.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Check the location before you drive",
+        "Geauga’s campus is at 14111 Claridon-Troy Road in Burton. The Twinsburg Academic Center shares some student resources but has a different address. Neither requires a parking permit. If you pick up a class on the Kent campus, check its separate parking rules and allow time for the drive.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Where could you meet other students between labs?",
+        "The club directory lists the Wellness Club and Psychology Club at both Geauga and Twinsburg. Check the next Burton meeting before setting your work schedule. Ask the Academic Learning Commons how to arrange regular study time with classmates who have different shifts and commutes.",
+        [
+          8,
+          7
+        ]
+      ],
+      "career": [
+        "Ask what happens after a practice session",
+        "Geauga’s BSN prepares graduates to meet the educational requirements for the registered nurse licensing exam. Ask an instructor to describe how students practice communicating with patients and receive feedback afterward. What evidence of progress do faculty look for before students take on more responsibility during clinical work?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Put a missed start on the calendar",
+        "Ask nursing advising to map a second plan in case you don’t get a fall seat. Which remaining degree requirements could you take in Burton, and when could you try again? If you’d consider Salem for spring, ask how that change would affect your clinical travel.",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Geauga BSN options",
+        "https://www.kent.edu/geauga/bachelor-science-nursing"
+      ],
+      [
+        "Nursing sequence entry terms",
+        "https://www.kent.edu/nursing/programs/bachelors/apply"
+      ],
+      [
+        "Geauga transfer planning",
+        "https://www.kent.edu/geauga/transfer-students"
+      ],
+      [
+        "BSN admission and transfer criteria",
+        "https://www.kent.edu/nursing/nursing-bsn"
+      ],
+      [
+        "Regional tuition by cohort",
+        "https://www.kent.edu/fbe-center/tuition-and-other-costs"
+      ],
+      [
+        "Geauga scholarship applications",
+        "https://www.kent.edu/geauga/scholarships"
+      ],
+      [
+        "Parking at each campus",
+        "https://www.kent.edu/geauga/do-i-need-parking-pass-geauga-campus-or-twinsburg-academic-center"
+      ],
+      [
+        "Academic Learning Commons and campus locations",
+        "https://www.kent.edu/geauga/academic-learning-commons"
+      ],
+      [
+        "Student organizations by location",
+        "https://www.kent.edu/geauga/clubs-organizations"
+      ]
+    ]
+  },
+  "240189": {
+    "name": "University of Wisconsin-Whitewater",
+    "route": "/colleges/wisconsin/university-of-wisconsin-whitewater/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare art, storytelling and programming at UW-Whitewater. Plan a game development visit around team projects, student costs and studio access.",
+    "question": "Which UW-Whitewater game development emphasis fits someone who likes animation more than programming?",
+    "answer": "Start with Media Arts, the emphasis that includes 3D work, motion graphics and animation. Communication/Gaming leans toward writing, sound and video. Gaming Technology goes deeper into programming. Before choosing, look at what each student on a team actually made for the same project.",
+    "sections": {
+      "path": [
+        "Would a minor leave more time for drawing?",
+        "Media Arts and Game Development, or MAGD, brings several departments together. An aspiring character artist could also pair a graphic design degree with a MAGD minor. Lay the two plans side by side. Which gives you more chances to develop a character, get a critique and revise how that character moves?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which route gets your application to Whitewater?",
+        "First-year students applying through the Universities of Wisconsin application or Common App can apply free and submit a high school transcript. Watch for the email about WINS, where you can check for missing items. If your school participated in Direct Admit Wisconsin and you received an offer, Whitewater lists May 1, 2027 as its expiration date.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How much should a Wisconsin resident budget?",
+        "For fall 2026 and spring 2027 the Whitewater campus lists $4,617.69 per semester at 12–18 undergraduate credits, including base tuition, segregated fees and textbook rental. Check for additional course charges. Use the cost estimator to add your room and meals, then try the net price calculator to account for grants and scholarships.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Would living at home work for a weekend project?",
+        "First- and second-year students within two years of high school graduation generally live on campus when space permits. A daily commute from a parent or guardian’s home within 40 miles can qualify for an exemption. Apply before submitting a housing contract. Think through the drive after a late team meeting as well as an ordinary class.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Try a game jam before settling on a role",
+        "The student group GAMED runs weekend challenges where teams build a game around a theme. Offer to animate a single action, then sit with the programmer as it goes into the game. If timing or scale feels wrong, you’ll get to see which changes belong in the artwork and which belong in the code.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "What could you show a studio recruiter?",
+        "MAGD students can pursue internships in the campus Digital Media Lab or with outside companies. Search Handshake through Career Services and compare those postings with your portfolio. Ask potential supervisors whether you can save a short clip and describe your individual contribution after a team project wraps.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Can I use motion capture outside class?",
+        "Whitewater opens its Motion Capture Studio to students and faculty. On a tour, ask how a beginner reserves time, who helps with the first session and where students edit the results. Try to see a submission from the juried MAGD Expo and find out how the judges gave feedback.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "MAGD emphases, facilities and student projects",
+        "https://www.uww.edu/coac/academics/media-arts-and-game-development"
+      ],
+      [
+        "Whitewater first-year application routes",
+        "https://www.uww.edu/admissions/apply/freshman-applicant"
+      ],
+      [
+        "2026–27 Whitewater undergraduate charges",
+        "https://www.uww.edu/adminaffairs/finance/sfs/tuition-and-fees-2026-2027"
+      ],
+      [
+        "Financial Aid cost and net price tools",
+        "https://www.uww.edu/financialaid/costs"
+      ],
+      [
+        "Residence exemptions and contract timing",
+        "https://www.uww.edu/housing/current-residents/exemptions-and-cancellations"
+      ],
+      [
+        "Career Services internship search",
+        "https://www.uww.edu/career/student-alumni-resources/job-and-internship-search"
+      ]
+    ]
+  },
+  "240277": {
+    "name": "University of Wisconsin-Green Bay",
+    "route": "/colleges/wisconsin/university-of-wisconsin-green-bay/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore UW-Green Bay research grants open to any major, environmental science internships, Upper Michigan tuition and getting to campus by bus.",
+    "question": "Can I do a field research project at UW-Green Bay without majoring in biology?",
+    "answer": "Yes. The Cofrin Center for Biodiversity welcomes students from any major, including first-time researchers. Its grant program supports independent work involving university natural areas. Bring an idea tied to a place, such as how visitors use a particular trail, and ask the center to help turn it into a manageable project.",
+    "sections": {
+      "path": [
+        "One project or an entire degree in the field?",
+        "For a sustained focus on water quality, restoration and lab work, look at the Environmental Science BS. Students have access to natural areas across Brown, Door and Manitowoc counties. If you’re more drawn to how people describe a landscape, explore a Cofrin project through your current major before changing degrees.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Should I send scores to Green Bay?",
+        "ACT and SAT scores are optional for first-year admission. UW-Green Bay says they can help with placement and scholarships. Apply through the Universities of Wisconsin or use the acceptance form if you received a Direct Admit Wisconsin offer. Send your high school transcripts if they weren’t included with your application.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Which tuition line applies to the Upper Peninsula?",
+        "At the Green Bay campus, estimated 2026–27 tuition and fees are $9,133 for Wisconsin residents. Students from all 15 Upper Michigan counties can qualify for that rate through the Michigan Compact or Upper Michigan Award. Check eligibility before budgeting at the higher Midwest rate. A single scholarship application covers multiple awards. Price meals and housing separately.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "What can the bus pass cover?",
+        "Current students can pick up a free Green Bay transit pass at the University Union’s Ticketing and Information Center. It also works for GBM On-Demand evening rides. Before leaving a car at home, check how students reach field sites outside Green Bay, especially for early starts in Door County.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Keep a tutoring appointment after fieldwork",
+        "The Learning Center offers peer tutoring in person and online. Check whether your course appears on the supported list, then use Navigate to book a time or check drop-in options. If a field assignment involves graphs, bring the original measurements and your first chart so the tutor can see where you got stuck.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Would you prefer collections or seasonal work?",
+        "The Richter Museum, Herbarium and Arboretum are places to ask about internships. Some roles involve preparing specimens or helping manage a collection. Summer technicians also work on invasive plant control. Ask which positions are open this season, how much of each week takes place outdoors and who will review your work.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Start with a student’s shoreline question",
+        "The Cofrin Center features a biology student’s study of bird use at small river mouths along western Lake Michigan. Ask a mentor how students choose sites they can revisit through the season. Could a first-year student join an existing project before proposing an independent one? Which sites are closest to campus?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Cofrin Center student research grants and examples",
+        "https://www.uwgb.edu/biodiversity-research/students/"
+      ],
+      [
+        "Environmental Science BS and natural areas",
+        "https://www.uwgb.edu/environmental-science/"
+      ],
+      [
+        "First-year applications and score policies",
+        "https://www.uwgb.edu/apply/first-year/"
+      ],
+      [
+        "Green Bay campus costs and scholarship options",
+        "https://www.uwgb.edu/apply/cost/"
+      ],
+      [
+        "Student bus pass and evening service",
+        "https://www.uwgb.edu/sustainability/initiatives/transportation/"
+      ],
+      [
+        "Learning Center tutoring through Navigate",
+        "https://www.uwgb.edu/learning-center/tutoring/"
+      ],
+      [
+        "Environmental science internships and summer work",
+        "https://www.uwgb.edu/environmental-science/degree-path/internships/"
+      ]
+    ]
+  },
+  "240365": {
+    "name": "University of Wisconsin-Oshkosh",
+    "route": "/colleges/wisconsin/university-of-wisconsin-oshkosh/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Radio TV Film transfer to UW-Oshkosh. Check internship timing, syllabus review, equipment access and housing options for a placement away.",
+    "question": "Can I take a Radio TV Film internship for credit as soon as I transfer to UW-Oshkosh?",
+    "answer": "For RTF 400 you need at least 12 credits taken at Oshkosh, even if you arrive with junior standing. You also need the major, at least 60 credits by the start of the internship and the introductory audio and visual media courses. Ask how your transfer work lines up with RTF 120 and 250.",
+    "sections": {
+      "path": [
+        "Would you rather direct a show or keep it on the air?",
+        "Oshkosh offers a Radio TV Film major and minor, a Broadcast Engineering emphasis and certificate options. If you’re torn between production and engineering, ask who sets up a broadcast, who solves technical problems during it and who edits the finished piece. Look for classes that let you try the job you picture yourself doing.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Who decides whether a production course counts?",
+        "Transfer applicants list every college attended and arrange official transcripts from each. Admissions handles general transfer questions. Save the syllabus for each media course you hope to apply to your major. Once enrolled, meet with a Radio TV Film advisor for that review. The department sets no separate entry requirements to declare the major.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Do I have to buy a camera or editing software?",
+        "The department supplies access to equipment and software for class productions. Check what you can borrow for independent work before buying anything. For 2026–27, Financial Aid estimates $4,626 per semester in full-time Wisconsin resident undergraduate tuition and fees, plus $500 for books, supplies and lab fees. Compare the estimate with your aid offer and TitanWeb bill.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What if an internship takes me out of Oshkosh?",
+        "A standard residence hall contract runs for the academic year. A university-sponsored internship requiring you to live elsewhere can be grounds to request a release. Get documentation of the assignment and dates, and ask Residence Life about approval before paying a second housing deposit in another city.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find a place to practice between courses",
+        "Watch Titan TV or listen to WRST and pick one segment you’d like to help produce. Ask how new transfers join a crew. For help in other classes, the Center for Academic Resources offers free tutoring for many introductory courses. Students schedule through Navigate, including for online sessions.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Can two shorter internships count?",
+        "You can split RTF 400 across placements for up to three credits total. The department gives the example of one interim credit and two in another semester. Ask the radio or film and television coordinator how to arrange a second assignment that adds a new skill to your reel.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Follow one scene through the studios",
+        "Request a department tour that includes the sound stage, the foley studio for sound effects and an editing bay. How does a student reserve each space? When two classes have final projects due the same week, where can a commuter finish an edit before heading home?",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Oshkosh Radio TV Film programs and facilities",
+        "https://www.uwosh.edu/rtf/"
+      ],
+      [
+        "Transfer application and transcript checklist",
+        "https://www.uwosh.edu/admissions/how-to-apply/transfer/transfer-application-procedures/"
+      ],
+      [
+        "RTF transfer review and equipment access",
+        "https://www.uwosh.edu/rtf/prospective-students/admission-requirements/"
+      ],
+      [
+        "Financial Aid semester estimates for 2026–27",
+        "https://www.uwosh.edu/financialaid/resources/cost/"
+      ],
+      [
+        "Housing contract release process",
+        "https://www.uwosh.edu/housing/students/appeal-housing/"
+      ],
+      [
+        "Center for Academic Resources tutoring",
+        "https://www.uwosh.edu/car/"
+      ],
+      [
+        "RTF 400 eligibility, credit limits and coordinators",
+        "https://www.uwosh.edu/rtf/internships/"
+      ]
+    ]
+  },
+  "240374": {
+    "name": "University of Wisconsin-Parkside",
+    "route": "/colleges/wisconsin/university-of-wisconsin-parkside/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Prepare a UW-Parkside theatre design portfolio, schedule a faculty review and weigh scholarships, evening transportation and production work near Kenosha.",
+    "question": "Do I need a monologue to apply for theatre design at UW-Parkside?",
+    "answer": "No. For Design & Technology, Parkside asks for a theatre portfolio. Plan on a faculty review, a résumé covering your work onstage and backstage, and a one-page essay about choosing theatre and your goals. If you’re also considering directing, that path calls for a monologue as well as a portfolio.",
+    "sections": {
+      "path": [
+        "What do designers study beyond the scene shop?",
+        "Parkside’s Theatre Arts BA gives designers a foundation in visual art, drawing and digital art alongside theatre practice. Compare that with the generalist route if you’re still deciding how to divide your time between performance and backstage work. Ask which projects let you follow a design from the first sketch through opening night.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Book the review separately from applying to campus",
+        "First-year students can apply through the UW System or Common App. The theatre company limits enrollment to 65 majors across all roles and considers the mix of skills it needs. The 2026–27 review schedule includes February 13 and March 13, 2027. Request an alternate date or virtual submission if a school production conflicts.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Can the portfolio help pay for college?",
+        "The department considers talent scholarships through the interview and audition process. Ask when awards arrive and whether you need to submit anything else. For a 2026–27 budget, use the Cashier’s Office undergraduate fee schedule and net price calculator. Check how a talent award affects other aid before counting it toward supplies or transportation.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Will there be a ride home after rehearsal?",
+        "The campus sits in Somers between Kenosha and Racine. Kenosha Transit serves Parkside, and Campus Concierge handles bus passes just inside the Student Center entrance. Compare the last departure with the time crews actually finish on a performance night. Arrange a backup ride for evenings when scenery has to come down after the show.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Get feedback on the argument behind your design",
+        "Parkside Academic Resource Center offers free drop-in writing assistance in The Commons on Wyllie Hall’s D1 level. Bring a draft explaining how a lighting choice changes the audience’s reading of a scene. If the production schedule keeps you away during tutoring hours, try the online paper review through NetTutor.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Choose portfolio pieces that show a revision",
+        "The BA core includes a choice between Portfolio Development and Audition Techniques, plus Business of Theatre. Save an early drawing, the notes that led you to revise it and a photograph of the final result. Ask how the professional theatre internship options could help you build experience in a different shop.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Can my family see the company perform?",
+        "With advance reservations, the department offers prospective students and their parents up to three complimentary tickets, subject to availability. After the show, ask a student designer which choices were theirs, what changed during technical rehearsals and whether a first-year student could assist on a similar production.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Parkside faculty review and portfolio requirements",
+        "https://www.uwp.edu/departments/theatre-arts/newstudents/"
+      ],
+      [
+        "Theatre Arts BA core and concentrations",
+        "https://catalog.uwp.edu/programs/theatre-arts/theatre-arts-major/"
+      ],
+      [
+        "First-year application choices",
+        "https://www.uwp.edu/apply/admissions/newfreshmen/"
+      ],
+      [
+        "Cashier’s Office fees and net price calculator",
+        "https://www.uwp.edu/live/offices/cashiersoffice/tuition-and-fees/"
+      ],
+      [
+        "Directions to the Somers campus and local transit",
+        "https://www.uwp.edu/explore/directionsvisit/mapsdirections/"
+      ],
+      [
+        "Student Center Campus Concierge",
+        "https://www.uwp.edu/live/studentcenter/campusconcierge/"
+      ],
+      [
+        "Parkside Academic Resource Center writing assistance",
+        "https://www.uwp.edu/learn/academicsupport/parc/"
+      ]
+    ]
   }
 }
