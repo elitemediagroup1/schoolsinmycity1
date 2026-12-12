@@ -626,6 +626,16 @@
       "https://www.wscuc.org/institutions/university-of-redlands/"
     ]
   },
+  "180258": {
+    "name": "University of Providence",
+    "status": "closure_announced",
+    "checked": "2026-12-12",
+    "reason": "The University of Providence in Great Falls plans to end instruction on August 20, 2027. Its trustees announced the closure on October 27, 2026. Some records and student services will continue after the last classes. If you’re partway through a degree, ask your advisor which courses you can finish at Providence. Check the university’s teach-out updates before assuming another college will accept your credits or match your costs.",
+    "source_urls": [
+      "https://www.uprovidence.edu/about/news/university-of-providence-announces-closure-at-the-conclusion-of-the-2026-2027-academic-year/",
+      "https://www.uprovidence.edu/teach-out-information/"
+    ]
+  },
   "486488": {
     "name": "California Jazz Conservatory",
     "status": "degree_programs_ended",

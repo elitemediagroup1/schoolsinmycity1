@@ -35,7 +35,7 @@ FILES = {
 PENDING_STATUSES = {'pending_successor_id'}
 CONFIRMED_STATUSES = {
     'school': {'closed'},
-    'college': {'closed', 'merged', 'degree_programs_ended', 'system_administrative_office'},
+    'college': {'closed', 'closure_announced', 'merged', 'degree_programs_ended', 'system_administrative_office'},
 }
 
 

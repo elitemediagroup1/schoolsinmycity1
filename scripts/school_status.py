@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 
 STATUS_LABELS = {
     "closed": "Closed",
+    "closure_announced": "Closure announced",
     "merged": "Merged into another institution",
     "degree_programs_ended": "Degree programs ended",
     "system_administrative_office": "System administrative office",
