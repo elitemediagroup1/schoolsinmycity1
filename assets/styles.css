@@ -1158,3 +1158,28 @@ footer .footer-logo{
 @media (max-width: 540px) {
   .college-row .row-actions { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* The state directory advisor is a standalone card, not the floating Rori banner. */
+.state-college-hero .rori-decision-card {
+  position: static;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  align-content: start;
+  gap: 12px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.state-college-hero .rori-decision-card > * { margin: 0; max-width: 100%; }
+.state-college-hero .rori-decision-card .pill { width: fit-content; }
+.state-college-hero .rori-decision-card p { color: #514961; line-height: 1.55; }
+@media (max-width: 960px) {
+  .state-college-hero .rori-decision-card {
+    grid-template-columns: 60px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px 14px;
+    padding: 20px;
+  }
+  .state-college-hero .rori-decision-card img { width: 60px; height: 60px; border-radius: 18px; }
+  .state-college-hero .rori-decision-card :is(h2, p) { grid-column: 1 / -1; }
+}

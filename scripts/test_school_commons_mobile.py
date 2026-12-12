@@ -404,6 +404,16 @@ def run_pilot(chrome, source):
                     for selector in (".college-hero-copy", ".hero-search-panel", "#collegeSearch", "#collegeTagFilter"):
                         box = page.locator(selector).bounding_box()
                         assert box and box["x"] >= -1 and box["x"] + box["width"] <= width + 1, (selector, width, box)
+                    card = page.locator(".state-college-hero .rori-decision-card")
+                    assert card.evaluate("""card => {
+                        const bounds = card.getBoundingClientRect()
+                        return bounds.left >= -1 && bounds.right <= innerWidth + 1 &&
+                            [...card.children].every(child => {
+                                const box = child.getBoundingClientRect()
+                                return box.left >= bounds.left - 1 && box.right <= bounds.right + 1 &&
+                                    box.bottom <= bounds.bottom + 1 && child.scrollWidth <= child.clientWidth + 1
+                            })
+                    }"""), f"College advisor content escaped its card at {width}px"
                     print(f"College search controls fit {width}px", flush=True)
                     assert page.goto(origin + "/school-commons/").ok
                     assert_viewport(page, width)
